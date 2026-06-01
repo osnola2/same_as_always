@@ -1,11 +1,24 @@
-from functools import cache, lru_cache
+from functools import cache
+from typing import List
 from modal_atoms import *
 
-
 @cache
-def modpro_1(num1, num2, verbose=False):
+def modpro_1(num1: int, num2: int, verbose: bool = False) -> List[int]:
     """
-    returns the modal profile of a pair of propositions
+    Computes the modal profile of two propositions in the Line (ln) domain.
+    
+    The Line domain represents a 1-bit boolean space (propositions 0 or 1).
+    A modal profile checks the bitwise overlap relationships between two propositions.
+    It returns a vector of 4 binary values [overlap_both, overlap_p1_not_p2, overlap_not_p1_p2, overlap_neither]
+    which determines which basic boolean function to execute.
+    
+    Args:
+        num1: The first proposition represented as an integer bitmask.
+        num2: The second proposition represented as an integer bitmask.
+        verbose: If True, prints verbose evaluation details.
+        
+    Returns:
+        A list of 4 integers representing the boolean modal profile.
     """
     if verbose:
         print(cube_vert(num1))
@@ -39,9 +52,21 @@ def modpro_1(num1, num2, verbose=False):
 
 
 @cache
-def modpro_2(num1, num2, verbose=False):
+def modpro_2(num1: int, num2: int, verbose: bool = False) -> List[int]:
     """
-    returns the modal profile of a pair of propositions
+    Computes the modal profile of two propositions in the Square (sqr) domain.
+    
+    The Square domain represents a 2-bit boolean space (propositions 0 to 3).
+    A modal profile checks the bitwise overlap relationships between two propositions
+    under negation (represented by XOR with mask 3).
+    
+    Args:
+        num1: The first proposition represented as an integer bitmask.
+        num2: The second proposition represented as an integer bitmask.
+        verbose: If True, prints verbose evaluation details.
+        
+    Returns:
+        A list of 4 integers representing the Square modal profile.
     """
     if verbose:
         print(cube_vert(num1))
@@ -75,9 +100,21 @@ def modpro_2(num1, num2, verbose=False):
 
 
 @cache
-def modpro_3(num1, num2, verbose=False):
+def modpro_3(num1: int, num2: int, verbose: bool = False) -> List[int]:
     """
-    returns the modal profile of a pair of propositions
+    Computes the modal profile of two propositions in the Cube domain.
+    
+    The Cube domain represents a 3-bit boolean space (propositions 0 to 7).
+    A modal profile checks the bitwise overlap relationships between two propositions
+    under negation (represented by XOR with mask 7).
+    
+    Args:
+        num1: The first proposition represented as an integer bitmask.
+        num2: The second proposition represented as an integer bitmask.
+        verbose: If True, prints verbose evaluation details.
+        
+    Returns:
+        A list of 4 integers representing the Cube modal profile.
     """
     if verbose:
         print(cube_vert(num1))
@@ -108,6 +145,7 @@ def modpro_3(num1, num2, verbose=False):
         ),
         min(1, ((7 ^ num1) & (7 ^ num2))),
     ]
+
 
 
 # mod_profiles1 = []
