@@ -1,6 +1,11 @@
-from pol_check import *
-from basic_functions_ln import *
-from modal_functions import *
+import sys
+import os
+# Adjust path to import from parent directory if run directly
+if __name__ == "__main__":
+    sys.path.append(os.path.dirname(os.path.dirname(os.path.abspath(__file__))))
+    from pol_check import *
+    from basic_functions.basic_functions_ln import *
+    from modal_functions import *
 
 K_1 = [
     [[0]],

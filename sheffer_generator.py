@@ -3,9 +3,9 @@ import time
 import itertools
 from modal_functions import *
 from pol_check import *
-from matrices_ln import *
-from matrices_sqr import *
-from matrices_cube import *
+from matrices.matrices_ln import *
+from matrices.matrices_sqr import *
+from matrices.matrices_cube import *
 
 print("Hi there")
 

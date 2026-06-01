@@ -1,8 +1,8 @@
 from typing import Callable, Dict, Tuple, List
 from modal_profiles_v_2 import *
-from basic_functions_ln import *
-from basic_functions_sqr import *
-from basic_functions_cube import *
+from basic_functions.basic_functions_ln import *
+from basic_functions.basic_functions_sqr import *
+from basic_functions.basic_functions_cube import *
 
 # Maps 4-dimensional modal profile tuples to the index (0-6) of the basic boolean function
 # that should be applied for that profile.
