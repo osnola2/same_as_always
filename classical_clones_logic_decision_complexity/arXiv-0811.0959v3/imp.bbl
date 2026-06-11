@@ -1,0 +1,95 @@
+\begin{thebibliography}{10}
+
+\bibitem{bsssv07}
+M.~Bauland, T.~Schneider, H.~Schnoor, I.~Schnoor, and H.~Vollmer.
+\newblock The complexity of generalized satisfiability for linear temporal
+  logic.
+\newblock In {\em Proceedings of the Foundations of Software Science and
+  Computation Structures}, volume 4423 of {\em Lecture Notes in Computer
+  Science}, pages 48--62. Springer, 2007.
+
+\bibitem{bemethvo08}
+O.~Beyersdorff, A.~Meier, M.~Thomas, and H.~Vollmer.
+\newblock The complexity of reasoning for fragments of default logic.
+\newblock {\em ACM Computing Research Repository}, arXiv:0808.3884v3 [cs.CC],
+  2008.
+
+\bibitem{bcrv03}
+E.~B{\"o}hler, N.~Creignou, S.~Reith, and H.~Vollmer.
+\newblock Playing with {B}oolean blocks, part {I}: Post's lattice with
+  applications to complexity theory.
+\newblock {\em SIGACT News}, 34(4):38--52, 2003.
+
+\bibitem{budaheme92}
+G.~Buntrock, C.~Damm, U.~Hertrampf, and C.~Meinel.
+\newblock Structure and importance of logspace {MOD}-classes.
+\newblock {\em Mathematical Systems Theory}, 25:223--237, 1992.
+
+\bibitem{chstvi84}
+A.~K. Chandra, L.~Stockmeyer, and U.~Vishkin.
+\newblock Constant depth reducibility.
+\newblock {\em SIAM Journal on Computing}, 13:423--439, 1984.
+
+\bibitem{coo71}
+S.~A. Cook.
+\newblock Characterizations of pushdown machines in terms of time-bounded
+  computers.
+\newblock {\em Journal of the Association for Computing Machinery}, 18:4--18,
+  1971.
+
+\bibitem{lev73}
+L.~A. Levin.
+\newblock Universal sequential search problems.
+\newblock {\em Problemi Peredachi Informatsii}, 9(3):115--116, 1973.
+\newblock English translation: {\it Problems of Information Transmission},
+  9(3):265--266.
+
+\bibitem{lew79}
+H.~Lewis.
+\newblock Satisfiability problems for propositional calculi.
+\newblock {\em Mathematical Systems Theory}, 13:45--53, 1979.
+
+\bibitem{memuthvo08}
+A.~Meier, M.~Mundhenk, M.~Thomas, and H.~Vollmer.
+\newblock The complexity of satisfiability for fragments of {CTL} and
+  {CTL$^*$}.
+\newblock In {\em Proceedings 2nd Workshop on Reachability Problems}, volume
+  223 of {\em Electronic Notes in Computer Science}, pages 201--213, 2008.
+
+\bibitem{pap94}
+C.~H. Papadimitriou.
+\newblock {\em Computational Complexity}.
+\newblock Addison-Wesley, Reading, MA, 1994.
+
+\bibitem{pos41}
+E.~Post.
+\newblock The two-valued iterative systems of mathematical logic.
+\newblock {\em Annals of Mathematical Studies}, 5:1--122, 1941.
+
+\bibitem{rei03}
+S.~Reith.
+\newblock On the complexity of some equivalence problems for propositional
+  calculi.
+\newblock In {\em Proceedings 28th International Symposium on Mathematical
+  Foundations of Computer Science}, pages 632--641, 2003.
+
+\bibitem{rewa05}
+S.~Reith and K.~W. Wagner.
+\newblock The complexity of problems defined by subclasses of boolean
+  functions.
+\newblock In {\em Proceedings Mathematical Foundation of Informatics (MFI99)},
+  pages 141--156. World Science Publishing, 2005.
+
+\bibitem{sch05}
+H.~Schnoor.
+\newblock The complexity of the {B}oolean formula value problem.
+\newblock Technical report, Theoretical Computer Science, University of
+  Hannover, 2005.
+
+\bibitem{vol99}
+H.~Vollmer.
+\newblock {\em Introduction to Circuit Complexity -- A Uniform Approach}.
+\newblock Texts in Theoretical Computer Science. Springer Verlag, Berlin
+  Heidelberg, 1999.
+
+\end{thebibliography}

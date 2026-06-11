@@ -1,0 +1,551 @@
+\documentclass[runningheads]{llncs}
+%
+
+\usepackage{graphicx}
+% Used for displaying a sample figure. If possible, figure files should
+% be included in EPS format.
+%
+% If you use the hyperref package, please uncomment the following line
+% to display URLs in blue roman font according to Springer's eBook style:
+% \renewcommand\UrlFont{\color{blue}\rmfamily}
+
+%%%%%%% graphs package @ Pedro
+\usepackage{tikz} 
+%%%%
+\usepackage{amsmath}
+\usepackage{amssymb}
+
+
+%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
+
+\begin{document}
+%
+\title{Visualizing polymorphisms and counter-polymorphisms in S5 modal logic}
+%
+\titlerunning{Visualizing polymorphisms and counter-polymorphisms}
+% If the paper title is too long for the running head, you can set
+% an abbreviated paper title here
+%
+\author{Pedro Falcão} %\orcidID{}
+%
+\authorrunning{Falcão P.}
+% First names are abbreviated in the running head.
+% If there are more than two authors, 'et al.' is used.
+%
+\institute{ 
+\email{pedroalonsofalcao@gmail.com}\\
+\url{} }
+%
+\maketitle              % typeset the header of the contribution
+%
+\begin{abstract}
+
+We present a graphical representation that allows us to easily determine if a certain modal function is or is not a polymorphism of a given relation. While doing so, we provide a comparison between two ways (a calculative and a diagrammatic one) to analyze a claim about the Sheferness criterion in the theory of clones of (S5) modal functions.
+
+\keywords{Modal Logic \and  Clone Theory \and Sheffer functions.}
+\end{abstract}
+%
+%
+
+
+\section{Introduction}
+
+We exhibit a rather complex logical/mathematical problem involving calculations that are pretty laborious when done by ordinary means, but which can be readily seen using diagrams. 
+
+In his excellent paper `On functional completeness in the modal logic S5' \cite{Rat} the Moldavian logician M. F. Ratsa commits a slight imprecision: he claims that a certain formula ($f_{21}$) is an example of an exclusive polymorphism (in a sense to be defined precisely) of a certain relation ($R_{21}$). We use an extension of the technique presented in an earlier paper \cite{Fal21} in order to show that his claim is incorrect (the technique is not necessary but, as we expect to show, useful), and we provide an alternative formula.
+
+We start by giving an interpretation of S5 formulas as operations on $n$-dimensional cubes (we will focus on $n \leq 4$); then we define the \textit{relation expressed} by a formula. Next, we define the notion of \textit{polymorphism} of a relation, after giving a list of relations whose polymorphisms are maximal clones of modal operations. All these notions and results can be found in \cite{Rat}. 
+
+We then proceed to the elaboration and refutation of the claim about $f_{21}$, and we finish our paper presenting the above-mentioned alternative formula. We try to keep this material self-contained, but acquaintance with \cite{Fal21} can be helpful while interpreting the diagrams presented here.
+
+
+\section{Modal formulas as operations on cubes}
+
+Following Ratsa, we will associate formulas of propositional S5 to operations on the structures $A_{1}, A_{2}$, and $A_{3}$ (cf. fig. \ref{strA3}). We can think of each $A_{n}$ as an n-dimensional cube or (using the familiar notion of a \textit{proposition} as a set of possible worlds) as the set of all propositions in a model with $n$ possible worlds. 
+
+An interesting way to interpret the structures $A_{n}$ is thinking of them as the set of all bitstrings (i.e. sequences of 0's and 1's) of length $n$ (cf. \cite{d_and_s}). In fact, the bitstrings of length $n$ can be seen as a sort of \textit{characteristic function} of the propositions in the models with $n$ possible worlds; e.g. in the model with two possible worlds the necessary proposition will be characterized as \textbf{11}, the contingent propositions as \textbf{10} and \textbf{01}, and the impossible proposition as \textbf{00}. 
+
+One advantage of thinking of propositions as bitstrings is that it is simple to define how boolean (and modal) operations behave on bitstrings, and if we wish we can translate these definitions back into the more philosophical realm of propositional operations. 
+
+The boolean operations on bitstrings can be defined in terms of  bitwise (usual) boolean operations. Let $B = b_1, ... , b_n$ and $S = s_1, ... , s_n$ be bitstrings of length n. We define  the \textit{bitstring negation} $\neg B$ as the bitstring whose terms are, respectively, $\neg b_1, ... , \neg b_n$; and we define the  \textit{bitstring conjunction} $B \land S$ as the bitstring whose terms are, respectively, $b_1 \land s_1$, ... , $b_n \land s_n$. The modal operator $\square$ has the rule: $\square B = B$ if $B$ has 1 in every bit, otherwise $\square B$ = the bitstring of same length as $B$ which has 0 in every bit.
+
+Since we are here dealing with Ratsa's results, we also present the names he uses to refer to the elements of the structures $A_1, A_2,$ and $A_3$. The elements of $A_1$ he calls simply $1$ and $0$. As for the elements of $A_2$: $1$ stands for \textbf{11}, $\rho$ stands for \textbf{10},  $\sigma$ stands for \textbf{01}, and  $0$ stands for \textbf{00}. For  $A_3$: $1$ stands for \textbf{111}, $\omega$ stands for \textbf{110},  $\nu$ stands for \textbf{101}, $\sigma$ stands for \textbf{011},  $\rho$ stands for \textbf{100},  $\mu$ stands for \textbf{010}, $\varepsilon$ stands for \textbf{001}, and  $0$ stands for \textbf{000}. Ratsa also has names for the elements of $A_4$ but, since we will not enter into details about $A_4$ here, we will omit them.
+
+On top of all that, we decided (cf. fig. \ref{strA3}) to give \textit{colors} to the elements of each structure! The choice of colors is quite arbitrary, but we tried to organize them. The colorful colors in $A3$ are arranged almost like a rainbow, going from infrared to ultraviolet. The choice of black for 0 was suggested by the fact that the RGB code for black is (0, 0, 0). 
+ 
+\begin{figure}
+\centering
+\begin{tabular}{c c c c}
+\includegraphics[width=2cm]{1d_cube}\qquad
+
+\includegraphics[width=4.5cm]{2d_cube}\qquad
+
+\includegraphics[width=4.5cm]{3d_cube_colors_labels}
+\end{tabular}
+\caption{Structures A1, A2, and A3} 
+\label{strA3}
+\end{figure}
+
+\begin{figure}
+\centering
+\begin{tabular}{c c c c}
+\includegraphics[width=2cm]{neg_a1}\qquad
+
+\includegraphics[width=4.5cm]{neg_a2}\qquad
+
+\includegraphics[width=4.5cm]{neg_a3}
+\end{tabular}
+\caption{A1, A2, and A3 under the effect of $\neg$.  It is helpful to notice that the complementary elements of each structure (other than $0$ and $1$) have names that are either graphically similar ($\omega, \varepsilon$  / $\sigma, \rho$)  or phonetically similar ($\nu, \mu$).} 
+\label{negs}
+\end{figure}
+
+\begin{figure}
+\centering
+\begin{tabular}{c c c c}
+
+\includegraphics[width=2cm]{conj1}\qquad
+
+\includegraphics[width=3cm]{conj2}\qquad
+
+\includegraphics[width=6cm]{conj3}
+
+
+
+\end{tabular}
+\caption{The \textit{graph representation of a binary operation on a structure $A$} is a function \textit{from} the edges of the complete bipartite graph whose parts are copies of $A$ \textit{to} the elements of $A$. We `abbreviate' this representation by giving colors to the elements of $A$ and to the edges themselves. Here we see the action of  $\land$ over $(A_{1})^{2}, (A_{2})^{2}$, and $(A_{3})^{2}$. Much of the work done in this paper uses these graphs; most of the explanations on the graphs are given in the captions following their figures.} 
+\label{conjs}
+\end{figure}
+
+
+
+
+
+
+
+\section{Modal formulas as relations on cubes}
+
+For any formula $\phi(p_{1}, ... , p_{n})$ of propositional S5, and any $m$-dimensional cube $A_{m}$, we can think of the \textit{$A_{m}$\textit{-relation} expressed by $\phi$} as the set of n-tuples $\langle t_{1}, ... , t_{n}\rangle \in (A_{m})^{n}$  such that $\phi(t_{1}, ... , t_{n}) = 1$. For instance, the formula $p \veebar q$ expresses the $A_{1}$-relation of \textit{difference} $\{\langle 0, 1 \rangle, \langle 1, 0 \rangle \}$ (it also represents the relation of complementarity for every $A$ -- cf. fig. \ref{xor}). Also, the formula $p \to q$ expresses the $A_{1}$-relation \textit{less than or equal to} $\{\langle 0, 0 \rangle, \langle 0, 1 \rangle, \langle 1, 1 \rangle \}$. To give an example involving modality and a bigger cube, we note that the formula $ p \leftrightarrow  \square q$ expresses the $A_{2}$-relation $\{\langle 0, 0 \rangle, \langle 0, \rho \rangle, \langle 0, \sigma \rangle \, \langle 1, 1 \rangle \}$. We give plenty of other examples in the next section.
+
+
+\section{Ratsa's relations}
+
+The relations presented in this section (together with a pair of relations on $A_{4}$, omitted here for the sake of simplicity) constitute a \textit{functional completeness criterion for sets of operations of propositional S5}. The proof of this fact is beyond the scope of this paper (details can be checked in \cite{Rat} or in \cite{fal17}), but some elaboration on it will be found in the next sections.
+
+We start by considering some $A_{1}$-relations. Here $E^{4}(p, q, r, s)$ means: \textit{there is an even number of truths among p, q, r, s} (a definition of $E^{4}$ in terms of the usual connectives is: $E^{4}(p, q, r, s) =_{df} (p \leftrightarrow q) \leftrightarrow (r \leftrightarrow s)$). When defining a relation, we simply state a formula that expresses it. There is a correspondence between relations and matrices, to be clarified in the next section. \\
+
+$R_{0}=_{df} \neg p$, $R_{1}=_{df} p$, $R_{2}=_{df} p \veebar q$, $R_{3}=_{df} p \to q$ $R_{4}=_{df} E^4(p, q, r, s)$.\\
+
+The corresponding $A_{1}$-matrices are:
+
+
+\[
+M_{0} =
+\begin{bmatrix}
+0
+\end{bmatrix}
+ \]
+\[
+M_{1} = 
+\begin{bmatrix}
+1
+\end{bmatrix}
+\]
+\[
+M_{2} =
+\begin{bmatrix}
+0 \; 1 \\
+1 \; 0 \\
+\end{bmatrix}
+\]
+\[
+M_{3} =
+\begin{bmatrix}
+0 \; 0 \; 1 \\
+0 \; 1 \; 1 \\
+\end{bmatrix}
+\]
+\[
+M_{4} =
+\begin{bmatrix}
+0 \; 0 \; 0 \; 0 \; 1 \; 1 \; 1 \; 1 \\
+0 \; 0 \; 1 \; 1 \; 0 \; 0 \; 1 \; 1 \\
+0 \; 1 \; 0 \; 1 \; 0 \; 1 \; 0 \; 1 \\
+0 \; 1 \; 1 \; 0 \; 1 \; 0 \; 0 \; 1 \\
+\end{bmatrix}
+\]\\
+
+
+We proceed to consider some $A_{2}$-relations. Here $\bigtriangledown p$ reads `it is contingent that p' and is defined as $\Diamond p \land \Diamond \neg p$;  $\triangle p$ reads `it is rigid that p' and is defined as $\neg \bigtriangledown p$; $\bigtriangledown ^+ p$ reads `it is contingently true that p' and is defined as $\bigtriangledown p \land p$; $\bigtriangledown ^- p$ reads `it is contingently false that p' and is defined as $\bigtriangledown p \land \neg p$; $\neg \bigtriangledown ^- p$ reads `it is not contingently false that p';   $\neg \bigtriangledown ^+ p $ reads `it is not contingently true that p'. (Roderick Batchelor devised this notation for the more exotic unary modal functions. See \cite{Bat}.)\\
+
+$R_{5}=_{df} \bigtriangledown^{-}p$, $R_{6}=_{df} \neg \bigtriangledown^{-}p $, $R_{7}=_{df} \bigtriangledown p $, $R_{8}=_{df} \square (p \leftrightarrow \square q)$, $R_{9}=_{df} \square (p \leftrightarrow \Diamond q)$, $R_{10}=_{df} (\square p \land q) \lor (\neg \Diamond p \land \neg q)$, $R_{11}=_{df}\square (p \leftrightarrow \square q) \lor \square (p \leftrightarrow \Diamond q)$, $R_{12}=_{df}\square (p \leftrightarrow \square q) \lor \square (\neg p \leftrightarrow \Diamond q)$, $R_{13}=_{df}\square (\neg p \leftrightarrow \square q) \lor \square (p \leftrightarrow \Diamond q)$, $R_{14}=_{df}\square (\bigtriangledown^{+}p \leftrightarrow \bigtriangledown^{+} q)$, $R_{15}=_{df}\triangle p \leftrightarrow \triangle q$,  $R_{16}=_{df}(p \leftrightarrow q) \lor (\bigtriangledown p \leftrightarrow \bigtriangledown q)$,  $R_{17}=_{df} \triangle p  \lor \triangle q$,  $R_{18}=_{df} \triangle p  \land \triangle r \land ((p \leftrightarrow r) \lor \triangle q)$, $R_{19}=_{df} \triangle p  \land \triangle r \land ((p \leftrightarrow r) \lor \bigtriangledown q)$.
+\\
+
+
+
+
+The corresponding $A_{2}$-matrices are:
+
+
+
+
+
+\[
+M_{5} = 
+\begin{bmatrix}
+\rho
+\end{bmatrix}
+\]
+\[
+M_{6} = 
+\begin{bmatrix}
+0 \; \sigma \; 1
+\end{bmatrix}
+\]
+\[
+M_{7} = 
+\begin{bmatrix}
+\rho \; \sigma
+\end{bmatrix}
+\]
+\[
+M_{8} =
+\begin{bmatrix}
+0 \; 0 \; 0 \; 1 \\
+0 \; \rho \; \sigma \; 1 \\
+\end{bmatrix}
+\]
+\[
+M_{9} =
+\begin{bmatrix}
+0 \; 1 \; 1 \; 1 \\
+0 \; \rho \; \sigma \; 1 \\
+\end{bmatrix}
+\]
+\[
+M_{10} =
+\begin{bmatrix}
+0 \; 0 \; 1 \; 1 \\
+0 \; \rho \; \sigma \; 1 \\
+\end{bmatrix}
+\]
+\[
+M_{11} =
+\begin{bmatrix}
+0 \; 0 \; 0 \; 1 \; 1 \; 1 \\
+0 \; \rho \; \sigma \; \rho \; \sigma \; 1 \\
+\end{bmatrix}
+\]
+\[
+M_{12} =
+\begin{bmatrix}
+0 \; 0 \; 0 \; 0 \; 1 \; 1 \\
+0 \; \rho \; \sigma \; 1 \; 0 \; 1 \\
+\end{bmatrix}
+\]
+\[
+M_{13} =
+\begin{bmatrix}
+0 \; 0 \; 1 \; 1 \; 1 \; 1 \\
+0 \; 1 \; 0 \; \rho \; \sigma \; 1 \\
+\end{bmatrix}
+\]
+\[
+M_{14} =
+\begin{bmatrix}
+0 \; 0 \; \rho \; \sigma \; 1 \; 1 \\
+0 \; 1 \; \rho \; \sigma \; 0 \; 1 \\
+\end{bmatrix}
+\]
+\[
+M_{15} =
+\begin{bmatrix}
+0 \; 0 \; \rho \; \rho \; \sigma \; \sigma \; \sigma \; 1 \; 1 \\
+0 \; 1 \; \rho \; \sigma \; \rho \; \rho \; \sigma \; 0 \; 1 \\
+\end{bmatrix}
+\]
+\[
+M_{16} =
+\begin{bmatrix}
+0 \; \rho \; \rho \; \sigma \; \sigma \; 1 \\
+0 \; \rho \; \sigma \; \rho \; \sigma \; 1 \\
+\end{bmatrix}
+\]
+\[
+M_{17} =
+\begin{bmatrix}
+0 \; 0 \; 0 \; 0 \; \rho \; \rho \; \sigma \; \sigma \; 1 \; 1 \; 1 \; 1 \\
+0 \; \rho \; \sigma \; 1 \; 0 \; 1 \; 0 \; 1 \; 0 \; \rho \; \sigma \; 1 \\
+\end{bmatrix}
+\]
+\[
+M_{18} =
+\begin{bmatrix}
+0 \; 0 \; 0 \; 0 \; 0 \; 0 \; 1 \; 1 \; 1 \; 1 \; 1 \; 1 \\
+0 \; 0 \; \rho \; \sigma \; 1 \; 1 \; 0 \; 0 \; \rho \; \sigma \; 1 \; 1 \\
+0 \; 1 \; 0 \; 0 \; 0 \; 1 \; 0 \; 1 \; 1 \; 1 \; 0 \; 1 \\
+\end{bmatrix}
+\]
+\[
+M_{19} =
+\begin{bmatrix}
+0 \; 0 \; 0 \; 0 \; 0 \; 0 \; 1 \; 1 \; 1 \; 1 \; 1 \; 1 \\
+0 \; \rho \; \rho \; \sigma \; \sigma \; 1 \; 0 \; \rho \; \rho \; \sigma \; \sigma \; 1 \\
+0 \; 0 \; 1 \; 0 \; 1 \; 0 \; 1 \; 0 \; 1 \; 0 \; 1 \; 1 \\
+\end{bmatrix}
+\] \\
+
+Finally, we consider the $A_{3}$-relations corresponding to the following matrices. We do not have S5 formulas expressing these relations.
+
+
+\[
+M_{20} = 
+\begin{bmatrix}
+0 \; \rho \; \mu \; \nu \; \sigma \; 1
+\end{bmatrix}
+\]
+\[
+M_{21} =
+\begin{bmatrix}
+0 \; \rho \; \mu \; \varepsilon \; \omega \; \nu \; \sigma \; 1 \\
+0 \; \sigma \; \sigma \; \sigma \; \rho \; \rho \; \rho \; 1 \\
+\end{bmatrix}
+\]
+\[
+M_{22} =
+\begin{bmatrix}
+0 \; \rho \; \mu \; \varepsilon \; \omega \; \nu \; \sigma \; 1 \\
+0 \; \rho \; \nu \; \omega \; \varepsilon \; \mu \; \sigma \; 1 \\
+\end{bmatrix}
+\]
+\[
+M_{23} =
+\begin{bmatrix}
+0 \; \rho \; \mu \; \varepsilon \; \omega \; \nu \; \sigma \; 1 \\
+0 \; \sigma \; \omega \; \nu \; \mu \; \varepsilon \; \rho \; 1 \\
+\end{bmatrix}
+\]
+\setcounter{MaxMatrixCols}{18}
+
+\section{Polymorphisms and counter-polymorphisms}
+
+
+We say that an n-ary operation $f(p_{1}, ... , p_{n})$ \textit{is a polymorphism of an m-ary $A$-relation $R$} if for every $\alpha_{i j} (i = 1, ... , m; j = 1, ..., n) \in A$: \\
+if\\
+ $R(\alpha_{1 1}, \alpha_{2 1}, ... ,  \alpha_{m 1}) \land
+R(\alpha_{1 2}, \alpha_{2 2}, ... ,  \alpha_{m 2}) \land 
+ ... \ \land
+R(\alpha_{1 n}, \alpha_{2 n}, ... ,  \alpha_{m n})$\\
+then\\
+$R(f(\alpha_{1 1}, \alpha_{1 2}, ... ,  \alpha_{1 n}), f(\alpha_{2 1}, \alpha_{2 2}, ... ,  \alpha_{2 n}), ... \ , f(\alpha_{m 1}, \alpha_{m 2}, ... ,  \alpha_{m n}))$.\\
+
+In this definition, the relation $R$ can be replaced by a matrix $M$ whose columns are the m-sequences of elements of A satisfying R (say, arranged in the `alphabetical' order induced by the order: $0, \rho, \mu, \varepsilon, \omega, \nu, \sigma, 1$). We say that \textit{a matrix $M'$ is a submatrix of a matrix $M$} if all columns of $M'$ are columns of $M$. If $M'$ is a submatrix of $M$ we may write $M' \subseteq M$. Given an n-ary formula $f$ and a matrix $M$ with n columns, by $f(M)$ we mean the column generated applying $f$ in each row of $M$. If c is a column of matrix $M$ we may write $c \in M$ (or, if that is not the case, $c \notin M$). Using these notions, the above definition can be restated (equivalently, but perhaps more clearly) as follows:
+
+\textit{A formula $f$ is a counter-polymorphism of matrix $M$} if there is an $M' \subseteq M$ such that $f(M') \notin M$.
+
+\textit{A formula $f$ is a polymorphism of matrix $M$} if $f$ is not a counter-polymorphism of $M$. If $f$ is a polymorphism of $M$, we may write $f \in Pol(M)$.
+
+Given a formula $f$ and a family of relations $R^{*} = \langle R_{1}, ... , R_{k}\rangle$, the 
+\textit{polymorphic profile of $f$ w.r.t. $R^{*}$} is the k-tuple whose i-th term is 1 if $f \in Pol(R_{i})$, and 0 otherwise. We say that \textit{$f$ is an exclusive polymorphism of $R_{i}$} (w.r.t. $R^{*}$) if the polymorphic profile of $f$ has a single occurrence of 1, in its i-th place.
+
+Let $R^{*}$ be the family of the relations in section 4 supplemented by the omitted $A_{4}$-relations $R_{24}$ and $R_{25}$. Ratsa established that a set of modal operations $F$ is \textit{functionally complete} (i.e. sufficient to define every modal operation) if, for every relation $r \in R^*$ there is an operation $f \in F$ such that $f \notin Pol(r)$.
+
+In the reminder of this paper we only consider the family of relations presented in section 4, so when we say \textit{the polymorphic profile of $f$} we mean the polymorphic profile of $f$ w.r.t. the family of relations in section 4.
+
+\section{Diagrams for polymorphisms and counter-polymorphisms on $A_1$}
+
+In this section we consider a simpler version of the diagrams that will be presented in the end of this paper. In figs. \ref{conj_a1} and \ref{peir_a1} we consider the polymorphic profile of the functions $\land$ and $\downarrow$ w.r.t. the relations $R_0$ -- $R_4$. These are the relations whose sets of polymorphisms are precisely the pre-complete systems of two-valued functions, determined by Emil Post in \cite{Post}. 
+
+
+\begin{figure}
+\centering
+\begin{tabular}{c c c c}
+\includegraphics[width=12cm]{conj_a1}
+
+\end{tabular}
+\caption{The action of $\land$ on $(A_1)^2$ (on the left) and its polymorphic profile (on the right). We can see that $\land$ is a polymorphism of $R_0$  since the line connecting the black nodes in the left part is black; it is also a  polymorphism of $R_1$ since the line connecting the white nodes in the left part is white; it is a counter-polymorphism of $R_2$  since, as the figure indicates $0 \land 1$ = 0 and $1 \land 0$ = 0, i.e. we can use arguments which are different to get values that are equal; it is a polymorphism of $R_3$, as the absence of lines connecting the copies of $M_3$ indicates, and is a counter-polymorphism of $R_4$, since (as indicated) with $\land$ we can construct, using arguments in $M_4$, a column of values that is not in $M_4$.} 
+\label{conj_a1}
+\end{figure}
+
+
+\begin{figure}
+\centering
+\begin{tabular}{c c c c}
+\includegraphics[width=20cm]{peir_a1}
+
+\end{tabular}
+\caption{$\downarrow$ and its polymorphic profile. It is well known that Peirce's arrow is a function in terms of which every other truth-function can be defined. This follows immediately from the fact that it is a counter-polymorphism of all relations $R_0$ -- $R_4$, which characterize the maximal pre-complete systems of truth-functions.}
+\label{peir_a1}
+\end{figure}
+
+
+
+
+\section{Ratsa's alleged exclusive polymorphism}
+
+Ratsa claims that a certain formula (which we call $f_{21}$) is an exclusive polymorphism of the relation $R_{21}$ (or, what is the same, of the matrix $M_{21}$). He is interested in such a formula because it helps him to prove that his criterion for determining if a single function is functionally complete (i.e. if it is a Sheffer function for S5) is as good as it can be (cf. \cite{Rat}, p. 278). 
+
+To properly present Ratsa's formula, we introduce some preliminary notions (which are interesting in themselves). We start by defining the  straightforward propositional relations of \textit{independence},  \textit{connection}, \textit{compatibility}, and \textit{incompatibility}:\\
+
+
+$Ind(p, q) =_{df}\Diamond(p \land q) \land \Diamond(p \land \neg q) \land \Diamond(\neg p \land q) \land \Diamond(\neg p \land \neg q)$.
+
+$Con(p, q) =_{df} \neg Ind(p, q)$.
+
+$Comp(p, q) =_{df} \Diamond(p \land q)$.
+
+$Incomp(p, q) =_{df} \neg \Diamond(p \land q)$. \\
+
+
+It is interesting to notice that for $A_{i} (i \in \{1, 2, 3\})$ the $A_{i}$-relation expressed by $Ind(p, q) = \varnothing$. In order to find a pair of independent propositions, we need to resort to $A_{4}$ (this fact is noted w.r.t. bitstrings in \cite{d_and_s}, except that what we call independence is there called \textit{unconnectedness}. In their terminology: `unconnectedness requires bitstrings of length at least 4').  
+
+Since the compatibility relation will be significant in our next definition, we give an explicit characterization of its $A_{3}$-instances, from which the other instances may be derived. We start the characterization by listing some compatible elements of $(A_{3}) ^{2}$:
+$\langle\mu, \omega\rangle, \langle\mu, \sigma\rangle, \langle\varepsilon, \nu\rangle, \langle\varepsilon, \sigma\rangle, \langle\nu, \omega\rangle, \langle\nu, \rho\rangle, \langle\nu, \sigma\rangle, \langle\omega, \rho\rangle, \langle\omega, \sigma\rangle$ and we finish it by noticing that everything different from 0 is compatible with 1 and with itself, and that compatibility is a symmetric relation.\\
+
+
+The \textit{modal profile} of a pair of propositions p, q is the 4-tuple $Modpro(p, q) =_{df} \langle Comp(p, q), Comp(p, \neg q),  Comp(\neg p, q), Comp(\neg p, \neg q) \rangle  $.\\
+ 
+ 
+ 
+ 
+
+To present $f_{21}$ we need to introduce some formulas used in its definition.\\
+
+$S(p, q) =_{df} \square(p \lor q) \lor \square(p \to q) \lor \square(q \to p) $.
+
+
+
+$V(p, q)  =_{df} S(p , q) \land S(p, \neg q) \land S(\neg p, q) \land S(\neg p, \neg q)  $.\\
+
+S `says' that p and q are connected even if we disregard its (possible) incompatibility (or equivalently: there is at least one 0 in the last three entries of $Modpro(p, q)$), while V `says' that p and q are \textit{strongly connected}, i.e., either (at least) one of them is rigid,  or they are both contingent but then either $\square(p \leftrightarrow  q)$ or $\square(p \veebar q)$ (this is equivalent to say that sum of the terms of $Modpro(p, q)$ is less than 3).
+
+Ratsa's formula is:\\
+
+$f_{21} = (V(p, q)\to ((p \to q) \land \neg \square q)) \land(((p \leftrightarrow S(p, q)) \land (q \to S(p, q))) \lor V(p, q))$.\\
+
+To see that this is not an exclusive polymorphism of $R_{21}$ it is enough to notice that it is not a polymorphism of $R_{21}$. This is obvious given that  $\{\langle \rho, \sigma \rangle, \langle \mu, \sigma \rangle \} \subseteq R_{21}$ and  $f_{21}(\rho, \mu) = \varepsilon $,  $f_{21}(\sigma, \sigma) = 1$ and that $\langle \varepsilon, 1 \rangle \notin R_{21}$. This last claim can perhaps be 
+more easily checked by considering fig. \ref{aleg}, where we present the action of $f_{21}$ over $A_{1}$, $A_{2}$, and $A_{3}$, and its polymorphic profile.
+
+
+\section{Moody truth-functions}
+
+The definition in this section is essentially the same found in \cite{fal12}, p. 35. Recall the definition of $Modpro$, given in the last section. 
+
+The \textit{moody truth-functional representation of a binary modal operation f} is a sequence of eight binary truth-functions $\langle f_{1}, f_{2}, f_{3}, f_{4}, f_{5}, f_{6}, f_{7}, f_{8} \rangle$, together with the proviso:\\
+
+if $Modpro(p, q) = \langle 1, 1, 1, 1 \rangle$, apply $f_{1}$;\\
+if $Modpro(p, q) = \langle 1, 1, 1, 0 \rangle$ or $\langle 0, 0, 0, 1\rangle$, apply $f_{2}$;\\
+if $Modpro(p, q) = \langle 1, 1, 0, 1 \rangle$ or $\langle 0, 0, 1, 0\rangle$, apply $f_{3}$;\\
+if $Modpro(p, q) = \langle 1, 0, 1, 1 \rangle$ or $\langle 0, 1, 0, 0\rangle$, apply $f_{4}$;\\
+if $Modpro(p, q) = \langle 0, 1, 1, 1 \rangle$ or $\langle 1, 0, 0, 0\rangle$, apply $f_{5}$;\\
+if $Modpro(p, q) = \langle 1, 1, 0, 0 \rangle$ or $\langle 0, 0, 1, 1\rangle$, apply $f_{6}$;\\
+if $Modpro(p, q) = \langle 1, 0, 1, 0 \rangle$ or $\langle 0, 1, 0, 1\rangle$, apply $f_{7}$;\\
+if $Modpro(p, q) = \langle 1, 0, 0, 1 \rangle$ or $\langle 0, 1, 1, 0\rangle$, apply $f_{8}$.\\
+
+Since we are here ignoring $A_{4}$, when using moody truth-functions, we will restrict ourselves to the 7-tuples corresponding to $f_{2}-f_{8}$.
+
+We claim that the operation expressed by $\langle \top, \land, \leftrightarrow, \uparrow, \land, \downarrow, \to \rangle$ is an exclusive polymorphism of $R_{21}$. We support our claim with fig. \ref{Endem} and with the captions of the figures preceding it.
+
+
+
+\section{Conclusion}
+
+
+We are glad to give an exoteric presentation of a somewhat esoteric result, and we hope that this paper is not too enigmatic. We believe that the techniques presented here are also useful in the investigations on clones of k-valued functions (cf. \cite{Lau}) and we expect to give some new results on this matter soon. 
+
+
+
+
+
+\begin{figure}
+\includegraphics[width=15cm]{pr_1}
+\caption{The projection of the first argument ($\pi^2_1$) is a universal polymorphism. 
+We take advantage of the space left by the absence of counter-polymorphisms of this operation to present the framework we are working with. On the right side of this figure you can see (pairs of) the translation into colors (following fig. 1) of the relations presented in section 6.}
+\label{pr_1}
+\end{figure}
+
+\begin{figure}
+\includegraphics[width=15cm]{neg2_a3}
+\caption{The negation of the second argument $\neg \pi^2_2$ over $A_{1}$,  $A_{2}$ and $A_{3}$ and its polymorphic profile. Notice that the counter-polymorphisms are indicated by horizontal lines connecting relevant columns of the matrices. Notice also that the polymorphic profile of $\neg \pi^2_2$ w.r.t. $R_0$ -- $R_4$ (0, 0, 1, 0, 1) is complementary of that of $\land$ (1, 1, 0, 1, 0) (cf. fig. \ref{conj_a1}).}
+\label{neg2_a3}
+\end{figure}
+
+\begin{figure}
+\includegraphics[width=15cm]{xor_a3}
+\caption{This graph represents the action of $\veebar$. It is interesting that the white lines on the left side represent precisely the relation of complementarity in the structures  $A_{1}$,  $A_{2}$ and $A_{3}$.}
+\label{xor}
+\end{figure}
+
+\begin{figure}
+\includegraphics[width=15cm]{shef_a3}
+\caption{This is the representation of the very well known (boolean) operation $\uparrow$ (the Sheffer stroke). Notice that it is an exclusive polymorphism of $R_{10}$.}
+\label{shef}
+\end{figure}
+
+\begin{figure}
+\includegraphics[width=15cm]{supendem}
+\caption{$f_{21}$ over $A_{1}$,  $A_{2}$ and $A_{3}$ and its polymorphic profile. }
+\label{aleg}
+\end{figure}
+
+\begin{figure}
+\includegraphics[width=15cm]{endem}
+\caption{ $\langle \top, \land, \leftrightarrow, \uparrow, \land, \downarrow, \to \rangle$  is an exclusive polymorphism of $M_{21}$.}
+\label{Endem}
+\end{figure}
+
+
+
+
+\bibliographystyle{splncs04}
+\bibliography{bib}
+\begin{thebibliography}{1}
+\bibitem{Bat}
+  Batchelor, R.: Clone theory: Modal functions (2020, unpublished manuscript).
+  
+  \bibitem{d_and_s}
+Demey, L. \& Smessaert, H.: Combinatorial Bitstring Semantics for Arbitrary Logical Fragments. Journal of Philosophical Logic 47: 325 - 363 (2018).
+  
+  
+  \bibitem{fal12}
+  Falcão, P.: Aspectos da teoria de funções modais. Master’s thesis, University of São Paulo (2012). https://doi.org/10.11606/D.8.2012.tde-11042013-104549
+
+  \bibitem{fal17}
+  Falcão, P.: On pre-complete systems of modal functions. PhD thesis, University of São Paulo  (2017).
+https://doi.org/10.11606/T.8.2019.tde-19122019-182332
+ 
+ \bibitem{Fal21}
+ 
+ Falcão, P.: New Representations of Modal Functions. In
+Basu, A., Stapleton, G., Linker, S., Legg, C., Manalo, E., Viana, P. (eds)
+Diagrammatic Representation and Inference (2021)
+Springer, Cham pp. 271--278.
+
+\bibitem{Lau}
+  
+  Lau, D.: Function Algebras on Finite Sets. 
+A Basic Course on Many-Valued Logic and Clone Theory. Springer, 2006.
+
+
+
+\bibitem{Post}
+ Post, Emil L.: The Two-Valued Iterative Systems of Mathematical Logic. Princeton
+University Press, Princeton, New Jersey, 1941. Annals of Mathematics Studies, No. 5.
+
+ \bibitem{Rat}
+ Ratsa, M. F.:  On functional completeness in the modal logic S5. Investigations in Non-Classical Logics and Formal Systems, Moscow, Nauka, 1983, pp. 222–80. (In Russian.)
+  
+  
+
+
+ 
+
+
+
+  
+  
+\end{thebibliography}
+
+
+\end{document}
+
+

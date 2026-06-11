@@ -1,0 +1,525 @@
+\def\fileversion{v1.32}
+\def\filedate{2017/03/30}
+\def\packagename{usefulthings}%
+\def\packagedescription{Some Useful Abbreviations and Macros}
+%%
+\NeedsTeXFormat{LaTeX2e}[1994/12/01]%
+\ProvidesPackage{\packagename}[\filedate\space\fileversion]%
+\typeout{%
+    Package: `\packagename' \fileversion\space <\filedate>
+    \packagedescription}%
+
+%%%%%% options: 
+%%%%%%%%%%%%%%%
+% uglyemptyset -> use the standard math symbol for the emptyset
+% showlabels   -> show label texts of \chapters etc. on the margin
+% hyperref     -> uses hyperref and sets up some general stuff like colours automatically
+
+\RequirePackage{infwarerr}            % for \@PackageInfo
+\RequirePackage{dsfont}               %im math. Modus Zahlbereichsvariablen mit z.B. \mathds{R}
+\RequirePackage{color}                % for Anm.-Umgebung
+\RequirePackage{stmaryrd}             % for \llbracket and \rrbracket (\auswertungshom)
+\RequirePackage{amssymb}              % for \mathfrak
+\PassOptionsToPackage{normalem}{ulem}
+\RequirePackage{ulem}                 % for wavy underline \uwave (\RelAlgebra)
+\RequirePackage{ifthen}               % for \ifthenelse (\Algebra)
+\RequirePackage{ifpdf}                % needs to be loaded globally, otherwise the \if \ifpdf construction for the hyperref option is not parsed correctly
+\RequirePackage{xspace}               % for the xspace command.
+\RequirePackage{url}                  % for \myContact
+\RequirePackage{mleftright}           % for better spacing of resizing
+                                      % paretheses, brackets etc
+\RequirePackage{graphicx}             % for \name (i.e. \scalebox)
+
+\newif\if@loadhyperref\@loadhyperreffalse
+\DeclareOption{hyperref}{%
+\@loadhyperreftrue
+}
+
+\DeclareOption{uglyemptyset}{%
+\renewcommand{\emptyset}{\uglyemptyset}
+}
+
+\newif\if@loadshowlabels\@loadshowlabelsfalse
+\DeclareOption{showlabels}{%
+\@loadshowlabelstrue
+}
+
+\hyphenation{Hil-bert-raum}
+
+%%%%% Numbers & frequently used symbols
+\newcommand{\N}{\mathds{N}}
+\newcommand{\Nplus}{\mathds{N}\setminus\{0\}}
+\newcommand{\Np}{\mathds{N}_{+}}
+%\newcommand{\Nplus}{\mathds{N}_{>0}}
+\newcommand{\Ngt}[1]{\mathds{N}_{> #1}}
+\newcommand{\Nge}[1]{\mathds{N}_{\ge #1}}
+\newcommand{\R}{\mathds{R}}
+\newcommand{\Rplus}{\mathds{R}_+}
+\newcommand{\Z}{\mathds{Z}}
+\newcommand{\Q}{\mathds{Q}}
+\newcommand{\Qplus}{\mathds{Q}_+}
+
+\renewcommand{\P}{\mathds{P}}
+\newcommand{\K}{\mathds{K}}
+\AtBeginDocument{%
+\let\CyrillicDoubleGrave\C% save a possibly predefined command
+\def\C{This command will contain a symbol
+       for complex numbers}%               % This is to be able to
+                                           % overwrite possibly predefined
+                              					   % \C commands from
+                                           % e.g. puenc.def or OT2/T2A,B,C
+                                           % fontencodings
+\renewcommand{\C}{\mathds{C}}%
+}
+\newcommand{\E}{\mathfrak{E}}
+\renewcommand{\H}{\mathfrak{H}}
+\newcommand{\h}{\mathfrak{h}}
+\newcommand{\A}{\mathfrak{A}}
+\newcommand{\B}{\mathfrak{B}}
+\newcommand{\G}{{\bf G}}
+
+
+%\renewcommand{\emptyset}{\mbox{\O}}
+\let\uglyemptyset\emptyset
+\renewcommand{\emptyset}{\varnothing}
+\ProcessOptions\relax
+
+% This is a hack, because somehow LaTeX does group the nested if
+% constructions wrongly (the redefinition of \showkeyslabelformat contains a
+% second if-clause whose else is read as belonging to \if@loadshowlabels in
+% case that @loadshowlabels is false (which is not the way it is meant to
+% be). In order to avoid this syntactical problem, I first introduce a local
+% command containing the internal if-clause, which is then executed within
+% the \if@loadshowlabels switch, or not).
+\def\@showlabelscalculateboxmargin{%
+    \checkoddpage%
+    \ifoddpage%
+      \setlength{\lkeymargin}{1in + \oddsidemargin - 2\marginparsep}%
+    \else%
+      \setlength{\lkeymargin}{1in + \evensidemargin - 2\marginparsep}%
+    \fi%
+}%
+\if@loadshowlabels%
+  %\RequirePackage{showlabels}
+  %\renewcommand{\showlabelfont}{\tiny\ttfamily}
+  \immediate\write16{usefulthings: using showkeys.}% 
+  \RequirePackage{showkeys}%
+  \PassOptionsToPackage{strict}{changepage}%
+  \RequirePackage{changepage}%
+  \def\url@keystyle{%
+    \def\UrlFont{\footnotesize\ttfamily}%
+    \def\UrlBreaks{\do\a\do\b\do\c\do\d\do\e\do\f\do\g\do\h\do\i%
+  \do\j\do\k\do\l\do\m\do\n\do\o\do\p\do\q\do\r\do\s\do\t\do\u\do\v\do\w%
+  \do\x\do\y\do\z\do\&\do\1\do\2\do\3\do\4\do\5\do\6\do\7\do\8\do\9\do\0%
+    }%
+  \def\do@url@hyp{\do\-}%
+  }%
+  \DeclareUrlCommand\urlkey{\urlstyle{key}}%
+  \newlength{\lkeymargin}%
+  \renewcommand{\showkeyslabelformat}[1]{%
+    \@showlabelscalculateboxmargin%
+    \bgroup%
+    \hbadness=10000%
+    \fbox{\parbox{\lkeymargin}{\normalfont\tiny\ttfamily\urlkey{#1}}}%
+    \egroup%
+  }%
+  \def\SK@@ref#1>#2\SK@{%
+  {\@inlabelfalse\leavevmode\vbox to\z@{%
+  \vss%
+  \SK@refcolor%
+  \rlap{\vrule\raise .76em%
+  \hbox{\normalfont\tiny\ttfamily#2}}}}%
+  }%
+\fi
+
+\if@loadhyperref 
+  \immediate\write16{usefulthings: Loading hyperref options.}% 
+  \RequirePackage{tudcolors}%            % for colours
+  % Links zum Klicken
+  \ifpdf% pdfTEX is running in pdf mode 
+    \PassOptionsToPackage{pdftex,breaklinks}{hyperref}%
+  \fi%
+  \RequirePackage{hyperref}%  % Für Links
+  \hypersetup{
+    bookmarks=true,          % show bookmarks bar?
+    unicode=true,            % non-Latin characters in Acrobat’s bookmarks
+    pdftoolbar=true,         % show Acrobat’s toolbar?
+    pdfmenubar=true,         % show Acrobat’s menu?
+    pdffitwindow=false,      % window fit to page when opened
+    pdfstartview={FitH},     % fits the width of the page to the window
+    pdfauthor={Mike Behrisch},     % author
+ %     pdfcreator={Mike Behrisch},   % creator of the document
+ %     pdfproducer={Mike Behrisch}, % producer of the document
+    pdfdisplaydoctitle=true, % display document title instead of file name in title bar 
+%     hyperfigures=true,       % make figures hyperlinks 
+    pdfnewwindow=true,       % links in new window
+    linktocpage=true,        % im Inhaltsverzeichnis sind nur die Seitenzahlen Links, nicht der Text
+    colorlinks=true,         % false: boxed links; true: colored links
+    linkcolor=HKS36K100,     % color of internal links
+    citecolor=HKS41K100,     % color of links to bibliography
+    filecolor=HKS33K100,     % color of file links
+    urlcolor=HKS44K100       % color of external links
+  }
+\else
+  \providecommand{\texorpdfstring}[2]{#1}%
+  \providecommand{\hypersetup}[1]{}%
+\fi
+
+\renewcommand{\to}{\longrightarrow}
+\newcommand{\subs}{\subseteq}
+\newcommand{\sups}{\supseteq}
+\newcommand{\isomorphic}{\cong}
+\newcommand{\defeq}{\mathrel{\mathop:}=}
+\newcommand{\eqdef}{\mathrel{\mathopen={\mathclose:}}}
+\newcommand{\divides}{\mid}
+\newcommand{\ndivides}{\nmid}
+
+% avoid ugly greek symbols
+\renewcommand{\phi}{\varphi}
+\renewcommand{\epsilon}{\varepsilon}
+\renewcommand{\rho}{\varrho}
+
+%\newcommand{\powerset}{\mathfrak{P}}
+\newcommand{\powerset}[1]{\ensuremath{\mathfrak{P} \apply{#1}}}
+\newcommand{\preserves}{\ensuremath{\rhd}}
+\newcommand{\pres}{\ensuremath{\rhd}}
+\newcommand{\npres}{\ensuremath{\not\!\rhd}}
+\newcommand{\subdirect}{\leq_{\rm sd}}
+%\newcommand{\disjointunion}{\stackrel{\cdot}{\cup}}
+\newcommand{\disjointunion}{\mathbin{\dot{\cup}}}
+%\def\implies{{\ensuremath{\, \Longrightarrow\, }}}   %%% already (and better) in package amsmath (used by mathoperators.sty)
+
+\newcommand{\diff}{\ensuremath{\, \mathrel{\mathop:}\Longleftrightarrow \, }}
+\newcommand{\gdw}{\ensuremath{\Leftrightarrow}}
+\let\OLDrestriction\restriction  % save old state of the command to avoid infinite recursion loop in the redefinition below
+\renewcommand{\restriction}{\mathclose\OLDrestriction}
+\newcommand{\Restriction}{|}             
+
+\newcommand{\<}{\mleft\langle}
+\renewcommand{\>}{\mright\rangle}
+
+\newcommand{\auswertungshom}[2]{\ensuremath{\mleft\llbracket #1 \mright\rrbracket_{#2}}}
+
+\newcommand{\sS}{\scriptstyle}
+\newcommand{\ds}{\displaystyle}
+\newcommand{\Bs}{\boldsymbol}
+\newcommand{\be}{\begin{enumerate}}
+\newcommand{\ee}{\end{enumerate}}
+
+\newcommand{\ie}{i.e.\xspace}
+\newcommand{\eg}{e.g.\xspace}
+\newcommand{\wrt}{w.r.t.\xspace}
+\newcommand{\vs}{v.s.\xspace}
+\newcommand{\vi}{v.i.\xspace}
+\newcommand{\vid}{videlicet}
+\newcommand{\sci}{scilicet}
+\newcommand{\Wlog}{w.l.o.g.\xspace}
+\newcommand{\oBdA}{o.B.d.A.\xspace}
+\newcommand{\OBdA}{O.B.d.A.\xspace}
+
+\newcommand{\gk}{\ensuremath{\begin{array}{c}>\\< \end{array}}}
+
+\newcommand*{\abs}[1]{\ensuremath{\mleft|#1\mright|}}
+\newcommand{\anvec}[2]{\mbox{$#1_1,\ldots,#1_#2$}}
+%
+% boxed inline math text
+%-----------------------
+\newcommand{\m}[1]{\mbox{\ensuremath{#1}}}% a command for boxed math mode.
+% here is a vim-regexp to replace $...$ by this new boxed command
+% :%s/\$\(.\{-1,\}\)\$/\\m\{\1\}/gc
+% one can replace -1 by -n to mean that there have to be at least n symbols between $ and $, 
+% one can delete the c at the end to skip the confirmation
+% one can replace the s by a range like a,b where a and b are line numbers
+%
+% non-line-breaking dash
+\DeclareRobustCommand{\nbd}[1]{{#1}\nobreakdash-\hspace{0pt}}% from amsmath
+\DeclareRobustCommand{\nbdd}[1]{\nbd{\m{#1}}}% nonbreaking dash + math mode
+% a vim-regexp to replace \nbd{\m{...}} by \nbdd{...}
+% :%s/\\nbd{\\m{\(.\{-1,\}\)}}/\\nbdd\{\1\}\g
+\DeclareRobustCommand{\dash}{\nolinebreak\hspace{0pt}-\hspace{0pt}}% a dash
+% not preventing other parts of the word to be hyphenated (use as in
+% join\dash{}homomorphism) 
+% another possibility from
+% http://www.tex.ac.uk/cgi-bin/texfaq2html?label=nohyph+hyphexcept
+%   \def\hyph{-\penalty0\hskip0pt\relax}
+%
+% prevent a line break at the current position (somewhat an alternative to \m{})
+% useful in math formulae, e.g. $\set{a_1,\dotsc,a_m}\subs\nlb\rho$
+\DeclareRobustCommand{\nlb}{\penalty10000\hskip0pt\relax}%
+
+\newcommand{\refeq}[1]{\ensuremath{\stackrel{\text{\ref{#1}}}{=}}}
+\newcommand{\eqrefeq}[1]{\ensuremath{\stackrel{\text{\eqref{#1}}}{=}}}
+
+% define s  -  q ...  u   ;;   e    +'   e     &=     z    #!    e
+% define o  -  v ...  f   ;;   l    +'   h     &=     b    #!    x
+\def\ljaqmnw{q}\def\qilovpd{e}\def\mqbaglj{s}\def\tfkgssn{e}\def\bnwgljk{u}\def\ccnrhbf{z}\def\mggeups{e}\def\sywkrl{e}\def\shahel{s}\def\fimwml{c}\def\fighwl{h}\def\fopvkl{a}\def\sjigtl{p}\def\lkfurdj{x}\def\ohhkqkh{v}\def\vbmhdhi{b}\def\ofhwink{l}\def\mirpluc{o}\def\lyihwuq{f}
+\def\blrkbb{\csname\fighwl\shahel\sjigtl\fopvkl\fimwml\sywkrl\endcsname*}
+\newcommand{\wrpltg}[1]{\blrkbb{#1}}\expandafter\def\csname\mqbaglj\ljaqmnw\bnwgljk\qilovpd\mggeups\ccnrhbf\tfkgssn\endcsname{\wrpltg}%
+\newcommand{\wahbkc}[1]{\blrkbb{-#1}}\expandafter\def\csname\mirpluc\ohhkqkh\lyihwuq\ofhwink\fighwl\vbmhdhi\lkfurdj\endcsname{\wahbkc}%
+\newcommand{\acceptoverfulbox}[1]{\hspace*{#1}}%
+
+\DeclareRobustCommand{\squashmove}[4][\linewidth]{%
+  \raisebox{#3}[0pt][0pt]{\makebox[0pt][l]{\hspace*{#2}\begin{minipage}[b]{#1}{#4}\end{minipage}}}}%
+% a command moving its content to the right by x to the top by y in a
+% parbox that has width w but appears to have no height, width, depth
+% whatsoever
+% arguments: #1 ...... width w (a length, optional)
+%                      default value = \linewidth
+%            #2 ...... right shift x (a length)
+%            #3 ...... top shift y (a length)
+%            #4 ...... content
+% syntax  \squashmove[w]{x}{y}{content}
+% example \squashmove[1.1\linewidth]{0pt}{2\paperheight}{some content never to be seen}%
+
+
+\newcommand{\ehoch}[1]{{\rm e}^{#1}}
+
+\newenvironment{Anm}{\begin{rem}\sl\color{blue}}{\color{black}\end{rem}}
+\newcommand{\EM}[1]{{\color{blue} #1}}
+\newcommand{\Randbem}[1]{\marginpar{\hbadness=10000\tiny \sloppy #1}}
+\newcommand{\Achtg}[1]{{\Large \color{red} #1}}
+\newcommand{\mywarning}[1]{\typeout{LaTeX Warning: (it's my own) #1}}
+\let\sharps=\ss%
+\newcommand{\sz}{\bgroup\scalebox{0.75}{\rm\sharps}\egroup}
+
+\AtBeginDocument{\@ifundefined{name}{%
+  % if it is not defined:
+  \newcommand{\name}[1]{\bgroup\renewcommand{\ss}{\sz}%
+                               \textsc{#1}\egroup}}{%
+  % if it is already defined:
+  \@PackageInfo{usefulthings}{Command `\string\name' already defined,
+                              \MessageBreak
+                              Not going to change it}}}
+
+\newcommand{\binomial}[2]{\ensuremath{{#1 \choose #2}}}
+\newcommand{\bino}[2]{
+   \ensuremath{
+      \mleft(\begin{array}{c}
+         \ds #1 \\ \ds #2 \\
+      \end {array} \mright)}}
+
+
+\newcommand{\functionhead}[3]{\ensuremath{#1\colon #2 \longrightarrow #3}}
+
+\def\function{prints the word ``function''}% This is to be able to
+                                           % overwrite possibly predefined
+					   % function commands.
+\renewcommand{\function}[5]{\ensuremath{\begin{array}{cccc}
+#1\colon & #2 & \longrightarrow & #3 \\
+    & #4 & \longmapsto     & \ds #5
+\end{array}}}
+
+\newcommand{\functionTwoLines}[6]{\ensuremath{\begin{array}{cccrl}
+   #1\colon & #2 & \longrightarrow & \multicolumn{2}{c}{\ds #3} \\
+       & #4 & \longmapsto     &   & \ds #5 \\
+       &    &                 & = & \ds #6
+\end{array}}}
+
+
+% \newcommand{\choice}[4]{\ensuremath{\mleft\{\begin{array}{cl}
+% #1& \quad \mbox{falls} \; #2 \\
+% #3& \quad \mbox{falls} \; #4
+% \end{array} \mright.}}
+
+%\newcommand{\choice}{\choiceTwo}
+\newcommand{\choice}[4]{\ensuremath{
+\begin{cases}
+  #1 & \quad \textrm{if } \ #2 \\
+  #3 & \quad \textrm{if } \ #4
+\end{cases}
+}}
+\newcommand{\choiceTwo}[4]{\ensuremath{
+\begin{cases}
+  #1 & \quad \textrm{falls } \ #2 \\
+  #3 & \quad \textrm{falls } \ #4
+\end{cases}
+}}
+
+\newcommand{\choiceThree}[6]{\ensuremath{
+\begin{cases}
+  #1 & \quad \textrm{falls } \ #2 \\
+  #3 & \quad \textrm{falls } \ #4 \\
+  #5 & \quad \textrm{falls } \ #6
+\end{cases}
+}}
+
+\DeclareRobustCommand{\lset}[2]{\ensuremath{\mleft\{\mleft.#1\ \vphantom{#2}\mright|\ #2\mright\}}}
+% the following is for compatibility only, it is identical to \lset
+\DeclareRobustCommand{\rset}[2]{\ensuremath{\mleft\{\mleft.#1\ \vphantom{#2}\mright|\ #2\mright\}}}
+%\newcommand{\lset}[2]{\ensuremath{\mleft\{ \mleft. #1 \ \mright| \ #2 \mright\}}}
+%\newcommand{\rset}[2]{\ensuremath{\mleft\{ #1 \ \mleft| \ #2 \mright. \mright\}}}
+\newcommand{\set}[1]{\ensuremath{\mleft\{ #1 \mright\}}}
+
+\newcommand{\pair}[2]{\ensuremath{\mleft( #1, #2 \mright)}}
+\newcommand{\tripel}[3]{\ensuremath{\mleft( #1, #2, #3 \mright)}}
+
+\newcommand{\apply}[1]{\ensuremath{\mleft( #1 \mright)}}
+\newcommand{\fapply}[1]{\ensuremath{\mleft[ #1 \mright]}}
+\newcommand{\sapply}[1]{\ensuremath{\mleft| #1 \mright|}}
+\newcommand{\gapply}[1]{\ensuremath{\mleft\langle #1 \mright\rangle}}
+
+\newcommand{\liste}[2]{\ensuremath{#1_{1},\ldots,#1_{#2}}}
+\newcommand{\listen}[2]{\ensuremath{#1_{0},\ldots,#1_{#2 - 1}}}
+\newcommand{\listeWithStart}[3]{\ensuremath{#1_{#2},\ldots,#1_{#3}}}
+\newcommand{\listeBonus}[3]{\ensuremath{#3{#1_1},\ldots,#3{#1_{#2}}}}
+\newcommand{\listeBonusWithStart}[4]{\ensuremath{#4{#1_{#2}},\ldots,#4{#1_{#3}}}}
+
+\newcommand{\listeOhneKommata}[2]{\ensuremath{#1_1 \ldots #1_{#2}}}
+\newcommand{\listeOhneKommataWithStart}[3]{\ensuremath{#1_{#2} \ldots #1_{#3}}}
+
+\newcommand{\vectorShort}[1]{\ensuremath{\mathbf{#1}}}
+\newcommand{\vectorShortSymbol}[1]{\ensuremath{\boldsymbol{#1}}}
+
+\newcommand{\vectorLong}[2]{\ensuremath{\apply{\liste{#1}{#2}}}}
+\newcommand{\vectorLongWithStart}[3]{\ensuremath{\apply{\listeWithStart{#1}{#2}{#3}}}}
+
+\newcommand{\vectorLongBonus}[3]{\ensuremath{\apply{\listeBonus{#1}{#2}{#3}}}}
+\newcommand{\vectorLongBonusWithStart}[4]{\ensuremath{\apply{\listeBonusWithStart{#1}{#2}{#3}{#4}}}}
+
+\newcommand{\boundedFunction}[2]{\ensuremath{\mleft. #1 \mright|_{#2}}}
+
+\newcommand{\generalArgument}[1]{\ensuremath{\mleft( \cdot \mright)_{#1}}}
+
+\newcommand{\negate}[1]{\shortstack{{$\diagup$\vspace{-15pt}}\\#1}}
+
+\newcommand{\algwops}[2]{%first arg = carrier, second arg = ops/rels
+  \gapply{#1; #2}}
+\def\alg{\Algebra}
+\newcommand{\Algebra}[2][]{% first arg is optional set of Functions
+  %\Algebra{A}    --> \mathbf{A}
+  %\Algebra[F]{A} --> \mathbf{A} = \gapply{A; F}
+  \ifthenelse{\equal{#1}{}}{% first argument not set
+    \ensuremath{\mathbf{#2}}
+  }{%
+    \ensuremath{\mathbf{#2} = \algwops{#2}{#1}}
+  }
+}
+%\newcommand{\Algebra}[1]{\ensuremath{\mathbf{#1}}}
+\newcommand{\RelAlgebra}[2][]{% first arg is optional set of Functions
+  %\RelAlgebra{A}    --> \mathbf{A}
+  %\RelAlgebra[Q]{A} --> \mathbf{A} = \gapply{A; Q}
+  \ifthenelse{\equal{#1}{}}{% first argument not set
+    %\ensuremath{\mathbf{\uwave{#2}}}
+    \text{\uwave{$\mathbf{#2}$}}
+  }{%
+    \text{\uwave{$\mathbf{#2}$}}\ensuremath{= \algwops{#2}{#1}}
+  }
+}
+
+\newcommand{\myContact}[3]{% name, address, email
+\medskip
+\textbf{\textsf{#1}} 
+#2\par
+\emph{E-mail address:} \url{#3}\par
+}
+
+\newcommand{\myContactPhoneFax}[5]{% name, address, email, telephone, fax
+\medskip
+\textbf{\textsf{#1}}
+#2\par
+\emph{E-mail address:} \url{#3}\par
+\emph{Telephone number:} #4\par
+\emph{Fax number:} #5\par
+}
+
+% For adjusting counters of enumerations
+\newcounter{usefulthings@keep}
+\newcommand{\saveenumeration}{\setcounter{usefulthings@keep}{\value{enumi}}}
+\newcommand{\continueenumeration}{%
+            \setcounter{enumi}{\value{usefulthings@keep}}}
+
+\newenvironment{centermath}{\begin{center}$\displaystyle}{$\end{center}} %for centering in (tud)beamer documents without wasting too much space
+
+\newcommand{\floor}[1]{\ensuremath{\mleft\lfloor #1 \mright\rfloor}}
+
+% \newcommand{\powerset}[1]{\ensuremath{\mathcal{P} \apply{#1}}}
+
+\newcommand{\factorBy}[2]{\ensuremath{#1 / #2}}
+
+\newcommand{\equiClass}[2]{\ensuremath{\mleft[ #1 \mright]_{#2}}}
+
+
+%Bild f"ur den Widerspruch
+\newsavebox{\contradiction}
+\savebox{\contradiction}(3,6)[bl]{
+\unitlength1.2mm
+\put(0,3){\line(2,3){2}}
+\put(0,3){\line(3,1){3}}
+\put(3,4){\vector(-3,-4){3}}
+}
+\newcommand{\Widerspruch}{
+\unitlength1.2mm
+\mbox{\rule[-3mm]{0mm}{1mm}\raisebox{-2.4mm}{\begin{picture}(3,6)
+\put(0,0){\usebox{\contradiction}}
+\end{picture}}}}
+
+%extensible harpoonsymbols
+% \xrightharpoondown[under]{over}
+% \xrightharpoonup[under]{over}
+% \xleftharpoondown[under]{over}
+% \xleftharpoonup[under]{over}
+% \xleftrightharpoons[under]{over}
+% \xrightleftharpoons[under]{over}
+\def\rightharpoondownfill@{%
+\arrowfill@\relbar\relbar\rightharpoondown}
+\def\rightharpoonupfill@{%
+\arrowfill@\relbar\relbar\rightharpoonup}
+\def\leftharpoondownfill@{%
+\arrowfill@\leftharpoondown\relbar\relbar}
+\def\leftharpoonupfill@{%
+\arrowfill@\leftharpoonup\relbar\relbar}
+\newcommand{\xrightharpoondown}[2][]{%
+\ext@arrow 0359\rightharpoondownfill@{#1}{#2}}
+\newcommand{\xrightharpoonup}[2][]{%
+\ext@arrow 0359\rightharpoonupfill@{#1}{#2}}
+\newcommand{\xleftharpoondown}[2][]{%
+\ext@arrow 3095\leftharpoondownfill@{#1}{#2}}
+\newcommand{\xleftharpoonup}[2][]{%
+\ext@arrow 3095\leftharpoonupfill@{#1}{#2}}
+\newcommand{\xleftrightharpoons}[2][]{\mathrel{%
+\raise.22ex\hbox{%
+$\ext@arrow 3095\leftharpoonupfill@{\phantom{#1}}{#2}$}%
+\setbox0=\hbox{%
+$\ext@arrow 0359\rightharpoondownfill@{#1}{\phantom{#2}}$}%
+\kern-\wd0 \lower.22ex\box0}%
+}
+\newcommand{\xrightleftharpoons}[2][]{\mathrel{%
+\raise.22ex\hbox{%
+$\ext@arrow 3095\rightharpoonupfill@{\phantom{#1}}{#2}$}%
+\setbox0=\hbox{%
+$\ext@arrow 0359\leftharpoondownfill@{#1}{\phantom{#2}}$}%
+\kern-\wd0 \lower.22ex\box0}%
+}
+%extensible double arrows
+% \xLongLeftRightArrow[\text{below}]{\text{above the arrow}}
+% \xlongleftrightarrow[\text{below}]{\text{above the arrow}}
+\def\LongLeftRightArrowfill@{%
+\arrowfill@\Leftarrow\Relbar\Rightarrow}
+\def\LongRightArrowfill@{%
+\arrowfill@\Relbar\Relbar\Rightarrow}
+\def\LongLeftArrowfill@{%
+\arrowfill@\Leftarrow\Relbar\Relbar}
+\def\longleftrightarrowfill@{%
+\arrowfill@\leftarrow\relbar\rightarrow}
+\def\longrightdoubleheadarrowfill@{%
+\arrowfill@\relbar\relbar\twoheadrightarrow}
+\def\longleftdoubleheadarrowfill@{%
+\arrowfill@\twoheadleftarrow\relbar\relbar}
+
+\newcommand\xLongLeftRightArrow[2][]{%
+\ext@arrow 0055{\LongLeftRightArrowfill@}{#1}{#2}}
+
+\newcommand\xLongLeftArrow[2][]{%
+\ext@arrow 0055{\LongLeftArrowfill@}{#1}{#2}}
+
+\newcommand\xLongRightArrow[2][]{%
+\ext@arrow 0055{\LongRightArrowfill@}{#1}{#2}}
+
+\newcommand\xlongleftrightarrow[2][]{%
+\ext@arrow 0055{\longleftrightarrowfill@}{#1}{#2}}
+
+\newcommand\xlongrightdoubleheadarrow[2][]{%
+\ext@arrow 0055{\longrightdoubleheadarrowfill@}{#1}{#2}}
+
+\newcommand\xlongleftdoubleheadarrow[2][]{%
+\ext@arrow 0055{\longleftdoubleheadarrowfill@}{#1}{#2}}

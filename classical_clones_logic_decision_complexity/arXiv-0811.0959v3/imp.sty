@@ -1,0 +1,157 @@
+%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
+% Load the packages
+%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
+
+% input encoding and page layout
+\RequirePackage{amsmath, amssymb}
+\RequirePackage{fixltx2e}
+\RequirePackage{ellipsis}
+\RequirePackage{microtype}
+\RequirePackage{xspace}
+\RequirePackage{ifpdf}
+\RequirePackage{url}
+\RequirePackage{xcolor}
+\RequirePackage{graphicx}
+\RequirePackage{tabularx}
+\RequirePackage{algorithm,algorithmic}
+
+%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
+% Enable Metapost as the default graphic format for PDFs
+%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
+
+\ifpdf
+  \DeclareGraphicsRule{*}{mps}{*}{}
+\fi
+
+%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
+% Customizing the article style
+%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
+
+\newcommand{\TODO}[1]{{\color{red}\scriptsize+++#1---------}}
+
+\renewcommand{\descriptionlabel}[1]{\hspace\labelsep\normalfont{#1}}
+
+\newtheorem{theorem}{Theorem}[section]
+\newtheorem{corollary}[theorem]{Corollary}
+\newtheorem{lemma}[theorem]{Lemma}
+\newtheorem{proposition}[theorem]{Proposition}
+
+\newdefinition{remark}[theorem]{Remark}
+\newdefinition{example}[theorem]{Example}
+\newdefinition{definition}[theorem]{Definition}
+
+\newproof{proof}{Proof}
+
+% the qed symbol
+\def\endproof{{%
+  \unskip\nobreak\hfil\penalty50$\Box$%
+  \parfillskip=0pt\par\endtrivlist\addpenalty{-100}%
+}}
+
+%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
+% Custom commands
+%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
+
+% Aufrechte griechische Symbole
+\DeclareMathSymbol{\Gamma}{\mathalpha}{operators}{"00}
+\DeclareMathSymbol{\Delta}{\mathalpha}{operators}{"01}
+\DeclareMathSymbol{\Theta}{\mathalpha}{operators}{"02}
+\DeclareMathSymbol{\Lambda}{\mathalpha}{operators}{"03}
+\DeclareMathSymbol{\Xi}{\mathalpha}{operators}{"04}
+\DeclareMathSymbol{\Pi}{\mathalpha}{operators}{"05}
+\DeclareMathSymbol{\Sigma}{\mathalpha}{operators}{"06}
+\DeclareMathSymbol{\Upsilon}{\mathalpha}{operators}{"07}
+\DeclareMathSymbol{\Phi}{\mathalpha}{operators}{"08}
+\DeclareMathSymbol{\Psi}{\mathalpha}{operators}{"09}
+\DeclareMathSymbol{\Omega}{\mathalpha}{operators}{"0A}
+
+% Festlegen der Schriftarten 
+\newcommand{\numberClassFont}[1]{\mathbb{#1}}
+\newcommand{\complexityClassFont}[1]{\mathrm{#1}}
+\newcommand{\cloneFont}[1]{\mathsf{#1}}
+\newcommand{\problemFont}[1]{\mathrm{#1}}
+\newcommand{\mathCommandFont}[1]{\mathrm{#1}}
+
+% Zahlenmengen
+\newcommand{\N}{\protect\ensuremath{\numberClassFont{N}}\xspace}
+\newcommand{\Z}{\protect\ensuremath{\numberClassFont{Z}}\xspace}
+\newcommand{\Q}{\protect\ensuremath{\numberClassFont{Q}}\xspace}
+\newcommand{\R}{\protect\ensuremath{\numberClassFont{R}}\xspace}
+\newcommand{\C}{\protect\ensuremath{\numberClassFont{C}}\xspace}
+
+% allgemeine Operatoren
+\newcommand{\size}[1]{{\protect\ensuremath{\vert\nobreak#1\nobreak\vert}}}
+\newcommand{\limplies}{\protect\ensuremath\rightarrow}
+\newcommand{\powerset}[1]{{\protect\ensuremath{\mathord{\mathfrak{P}(\nobreak#1\nobreak)}}}}
+\newcommand{\dual}[1]{{\protect\ensuremath{\mathCommandFont{dual}(\nobreak#1\nobreak)}}}
+\newcommand{\id}{{\protect\ensuremath{\mathCommandFont{id}}}}
+\newcommand{\promise}{{\protect\ensuremath{_{\cal P}}}}
+\newcommand{\bigO}[1]{\protect\ensuremath{{O(#1)}}}
+\newcommand{\encoding}[1]{\ensuremath\langle#1\rangle}
+\newcommand{\theorems}[1]{\ensuremath\mathCommandFont{Th}(#1)}
+
+% div. Komplexitätsklassen
+\newcommand{\co}{{\protect\ensuremath{\complexityClassFont{co}}}}
+\renewcommand{\L}{\protect\ensuremath{\complexityClassFont{L}}\xspace}
+\newcommand{\ParityL}{\protect\ensuremath{\oplus\complexityClassFont{L}}\xspace}
+\newcommand{\NL}{\protect\ensuremath{\complexityClassFont{NL}}\xspace}
+\newcommand{\NLOGTIME}{\protect\ensuremath{\complexityClassFont{NLOGTIME}}\xspace}
+\newcommand{\LOGSPACE}{\protect\ensuremath{\complexityClassFont{LOGSPACE}}\xspace}
+\renewcommand{\P}{\protect\ensuremath{\complexityClassFont{P}}\xspace}
+\newcommand{\NP}{\protect\ensuremath{\complexityClassFont{NP}}\xspace}
+\newcommand{\PH}{\protect\ensuremath{\complexityClassFont{PH}}\xspace}
+\newcommand{\SigmaPtwo}{\protect\ensuremath{\complexityClassFont{\Sigma^\mathCommandFont{p}_2}}\xspace}
+\newcommand{\PiPtwo}{\protect\ensuremath{\complexityClassFont{\Pi^\mathCommandFont{p}_2}}\xspace}
+\newcommand{\DeltaPtwo}{\protect\ensuremath{\complexityClassFont{\Delta^\mathCommandFont{p}_2}}\xspace}
+\newcommand{\PSPACE}{\protect\ensuremath{\complexityClassFont{PSPACE}}\xspace}
+\newcommand{\APSPACE}{\protect\ensuremath{\complexityClassFont{APSPACE}}\xspace}
+\newcommand{\EXPTIME}{\protect\ensuremath{\complexityClassFont{EXPTIME}}\xspace}
+\newcommand{\TWOEXPTIME}{\protect\ensuremath{\complexityClassFont{2EXPTIME}}\xspace}
+\newcommand{\AC}[1]{\protect\ensuremath{\complexityClassFont{AC^{#1}}}\xspace}
+\newcommand{\TC}[1]{\protect\ensuremath{\complexityClassFont{TC^{#1}}}\xspace}
+\newcommand{\NC}[1]{\protect\ensuremath{\complexityClassFont{NC^{#1}}}\xspace}
+
+% Reduktionen
+\newcommand{\leqacm}{\protect\ensuremath{\leq^{\smash{\AC{0}}}_\mathCommandFont{m}}\!}
+\newcommand{\leqcd}{\protect\ensuremath{\leq_\mathCommandFont{cd}}}
+\newcommand{\leqpt}{\protect\ensuremath{\leq_\mathCommandFont{T}^\mathCommandFont{p}}}
+\newcommand{\equivcd}{\protect\ensuremath{\equiv_\mathCommandFont{cd}}}
+\newcommand{\equivacm}{\protect\ensuremath{\equiv^{\smash{\AC{0}}}_\mathCommandFont{m}}\!}
+
+% Logische Operatoren und Konnektoren
+\newcommand{\true}{\protect\ensuremath1}%\raisebox{-1pt}{$\top$}}
+\newcommand{\false}{\protect\ensuremath0}%\raisebox{-1pt}{$\bot$}}
+\newcommand{\xor}{\protect\ensuremath{\oplus}}
+\newcommand{\sneg}{\protect\ensuremath{\mathord{\sim}}}
+\newcommand{\allFormulae}{\protect\ensuremath{\mathcal{L}}}
+
+% Mengen von Boolschen Funktionen
+\newcommand{\CloneBF}{\protect\ensuremath{\cloneFont{BF}}}
+\newcommand{\CloneM}{\protect\ensuremath{\cloneFont{M}}}
+\newcommand{\CloneL}{\protect\ensuremath{\cloneFont{L}}}
+\newcommand{\CloneR}{\protect\ensuremath{\cloneFont{R}}}
+\newcommand{\CloneD}{\protect\ensuremath{\cloneFont{D}}}
+\newcommand{\CloneN}{\protect\ensuremath{\cloneFont{N}}}
+\newcommand{\CloneS}{\protect\ensuremath{\cloneFont{S}}}
+\newcommand{\CloneV}{\protect\ensuremath{\cloneFont{V}}}
+\newcommand{\CloneE}{\protect\ensuremath{\cloneFont{E}}}
+\newcommand{\CloneI}{\protect\ensuremath{\cloneFont{I}}}
+
+% Probleme
+\newcommand{\ThreeSAT}{\protect\ensuremath\problemFont{3SAT}}
+\newcommand{\SAT}{\protect\ensuremath\problemFont{SAT}}
+\newcommand{\QBF}{\protect\ensuremath\problemFont{QBF}}
+\newcommand{\ThreeTAUT}{\protect\ensuremath\problemFont{3TAUT}}
+\newcommand{\TAUT}{\protect\ensuremath\problemFont{TAUT}}
+\newcommand{\TAUTDNF}{\protect\ensuremath\problemFont{TAUT_{DNF}}}
+\newcommand{\EXT}{\protect\ensuremath\problemFont{EXT}}
+\newcommand{\SKEP}{\protect\ensuremath\problemFont{SKEP}}
+\newcommand{\CRED}{\protect\ensuremath\problemFont{CRED}}
+\newcommand{\IMP}{\protect\ensuremath\problemFont{IMP}}
+\newcommand{\GAP}{\protect\ensuremath\problemFont{GAP}}
+\newcommand{\HGAP}{\protect\ensuremath\problemFont{HGAP}}
+\newcommand{\MOD}{\protect\ensuremath\problemFont{MOD}}
+\newcommand{\MODGAP}{\protect\ensuremath\problemFont{MOD}\text{-}\problemFont{GAP}}
+\newcommand{\EQ}{\protect\ensuremath\problemFont{EQ}}
+\newcommand{\Prob}{\protect\ensuremath\problemFont{P}}
+

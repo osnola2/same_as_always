@@ -1,0 +1,87 @@
+%% LaTeX-package to include exceptions to British English hyphenation
+%%
+%% Autor: Mike Behrisch (mike.behrisch@mailbox.tu-dresden.de)
+%% 
+\def\fileversion{v0.2}
+\def\filedate{2014/06/25}
+\def\packagedescription{British hyphenation exceptions (mb)}
+%%
+\NeedsTeXFormat{LaTeX2e}[1994/12/01]%
+\ProvidesPackage{hyphxcpt}[\filedate\space\fileversion]%
+%
+\RequirePackage{infwarerr}            % for \@PackageInfo
+%
+\@PackageInfo{hyphxcpt}{%
+\fileversion\space <\filedate> \packagedescription
+\MessageBreak%
+It ONLY makes sense to input this package if
+\MessageBreak%
+*British* spelling is used
+\MessageBreak%
+(unless using option `germanhyph').}
+%
+% Requirements:
+%==============
+% none
+%
+% Required Packages:
+%===================
+% infwarerr
+%
+% Options:
+%=========
+% - shortendings     -> enables two-letter syllables on the new line
+% - germanhyph       -> use instead a short and very incomplete list of 
+%                       German hyphenation exceptions
+%
+% Provides Commands:
+%===================
+% none
+%
+%
+%---------------------------------------------
+\newif\ifhyphxcpt@smallendsyllables\hyphxcpt@smallendsyllablesfalse
+\DeclareOption{shortendings}{%
+\hyphxcpt@smallendsyllablestrue
+}
+\newif\ifhyphxcpt@german\hyphxcpt@germanfalse
+\DeclareOption{germanhyph}{%
+\hyphxcpt@germantrue
+}
+\ProcessOptions\relax
+
+% To generally enable end-syllables with two letters uncomment the
+% following line:
+\ifhyphxcpt@smallendsyllables%
+   \AtBeginDocument{\righthyphenmin=2}
+\fi%
+% Otherwise, use explicit hyphenation, as e.g. in strength\-en.
+% The standard setting is for English is
+%   \righthyphenmin=3 
+% and 
+%   \lefthyphenmin=2  (should not be changed)
+%
+% In the following list, we indicate entries where the end syllable will
+% not be used in the standard setting by the comment (2!)
+%
+% You may also check LaTeX's hyphenation interactively by including
+% \showhyphens{word} into your source file and looking at the log-file
+%
+% The following file can be sorted alphabetically after editing, using
+% ./sorthyph.sh  (this is essentially `sort -d -f')
+\ifhyphxcpt@german%
+  \input{hyphexceptger}%
+  \@PackageInfo{hyphxcpt}{%
+     Using German hyphenation exceptions instead of
+     \MessageBreak%
+     British ones.
+     \MessageBreak%
+     You should use \string\usepackage[T1]{fontenc} for the
+     \MessageBreak%
+     hyphenations to work.} 
+\else%
+  \input{hyphexcept}%
+\fi%
+\endinput%
+%%
+%% End of file `hyphxcpt.sty'

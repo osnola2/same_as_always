@@ -1,0 +1,95 @@
+\begin{tabular}{c c c c}
+
+%%id
+\begin{tikzpicture}
+\begin{scope}[scale=0.7,transform shape]
+    \node [shape=circle,draw=gray,fill=gray,label={[xshift=-0.5cm, yshift=-0.5cm]:0}] (A) at (0,0) {};
+    \node [shape=circle,draw=gray,fill=gray,label={[xshift=0.5cm, yshift=-0.5cm]:0}] (B) at (1.5,0) {};
+    \node [shape=circle,draw=gray,fill=gray,label={[xshift=-0.5cm, yshift=-0.5cm]:1}] (C) at (0,1) {};
+    \node [shape=circle,draw=gray,fill=gray,label={[xshift=0.5cm, yshift=-0.5cm]:1}] (D) at (1.5,1) {};
+\end{scope}
+
+\begin{scope}[>={latex},
+              every node/.style={},draw=black,line width = 2pt]
+    \path [->] (A) edge node {} (B);
+    \path [->] (C) edge node {} (D);
+\end{scope}
+
+\begin{scope}[>={latex},
+              every node/.style={},draw=gray,line width = 2pt]
+    \path [-] (A) edge node {} (C);
+    \path [-] (B) edge node {} (D);
+\end{scope}
+
+\end{tikzpicture}
+&
+
+\begin{tikzpicture}
+\begin{scope}[scale=0.7,transform shape]
+    \node [shape=circle,draw=gray,fill=gray,label={[xshift=-0.5cm, yshift=-0.5cm]:}] (A) at (0,0) {};
+    \node [shape=circle,draw=gray,fill=gray,label={[xshift=0.5cm, yshift=-0.5cm]:}] (B) at (1.5,0) {};
+    \node [shape=circle,draw=gray,fill=gray,label={[xshift=-0.5cm, yshift=-0.5cm]:}] (C) at (0,1) {};
+    \node [shape=circle,draw=gray,fill=gray,label={[xshift=0.5cm, yshift=-0.5cm]:}] (D) at (1.5,1) {};
+\end{scope}
+
+\begin{scope}[>={latex},
+              every node/.style={},draw=black,line width = 2pt]
+    \path [->] (A) edge node {} (D);
+    \path [->] (C) edge node {} (B);
+\end{scope}
+
+\begin{scope}[>={latex},
+              every node/.style={},draw=gray,line width = 2pt]
+    \path [-] (A) edge node {} (C);
+    \path [-] (B) edge node {} (D);
+\end{scope}
+\end{tikzpicture}
+
+&
+
+\begin{tikzpicture}
+\begin{scope}[scale=0.7,transform shape]
+    \node [shape=circle,draw=gray,fill=gray,label={[xshift=-0.5cm, yshift=-0.5cm]:}] (A) at (0,0) {};
+    \node [shape=circle,draw=gray,fill=gray,label={[xshift=0.5cm, yshift=-0.5cm]:}] (B) at (1.5,0) {};
+    \node [shape=circle,draw=gray,fill=gray,label={[xshift=-0.5cm, yshift=-0.5cm]:}] (C) at (0,1) {};
+    \node [shape=circle,draw=gray,fill=gray,label={[xshift=0.5cm, yshift=-0.5cm]:}] (D) at (1.5,1) {};
+\end{scope}
+
+\begin{scope}[>={latex},
+              every node/.style={},draw=black,line width = 2pt]
+    \path [->] (A) edge node {} (D);
+    \path [->] (C) edge node {} (D);
+\end{scope}
+
+\begin{scope}[>={latex},
+              every node/.style={},draw=gray,line width = 2pt]
+    \path [-] (A) edge node {} (C);
+    \path [-] (B) edge node {} (D);
+\end{scope}
+\end{tikzpicture}
+&
+\begin{tikzpicture}
+\begin{scope}[scale=0.7,transform shape]
+    \node [shape=circle,draw=gray,fill=gray,label={[xshift=-0.5cm, yshift=-0.5cm]:}] (A) at (0,0) {};
+    \node [shape=circle,draw=gray,fill=gray,label={[xshift=0.5cm, yshift=-0.5cm]:}] (B) at (1.5,0) {};
+    \node [shape=circle,draw=gray,fill=gray,label={[xshift=-0.5cm, yshift=-0.5cm]:}] (C) at (0,1) {};
+    \node [shape=circle,draw=gray,fill=gray,label={[xshift=0.5cm, yshift=-0.5cm]:}] (D) at (1.5,1) {};
+\end{scope}
+
+\begin{scope}[>={latex},
+              every node/.style={},draw=black,line width = 2pt]
+    \path [->] (A) edge node {} (B);
+    \path [->] (C) edge node {} (B);
+\end{scope}
+
+\begin{scope}[>={latex},
+              every node/.style={},draw=gray,line width = 2pt]
+    \path [-] (A) edge node {} (C);
+    \path [-] (B) edge node {} (D);
+\end{scope}
+\end{tikzpicture}
+\\
+id & $\neg$ & $\top$ & $\bot$ 
+\end{tabular}
+
+

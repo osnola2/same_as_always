@@ -1,0 +1,39 @@
+Lattice Atoms: 41
+Lattice Coatoms: 41
+Lattice Height: 12
+Sizes distribution:
+  Size 1: 1
+  Size 2: 34
+  Size 3: 116
+  Size 4: 254
+  Size 5: 271
+  Size 6: 364
+  Size 7: 235
+  Size 8: 216
+  Size 9: 151
+  Size 10: 133
+  Size 11: 102
+  Size 12: 42
+  Size 13: 72
+  Size 14: 66
+  Size 15: 45
+  Size 16: 24
+  Size 17: 21
+  Size 18: 21
+  Size 19: 30
+  Size 20: 18
+  Size 21: 15
+  Size 22: 6
+  Size 23: 6
+  Size 24: 6
+  Size 25: 12
+  Size 26: 12
+  Size 27: 9
+  Size 31: 12
+  Size 33: 6
+  Size 41: 6
+  Size 44: 6
+  Size 68: 1
+  Size 86: 3
+  Size 120: 3
+  Size 178: 1

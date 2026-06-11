@@ -1,0 +1,259 @@
+
+\begin{tabular}{c c}
+
+\begin{tikzpicture}
+\begin{scope}[scale=0.7,transform shape]
+    \node [shape=circle,draw=gray,fill=gray,label={[xshift=-0.3cm, yshift=-0.5cm]:$\sigma$}] (A) at (-0.75,0) {};
+    \node [shape=circle,draw=gray,fill=gray,label={[xshift=0.0cm, yshift=-0.2cm]:0}] (B) at (0,-0.75) {};
+    \node [shape=circle,draw=gray,fill=gray,label={[xshift=0.0cm, yshift=0.0cm]:1}] (C) at (0,0.75) {};
+    \node [shape=circle,draw=gray,fill=gray,label={[xshift=0.25cm, yshift=-0.5cm]:$\rho$}] (D) at (0.75,0) {};
+
+    \node [shape=circle,draw=gray,fill=gray,label={[xshift=0.4cm, yshift=-0.4cm]:$\sigma$}] (F) at (1.5,0) {};
+    \node [shape=circle,draw=gray,fill=gray,label={[xshift=0.0cm, yshift=-0.2cm]:0}] (G) at (2.25,-0.75) {};
+    \node [shape=circle,draw=gray,fill=gray,label={[xshift=0.0cm, yshift=0.0cm]:1}] (H) at (2.25,0.75) {};
+    \node [shape=circle,draw=gray,fill=gray,label={[xshift=0.35cm, yshift=-0.4cm]:$\rho$}] (I) at (3,0) {};
+\end{scope}
+
+\begin{scope}[>={latex},
+              every node/.style={circle},bend right,draw=black,line width=2]
+    \path [->] (A) edge node {} (F);
+    \path [->] (B) edge node {} (G);
+\end{scope}
+
+\begin{scope}[>={latex},
+              every node/.style={circle},bend left,draw=black,line width=2]
+    \path [->] (C) edge node {} (H);
+    \path [->] (D) edge node {} (I);
+\end{scope}
+
+%%% square left
+\begin{scope}[>={latex},
+              every node/.style={},,draw=black,very thick]
+    \path [-] (A) edge node {} (B);
+\end{scope}
+\begin{scope}[>={latex},
+              every node/.style={},,draw=black,very thick]
+    \path [-] (C) edge node {} (D);
+\end{scope}
+
+\begin{scope}[>={latex},
+              every node/.style={},,draw=gray,very thick]
+    \path [-] (A) edge node {} (C);
+    \path [-] (B) edge node {} (D);
+\end{scope}
+
+%%% square left
+\begin{scope}[>={latex},
+              every node/.style={},,draw=gray,very thick]
+    \path [-] (A) edge node {} (B);
+\end{scope}
+\begin{scope}[>={latex},
+              every node/.style={},,draw=gray,very thick]
+    \path [-] (C) edge node {} (D);
+\end{scope}
+
+\begin{scope}[>={latex},
+              every node/.style={},,draw=gray,very thick]
+    \path [-] (A) edge node {} (C);
+    \path [-] (B) edge node {} (D);
+\end{scope}
+
+%%% square right
+\begin{scope}[>={latex},
+              every node/.style={},draw=gray,very thick]
+    \path [-] (F) edge node {} (G);
+\end{scope}
+\begin{scope}[>={latex},
+              every node/.style={},draw=gray,very thick]
+    \path [-] (H) edge node {} (I);
+\end{scope}
+
+\begin{scope}[>={latex},
+              every node/.style={circle},draw=gray,very thick]
+    \path [-] (F) edge node {} (H);
+    \path [-] (G) edge node {} (I);
+\end{scope}
+\end{tikzpicture}
+
+&  
+
+%%% negacao
+\begin{tikzpicture}
+\begin{scope}[scale=0.7,transform shape]
+    \node [shape=circle,draw=gray,fill=gray,label={[xshift=-0.4cm, yshift=-0.5cm]:}] (sig1) at (-0.75,0) {};
+    \node [shape=circle,draw=gray,fill=gray,label={[xshift=0.0cm, yshift=0.0cm]:}] (01) at (0,-0.75) {};
+    \node [shape=circle,draw=gray,fill=gray,label={[xshift=0.0cm, yshift=0.0cm]:}] (11) at (0,0.75) {};
+    \node [shape=circle,draw=gray,fill=gray,label={[xshift=0.4cm, yshift=-0.5cm]:}] (rho1) at (0.75,0) {};
+
+    \node [shape=circle,draw=gray,fill=gray,label={[xshift=0.5cm, yshift=-0.5cm]:}] (sig2) at (1.5,0) {};
+    \node [shape=circle,draw=gray,fill=gray,label={[xshift=0.0cm, yshift=0.0cm]:}] (02) at (2.25,-0.75) {};
+    \node [shape=circle,draw=gray,fill=gray,label={[xshift=0.0cm, yshift=0.0cm]:}] (12) at (2.25,0.75) {};
+    \node [shape=circle,draw=gray,fill=gray,label={[xshift=0.4cm, yshift=-0.5cm]:}] (rho2) at (3,0) {};
+\end{scope}
+
+\begin{scope}[>={latex},
+              every node/.style={circle},bend right,draw=black,line width=2]
+    \path [->] (sig1) edge node {} (rho2);
+\end{scope}
+
+\begin{scope}[>={latex},
+              every node/.style={circle},bend left,draw=black,line width=2]
+    \path [->] (01) edge node {} (12);
+\end{scope}
+
+\begin{scope}[>={latex},
+              every node/.style={circle},bend right,draw=black,line width=2]
+    \path [->] (11) edge node {} (02);
+\end{scope}
+\begin{scope}[>={latex},
+              every node/.style={circle},bend left,draw=black,line width=2]
+    \path [->] (rho1) edge node {} (sig2);
+\end{scope}
+
+%%% square left
+\begin{scope}[>={latex},
+              every node/.style={},,draw=gray,,very thick]
+    \path [-] (sig1) edge node {} (11);
+              every node/.style={},,draw=gray,,very thick]
+    \path [-] (11) edge node {} (rho1);
+              every node/.style={},,draw=gray,,very thick]
+    \path [-] (rho1) edge node {} (01);
+    \path [-] (01) edge node {} (sig1);
+\end{scope}
+
+%%% square right
+\begin{scope}[>={latex},
+              every node/.style={},,draw=gray,,very thick]
+    \path [-] (sig2) edge node {} (02);
+              every node/.style={},,draw=gray,,very thick]
+    \path [-] (12) edge node {} (rho2);
+              every node/.style={},,draw=gray,,very thick]
+    \path [-] (sig2) edge node {} (12);
+    \path [-] (02) edge node {} (rho2);
+\end{scope}
+\end{tikzpicture}
+\\
+id & $\neg$\\
+
+%%% verum
+\begin{tikzpicture}
+\begin{scope}[scale=0.7,transform shape]
+    \node [shape=circle,draw=gray,,fill=gray,label={[xshift=-0.4cm, yshift=-0.5cm]:}] (sig1) at (-0.75,0) {};
+    \node [shape=circle,draw=gray,,fill=gray,label={[xshift=0.0cm, yshift=0.0cm]:}] (01) at (0,-0.75) {};
+    \node [shape=circle,draw=gray,,fill=gray,label={[xshift=0.0cm, yshift=0.0cm]:}] (11) at (0,0.75) {};
+    \node [shape=circle,draw=gray,,fill=gray,label={[xshift=0.4cm, yshift=-0.5cm]:}] (rho1) at (0.75,0) {};
+
+    \node [shape=circle,draw=gray,,fill=gray,label={[xshift=0.5cm, yshift=-0.5cm]:}] (sig2) at (1.5,0) {};
+    \node [shape=circle,draw=gray,,fill=gray,label={[xshift=0.0cm, yshift=0.0cm]:}] (02) at (2.25,-0.75) {};
+    \node [shape=circle,draw=gray,,fill=gray,label={[xshift=0.0cm, yshift=0.0cm]:}] (12) at (2.25,0.75) {};
+    \node [shape=circle,draw=gray,,fill=gray,label={[xshift=0.4cm, yshift=-0.5cm]:}] (rho2) at (3,0) {};
+\end{scope}
+
+\begin{scope}[>={latex},
+              every node/.style={circle},bend left,draw=black,line width=2]
+    \path [->] (sig1) edge node {} (12);
+\end{scope}
+
+\begin{scope}[>={latex},
+              every node/.style={circle},bend left,draw=black,line width=2]
+    \path [->] (01) edge node {} (12);
+\end{scope}
+
+
+\begin{scope}[>={latex},
+              every node/.style={circle},bend left,draw=black,line width=2]
+    \path [->] (11) edge node {} (12);
+\end{scope}
+
+\begin{scope}[>={latex},
+              every node/.style={circle},bend left,draw=black,line width=2]
+    \path [->] (rho1) edge node {} (12);
+\end{scope}
+
+%%% square left
+\begin{scope}[>={latex},
+              every node/.style={},,draw=gray,,very thick]
+    \path [-] (sig1) edge node {} (11);
+              every node/.style={},,draw=gray,,very thick]
+    \path [-] (11) edge node {} (rho1);
+              every node/.style={},,draw=gray,,very thick]
+    \path [-] (rho1) edge node {} (01);
+    \path [-] (01) edge node {} (sig1);
+\end{scope}
+
+%%% square right
+\begin{scope}[>={latex},
+              every node/.style={},,draw=gray,,very thick]
+    \path [-] (sig2) edge node {} (02);
+              every node/.style={},,draw=gray,,very thick]
+    \path [-] (12) edge node {} (rho2);
+              every node/.style={},,draw=gray,,very thick]
+    \path [-] (sig2) edge node {} (12);
+    \path [-] (02) edge node {} (rho2);
+\end{scope}
+\end{tikzpicture}
+
+&
+%%% falsum
+\begin{tikzpicture}
+\begin{scope}[scale=0.7,transform shape]
+    \node [shape=circle,draw=gray,,fill=gray,label={[xshift=-0.4cm, yshift=-0.5cm]:}] (sig1) at (-0.75,0) {};
+    \node [shape=circle,draw=gray,,fill=gray,label={[xshift=0.0cm, yshift=0.0cm]:}] (01) at (0,-0.75) {};
+    \node [shape=circle,draw=gray,,fill=gray,label={[xshift=0.0cm, yshift=0.0cm]:}] (11) at (0,0.75) {};
+    \node [shape=circle,draw=gray,,fill=gray,label={[xshift=0.4cm, yshift=-0.5cm]:}] (rho1) at (0.75,0) {};
+
+    \node [shape=circle,draw=gray,,fill=gray,label={[xshift=0.5cm, yshift=-0.5cm]:}] (sig2) at (1.5,0) {};
+    \node [shape=circle,draw=gray,,fill=gray,label={[xshift=0.0cm, yshift=0.0cm]:}] (02) at (2.25,-0.75) {};
+    \node [shape=circle,draw=gray,,fill=gray,label={[xshift=0.0cm, yshift=0.0cm]:}] (12) at (2.25,0.75) {};
+    \node [shape=circle,draw=gray,,fill=gray,label={[xshift=0.4cm, yshift=-0.5cm]:}] (rho2) at (3,0) {};
+\end{scope}
+
+\begin{scope}[>={latex},
+              every node/.style={circle},bend right,draw=black,line width=2]
+    \path [->] (sig1) edge node {} (02);
+\end{scope}
+
+\begin{scope}[>={latex},
+              every node/.style={circle},bend right,draw=black,line width=2]
+    \path [->] (01) edge node {} (02);
+\end{scope}
+
+\begin{scope}[>={latex},
+              every node/.style={circle},bend right,draw=black,line width=2]
+    \path [->] (11) edge node {} (02);
+\end{scope}
+
+\begin{scope}[>={latex},
+              every node/.style={circle},bend right,draw=black,line width=2]
+    \path [->] (rho1) edge node {} (02);
+\end{scope}
+
+%%% square left
+\begin{scope}[>={latex},
+              every node/.style={},,draw=gray,very thick]
+    \path [-] (sig1) edge node {} (11);
+              every node/.style={},,draw=gray,very thick]
+    \path [-] (11) edge node {} (rho1);
+              every node/.style={},,draw=gray,very thick]
+    \path [-] (rho1) edge node {} (01);
+    \path [-] (01) edge node {} (sig1);
+\end{scope}
+
+%%% square right
+\begin{scope}[>={latex},
+              every node/.style={},,draw=gray,very thick]
+    \path [-] (sig2) edge node {} (02);
+              every node/.style={},,draw=gray,very thick]
+    \path [-] (12) edge node {} (rho2);
+              every node/.style={},,draw=gray,very thick]
+    \path [-] (sig2) edge node {} (12);
+    \path [-] (02) edge node {} (rho2);
+\end{scope}
+\end{tikzpicture}
+
+\\
+$\top$ & $\bot$\\
+
+
+\end{tabular}
+

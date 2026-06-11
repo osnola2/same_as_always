@@ -1,0 +1,50 @@
+
+\begin{tikzpicture}
+\begin{scope}[scale=0.7,transform shape]
+    \node [shape=circle,draw=white,fill=gray,label={[xshift=-0.5cm, yshift=-0.5cm]:0}] (A1) at (0,0) {};
+    \node [shape=circle,draw=white,fill=gray,label={[xshift=-0.5cm, yshift=-0.5cm]:1}] (B1) at (0,2) {};
+
+    \node [shape=circle,draw=white,fill=gray,label={[xshift=-0.5cm, yshift=-0.5cm]:}] (A2) at (2,0) {};
+    \node [shape=circle,draw=white,fill=gray,label={[xshift=-0.5cm, yshift=-0.5cm]:}] (B2) at (2,2) {};
+    
+    \node [shape=circle,draw=white,fill=gray,label={[xshift=-0.5cm, yshift=-0.5cm]:}] (A3) at (4,0) {};
+    \node [shape=circle,draw=white,fill=gray,label={[xshift=-0.5cm, yshift=-0.5cm]:}] (B3) at (4,2) {};
+
+%pseudo nodes
+    \node [shape=circle,draw=white,fill=white] (P1) at (1,2) {};
+    \node [shape=circle,draw=white,fill=white] (P2) at (1,0) {};
+    \node [shape=circle,draw=white,fill=white] (P3) at (1.5,1.5) {};
+    \node [shape=circle,draw=white,fill=white] (P4) at (1.5,0.5) {};
+\end{scope}
+
+\begin{scope}[>={latex},
+              every node/.style={},draw=gray,line width = 2pt]
+    \path [-] (A1) edge node {} (B1);
+    \path [-] (A2) edge node {} (B2);
+    \path [-] (A3) edge node {} (B3);
+\end{scope}
+
+
+\begin{scope}[>={latex},
+              every node/.style={},draw=black,line width = 2pt]
+    \path [-] (A1) edge node {} (B2);
+    \path [-] (A2) edge node {} (B1);
+    \path [-] (A1) edge node {} (A2);
+    \path [-] (B1) edge node {} (B2);
+\end{scope}
+
+
+\begin{scope}[>={latex},
+              every node/.style={circle},draw=black,bend left,line width = 2pt]
+    \path [->] (P1) edge node {} (B3);
+\end{scope}
+\begin{scope}[>={latex},
+              every node/.style={circle},draw=black,bend left,line width = 2pt]
+    \path [->] (P2) edge node {} (A3);
+    \path [->] (P3) edge node {} (A3);
+    \path [->] (P4) edge node {} (A3);
+\end{scope}
+
+\end{tikzpicture}
+
+

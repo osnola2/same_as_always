@@ -1,0 +1,600 @@
+\documentclass[12pt, a4paper]{article}
+\usepackage[utf8]{inputenc}
+\usepackage{amsmath, amssymb, amsthm}
+\usepackage{geometry}
+\geometry{margin=1in}
+\usepackage{longtable}
+\title{\textbf{Comprehensive Catalog of Base Functions for $P_3$}}
+\author{Computational Mathematical Analysis}
+\begin{document}
+\maketitle
+\begin{abstract}This catalog presents the exhaustive evaluation of all 44 parametrically indecomposable base functions defined by Danil\'chenko (1977). We evaluate the base functions and their dual permutations to definitively prove the presence of algebraic collisions, rectifying the true count of generating functions to 176.\end{abstract}
+\section{Definitions of Base Operators}
+All 44 functions are parametrically generated using the basic logic and arithmetic operators over the ternary space $E_3 = \{0, 1, 2\}$. Operations $+$, $-$, and $\cdot$ denote modulo 3 arithmetic. Logical operators are defined with respect to the total order $0 < 1 < 2$.\\\\
+\textbf{Core Operators:}
+\begin{itemize}
+\item $x \supset y = 2$ if $x \le y$, otherwise $y$.
+\item $\neg x = x \supset 0$.
+\item $\bot x = \max(x, \neg x)$.
+\item $inv(x) = 2 - \neg(2 - x)$.
+\item $x \sim y = \min(x \supset y, y \supset x)$.
+\item $x \land y = -(\min(-x, -y))$.
+\item $maj(x, y, z) = \max(\min(x,y), \min(x,z), \min(y,z))$.
+\item $x \nabla y = (x \sim y) \supset x$.
+\end{itemize}
+\textbf{The $S_3$ Dual Substitutions ($S_{fn}$):}
+\begin{itemize}
+\item $S_{id}(x) = x$
+\item $S_{neg}(x) = -x$
+\item $S_{sub1}(x) = 1 - x$
+\item $S_{sub2}(x) = 2 - x$
+\item $S_{add2}(x) = x + 2$
+\item $S_{add1}(x) = x + 1$
+\end{itemize}
+\section{Understanding Algebraic Conjugacy (Duality)}
+When we say that a substitution $S_{fn}$ generates a truth table, we are computing the algebraic dual of the base function under that permutation. The dual is defined as $g(x_1, \dots, x_n) = S(f(S^{-1}(x_1), \dots, S^{-1}(x_n)))$.\\\\
+Because the permutation $S$ is applied to both the \textbf{inputs} (the coordinates of the truth table) and the \textbf{outputs} (the values inside the cells), two matrices that are duals of each other may appear structurally unrelated at first glance.\\\\
+For example, consider transforming a 2-ary truth table under $S_{neg}(x) = -x \pmod 3$, which maps $1 \leftrightarrow 2$. The transformation requires three conceptual steps:
+\begin{enumerate}
+\item \textbf{Permute the Rows:} Swap row 1 and row 2.
+\item \textbf{Permute the Columns:} Swap column 1 and column 2.
+\item \textbf{Permute the Outputs:} Apply $S(x)$ to the matrix cells, turning $1$s into $2$s, and $2$s into $1$s.
+\end{enumerate}
+This demonstrates that the dual function computes the exact same logic, simply under a relabeled alphabet $E_3$. In clone theory, functions that are conjugates represent the same fundamental operation, merely written in a different "language".\\\\
+\section{The Flaw: Algebraic Collisions}
+Danil'chenko claimed his system yielded exactly 197 unique truth tables. Our computational evaluation proves that the substitutions generate exactly 176 unique truth tables. The following list identifies every single instance of perfect inter-atom algebraic collision:\\
+\begin{itemize}
+\item Colliding set: Atom 5 (S_{id}), Atom 15 (S_{id})
+\item Colliding set: Atom 5 (S_{neg}), Atom 15 (S_{neg})
+\item Colliding set: Atom 5 (S_{sub1}), Atom 15 (S_{sub1})
+\item Colliding set: Atom 5 (S_{sub2}), Atom 15 (S_{sub2})
+\item Colliding set: Atom 5 (S_{add2}), Atom 15 (S_{add2})
+\item Colliding set: Atom 5 (S_{add1}), Atom 15 (S_{add1})
+\item Colliding set: Atom 16 (S_{id}), Atom 20 (S_{id}), Atom 26 (S_{id})
+\item Colliding set: Atom 16 (S_{neg}), Atom 20 (S_{neg}), Atom 26 (S_{neg})
+\item Colliding set: Atom 16 (S_{sub1}), Atom 20 (S_{sub1}), Atom 26 (S_{sub1})
+\item Colliding set: Atom 16 (S_{sub2}), Atom 20 (S_{sub2}), Atom 26 (S_{sub2})
+\item Colliding set: Atom 16 (S_{add2}), Atom 20 (S_{add2}), Atom 26 (S_{add2})
+\item Colliding set: Atom 16 (S_{add1}), Atom 20 (S_{add1}), Atom 26 (S_{add1})
+\item Colliding set: Atom 17 (S_{id}), Atom 18 (S_{id})
+\item Colliding set: Atom 17 (S_{neg}), Atom 18 (S_{neg})
+\item Colliding set: Atom 17 (S_{sub1}), Atom 18 (S_{sub1})
+\item Colliding set: Atom 17 (S_{sub2}), Atom 18 (S_{sub2})
+\item Colliding set: Atom 17 (S_{add2}), Atom 18 (S_{add2})
+\item Colliding set: Atom 17 (S_{add1}), Atom 18 (S_{add1})
+\item Colliding set: Atom 29 (S_{id}), Atom 30 (S_{sub2})
+\item Colliding set: Atom 29 (S_{neg}), Atom 30 (S_{add1})
+\item Colliding set: Atom 29 (S_{sub1}), Atom 30 (S_{add2})
+\item Colliding set: Atom 29 (S_{sub2}), Atom 30 (S_{id})
+\item Colliding set: Atom 29 (S_{add2}), Atom 30 (S_{sub1})
+\item Colliding set: Atom 29 (S_{add1}), Atom 30 (S_{neg})
+\item Colliding set: Atom 31 (S_{id}), Atom 37 (S_{id})
+\item Colliding set: Atom 31 (S_{neg}), Atom 37 (S_{neg})
+\item Colliding set: Atom 31 (S_{sub1}), Atom 37 (S_{sub1})
+\item Colliding set: Atom 31 (S_{sub2}), Atom 37 (S_{sub2})
+\item Colliding set: Atom 31 (S_{add2}), Atom 37 (S_{add2})
+\item Colliding set: Atom 31 (S_{add1}), Atom 37 (S_{add1})
+\end{itemize}
+\section{The 44 Base Atoms Catalog}
+For each atom $F_i$, we list its original formula and the unique truth tables it produces under the $S_3$ dual substitutions.\\\\
+\subsection*{Atom 1 ($x$)}
+\textbf{Formula:} $f(x) = x$\\
+\textit{Defined on Journal Page 268 of Danilchenko 1977.}\\
+\textbf{Generated Unique Truth Tables:}
+\begin{itemize}
+\item Substitution $S_{id}$: $[0, 1, 2]$
+\end{itemize}
+\vspace{0.5em}
+\subsection*{Atom 2 ($\alpha$)}
+\textbf{Formula:} $f(x) = 0$\\
+\textit{Defined on Journal Page 268 of Danilchenko 1977.}\\
+\textbf{Generated Unique Truth Tables:}
+\begin{itemize}
+\item Substitution $S_{id}$: $[0, 0, 0]$
+\item Substitution $S_{sub1}$: $[1, 1, 1]$
+\item Substitution $S_{sub2}$: $[2, 2, 2]$
+\end{itemize}
+\vspace{0.5em}
+\subsection*{Atom 3 ($\alpha_0$)}
+\textbf{Formula:} $f(x) = -x$\\
+\textit{Defined on Journal Page 268 of Danilchenko 1977.}\\
+\textbf{Generated Unique Truth Tables:}
+\begin{itemize}
+\item Substitution $S_{id}$: $[0, 2, 1]$
+\item Substitution $S_{sub1}$: $[2, 1, 0]$
+\item Substitution $S_{sub2}$: $[1, 0, 2]$
+\end{itemize}
+\vspace{0.5em}
+\subsection*{Atom 4 ($\alpha_3$)}
+\textbf{Formula:} $f(x) = -inv(inv(x))$\\
+\textit{Defined on Journal Page 268 of Danilchenko 1977.}\\
+\textbf{Generated Unique Truth Tables:}
+\begin{itemize}
+\item Substitution $S_{id}$: $[0, 0, 1]$
+\item Substitution $S_{neg}$: $[0, 2, 0]$
+\item Substitution $S_{sub1}$: $[1, 1, 0]$
+\item Substitution $S_{sub2}$: $[1, 2, 2]$
+\item Substitution $S_{add2}$: $[2, 0, 2]$
+\item Substitution $S_{add1}$: $[2, 1, 1]$
+\end{itemize}
+\vspace{0.5em}
+\subsection*{Atom 5 ($\beta$)}
+\textbf{Formula:} $f(x) = \neg\neg x$\\
+\textit{Defined on Journal Page 268 of Danilchenko 1977.}\\
+\textbf{Generated Unique Truth Tables:}
+\begin{itemize}
+\item Substitution $S_{id}$: $[0, 2, 2]$
+\item Substitution $S_{neg}$: $[0, 1, 1]$
+\item Substitution $S_{sub1}$: $[2, 1, 2]$
+\item Substitution $S_{sub2}$: $[0, 0, 2]$
+\item Substitution $S_{add2}$: $[1, 1, 2]$
+\item Substitution $S_{add1}$: $[0, 1, 0]$
+\end{itemize}
+\vspace{0.5em}
+\subsection*{Atom 6 ($\beta_0$)}
+\textbf{Formula:} $f(x) = \neg x$\\
+\textit{Defined on Journal Page 268 of Danilchenko 1977.}\\
+\textbf{Generated Unique Truth Tables:}
+\begin{itemize}
+\item Substitution $S_{id}$: $[2, 0, 0]$
+\item Substitution $S_{neg}$: $[1, 0, 0]$
+\item Substitution $S_{sub1}$: $[1, 2, 1]$
+\item Substitution $S_{sub2}$: $[2, 2, 0]$
+\item Substitution $S_{add2}$: $[2, 2, 1]$
+\item Substitution $S_{add1}$: $[1, 0, 1]$
+\end{itemize}
+\vspace{0.5em}
+\subsection*{Atom 7 ($\iota$)}
+\textbf{Formula:} $f(x) = x + 1$\\
+\textit{Defined on Journal Page 268 of Danilchenko 1977.}\\
+\textbf{Generated Unique Truth Tables:}
+\begin{itemize}
+\item Substitution $S_{id}$: $[1, 2, 0]$
+\item Substitution $S_{neg}$: $[2, 0, 1]$
+\end{itemize}
+\vspace{0.5em}
+\subsection*{Atom 8 ($\alpha_1$)}
+\textbf{Formula:} $f(x,y) = 2 - \bot(y \supset x)$\\
+\textit{Defined on Journal Page 277 of Danilchenko 1977.}\\
+\textbf{Generated Unique Truth Tables:}
+\begin{itemize}
+\item Substitution $S_{id}$: $\begin{pmatrix} 0 & 0 & 0 \\ 0 & 0 & 1 \\ 0 & 0 & 0 \end{pmatrix}$
+\item Substitution $S_{neg}$: $\begin{pmatrix} 0 & 0 & 0 \\ 0 & 0 & 0 \\ 0 & 2 & 0 \end{pmatrix}$
+\item Substitution $S_{sub1}$: $\begin{pmatrix} 1 & 1 & 0 \\ 1 & 1 & 1 \\ 1 & 1 & 1 \end{pmatrix}$
+\item Substitution $S_{sub2}$: $\begin{pmatrix} 2 & 2 & 2 \\ 1 & 2 & 2 \\ 2 & 2 & 2 \end{pmatrix}$
+\item Substitution $S_{add2}$: $\begin{pmatrix} 2 & 0 & 2 \\ 2 & 2 & 2 \\ 2 & 2 & 2 \end{pmatrix}$
+\item Substitution $S_{add1}$: $\begin{pmatrix} 1 & 1 & 1 \\ 1 & 1 & 1 \\ 2 & 1 & 1 \end{pmatrix}$
+\end{itemize}
+\vspace{0.5em}
+\subsection*{Atom 9 ($\alpha_2$)}
+\textbf{Formula:} $f(x,y) = 2 - \bot(x \cdot y)$\\
+\textit{Defined on Journal Page 277 of Danilchenko 1977.}\\
+\textbf{Generated Unique Truth Tables:}
+\begin{itemize}
+\item Substitution $S_{id}$: $\begin{pmatrix} 0 & 0 & 0 \\ 0 & 0 & 1 \\ 0 & 1 & 0 \end{pmatrix}$
+\item Substitution $S_{neg}$: $\begin{pmatrix} 0 & 0 & 0 \\ 0 & 0 & 2 \\ 0 & 2 & 0 \end{pmatrix}$
+\item Substitution $S_{sub1}$: $\begin{pmatrix} 1 & 1 & 0 \\ 1 & 1 & 1 \\ 0 & 1 & 1 \end{pmatrix}$
+\item Substitution $S_{sub2}$: $\begin{pmatrix} 2 & 1 & 2 \\ 1 & 2 & 2 \\ 2 & 2 & 2 \end{pmatrix}$
+\item Substitution $S_{add2}$: $\begin{pmatrix} 2 & 0 & 2 \\ 0 & 2 & 2 \\ 2 & 2 & 2 \end{pmatrix}$
+\item Substitution $S_{add1}$: $\begin{pmatrix} 1 & 1 & 2 \\ 1 & 1 & 1 \\ 2 & 1 & 1 \end{pmatrix}$
+\end{itemize}
+\vspace{0.5em}
+\subsection*{Atom 10 ($\alpha_4$)}
+\textbf{Formula:} $f(x,y) = -inv(inv(\max(x,y)))$\\
+\textit{Defined on Journal Page 277 of Danilchenko 1977.}\\
+\textbf{Generated Unique Truth Tables:}
+\begin{itemize}
+\item Substitution $S_{id}$: $\begin{pmatrix} 0 & 0 & 1 \\ 0 & 0 & 1 \\ 1 & 1 & 1 \end{pmatrix}$
+\item Substitution $S_{neg}$: $\begin{pmatrix} 0 & 2 & 0 \\ 2 & 2 & 2 \\ 0 & 2 & 0 \end{pmatrix}$
+\item Substitution $S_{sub1}$: $\begin{pmatrix} 1 & 1 & 0 \\ 1 & 1 & 0 \\ 0 & 0 & 0 \end{pmatrix}$
+\item Substitution $S_{sub2}$: $\begin{pmatrix} 1 & 1 & 1 \\ 1 & 2 & 2 \\ 1 & 2 & 2 \end{pmatrix}$
+\item Substitution $S_{add2}$: $\begin{pmatrix} 2 & 0 & 2 \\ 0 & 0 & 0 \\ 2 & 0 & 2 \end{pmatrix}$
+\item Substitution $S_{add1}$: $\begin{pmatrix} 2 & 2 & 2 \\ 2 & 1 & 1 \\ 2 & 1 & 1 \end{pmatrix}$
+\end{itemize}
+\vspace{0.5em}
+\subsection*{Atom 11 ($\alpha_5$)}
+\textbf{Formula:} $f(x,y) = (inv(x) \sim inv(y)) - 1$\\
+\textit{Defined on Journal Page 277 of Danilchenko 1977.}\\
+\textbf{Generated Unique Truth Tables:}
+\begin{itemize}
+\item Substitution $S_{id}$: $\begin{pmatrix} 1 & 1 & 2 \\ 1 & 1 & 2 \\ 2 & 2 & 1 \end{pmatrix}$
+\item Substitution $S_{neg}$: $\begin{pmatrix} 2 & 1 & 2 \\ 1 & 2 & 1 \\ 2 & 1 & 2 \end{pmatrix}$
+\item Substitution $S_{sub1}$: $\begin{pmatrix} 0 & 0 & 2 \\ 0 & 0 & 2 \\ 2 & 2 & 0 \end{pmatrix}$
+\item Substitution $S_{sub2}$: $\begin{pmatrix} 1 & 0 & 0 \\ 0 & 1 & 1 \\ 0 & 1 & 1 \end{pmatrix}$
+\item Substitution $S_{add2}$: $\begin{pmatrix} 0 & 1 & 0 \\ 1 & 0 & 1 \\ 0 & 1 & 0 \end{pmatrix}$
+\item Substitution $S_{add1}$: $\begin{pmatrix} 2 & 0 & 0 \\ 0 & 2 & 2 \\ 0 & 2 & 2 \end{pmatrix}$
+\end{itemize}
+\vspace{0.5em}
+\subsection*{Atom 12 ($\alpha_6$)}
+\textbf{Formula:} $f(x,y) = -inv(inv(\min(x,y)))$\\
+\textit{Defined on Journal Page 277 of Danilchenko 1977.}\\
+\textbf{Generated Unique Truth Tables:}
+\begin{itemize}
+\item Substitution $S_{id}$: $\begin{pmatrix} 0 & 0 & 0 \\ 0 & 0 & 0 \\ 0 & 0 & 1 \end{pmatrix}$
+\item Substitution $S_{neg}$: $\begin{pmatrix} 0 & 0 & 0 \\ 0 & 2 & 0 \\ 0 & 0 & 0 \end{pmatrix}$
+\item Substitution $S_{sub1}$: $\begin{pmatrix} 1 & 1 & 1 \\ 1 & 1 & 1 \\ 1 & 1 & 0 \end{pmatrix}$
+\item Substitution $S_{sub2}$: $\begin{pmatrix} 1 & 2 & 2 \\ 2 & 2 & 2 \\ 2 & 2 & 2 \end{pmatrix}$
+\item Substitution $S_{add2}$: $\begin{pmatrix} 2 & 2 & 2 \\ 2 & 0 & 2 \\ 2 & 2 & 2 \end{pmatrix}$
+\item Substitution $S_{add1}$: $\begin{pmatrix} 2 & 1 & 1 \\ 1 & 1 & 1 \\ 1 & 1 & 1 \end{pmatrix}$
+\end{itemize}
+\vspace{0.5em}
+\subsection*{Atom 13 ($\alpha_7$)}
+\textbf{Formula:} $f(x,y) = \min(inv(inv(x)), y)$\\
+\textit{Defined on Journal Page 277 of Danilchenko 1977.}\\
+\textbf{Generated Unique Truth Tables:}
+\begin{itemize}
+\item Substitution $S_{id}$: $\begin{pmatrix} 0 & 0 & 0 \\ 0 & 0 & 0 \\ 0 & 1 & 2 \end{pmatrix}$
+\item Substitution $S_{neg}$: $\begin{pmatrix} 0 & 0 & 0 \\ 0 & 1 & 2 \\ 0 & 0 & 0 \end{pmatrix}$
+\item Substitution $S_{sub1}$: $\begin{pmatrix} 1 & 1 & 1 \\ 1 & 1 & 1 \\ 0 & 1 & 2 \end{pmatrix}$
+\item Substitution $S_{sub2}$: $\begin{pmatrix} 0 & 1 & 2 \\ 2 & 2 & 2 \\ 2 & 2 & 2 \end{pmatrix}$
+\item Substitution $S_{add2}$: $\begin{pmatrix} 2 & 2 & 2 \\ 0 & 1 & 2 \\ 2 & 2 & 2 \end{pmatrix}$
+\item Substitution $S_{add1}$: $\begin{pmatrix} 0 & 1 & 2 \\ 1 & 1 & 1 \\ 1 & 1 & 1 \end{pmatrix}$
+\end{itemize}
+\vspace{0.5em}
+\subsection*{Atom 14 ($\beta_1$)}
+\textbf{Formula:} $f(x,y) = \neg\neg\min(x,y)$\\
+\textit{Defined on Journal Page 268 of Danilchenko 1977.}\\
+\textbf{Generated Unique Truth Tables:}
+\begin{itemize}
+\item Substitution $S_{id}$: $\begin{pmatrix} 0 & 0 & 0 \\ 0 & 2 & 2 \\ 0 & 2 & 2 \end{pmatrix}$
+\item Substitution $S_{neg}$: $\begin{pmatrix} 0 & 0 & 0 \\ 0 & 1 & 1 \\ 0 & 1 & 1 \end{pmatrix}$
+\item Substitution $S_{sub1}$: $\begin{pmatrix} 2 & 1 & 2 \\ 1 & 1 & 1 \\ 2 & 1 & 2 \end{pmatrix}$
+\item Substitution $S_{sub2}$: $\begin{pmatrix} 0 & 0 & 2 \\ 0 & 0 & 2 \\ 2 & 2 & 2 \end{pmatrix}$
+\item Substitution $S_{add2}$: $\begin{pmatrix} 1 & 1 & 2 \\ 1 & 1 & 2 \\ 2 & 2 & 2 \end{pmatrix}$
+\item Substitution $S_{add1}$: $\begin{pmatrix} 0 & 1 & 0 \\ 1 & 1 & 1 \\ 0 & 1 & 0 \end{pmatrix}$
+\end{itemize}
+\vspace{0.5em}
+\subsection*{Atom 15 ($\beta_2$)}
+\textbf{Formula:} $f(x,y) = x \nabla \neg\neg\min(x,y)$\\
+\textit{Defined on Journal Page 276 of Danilchenko 1977.}\\
+\textbf{Generated Unique Truth Tables:}
+\begin{itemize}
+\item Substitution $S_{id}$: $\begin{pmatrix} 0 & 0 & 0 \\ 2 & 2 & 2 \\ 2 & 2 & 2 \end{pmatrix}$
+\item Substitution $S_{neg}$: $\begin{pmatrix} 0 & 0 & 0 \\ 1 & 1 & 1 \\ 1 & 1 & 1 \end{pmatrix}$
+\item Substitution $S_{sub1}$: $\begin{pmatrix} 2 & 2 & 2 \\ 1 & 1 & 1 \\ 2 & 2 & 2 \end{pmatrix}$
+\item Substitution $S_{sub2}$: $\begin{pmatrix} 0 & 0 & 0 \\ 0 & 0 & 0 \\ 2 & 2 & 2 \end{pmatrix}$
+\item Substitution $S_{add2}$: $\begin{pmatrix} 1 & 1 & 1 \\ 1 & 1 & 1 \\ 2 & 2 & 2 \end{pmatrix}$
+\item Substitution $S_{add1}$: $\begin{pmatrix} 0 & 0 & 0 \\ 1 & 1 & 1 \\ 0 & 0 & 0 \end{pmatrix}$
+\end{itemize}
+\vspace{0.5em}
+\subsection*{Atom 16 ($\beta_5$)}
+\textbf{Formula:} $f(x,y) = \neg\neg(x \nabla y)$\\
+\textit{Defined on Journal Page 276 of Danilchenko 1977.}\\
+\textbf{Generated Unique Truth Tables:}
+\begin{itemize}
+\item Substitution $S_{id}$: $\begin{pmatrix} 0 & 2 & 2 \\ 2 & 2 & 2 \\ 2 & 2 & 2 \end{pmatrix}$
+\item Substitution $S_{neg}$: $\begin{pmatrix} 0 & 1 & 1 \\ 1 & 1 & 1 \\ 1 & 1 & 1 \end{pmatrix}$
+\item Substitution $S_{sub1}$: $\begin{pmatrix} 2 & 2 & 2 \\ 2 & 1 & 2 \\ 2 & 2 & 2 \end{pmatrix}$
+\item Substitution $S_{sub2}$: $\begin{pmatrix} 0 & 0 & 0 \\ 0 & 0 & 0 \\ 0 & 0 & 2 \end{pmatrix}$
+\item Substitution $S_{add2}$: $\begin{pmatrix} 1 & 1 & 1 \\ 1 & 1 & 1 \\ 1 & 1 & 2 \end{pmatrix}$
+\item Substitution $S_{add1}$: $\begin{pmatrix} 0 & 0 & 0 \\ 0 & 1 & 0 \\ 0 & 0 & 0 \end{pmatrix}$
+\end{itemize}
+\vspace{0.5em}
+\subsection*{Atom 17 ($\beta_6$)}
+\textbf{Formula:} $f(x,y) = \nabla(\neg\neg x, inv(inv(y)))$\\
+\textit{Defined on Journal Page 276 of Danilchenko 1977.}\\
+\textbf{Generated Unique Truth Tables:}
+\begin{itemize}
+\item Substitution $S_{id}$: $\begin{pmatrix} 0 & 0 & 2 \\ 2 & 2 & 2 \\ 2 & 2 & 2 \end{pmatrix}$
+\item Substitution $S_{neg}$: $\begin{pmatrix} 0 & 1 & 0 \\ 1 & 1 & 1 \\ 1 & 1 & 1 \end{pmatrix}$
+\item Substitution $S_{sub1}$: $\begin{pmatrix} 2 & 2 & 2 \\ 1 & 1 & 2 \\ 2 & 2 & 2 \end{pmatrix}$
+\item Substitution $S_{sub2}$: $\begin{pmatrix} 0 & 0 & 0 \\ 0 & 0 & 0 \\ 0 & 2 & 2 \end{pmatrix}$
+\item Substitution $S_{add2}$: $\begin{pmatrix} 1 & 1 & 1 \\ 1 & 1 & 1 \\ 2 & 1 & 2 \end{pmatrix}$
+\item Substitution $S_{add1}$: $\begin{pmatrix} 0 & 0 & 0 \\ 0 & 1 & 1 \\ 0 & 0 & 0 \end{pmatrix}$
+\end{itemize}
+\vspace{0.5em}
+\subsection*{Atom 18 ($\beta_7$)}
+\textbf{Formula:} $f(x,y) = \neg\neg x \vee \neg(y+1)$\\
+\textit{Defined on Journal Page 276 of Danilchenko 1977.}\\
+\textbf{Generated Unique Truth Tables:}
+\begin{itemize}
+\item Substitution $S_{id}$: $\begin{pmatrix} 0 & 0 & 2 \\ 2 & 2 & 2 \\ 2 & 2 & 2 \end{pmatrix}$
+\item Substitution $S_{neg}$: $\begin{pmatrix} 0 & 1 & 0 \\ 1 & 1 & 1 \\ 1 & 1 & 1 \end{pmatrix}$
+\item Substitution $S_{sub1}$: $\begin{pmatrix} 2 & 2 & 2 \\ 1 & 1 & 2 \\ 2 & 2 & 2 \end{pmatrix}$
+\item Substitution $S_{sub2}$: $\begin{pmatrix} 0 & 0 & 0 \\ 0 & 0 & 0 \\ 0 & 2 & 2 \end{pmatrix}$
+\item Substitution $S_{add2}$: $\begin{pmatrix} 1 & 1 & 1 \\ 1 & 1 & 1 \\ 2 & 1 & 2 \end{pmatrix}$
+\item Substitution $S_{add1}$: $\begin{pmatrix} 0 & 0 & 0 \\ 0 & 1 & 1 \\ 0 & 0 & 0 \end{pmatrix}$
+\end{itemize}
+\vspace{0.5em}
+\subsection*{Atom 19 ($\beta_8$)}
+\textbf{Formula:} $f(x,y) = \neg y \supset x$\\
+\textit{Defined on Journal Page 276 of Danilchenko 1977.}\\
+\textbf{Generated Unique Truth Tables:}
+\begin{itemize}
+\item Substitution $S_{id}$: $\begin{pmatrix} 0 & 2 & 2 \\ 1 & 2 & 2 \\ 2 & 2 & 2 \end{pmatrix}$
+\item Substitution $S_{neg}$: $\begin{pmatrix} 0 & 1 & 1 \\ 1 & 1 & 1 \\ 2 & 1 & 1 \end{pmatrix}$
+\item Substitution $S_{sub1}$: $\begin{pmatrix} 2 & 0 & 2 \\ 2 & 1 & 2 \\ 2 & 2 & 2 \end{pmatrix}$
+\item Substitution $S_{sub2}$: $\begin{pmatrix} 0 & 0 & 0 \\ 0 & 0 & 1 \\ 0 & 0 & 2 \end{pmatrix}$
+\item Substitution $S_{add2}$: $\begin{pmatrix} 1 & 1 & 0 \\ 1 & 1 & 1 \\ 1 & 1 & 2 \end{pmatrix}$
+\item Substitution $S_{add1}$: $\begin{pmatrix} 0 & 0 & 0 \\ 0 & 1 & 0 \\ 0 & 2 & 0 \end{pmatrix}$
+\end{itemize}
+\vspace{0.5em}
+\subsection*{Atom 20 ($\beta_9$)}
+\textbf{Formula:} $f(x,y) = (x \nabla \neg\neg\min(x,y)) \nabla y$\\
+\textit{Defined on Journal Page 276 of Danilchenko 1977.}\\
+\textbf{Generated Unique Truth Tables:}
+\begin{itemize}
+\item Substitution $S_{id}$: $\begin{pmatrix} 0 & 2 & 2 \\ 2 & 2 & 2 \\ 2 & 2 & 2 \end{pmatrix}$
+\item Substitution $S_{neg}$: $\begin{pmatrix} 0 & 1 & 1 \\ 1 & 1 & 1 \\ 1 & 1 & 1 \end{pmatrix}$
+\item Substitution $S_{sub1}$: $\begin{pmatrix} 2 & 2 & 2 \\ 2 & 1 & 2 \\ 2 & 2 & 2 \end{pmatrix}$
+\item Substitution $S_{sub2}$: $\begin{pmatrix} 0 & 0 & 0 \\ 0 & 0 & 0 \\ 0 & 0 & 2 \end{pmatrix}$
+\item Substitution $S_{add2}$: $\begin{pmatrix} 1 & 1 & 1 \\ 1 & 1 & 1 \\ 1 & 1 & 2 \end{pmatrix}$
+\item Substitution $S_{add1}$: $\begin{pmatrix} 0 & 0 & 0 \\ 0 & 1 & 0 \\ 0 & 0 & 0 \end{pmatrix}$
+\end{itemize}
+\vspace{0.5em}
+\subsection*{Atom 21 ($\gamma$)}
+\textbf{Formula:} $f(x,y) = -(x + y)$\\
+\textit{Defined on Journal Page 268 of Danilchenko 1977.}\\
+\textbf{Generated Unique Truth Tables:}
+\begin{itemize}
+\item Substitution $S_{id}$: $\begin{pmatrix} 0 & 2 & 1 \\ 2 & 1 & 0 \\ 1 & 0 & 2 \end{pmatrix}$
+\end{itemize}
+\vspace{0.5em}
+\subsection*{Atom 22 ($\gamma_1$)}
+\textbf{Formula:} $f(x,y) = inv(inv(x - y)) + y$\\
+\textit{Defined on Journal Page 268 of Danilchenko 1977.}\\
+\textbf{Generated Unique Truth Tables:}
+\begin{itemize}
+\item Substitution $S_{id}$: $\begin{pmatrix} 0 & 0 & 2 \\ 0 & 1 & 1 \\ 2 & 1 & 2 \end{pmatrix}$
+\item Substitution $S_{neg}$: $\begin{pmatrix} 0 & 1 & 0 \\ 1 & 1 & 2 \\ 0 & 2 & 2 \end{pmatrix}$
+\end{itemize}
+\vspace{0.5em}
+\subsection*{Atom 23 ($\delta$)}
+\textbf{Formula:} $f(x,y) = \min(x, \neg\neg y)$\\
+\textit{Defined on Journal Page 268 of Danilchenko 1977.}\\
+\textbf{Generated Unique Truth Tables:}
+\begin{itemize}
+\item Substitution $S_{id}$: $\begin{pmatrix} 0 & 0 & 0 \\ 0 & 1 & 1 \\ 0 & 2 & 2 \end{pmatrix}$
+\item Substitution $S_{sub1}$: $\begin{pmatrix} 0 & 1 & 0 \\ 1 & 1 & 1 \\ 2 & 1 & 2 \end{pmatrix}$
+\item Substitution $S_{sub2}$: $\begin{pmatrix} 0 & 0 & 2 \\ 1 & 1 & 2 \\ 2 & 2 & 2 \end{pmatrix}$
+\end{itemize}
+\vspace{0.5em}
+\subsection*{Atom 24 ($\varepsilon$)}
+\textbf{Formula:} $f(x,y) = x \land ot y$\\
+\textit{Defined on Journal Page 268 of Danilchenko 1977.}\\
+\textbf{Generated Unique Truth Tables:}
+\begin{itemize}
+\item Substitution $S_{id}$: $\begin{pmatrix} 0 & 0 & 0 \\ 2 & 1 & 2 \\ 2 & 2 & 2 \end{pmatrix}$
+\item Substitution $S_{neg}$: $\begin{pmatrix} 0 & 0 & 0 \\ 1 & 1 & 1 \\ 1 & 1 & 2 \end{pmatrix}$
+\item Substitution $S_{sub1}$: $\begin{pmatrix} 0 & 2 & 2 \\ 1 & 1 & 1 \\ 2 & 2 & 2 \end{pmatrix}$
+\item Substitution $S_{sub2}$: $\begin{pmatrix} 0 & 0 & 0 \\ 0 & 1 & 0 \\ 2 & 2 & 2 \end{pmatrix}$
+\item Substitution $S_{add2}$: $\begin{pmatrix} 0 & 1 & 1 \\ 1 & 1 & 1 \\ 2 & 2 & 2 \end{pmatrix}$
+\item Substitution $S_{add1}$: $\begin{pmatrix} 0 & 0 & 0 \\ 1 & 1 & 1 \\ 0 & 0 & 2 \end{pmatrix}$
+\end{itemize}
+\vspace{0.5em}
+\subsection*{Atom 25 ($\zeta_1$)}
+\textbf{Formula:} $f(x,y) = x \cdot \bot(x \cdot y)$\\
+\textit{Defined on Journal Page 279 of Danilchenko 1977.}\\
+\textbf{Generated Unique Truth Tables:}
+\begin{itemize}
+\item Substitution $S_{id}$: $\begin{pmatrix} 0 & 0 & 0 \\ 1 & 1 & 2 \\ 2 & 1 & 2 \end{pmatrix}$
+\item Substitution $S_{sub1}$: $\begin{pmatrix} 0 & 0 & 2 \\ 1 & 1 & 1 \\ 0 & 2 & 2 \end{pmatrix}$
+\item Substitution $S_{sub2}$: $\begin{pmatrix} 0 & 1 & 0 \\ 0 & 1 & 1 \\ 2 & 2 & 2 \end{pmatrix}$
+\end{itemize}
+\vspace{0.5em}
+\subsection*{Atom 26 ($\zeta_2$)}
+\textbf{Formula:} $f(x,y) = x \nabla \min(\neg x, y)$\\
+\textit{Defined on Journal Page 279 of Danilchenko 1977.}\\
+\textbf{Generated Unique Truth Tables:}
+\begin{itemize}
+\item Substitution $S_{id}$: $\begin{pmatrix} 0 & 2 & 2 \\ 2 & 2 & 2 \\ 2 & 2 & 2 \end{pmatrix}$
+\item Substitution $S_{neg}$: $\begin{pmatrix} 0 & 1 & 1 \\ 1 & 1 & 1 \\ 1 & 1 & 1 \end{pmatrix}$
+\item Substitution $S_{sub1}$: $\begin{pmatrix} 2 & 2 & 2 \\ 2 & 1 & 2 \\ 2 & 2 & 2 \end{pmatrix}$
+\item Substitution $S_{sub2}$: $\begin{pmatrix} 0 & 0 & 0 \\ 0 & 0 & 0 \\ 0 & 0 & 2 \end{pmatrix}$
+\item Substitution $S_{add2}$: $\begin{pmatrix} 1 & 1 & 1 \\ 1 & 1 & 1 \\ 1 & 1 & 2 \end{pmatrix}$
+\item Substitution $S_{add1}$: $\begin{pmatrix} 0 & 0 & 0 \\ 0 & 1 & 0 \\ 0 & 0 & 0 \end{pmatrix}$
+\end{itemize}
+\vspace{0.5em}
+\subsection*{Atom 27 ($\eta$)}
+\textbf{Formula:} $f(x,y) = (x \supset y) \supset x$\\
+\textit{Defined on Journal Page 268 of Danilchenko 1977.}\\
+\textbf{Generated Unique Truth Tables:}
+\begin{itemize}
+\item Substitution $S_{id}$: $\begin{pmatrix} 0 & 0 & 0 \\ 2 & 1 & 1 \\ 2 & 2 & 2 \end{pmatrix}$
+\item Substitution $S_{neg}$: $\begin{pmatrix} 0 & 0 & 0 \\ 1 & 1 & 1 \\ 1 & 2 & 2 \end{pmatrix}$
+\item Substitution $S_{sub1}$: $\begin{pmatrix} 0 & 2 & 0 \\ 1 & 1 & 1 \\ 2 & 2 & 2 \end{pmatrix}$
+\item Substitution $S_{sub2}$: $\begin{pmatrix} 0 & 0 & 0 \\ 1 & 1 & 0 \\ 2 & 2 & 2 \end{pmatrix}$
+\item Substitution $S_{add2}$: $\begin{pmatrix} 0 & 0 & 1 \\ 1 & 1 & 1 \\ 2 & 2 & 2 \end{pmatrix}$
+\item Substitution $S_{add1}$: $\begin{pmatrix} 0 & 0 & 0 \\ 1 & 1 & 1 \\ 2 & 0 & 2 \end{pmatrix}$
+\end{itemize}
+\vspace{0.5em}
+\subsection*{Atom 28 ($\theta$)}
+\textbf{Formula:} $f(x,y) = x \cdot \bot(y - 1)$\\
+\textit{Defined on Journal Page 268 of Danilchenko 1977.}\\
+\textbf{Generated Unique Truth Tables:}
+\begin{itemize}
+\item Substitution $S_{id}$: $\begin{pmatrix} 0 & 0 & 0 \\ 1 & 1 & 2 \\ 2 & 2 & 1 \end{pmatrix}$
+\item Substitution $S_{neg}$: $\begin{pmatrix} 0 & 0 & 0 \\ 1 & 2 & 1 \\ 2 & 1 & 2 \end{pmatrix}$
+\item Substitution $S_{sub1}$: $\begin{pmatrix} 0 & 0 & 2 \\ 1 & 1 & 1 \\ 2 & 2 & 0 \end{pmatrix}$
+\item Substitution $S_{sub2}$: $\begin{pmatrix} 1 & 0 & 0 \\ 0 & 1 & 1 \\ 2 & 2 & 2 \end{pmatrix}$
+\item Substitution $S_{add2}$: $\begin{pmatrix} 0 & 1 & 0 \\ 1 & 0 & 1 \\ 2 & 2 & 2 \end{pmatrix}$
+\item Substitution $S_{add1}$: $\begin{pmatrix} 2 & 0 & 0 \\ 1 & 1 & 1 \\ 0 & 2 & 2 \end{pmatrix}$
+\end{itemize}
+\vspace{0.5em}
+\subsection*{Atom 29 ($\varkappa$)}
+\textbf{Formula:} $f(x,y) = \min(x,y)$\\
+\textit{Defined on Journal Page 268 of Danilchenko 1977.}\\
+\textbf{Generated Unique Truth Tables:}
+\begin{itemize}
+\item Substitution $S_{id}$: $\begin{pmatrix} 0 & 0 & 0 \\ 0 & 1 & 1 \\ 0 & 1 & 2 \end{pmatrix}$
+\item Substitution $S_{neg}$: $\begin{pmatrix} 0 & 0 & 0 \\ 0 & 1 & 2 \\ 0 & 2 & 2 \end{pmatrix}$
+\item Substitution $S_{sub1}$: $\begin{pmatrix} 0 & 1 & 0 \\ 1 & 1 & 1 \\ 0 & 1 & 2 \end{pmatrix}$
+\item Substitution $S_{sub2}$: $\begin{pmatrix} 0 & 1 & 2 \\ 1 & 1 & 2 \\ 2 & 2 & 2 \end{pmatrix}$
+\item Substitution $S_{add2}$: $\begin{pmatrix} 0 & 0 & 2 \\ 0 & 1 & 2 \\ 2 & 2 & 2 \end{pmatrix}$
+\item Substitution $S_{add1}$: $\begin{pmatrix} 0 & 1 & 2 \\ 1 & 1 & 1 \\ 2 & 1 & 2 \end{pmatrix}$
+\end{itemize}
+\vspace{0.5em}
+\subsection*{Atom 30 ($\lambda$)}
+\textbf{Formula:} $f(x,y) = \max(x,y)$\\
+\textit{Defined on Journal Page 268 of Danilchenko 1977.}\\
+\textbf{Generated Unique Truth Tables:}
+\begin{itemize}
+\item Substitution $S_{id}$: $\begin{pmatrix} 0 & 1 & 2 \\ 1 & 1 & 2 \\ 2 & 2 & 2 \end{pmatrix}$
+\item Substitution $S_{neg}$: $\begin{pmatrix} 0 & 1 & 2 \\ 1 & 1 & 1 \\ 2 & 1 & 2 \end{pmatrix}$
+\item Substitution $S_{sub1}$: $\begin{pmatrix} 0 & 0 & 2 \\ 0 & 1 & 2 \\ 2 & 2 & 2 \end{pmatrix}$
+\item Substitution $S_{sub2}$: $\begin{pmatrix} 0 & 0 & 0 \\ 0 & 1 & 1 \\ 0 & 1 & 2 \end{pmatrix}$
+\item Substitution $S_{add2}$: $\begin{pmatrix} 0 & 1 & 0 \\ 1 & 1 & 1 \\ 0 & 1 & 2 \end{pmatrix}$
+\item Substitution $S_{add1}$: $\begin{pmatrix} 0 & 0 & 0 \\ 0 & 1 & 2 \\ 0 & 2 & 2 \end{pmatrix}$
+\end{itemize}
+\vspace{0.5em}
+\subsection*{Atom 31 ($\beta_3$)}
+\textbf{Formula:} $f(x,y,z) = \neg\neg(x \sim (y \sim z))$\\
+\textit{Defined on Journal Page 276 of Danilchenko 1977.}\\
+\textbf{Generated Unique Truth Tables:}
+\begin{itemize}
+\item Substitution $S_{id}$: $\Big( \begin{pmatrix} 0 & 2 & 2 \\ 2 & 0 & 0 \\ 2 & 0 & 0 \end{pmatrix}_{z=0}, \quad \begin{pmatrix} 2 & 0 & 0 \\ 0 & 2 & 2 \\ 0 & 2 & 2 \end{pmatrix}_{z=1}, \quad \begin{pmatrix} 2 & 0 & 0 \\ 0 & 2 & 2 \\ 0 & 2 & 2 \end{pmatrix}_{z=2} \Big)$
+\item Substitution $S_{neg}$: $\Big( \begin{pmatrix} 0 & 1 & 1 \\ 1 & 0 & 0 \\ 1 & 0 & 0 \end{pmatrix}_{z=0}, \quad \begin{pmatrix} 1 & 0 & 0 \\ 0 & 1 & 1 \\ 0 & 1 & 1 \end{pmatrix}_{z=1}, \quad \begin{pmatrix} 1 & 0 & 0 \\ 0 & 1 & 1 \\ 0 & 1 & 1 \end{pmatrix}_{z=2} \Big)$
+\item Substitution $S_{sub1}$: $\Big( \begin{pmatrix} 2 & 1 & 2 \\ 1 & 2 & 1 \\ 2 & 1 & 2 \end{pmatrix}_{z=0}, \quad \begin{pmatrix} 1 & 2 & 1 \\ 2 & 1 & 2 \\ 1 & 2 & 1 \end{pmatrix}_{z=1}, \quad \begin{pmatrix} 2 & 1 & 2 \\ 1 & 2 & 1 \\ 2 & 1 & 2 \end{pmatrix}_{z=2} \Big)$
+\item Substitution $S_{sub2}$: $\Big( \begin{pmatrix} 0 & 0 & 2 \\ 0 & 0 & 2 \\ 2 & 2 & 0 \end{pmatrix}_{z=0}, \quad \begin{pmatrix} 0 & 0 & 2 \\ 0 & 0 & 2 \\ 2 & 2 & 0 \end{pmatrix}_{z=1}, \quad \begin{pmatrix} 2 & 2 & 0 \\ 2 & 2 & 0 \\ 0 & 0 & 2 \end{pmatrix}_{z=2} \Big)$
+\item Substitution $S_{add2}$: $\Big( \begin{pmatrix} 1 & 1 & 2 \\ 1 & 1 & 2 \\ 2 & 2 & 1 \end{pmatrix}_{z=0}, \quad \begin{pmatrix} 1 & 1 & 2 \\ 1 & 1 & 2 \\ 2 & 2 & 1 \end{pmatrix}_{z=1}, \quad \begin{pmatrix} 2 & 2 & 1 \\ 2 & 2 & 1 \\ 1 & 1 & 2 \end{pmatrix}_{z=2} \Big)$
+\item Substitution $S_{add1}$: $\Big( \begin{pmatrix} 0 & 1 & 0 \\ 1 & 0 & 1 \\ 0 & 1 & 0 \end{pmatrix}_{z=0}, \quad \begin{pmatrix} 1 & 0 & 1 \\ 0 & 1 & 0 \\ 1 & 0 & 1 \end{pmatrix}_{z=1}, \quad \begin{pmatrix} 0 & 1 & 0 \\ 1 & 0 & 1 \\ 0 & 1 & 0 \end{pmatrix}_{z=2} \Big)$
+\end{itemize}
+\vspace{0.5em}
+\subsection*{Atom 32 ($\beta_4$)}
+\textbf{Formula:} $f(x,y,z) = \neg\neg maj(x,y,z)$\\
+\textit{Defined on Journal Page 276 of Danilchenko 1977.}\\
+\textbf{Generated Unique Truth Tables:}
+\begin{itemize}
+\item Substitution $S_{id}$: $\Big( \begin{pmatrix} 0 & 0 & 0 \\ 0 & 2 & 2 \\ 0 & 2 & 2 \end{pmatrix}_{z=0}, \quad \begin{pmatrix} 0 & 2 & 2 \\ 2 & 2 & 2 \\ 2 & 2 & 2 \end{pmatrix}_{z=1}, \quad \begin{pmatrix} 0 & 2 & 2 \\ 2 & 2 & 2 \\ 2 & 2 & 2 \end{pmatrix}_{z=2} \Big)$
+\item Substitution $S_{neg}$: $\Big( \begin{pmatrix} 0 & 0 & 0 \\ 0 & 1 & 1 \\ 0 & 1 & 1 \end{pmatrix}_{z=0}, \quad \begin{pmatrix} 0 & 1 & 1 \\ 1 & 1 & 1 \\ 1 & 1 & 1 \end{pmatrix}_{z=1}, \quad \begin{pmatrix} 0 & 1 & 1 \\ 1 & 1 & 1 \\ 1 & 1 & 1 \end{pmatrix}_{z=2} \Big)$
+\item Substitution $S_{sub1}$: $\Big( \begin{pmatrix} 2 & 2 & 2 \\ 2 & 1 & 2 \\ 2 & 2 & 2 \end{pmatrix}_{z=0}, \quad \begin{pmatrix} 2 & 1 & 2 \\ 1 & 1 & 1 \\ 2 & 1 & 2 \end{pmatrix}_{z=1}, \quad \begin{pmatrix} 2 & 2 & 2 \\ 2 & 1 & 2 \\ 2 & 2 & 2 \end{pmatrix}_{z=2} \Big)$
+\item Substitution $S_{sub2}$: $\Big( \begin{pmatrix} 0 & 0 & 0 \\ 0 & 0 & 0 \\ 0 & 0 & 2 \end{pmatrix}_{z=0}, \quad \begin{pmatrix} 0 & 0 & 0 \\ 0 & 0 & 0 \\ 0 & 0 & 2 \end{pmatrix}_{z=1}, \quad \begin{pmatrix} 0 & 0 & 2 \\ 0 & 0 & 2 \\ 2 & 2 & 2 \end{pmatrix}_{z=2} \Big)$
+\item Substitution $S_{add2}$: $\Big( \begin{pmatrix} 1 & 1 & 1 \\ 1 & 1 & 1 \\ 1 & 1 & 2 \end{pmatrix}_{z=0}, \quad \begin{pmatrix} 1 & 1 & 1 \\ 1 & 1 & 1 \\ 1 & 1 & 2 \end{pmatrix}_{z=1}, \quad \begin{pmatrix} 1 & 1 & 2 \\ 1 & 1 & 2 \\ 2 & 2 & 2 \end{pmatrix}_{z=2} \Big)$
+\item Substitution $S_{add1}$: $\Big( \begin{pmatrix} 0 & 0 & 0 \\ 0 & 1 & 0 \\ 0 & 0 & 0 \end{pmatrix}_{z=0}, \quad \begin{pmatrix} 0 & 1 & 0 \\ 1 & 1 & 1 \\ 0 & 1 & 0 \end{pmatrix}_{z=1}, \quad \begin{pmatrix} 0 & 0 & 0 \\ 0 & 1 & 0 \\ 0 & 0 & 0 \end{pmatrix}_{z=2} \Big)$
+\end{itemize}
+\vspace{0.5em}
+\subsection*{Atom 33 ($\gamma_0$)}
+\textbf{Formula:} $f(x,y,z) = (z+1) - (((z+1)-x) \nabla ((z+1)-y))$\\
+\textit{Defined on Journal Page 279 of Danilchenko 1977.}\\
+\textbf{Generated Unique Truth Tables:}
+\begin{itemize}
+\item Substitution $S_{id}$: $\Big( \begin{pmatrix} 0 & 0 & 0 \\ 2 & 0 & 1 \\ 2 & 0 & 1 \end{pmatrix}_{z=0}, \quad \begin{pmatrix} 2 & 0 & 1 \\ 1 & 1 & 1 \\ 2 & 0 & 1 \end{pmatrix}_{z=1}, \quad \begin{pmatrix} 2 & 0 & 1 \\ 2 & 0 & 1 \\ 2 & 2 & 2 \end{pmatrix}_{z=2} \Big)$
+\item Substitution $S_{neg}$: $\Big( \begin{pmatrix} 0 & 0 & 0 \\ 1 & 2 & 0 \\ 1 & 2 & 0 \end{pmatrix}_{z=0}, \quad \begin{pmatrix} 1 & 2 & 0 \\ 1 & 1 & 1 \\ 1 & 2 & 0 \end{pmatrix}_{z=1}, \quad \begin{pmatrix} 1 & 2 & 0 \\ 1 & 2 & 0 \\ 2 & 2 & 2 \end{pmatrix}_{z=2} \Big)$
+\end{itemize}
+\vspace{0.5em}
+\subsection*{Atom 34 ($\delta_0$)}
+\textbf{Formula:} $f(x,y,z) = x \cdot (y \cdot z)$\\
+\textit{Defined on Journal Page 279 of Danilchenko 1977.}\\
+\textbf{Generated Unique Truth Tables:}
+\begin{itemize}
+\item Substitution $S_{id}$: $\Big( \begin{pmatrix} 0 & 0 & 0 \\ 0 & 0 & 0 \\ 0 & 0 & 0 \end{pmatrix}_{z=0}, \quad \begin{pmatrix} 0 & 0 & 0 \\ 0 & 1 & 2 \\ 0 & 2 & 1 \end{pmatrix}_{z=1}, \quad \begin{pmatrix} 0 & 0 & 0 \\ 0 & 2 & 1 \\ 0 & 1 & 2 \end{pmatrix}_{z=2} \Big)$
+\item Substitution $S_{sub1}$: $\Big( \begin{pmatrix} 0 & 1 & 2 \\ 1 & 1 & 1 \\ 2 & 1 & 0 \end{pmatrix}_{z=0}, \quad \begin{pmatrix} 1 & 1 & 1 \\ 1 & 1 & 1 \\ 1 & 1 & 1 \end{pmatrix}_{z=1}, \quad \begin{pmatrix} 2 & 1 & 0 \\ 1 & 1 & 1 \\ 0 & 1 & 2 \end{pmatrix}_{z=2} \Big)$
+\item Substitution $S_{sub2}$: $\Big( \begin{pmatrix} 0 & 1 & 2 \\ 1 & 0 & 2 \\ 2 & 2 & 2 \end{pmatrix}_{z=0}, \quad \begin{pmatrix} 1 & 0 & 2 \\ 0 & 1 & 2 \\ 2 & 2 & 2 \end{pmatrix}_{z=1}, \quad \begin{pmatrix} 2 & 2 & 2 \\ 2 & 2 & 2 \\ 2 & 2 & 2 \end{pmatrix}_{z=2} \Big)$
+\end{itemize}
+\vspace{0.5em}
+\subsection*{Atom 35 ($\delta_1$)}
+\textbf{Formula:} $f(x,y,z) = \min(x,y,z)$\\
+\textit{Defined on Journal Page 279 of Danilchenko 1977.}\\
+\textbf{Generated Unique Truth Tables:}
+\begin{itemize}
+\item Substitution $S_{id}$: $\Big( \begin{pmatrix} 0 & 0 & 0 \\ 0 & 0 & 0 \\ 0 & 0 & 0 \end{pmatrix}_{z=0}, \quad \begin{pmatrix} 0 & 0 & 0 \\ 0 & 1 & 1 \\ 0 & 1 & 1 \end{pmatrix}_{z=1}, \quad \begin{pmatrix} 0 & 0 & 0 \\ 0 & 1 & 1 \\ 0 & 1 & 2 \end{pmatrix}_{z=2} \Big)$
+\item Substitution $S_{neg}$: $\Big( \begin{pmatrix} 0 & 0 & 0 \\ 0 & 0 & 0 \\ 0 & 0 & 0 \end{pmatrix}_{z=0}, \quad \begin{pmatrix} 0 & 0 & 0 \\ 0 & 1 & 2 \\ 0 & 2 & 2 \end{pmatrix}_{z=1}, \quad \begin{pmatrix} 0 & 0 & 0 \\ 0 & 2 & 2 \\ 0 & 2 & 2 \end{pmatrix}_{z=2} \Big)$
+\item Substitution $S_{sub1}$: $\Big( \begin{pmatrix} 0 & 1 & 0 \\ 1 & 1 & 1 \\ 0 & 1 & 0 \end{pmatrix}_{z=0}, \quad \begin{pmatrix} 1 & 1 & 1 \\ 1 & 1 & 1 \\ 1 & 1 & 1 \end{pmatrix}_{z=1}, \quad \begin{pmatrix} 0 & 1 & 0 \\ 1 & 1 & 1 \\ 0 & 1 & 2 \end{pmatrix}_{z=2} \Big)$
+\item Substitution $S_{sub2}$: $\Big( \begin{pmatrix} 0 & 1 & 2 \\ 1 & 1 & 2 \\ 2 & 2 & 2 \end{pmatrix}_{z=0}, \quad \begin{pmatrix} 1 & 1 & 2 \\ 1 & 1 & 2 \\ 2 & 2 & 2 \end{pmatrix}_{z=1}, \quad \begin{pmatrix} 2 & 2 & 2 \\ 2 & 2 & 2 \\ 2 & 2 & 2 \end{pmatrix}_{z=2} \Big)$
+\item Substitution $S_{add2}$: $\Big( \begin{pmatrix} 0 & 0 & 2 \\ 0 & 0 & 2 \\ 2 & 2 & 2 \end{pmatrix}_{z=0}, \quad \begin{pmatrix} 0 & 0 & 2 \\ 0 & 1 & 2 \\ 2 & 2 & 2 \end{pmatrix}_{z=1}, \quad \begin{pmatrix} 2 & 2 & 2 \\ 2 & 2 & 2 \\ 2 & 2 & 2 \end{pmatrix}_{z=2} \Big)$
+\item Substitution $S_{add1}$: $\Big( \begin{pmatrix} 0 & 1 & 2 \\ 1 & 1 & 1 \\ 2 & 1 & 2 \end{pmatrix}_{z=0}, \quad \begin{pmatrix} 1 & 1 & 1 \\ 1 & 1 & 1 \\ 1 & 1 & 1 \end{pmatrix}_{z=1}, \quad \begin{pmatrix} 2 & 1 & 2 \\ 1 & 1 & 1 \\ 2 & 1 & 2 \end{pmatrix}_{z=2} \Big)$
+\end{itemize}
+\vspace{0.5em}
+\subsection*{Atom 36 ($\varepsilon_0$)}
+\textbf{Formula:} $f(x,y,z) = x \land \min(ot y, ot z)$\\
+\textit{Defined on Journal Page 268 of Danilchenko 1977.}\\
+\textbf{Generated Unique Truth Tables:}
+\begin{itemize}
+\item Substitution $S_{id}$: $\Big( \begin{pmatrix} 0 & 0 & 0 \\ 0 & 0 & 0 \\ 0 & 0 & 0 \end{pmatrix}_{z=0}, \quad \begin{pmatrix} 2 & 1 & 2 \\ 1 & 1 & 1 \\ 2 & 1 & 2 \end{pmatrix}_{z=1}, \quad \begin{pmatrix} 2 & 2 & 2 \\ 2 & 2 & 2 \\ 2 & 2 & 2 \end{pmatrix}_{z=2} \Big)$
+\item Substitution $S_{neg}$: $\Big( \begin{pmatrix} 0 & 0 & 0 \\ 0 & 0 & 0 \\ 0 & 0 & 0 \end{pmatrix}_{z=0}, \quad \begin{pmatrix} 1 & 1 & 1 \\ 1 & 1 & 1 \\ 1 & 1 & 1 \end{pmatrix}_{z=1}, \quad \begin{pmatrix} 1 & 1 & 2 \\ 1 & 1 & 2 \\ 2 & 2 & 2 \end{pmatrix}_{z=2} \Big)$
+\item Substitution $S_{sub1}$: $\Big( \begin{pmatrix} 0 & 0 & 0 \\ 0 & 2 & 2 \\ 0 & 2 & 2 \end{pmatrix}_{z=0}, \quad \begin{pmatrix} 1 & 1 & 1 \\ 1 & 1 & 1 \\ 1 & 1 & 1 \end{pmatrix}_{z=1}, \quad \begin{pmatrix} 2 & 2 & 2 \\ 2 & 2 & 2 \\ 2 & 2 & 2 \end{pmatrix}_{z=2} \Big)$
+\item Substitution $S_{sub2}$: $\Big( \begin{pmatrix} 0 & 0 & 0 \\ 0 & 0 & 0 \\ 0 & 0 & 0 \end{pmatrix}_{z=0}, \quad \begin{pmatrix} 0 & 1 & 0 \\ 1 & 1 & 1 \\ 0 & 1 & 0 \end{pmatrix}_{z=1}, \quad \begin{pmatrix} 2 & 2 & 2 \\ 2 & 2 & 2 \\ 2 & 2 & 2 \end{pmatrix}_{z=2} \Big)$
+\item Substitution $S_{add2}$: $\Big( \begin{pmatrix} 0 & 0 & 0 \\ 0 & 1 & 1 \\ 0 & 1 & 1 \end{pmatrix}_{z=0}, \quad \begin{pmatrix} 1 & 1 & 1 \\ 1 & 1 & 1 \\ 1 & 1 & 1 \end{pmatrix}_{z=1}, \quad \begin{pmatrix} 2 & 2 & 2 \\ 2 & 2 & 2 \\ 2 & 2 & 2 \end{pmatrix}_{z=2} \Big)$
+\item Substitution $S_{add1}$: $\Big( \begin{pmatrix} 0 & 0 & 0 \\ 0 & 0 & 0 \\ 0 & 0 & 0 \end{pmatrix}_{z=0}, \quad \begin{pmatrix} 1 & 1 & 1 \\ 1 & 1 & 1 \\ 1 & 1 & 1 \end{pmatrix}_{z=1}, \quad \begin{pmatrix} 0 & 0 & 2 \\ 0 & 0 & 2 \\ 2 & 2 & 2 \end{pmatrix}_{z=2} \Big)$
+\end{itemize}
+\vspace{0.5em}
+\subsection*{Atom 37 ($\varepsilon_1$)}
+\textbf{Formula:} $f(x,y,z) = \nabla(\min(\nabla(\min(x,\neg y), \min(\neg x,y)), \neg z), \min(\neg\nabla(\min(x,\neg y), \min(\neg x,y)), z))$\\
+\textit{Defined on Journal Page 279 of Danilchenko 1977.}\\
+\textbf{Generated Unique Truth Tables:}
+\begin{itemize}
+\item Substitution $S_{id}$: $\Big( \begin{pmatrix} 0 & 2 & 2 \\ 2 & 0 & 0 \\ 2 & 0 & 0 \end{pmatrix}_{z=0}, \quad \begin{pmatrix} 2 & 0 & 0 \\ 0 & 2 & 2 \\ 0 & 2 & 2 \end{pmatrix}_{z=1}, \quad \begin{pmatrix} 2 & 0 & 0 \\ 0 & 2 & 2 \\ 0 & 2 & 2 \end{pmatrix}_{z=2} \Big)$
+\item Substitution $S_{neg}$: $\Big( \begin{pmatrix} 0 & 1 & 1 \\ 1 & 0 & 0 \\ 1 & 0 & 0 \end{pmatrix}_{z=0}, \quad \begin{pmatrix} 1 & 0 & 0 \\ 0 & 1 & 1 \\ 0 & 1 & 1 \end{pmatrix}_{z=1}, \quad \begin{pmatrix} 1 & 0 & 0 \\ 0 & 1 & 1 \\ 0 & 1 & 1 \end{pmatrix}_{z=2} \Big)$
+\item Substitution $S_{sub1}$: $\Big( \begin{pmatrix} 2 & 1 & 2 \\ 1 & 2 & 1 \\ 2 & 1 & 2 \end{pmatrix}_{z=0}, \quad \begin{pmatrix} 1 & 2 & 1 \\ 2 & 1 & 2 \\ 1 & 2 & 1 \end{pmatrix}_{z=1}, \quad \begin{pmatrix} 2 & 1 & 2 \\ 1 & 2 & 1 \\ 2 & 1 & 2 \end{pmatrix}_{z=2} \Big)$
+\item Substitution $S_{sub2}$: $\Big( \begin{pmatrix} 0 & 0 & 2 \\ 0 & 0 & 2 \\ 2 & 2 & 0 \end{pmatrix}_{z=0}, \quad \begin{pmatrix} 0 & 0 & 2 \\ 0 & 0 & 2 \\ 2 & 2 & 0 \end{pmatrix}_{z=1}, \quad \begin{pmatrix} 2 & 2 & 0 \\ 2 & 2 & 0 \\ 0 & 0 & 2 \end{pmatrix}_{z=2} \Big)$
+\item Substitution $S_{add2}$: $\Big( \begin{pmatrix} 1 & 1 & 2 \\ 1 & 1 & 2 \\ 2 & 2 & 1 \end{pmatrix}_{z=0}, \quad \begin{pmatrix} 1 & 1 & 2 \\ 1 & 1 & 2 \\ 2 & 2 & 1 \end{pmatrix}_{z=1}, \quad \begin{pmatrix} 2 & 2 & 1 \\ 2 & 2 & 1 \\ 1 & 1 & 2 \end{pmatrix}_{z=2} \Big)$
+\item Substitution $S_{add1}$: $\Big( \begin{pmatrix} 0 & 1 & 0 \\ 1 & 0 & 1 \\ 0 & 1 & 0 \end{pmatrix}_{z=0}, \quad \begin{pmatrix} 1 & 0 & 1 \\ 0 & 1 & 0 \\ 1 & 0 & 1 \end{pmatrix}_{z=1}, \quad \begin{pmatrix} 0 & 1 & 0 \\ 1 & 0 & 1 \\ 0 & 1 & 0 \end{pmatrix}_{z=2} \Big)$
+\end{itemize}
+\vspace{0.5em}
+\subsection*{Atom 38 ($\varepsilon_2$)}
+\textbf{Formula:} $f(x,y,z) = \nabla(\min(x, \neg y), \min(\nabla(x,y), \neg z))$\\
+\textit{Defined on Journal Page 279 of Danilchenko 1977.}\\
+\textbf{Generated Unique Truth Tables:}
+\begin{itemize}
+\item Substitution $S_{id}$: $\Big( \begin{pmatrix} 0 & 0 & 0 \\ 2 & 0 & 0 \\ 2 & 0 & 0 \end{pmatrix}_{z=0}, \quad \begin{pmatrix} 2 & 2 & 2 \\ 2 & 0 & 0 \\ 2 & 0 & 0 \end{pmatrix}_{z=1}, \quad \begin{pmatrix} 2 & 2 & 2 \\ 2 & 0 & 0 \\ 2 & 0 & 0 \end{pmatrix}_{z=2} \Big)$
+\item Substitution $S_{neg}$: $\Big( \begin{pmatrix} 0 & 0 & 0 \\ 1 & 0 & 0 \\ 1 & 0 & 0 \end{pmatrix}_{z=0}, \quad \begin{pmatrix} 1 & 1 & 1 \\ 1 & 0 & 0 \\ 1 & 0 & 0 \end{pmatrix}_{z=1}, \quad \begin{pmatrix} 1 & 1 & 1 \\ 1 & 0 & 0 \\ 1 & 0 & 0 \end{pmatrix}_{z=2} \Big)$
+\item Substitution $S_{sub1}$: $\Big( \begin{pmatrix} 1 & 2 & 1 \\ 2 & 2 & 2 \\ 1 & 2 & 1 \end{pmatrix}_{z=0}, \quad \begin{pmatrix} 1 & 2 & 1 \\ 1 & 1 & 1 \\ 1 & 2 & 1 \end{pmatrix}_{z=1}, \quad \begin{pmatrix} 1 & 2 & 1 \\ 2 & 2 & 2 \\ 1 & 2 & 1 \end{pmatrix}_{z=2} \Big)$
+\item Substitution $S_{sub2}$: $\Big( \begin{pmatrix} 2 & 2 & 0 \\ 2 & 2 & 0 \\ 0 & 0 & 0 \end{pmatrix}_{z=0}, \quad \begin{pmatrix} 2 & 2 & 0 \\ 2 & 2 & 0 \\ 0 & 0 & 0 \end{pmatrix}_{z=1}, \quad \begin{pmatrix} 2 & 2 & 0 \\ 2 & 2 & 0 \\ 2 & 2 & 2 \end{pmatrix}_{z=2} \Big)$
+\item Substitution $S_{add2}$: $\Big( \begin{pmatrix} 2 & 2 & 1 \\ 2 & 2 & 1 \\ 1 & 1 & 1 \end{pmatrix}_{z=0}, \quad \begin{pmatrix} 2 & 2 & 1 \\ 2 & 2 & 1 \\ 1 & 1 & 1 \end{pmatrix}_{z=1}, \quad \begin{pmatrix} 2 & 2 & 1 \\ 2 & 2 & 1 \\ 2 & 2 & 2 \end{pmatrix}_{z=2} \Big)$
+\item Substitution $S_{add1}$: $\Big( \begin{pmatrix} 1 & 0 & 1 \\ 0 & 0 & 0 \\ 1 & 0 & 1 \end{pmatrix}_{z=0}, \quad \begin{pmatrix} 1 & 0 & 1 \\ 1 & 1 & 1 \\ 1 & 0 & 1 \end{pmatrix}_{z=1}, \quad \begin{pmatrix} 1 & 0 & 1 \\ 0 & 0 & 0 \\ 1 & 0 & 1 \end{pmatrix}_{z=2} \Big)$
+\end{itemize}
+\vspace{0.5em}
+\subsection*{Atom 39 ($\zeta$)}
+\textbf{Formula:} $f(x,y,z) = x \cdot \bot(x \cdot y \cdot \neg z)$\\
+\textit{Defined on Journal Page 268 of Danilchenko 1977.}\\
+\textbf{Generated Unique Truth Tables:}
+\begin{itemize}
+\item Substitution $S_{id}$: $\Big( \begin{pmatrix} 0 & 0 & 0 \\ 0 & 0 & 0 \\ 0 & 0 & 0 \end{pmatrix}_{z=0}, \quad \begin{pmatrix} 1 & 1 & 1 \\ 1 & 1 & 1 \\ 2 & 1 & 1 \end{pmatrix}_{z=1}, \quad \begin{pmatrix} 2 & 2 & 2 \\ 1 & 2 & 2 \\ 2 & 2 & 2 \end{pmatrix}_{z=2} \Big)$
+\item Substitution $S_{sub1}$: $\Big( \begin{pmatrix} 0 & 0 & 0 \\ 0 & 0 & 0 \\ 0 & 2 & 0 \end{pmatrix}_{z=0}, \quad \begin{pmatrix} 1 & 1 & 1 \\ 1 & 1 & 1 \\ 1 & 1 & 1 \end{pmatrix}_{z=1}, \quad \begin{pmatrix} 2 & 0 & 2 \\ 2 & 2 & 2 \\ 2 & 2 & 2 \end{pmatrix}_{z=2} \Big)$
+\item Substitution $S_{sub2}$: $\Big( \begin{pmatrix} 0 & 0 & 0 \\ 0 & 0 & 1 \\ 0 & 0 & 0 \end{pmatrix}_{z=0}, \quad \begin{pmatrix} 1 & 1 & 0 \\ 1 & 1 & 1 \\ 1 & 1 & 1 \end{pmatrix}_{z=1}, \quad \begin{pmatrix} 2 & 2 & 2 \\ 2 & 2 & 2 \\ 2 & 2 & 2 \end{pmatrix}_{z=2} \Big)$
+\end{itemize}
+\vspace{0.5em}
+\subsection*{Atom 40 ($\zeta_0$)}
+\textbf{Formula:} $f(x,y,z) = \min(x, \nabla(\neg y, \neg\neg z))$\\
+\textit{Defined on Journal Page 279 of Danilchenko 1977.}\\
+\textbf{Generated Unique Truth Tables:}
+\begin{itemize}
+\item Substitution $S_{id}$: $\Big( \begin{pmatrix} 0 & 0 & 0 \\ 0 & 0 & 0 \\ 0 & 0 & 0 \end{pmatrix}_{z=0}, \quad \begin{pmatrix} 1 & 1 & 1 \\ 0 & 1 & 1 \\ 0 & 1 & 1 \end{pmatrix}_{z=1}, \quad \begin{pmatrix} 2 & 2 & 2 \\ 0 & 2 & 2 \\ 0 & 2 & 2 \end{pmatrix}_{z=2} \Big)$
+\item Substitution $S_{sub1}$: $\Big( \begin{pmatrix} 0 & 1 & 0 \\ 0 & 0 & 0 \\ 0 & 1 & 0 \end{pmatrix}_{z=0}, \quad \begin{pmatrix} 1 & 1 & 1 \\ 1 & 1 & 1 \\ 1 & 1 & 1 \end{pmatrix}_{z=1}, \quad \begin{pmatrix} 2 & 1 & 2 \\ 2 & 2 & 2 \\ 2 & 1 & 2 \end{pmatrix}_{z=2} \Big)$
+\item Substitution $S_{sub2}$: $\Big( \begin{pmatrix} 0 & 0 & 2 \\ 0 & 0 & 2 \\ 0 & 0 & 0 \end{pmatrix}_{z=0}, \quad \begin{pmatrix} 1 & 1 & 2 \\ 1 & 1 & 2 \\ 1 & 1 & 1 \end{pmatrix}_{z=1}, \quad \begin{pmatrix} 2 & 2 & 2 \\ 2 & 2 & 2 \\ 2 & 2 & 2 \end{pmatrix}_{z=2} \Big)$
+\end{itemize}
+\vspace{0.5em}
+\subsection*{Atom 41 ($\zeta_3$)}
+\textbf{Formula:} $f(x,y,z) = \min(x \sim (y \sim z), y \sim (z \sim x), z \sim (x \sim y))$\\
+\textit{Defined on Journal Page 279 of Danilchenko 1977.}\\
+\textbf{Generated Unique Truth Tables:}
+\begin{itemize}
+\item Substitution $S_{id}$: $\Big( \begin{pmatrix} 0 & 1 & 2 \\ 1 & 0 & 0 \\ 2 & 0 & 0 \end{pmatrix}_{z=0}, \quad \begin{pmatrix} 1 & 0 & 0 \\ 0 & 1 & 2 \\ 0 & 2 & 1 \end{pmatrix}_{z=1}, \quad \begin{pmatrix} 2 & 0 & 0 \\ 0 & 2 & 1 \\ 0 & 1 & 2 \end{pmatrix}_{z=2} \Big)$
+\item Substitution $S_{sub1}$: $\Big( \begin{pmatrix} 0 & 1 & 2 \\ 1 & 0 & 1 \\ 2 & 1 & 0 \end{pmatrix}_{z=0}, \quad \begin{pmatrix} 1 & 0 & 1 \\ 0 & 1 & 2 \\ 1 & 2 & 1 \end{pmatrix}_{z=1}, \quad \begin{pmatrix} 2 & 1 & 0 \\ 1 & 2 & 1 \\ 0 & 1 & 2 \end{pmatrix}_{z=2} \Big)$
+\item Substitution $S_{sub2}$: $\Big( \begin{pmatrix} 0 & 1 & 2 \\ 1 & 0 & 2 \\ 2 & 2 & 0 \end{pmatrix}_{z=0}, \quad \begin{pmatrix} 1 & 0 & 2 \\ 0 & 1 & 2 \\ 2 & 2 & 1 \end{pmatrix}_{z=1}, \quad \begin{pmatrix} 2 & 2 & 0 \\ 2 & 2 & 1 \\ 0 & 1 & 2 \end{pmatrix}_{z=2} \Big)$
+\end{itemize}
+\vspace{0.5em}
+\subsection*{Atom 42 ($\zeta_4$)}
+\textbf{Formula:} $f(x,y,z) = \nabla(\neg\min(\nabla(x, \min(\neg x, y)), z), \min(x\cdot z, y\cdot z)) \cdot z$\\
+\textit{Defined on Journal Page 279 of Danilchenko 1977.}\\
+\textbf{Generated Unique Truth Tables:}
+\begin{itemize}
+\item Substitution $S_{id}$: $\Big( \begin{pmatrix} 0 & 1 & 2 \\ 0 & 0 & 0 \\ 0 & 0 & 0 \end{pmatrix}_{z=0}, \quad \begin{pmatrix} 0 & 0 & 0 \\ 0 & 1 & 2 \\ 0 & 1 & 2 \end{pmatrix}_{z=1}, \quad \begin{pmatrix} 0 & 0 & 0 \\ 0 & 1 & 2 \\ 0 & 1 & 2 \end{pmatrix}_{z=2} \Big)$
+\item Substitution $S_{sub1}$: $\Big( \begin{pmatrix} 0 & 1 & 2 \\ 1 & 1 & 1 \\ 0 & 1 & 2 \end{pmatrix}_{z=0}, \quad \begin{pmatrix} 1 & 1 & 1 \\ 0 & 1 & 2 \\ 1 & 1 & 1 \end{pmatrix}_{z=1}, \quad \begin{pmatrix} 0 & 1 & 2 \\ 1 & 1 & 1 \\ 0 & 1 & 2 \end{pmatrix}_{z=2} \Big)$
+\item Substitution $S_{sub2}$: $\Big( \begin{pmatrix} 0 & 1 & 2 \\ 0 & 1 & 2 \\ 2 & 2 & 2 \end{pmatrix}_{z=0}, \quad \begin{pmatrix} 0 & 1 & 2 \\ 0 & 1 & 2 \\ 2 & 2 & 2 \end{pmatrix}_{z=1}, \quad \begin{pmatrix} 2 & 2 & 2 \\ 2 & 2 & 2 \\ 0 & 1 & 2 \end{pmatrix}_{z=2} \Big)$
+\end{itemize}
+\vspace{0.5em}
+\subsection*{Atom 43 ($\eta_0$)}
+\textbf{Formula:} $f(x,y,z) = \min((x \supset y) \supset x, (x \supset z) \supset x)$\\
+\textit{Defined on Journal Page 279 of Danilchenko 1977.}\\
+\textbf{Generated Unique Truth Tables:}
+\begin{itemize}
+\item Substitution $S_{id}$: $\Big( \begin{pmatrix} 0 & 0 & 0 \\ 0 & 0 & 0 \\ 0 & 0 & 0 \end{pmatrix}_{z=0}, \quad \begin{pmatrix} 2 & 1 & 1 \\ 1 & 1 & 1 \\ 1 & 1 & 1 \end{pmatrix}_{z=1}, \quad \begin{pmatrix} 2 & 2 & 2 \\ 2 & 2 & 2 \\ 2 & 2 & 2 \end{pmatrix}_{z=2} \Big)$
+\item Substitution $S_{neg}$: $\Big( \begin{pmatrix} 0 & 0 & 0 \\ 0 & 0 & 0 \\ 0 & 0 & 0 \end{pmatrix}_{z=0}, \quad \begin{pmatrix} 1 & 1 & 1 \\ 1 & 1 & 1 \\ 1 & 1 & 1 \end{pmatrix}_{z=1}, \quad \begin{pmatrix} 1 & 2 & 2 \\ 2 & 2 & 2 \\ 2 & 2 & 2 \end{pmatrix}_{z=2} \Big)$
+\item Substitution $S_{sub1}$: $\Big( \begin{pmatrix} 0 & 0 & 0 \\ 0 & 2 & 0 \\ 0 & 0 & 0 \end{pmatrix}_{z=0}, \quad \begin{pmatrix} 1 & 1 & 1 \\ 1 & 1 & 1 \\ 1 & 1 & 1 \end{pmatrix}_{z=1}, \quad \begin{pmatrix} 2 & 2 & 2 \\ 2 & 2 & 2 \\ 2 & 2 & 2 \end{pmatrix}_{z=2} \Big)$
+\item Substitution $S_{sub2}$: $\Big( \begin{pmatrix} 0 & 0 & 0 \\ 0 & 0 & 0 \\ 0 & 0 & 0 \end{pmatrix}_{z=0}, \quad \begin{pmatrix} 1 & 1 & 1 \\ 1 & 1 & 1 \\ 1 & 1 & 0 \end{pmatrix}_{z=1}, \quad \begin{pmatrix} 2 & 2 & 2 \\ 2 & 2 & 2 \\ 2 & 2 & 2 \end{pmatrix}_{z=2} \Big)$
+\item Substitution $S_{add2}$: $\Big( \begin{pmatrix} 0 & 0 & 0 \\ 0 & 0 & 0 \\ 0 & 0 & 1 \end{pmatrix}_{z=0}, \quad \begin{pmatrix} 1 & 1 & 1 \\ 1 & 1 & 1 \\ 1 & 1 & 1 \end{pmatrix}_{z=1}, \quad \begin{pmatrix} 2 & 2 & 2 \\ 2 & 2 & 2 \\ 2 & 2 & 2 \end{pmatrix}_{z=2} \Big)$
+\item Substitution $S_{add1}$: $\Big( \begin{pmatrix} 0 & 0 & 0 \\ 0 & 0 & 0 \\ 0 & 0 & 0 \end{pmatrix}_{z=0}, \quad \begin{pmatrix} 1 & 1 & 1 \\ 1 & 1 & 1 \\ 1 & 1 & 1 \end{pmatrix}_{z=1}, \quad \begin{pmatrix} 2 & 2 & 2 \\ 2 & 0 & 2 \\ 2 & 2 & 2 \end{pmatrix}_{z=2} \Big)$
+\end{itemize}
+\vspace{0.5em}
+\subsection*{Atom 44 ($\mu$)}
+\textbf{Formula:} $f(x,y,z) = maj(x,y,z)$\\
+\textit{Defined on Journal Page 268 of Danilchenko 1977.}\\
+\textbf{Generated Unique Truth Tables:}
+\begin{itemize}
+\item Substitution $S_{id}$: $\Big( \begin{pmatrix} 0 & 0 & 0 \\ 0 & 1 & 1 \\ 0 & 1 & 2 \end{pmatrix}_{z=0}, \quad \begin{pmatrix} 0 & 1 & 1 \\ 1 & 1 & 1 \\ 1 & 1 & 2 \end{pmatrix}_{z=1}, \quad \begin{pmatrix} 0 & 1 & 2 \\ 1 & 1 & 2 \\ 2 & 2 & 2 \end{pmatrix}_{z=2} \Big)$
+\item Substitution $S_{neg}$: $\Big( \begin{pmatrix} 0 & 0 & 0 \\ 0 & 1 & 2 \\ 0 & 2 & 2 \end{pmatrix}_{z=0}, \quad \begin{pmatrix} 0 & 1 & 2 \\ 1 & 1 & 1 \\ 2 & 1 & 2 \end{pmatrix}_{z=1}, \quad \begin{pmatrix} 0 & 2 & 2 \\ 2 & 1 & 2 \\ 2 & 2 & 2 \end{pmatrix}_{z=2} \Big)$
+\item Substitution $S_{sub1}$: $\Big( \begin{pmatrix} 0 & 0 & 0 \\ 0 & 1 & 0 \\ 0 & 0 & 2 \end{pmatrix}_{z=0}, \quad \begin{pmatrix} 0 & 1 & 0 \\ 1 & 1 & 1 \\ 0 & 1 & 2 \end{pmatrix}_{z=1}, \quad \begin{pmatrix} 0 & 0 & 2 \\ 0 & 1 & 2 \\ 2 & 2 & 2 \end{pmatrix}_{z=2} \Big)$
+\end{itemize}
+\vspace{0.5em}
+\end{document}

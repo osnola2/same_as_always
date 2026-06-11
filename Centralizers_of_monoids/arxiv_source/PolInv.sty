@@ -1,0 +1,332 @@
+\NeedsTeXFormat{LaTeX2e}[1994/12/01]%
+\ProvidesPackage{PolInv}[2009/05/30 v1.pi Definition of Operators for Clones]%
+
+\RequirePackage{amsmath}                     % for \DeclareMathOperator
+\RequirePackage{ifthen}                      % for \ifthenelse
+\RequirePackage{mleftright}                  % for \mleft \mright
+
+\newcommand{\PolInv@defaultsetA}{A}
+\newcommand{\ChangePolInvDefaultCarrierSet}[1]{\renewcommand{\PolInv@defaultsetA}{#1}}
+\newcommand{\@PolymorphismOperatorSymbol}{Pol}
+\newcommand{\@InvariantOperatorSymbol}{Inv}
+\newcommand{\@EndomorphismOperatorSymbol}{End}
+\newcommand{\@AutomorphismOperatorSymbol}{Aut}
+\newcommand{\@CloneOperatorSymbol}{Clo}
+\newcommand{\@PolynomialCloneOperatorSymbol}{Poly}
+\newcommand{\@TermOperationsOperatorSymbol}{Term}
+\newcommand{\@ProjectionSetOperatorSymbol}{J}
+\newcommand{\@DiagonalRelationsOperatorSymbol}{Diag}
+\newcommand{\@OperationsOperatorSymbol}{O}
+\newcommand{\@RelationsOperatorSymbol}{R}
+\newcommand{\@CloneLatticeOperatorSymbol}{\mathcal{L}}
+\newcommand{\@RelationalCloneLatticeOperatorSymbol}{\mathcal{L}^{*}}
+\newcommand{\@LocClosureOperatorSymbol}{Loc}
+\newcommand{\@LOCClosureOperatorSymbol}{LOC}
+
+\DeclareMathOperator{\PolOp}{\@PolymorphismOperatorSymbol}
+\DeclareMathOperator{\InvOp}{\@InvariantOperatorSymbol}
+\DeclareMathOperator{\EndOp}{\@EndomorphismOperatorSymbol}
+\DeclareMathOperator{\AutOp}{\@AutomorphismOperatorSymbol}
+\DeclareMathOperator{\CloOp}{\@CloneOperatorSymbol}
+\DeclareMathOperator{\PolyOp}{\@PolynomialCloneOperatorSymbol}
+\DeclareMathOperator{\TermOp}{\@TermOperationsOperatorSymbol}
+\DeclareMathOperator{\LocOp}{\@LocClosureOperatorSymbol}
+\DeclareMathOperator{\LOCOp}{\@LOCClosureOperatorSymbol}
+\def\@sLocDefaultArg{s}%
+\DeclareMathOperator{\sLocOp}{{\text{$\@sLocDefaultArg$}}{-}\mathclose{\LocOp}}
+\DeclareMathOperator{\sLOCOp}{{\text{$\@sLocDefaultArg$}}{-}\mathclose{\LOCOp}}
+\newcommand{\ProjectionOp}{e} 
+\newcommand{\ConstantOp}{c} 
+\DeclareMathOperator{\ProjectionSetOp}{\@ProjectionSetOperatorSymbol} 
+\DeclareMathOperator{\DiagonalRelationsOp}{\@DiagonalRelationsOperatorSymbol} 
+\DeclareMathOperator{\OperationOp}{\@OperationsOperatorSymbol}
+\DeclareMathOperator{\RelationOp}{\@RelationsOperatorSymbol}
+\DeclareMathOperator{\CloneLatticeOp}{\@CloneLatticeOperatorSymbol}
+\DeclareMathOperator{\RelationalCloneLatticeOp}{\@RelationalCloneLatticeOperatorSymbol}
+
+\newcommand{\composition}[2]{\ensuremath{#1\circ\mleft(#2\mright)}}
+\newcommand{\nAryPartOf}[2]{\ensuremath{{#2}^{\mleft(#1\mright)}}}
+\newcommand{\Fn}[2][n]{%first arg (arity) is optional with default value n
+  %\Fn{F}    --> \nAryPartOf{n}{F}
+  %\Fn[k]{F} --> \nAryPartOf{k}{F}
+  \nAryPartOf{{#1}}{#2}%
+}
+
+\newcommand{\GammaF}[2][]{%first arg is optional (clone F)
+  %\GammaF{\rho}    --> \Gamma_F(\rho)
+  %\GammaF[G]{\rho} --> \Gamma_G(\rho)
+  \ifthenelse{\equal{#1}{}}{%
+    \ensuremath{\Gamma_{F}\mleft(#2\mright)}%
+  }{%
+    \ensuremath{\Gamma_{#1}\mleft(#2\mright)}%
+  }
+}
+
+\providecommand{\@combineapply}[2]{\ensuremath{{#1}\mleft({#2}\mright)}}
+\providecommand{\@combinewithindex}[2]{\ensuremath{#1_{#2}}}
+\newcommand{\@OpWithOptionalArityAndCombination}[4]{%
+%#1 = arity (can be {})
+%#2 = argument to operator
+%#3 = operatorname
+%#4 = a binary command, how to connect its first arg (the operatorname #3) with the second (the argument #2)
+  \ifthenelse{\equal{#1}{}}{%
+    \ensuremath{#4{#3}{#2}}
+  }{%
+    \ensuremath{#4{\nAryPartOf{#1}{#3}}{#2}}
+  }
+}
+\newcommand{\Clo}[2][]{\@OpWithOptionalArityAndCombination{#1}{#2}{\CloOp}{\@combineapply}}
+\newcommand{\Poly}[2][]{\@OpWithOptionalArityAndCombination{#1}{#2}{\PolyOp}{\@combineapply}}
+\newcommand{\Term}[2][]{\@OpWithOptionalArityAndCombination{#1}{#2}{\TermOp}{\@combineapply}}
+\newcommand{\Op}[2][]{\@OpWithOptionalArityAndCombination{#1}{#2}{\OperationOp}{\@combinewithindex}}
+\newcommand{\Rel}[2][]{\@OpWithOptionalArityAndCombination{#1}{#2}{\RelationOp}{\@combinewithindex}}
+\newcommand{\J}[2][]{\@OpWithOptionalArityAndCombination{#1}{#2}{\ProjectionSetOp}{\@combinewithindex}}
+\newcommand{\Diag}[2][]{\@OpWithOptionalArityAndCombination{#1}{#2}{\DiagonalRelationsOp}{\@combinewithindex}}
+
+\newcommand{\LA}[1][\PolInv@defaultsetA]{\ensuremath{\CloneLatticeOp_{#1}}}
+\newcommand{\LAstar}[1][\PolInv@defaultsetA]{\ensuremath{\@RelationalCloneLatticeOperatorSymbol_{#1}}}
+
+\DeclareRobustCommand{\@ReturnOperatorFromGivenCombinationCmd}[1]{%
+% there has to be an open \begingroup that is not closed before 
+% any call of \@ReturnOperatorFromGivenCombinationCmd!!!
+% (it will be closed inside \@ReturnOperatorFromGivenCombinationCmd)
+% 1st and only argument = a command with 3 arguments how to combine arity, 
+% baseset and (functions or operations)
+% example: \@ReturnOperatorFromGivenCombinationCmd{\combineInSomeFunnyWay}[n][U]{Q}%
+  \begingroup% keep definitions local
+  \def\@combinationCommand{#1}%
+  \def\@ReturnOperatorFromGivenSetOpOrFunc{}%
+  \renewcommand{\@ReturnOperatorFromGivenSetOpOrFunc}[2][\PolInv@defaultsetA]{%
+    \@combinationCommand{\@arityArgument}{##1}{##2}%
+    \endgroup%
+    \endgroup%
+  }%end of \@ReturnOperatorFromGivenSetOpOrFunc
+  \def\@ReturnOperatorFromGivenArity{}%
+  \renewcommand{\@ReturnOperatorFromGivenArity}[1][]{% erstes optionales Argument
+    %\Pol[n][U]{Q} --> \PolOp^{(n)}_U Q
+    %\Pol[n]{Q}    --> \PolOp^{(n)}_A Q
+    %\Pol{Q}       --> \PolOp_A Q
+    %\Pol[][U]{Q}  --> \PolOp_U Q
+    \def\@arityArgument{##1}%
+    \@ReturnOperatorFromGivenSetOpOrFunc%
+    % \endgroup canot be here, as otherwise the group is closed before the 
+    % additional optional arguments can be read by the command 
+    % \@ReturnOperatorFromGivenSetOpOrFunc
+  }%end of \@ReturnOperatorFromGivenArity
+  \@ReturnOperatorFromGivenArity%
+}%end of \@ReturnOperatorFromGivenCombinationCmd
+%
+\DeclareRobustCommand{\PolLikeOperatorCmd}[1]{%
+% 1st and only argument = the name of an already defined operator
+% The command returns a command with two optional arguments (arity and carrier)
+% and one mandatory one (functions or relations etc.) The command can be 
+% applied as in the example below and is especially useful in connection 
+% with \newcommand
+% example: \PolLikeOperatorCmd{\OpName}[n][U]{Q}
+%          \PolLikeOperatorCmd{\OpName}[n][U]{Q} --> \OpName^{(n)}_U Q
+%          \PolLikeOperatorCmd{\OpName}[n]{Q}    --> \OpName^{(n)}_{\PolInv@defaultsetA} Q
+%          \PolLikeOperatorCmd{\OpName}{Q}       --> \OpName_{\PolInv@defaultsetA} Q
+%          \PolLikeOperatorCmd{\OpName}[][U]{Q}  --> \OpName_U Q
+  \begingroup% keep the definition of \combinenUQUsingOperator local,
+             % furthermore, it is required by 
+             % \@ReturnOperatorFromGivenCombinationCmd
+  \def\@combinenUQUsingOperator{}%
+  \renewcommand{\@combinenUQUsingOperator}[3]{%
+    \ifthenelse{\equal{##1}{}}{%
+      \ensuremath{#1_{##2} ##3}%
+    }{
+      \ensuremath{\nAryPartOf{##1}{#1}_{##2} ##3}%
+    }
+  }% end of \@combinenUQUsingOperator
+  \@ReturnOperatorFromGivenCombinationCmd{\@combinenUQUsingOperator}%
+}%end of \PolLikeOperatorCmd
+%
+\DeclareRobustCommand{\CloneClosureLikeCmd}[2]{%
+% #1 = the name of unary command defining how the closure acts of the last arg.
+% #2 = the name of a command with one argument defining
+%      how the subscript of the closure depends on the base set (2nd opt. arg.)
+% The command returns a command with two optional arguments (arity and carrier)
+% and one mandatory one (functions or relations etc.) The command can be 
+% applied as in the example below and is especially useful in connection 
+% with \newcommand
+% example: \CloneClosureLikeCmd{\fapply}{\substituteInRelA}[n][U]{Q}
+%          \CloneClosureLikeCmd{\closure}{\treatSubscript}[n][U]{Q} --> \closure{Q}^{(n)}_{\treatSubscript{U}}
+%          \CloneClosureLikeCmd{\closure}{\treatSubscript}[n]{Q}    --> \closure{Q}^{(n)}_{\treatSubscript{\PolInv@defaultsetA}}
+%          \CloneClosureLikeCmd{\closure}{\treatSubscript}{Q}       --> \closure{Q}_{\treatSubscript{\PolInv@defaultsetA}}
+%          \CloneClosureLikeCmd{\closure}{\treatSubscript}[][U]{Q}  --> \closure{Q}_{\treatSubscript{U}}
+  \begingroup% keep the definition of \combinenUQUsingClosureWithSubscript local,
+             % furthermore, it is required by 
+             % \@ReturnOperatorFromGivenCombinationCmd
+  \def\@combinenUQUsingClosureWithSubscript{}%
+  \renewcommand{\@combinenUQUsingClosureWithSubscript}[3]{%
+    \ifthenelse{\equal{##1}{}}{%
+      \ensuremath{{#1{##3}}_{#2{##2}}}%
+    }{
+      \ensuremath{\nAryPartOf{##1}{#1{##3}}_{#2{##2}}}%
+    }
+  }% end of \@combinenUQUsingClosureWithSubscript
+  \@ReturnOperatorFromGivenCombinationCmd{\@combinenUQUsingClosureWithSubscript}%
+}%end of \CloneClosureLikeCmd
+%
+% copied from usefulthings:
+\providecommand{\fapply}[1]{\ensuremath{\mleft[#1\mright]}}
+\providecommand{\gapply}[1]{\ensuremath{\mleft\langle#1\mright\rangle}}
+%
+\DeclareRobustCommand{\RelCloneClosureLikeCmd}[1]{%
+% #1 = the name of a command with one argument defining
+%      how the subscript of the closure depends on the base set (2nd opt. arg.)
+% The command returns a command with two optional arguments (arity and carrier)
+% and one mandatory one (functions or relations etc.) The command can be 
+% applied as in the example below and is especially useful in connection 
+% with \newcommand
+% example: \RelCloneClosureLikeCmd{\substituteInRelA}[n][U]{Q}
+%          \RelCloneClosureLikeCmd{\treatSubscript}[n][U]{Q} --> [ Q ]^{(n)}_{\treatSubscript{U}}
+%          \RelCloneClosureLikeCmd{\treatSubscript}[n]{Q}    --> [ Q ]^{(n)}_{\treatSubscript{\PolInv@defaultsetA}}
+%          \RelCloneClosureLikeCmd{\treatSubscript}{Q}       --> [ Q ]_{\treatSubscript{\PolInv@defaultsetA}}
+%          \RelCloneClosureLikeCmd{\treatSubscript}[][U]{Q}  --> [ Q ]_{\treatSubscript{U}}
+  \CloneClosureLikeCmd{\fapply}{#1}%
+}%end of \RelCloneClosureLikeCmd
+%
+\DeclareRobustCommand{\OpCloneClosureLikeCmd}[1]{%
+% #1 = the name of a command with one argument defining
+%      how the subscript of the closure depends on the base set (2nd opt. arg.)
+% The command returns a command with two optional arguments (arity and carrier)
+% and one mandatory one (functions or relations etc.) The command can be 
+% applied as in the example below and is especially useful in connection 
+% with \newcommand
+% example: \OpCloneClosureLikeCmd{\Op}[n][U]{F}
+%          \OpCloneClosureLikeCmd{\treatSubscript}[n][U]{F} --> \< F \>^{(n)}_{\treatSubscript{U}}
+%          \OpCloneClosureLikeCmd{\treatSubscript}[n]{F}    --> \< F \>^{(n)}_{\treatSubscript{\PolInv@defaultsetA}}
+%          \OpCloneClosureLikeCmd{\treatSubscript}{F}       --> \< F \>_{\treatSubscript{\PolInv@defaultsetA}}
+%          \OpCloneClosureLikeCmd{\treatSubscript}[][U]{F}  --> \< F \>_{\treatSubscript{U}}
+  \CloneClosureLikeCmd{\gapply}{#1}%
+}%end of \OpCloneClosureLikeCmd
+%
+%
+\newcommand{\DefinePolLikeCmd}[2]{%
+  % 1st arg. = the name of the command to be defined (including `\')
+  % 2nd arg. = the name of an already existing operator
+  % example: \DefinePolLikeCmd{\Pol}{\PolOp}
+  % The command returns a command with two optional arguments (arity and carrier)
+  % and one mandatory one (functions or relations etc.) The resulting command can  
+  % be applied as in the example below.
+  % example: \DefinePolLikeCmd{\Pol}{\PolOp}
+  %          \DefinePolLikeCmd{\Cmd}{\OpName}
+  %          \Cmd[n][U]{Q} --> \OpName^{(n)}_U Q
+  %          \Cmd[n]{Q}    --> \OpName^{(n)}_{\PolInv@defaultsetA} Q
+  %          \Cmd{Q}       --> \OpName_{\PolInv@defaultsetA} Q
+  %          \Cmd[][U]{Q}  --> \OpName_U Q
+  \DeclareRobustCommand{#1}{\PolLikeOperatorCmd{#2}}
+}%end of \DefinePolLikeCmd
+%
+\newcommand{\DefineRelCloneClosureLikeCmd}[2]{%
+  % 1st arg. = the name of the command to be defined (including `\')
+  % 2nd arg. = the name of an already unary command saying how the subscript 
+  %            of the closure depends on the base set
+  % The command defines a command with two optional arguments (arity and carrier)
+  % and one mandatory one (functions or relations etc.) The command can be 
+  % applied as in the example below.
+  % example: \DefineRelCloneClosureLikeCmd{\genWeakKrasnerClone}{\substituteInRelAWithPrime}
+  %          \genWeakKrasnerClone[n][U]{Q} --> [ Q ]^{(n)}_{\substituteInRelAWithPrime{U}}
+  %          \genWeakKrasnerClone[n]{Q}    --> [ Q ]^{(n)}_{\substituteInRelAWithPrime{\PolInv@defaultsetA}}
+  %          \genWeakKrasnerClone{Q}       --> [ Q ]_{\substituteInRelAWithPrime{\PolInv@defaultsetA}}
+  %          \genWeakKrasnerClone[][U]{Q}  --> [ Q ]_{\substituteInRelAWithPrime{U}}
+  \DeclareRobustCommand{#1}{\RelCloneClosureLikeCmd{#2}}
+}%end of \DefineRelCloneClosureLikeCmd
+%
+\newcommand{\DefineOpCloneClosureLikeCmd}[2]{%
+  % 1st arg. = the name of the command to be defined (including `\')
+  % 2nd arg. = the name of an already unary command saying how the subscript 
+  %            of the closure depends on the base set
+  % The command defines a command with two optional arguments (arity and carrier)
+  % and one mandatory one (functions or relations etc.) The command can be 
+  % applied as in the example below.
+  % example: \DefineOpCloneClosureLikeCmd{\genClone}{\Op}
+  %          \genClone[n][U]{F} --> \< F \>^{(n)}_{\Op{U}}
+  %          \genClone[n]{F}    --> \< F \>^{(n)}_{\Op{\PolInv@defaultsetA}}
+  %          \genClone{F}       --> \< F \>_{\Op{\PolInv@defaultsetA}}
+  %          \genClone[][U]{F}  --> \< F \>_{\Op{U}}
+  \DeclareRobustCommand{#1}{\OpCloneClosureLikeCmd{#2}}
+}%end of \DefineOpCloneClosureLikeCmd
+%
+\newcommand{\DefineCloneClosureLikeCmd}[3]{%
+  % 1st arg. = the name of the command to be defined (including `\')
+  % 2nd arg. = the name of unary command defining how the closure acts of the last arg.
+  % 3rd arg. = the name of an already unary command saying how the subscript 
+  %            of the closure depends on the base set
+  % The command defines a command with two optional arguments (arity and carrier)
+  % and one mandatory one (functions or relations etc.) The command can be 
+  % applied as in the example below.
+  % example: \DefineCloneClosureLikeCmd{\genWeakKrasnerClone}{\fapply}{\substituteInRelAWithPrime}
+  %          \genWeakKrasnerClone[n][U]{Q} --> \fapply{Q}^{(n)}_{\substituteInRelAWithPrime{U}}
+  %          \genWeakKrasnerClone[n]{Q}    --> \fapply{Q}^{(n)}_{\substituteInRelAWithPrime{\PolInv@defaultsetA}}
+  %          \genWeakKrasnerClone{Q}       --> \fapply{Q}_{\substituteInRelAWithPrime{\PolInv@defaultsetA}}
+  %          \genWeakKrasnerClone[][U]{Q}  --> \fapply{Q}_{\substituteInRelAWithPrime{U}}
+  \DeclareRobustCommand{#1}{\CloneClosureLikeCmd{#2}{#3}}
+}%end of \DefineCloneClosureLikeCmd
+%
+\DefinePolLikeCmd{\Pol}{\PolOp}
+\DefinePolLikeCmd{\Inv}{\InvOp}
+%
+\newcommand{\@substituteInRelAWithPrime}[1]{\Rel{#1}'}
+\newcommand{\@substituteInRelAWithDoublePrime}[1]{\Rel{#1}''}
+%
+\DefineOpCloneClosureLikeCmd{\genClone}{\Op}
+\DefineRelCloneClosureLikeCmd{\genRelClone}{\Rel}
+\DefineRelCloneClosureLikeCmd{\genWeakKrasnerClone}{\@substituteInRelAWithPrime}
+\DefineRelCloneClosureLikeCmd{\genKrasnerClone}{\@substituteInRelAWithDoublePrime}
+%
+\DefinePolLikeCmd{\Loc}{\LocOp}
+\DefinePolLikeCmd{\LOC}{\LOCOp}
+%
+\DefinePolLikeCmd{\PolInv@sLoc}{\sLocOp}
+\newcommand{\sLoc}[1][s]{%
+  \def\@sLocDefaultArg{#1}%
+  \PolInv@sLoc%
+}
+\DefinePolLikeCmd{\PolInv@sLOC}{\sLOCOp}
+\newcommand{\sLOC}[1][s]{%
+  \def\@sLocDefaultArg{#1}%
+  \PolInv@sLOC%
+}
+
+\DeclareRobustCommand{\pol}[2][]{\Pol[#1][]{#2}}
+\DeclareRobustCommand{\inv}[2][]{\Inv[#1][]{#2}}
+
+\newcommand{\End}[2][\PolInv@defaultsetA]{% first arg is optional (base set)
+  %\End{Q}    --> \EndOp_A Q
+  %\End[B]{Q} --> \EndOp_{B} Q
+  \ensuremath{\EndOp_{#1} #2}
+}
+% \newcommand{\End}[2][]{% first arg is optional (base set)
+%   %\End{Q}    --> \EndOp_A Q
+%   %\End[B]{Q} --> \EndOp_{B} Q
+%   \ifthenelse{\equal{#1}{}}{%
+%     \ensuremath{\EndOp_{\PolInv@defaultsetA} #2}
+%   }{%
+%     \ensuremath{\EndOp_{#1} #2}
+%   }
+% }
+
+\newcommand{\Aut}[2][\PolInv@defaultsetA]{% first arg is optional (base set)
+  %\Aut{Q}    --> \AutOp_A Q
+  %\Aut[B]{Q} --> \AutOp_{B} Q
+  \ensuremath{\AutOp_{#1} #2}
+}
+
+\newcommand{\eni}[2][n]{% first arg is optional (arity)
+  %\eni{i}    --> \nAryPartOf{n}{e}_i
+  %\eni[n]{i} --> \nAryPartOf{n}{e}_i
+  \ensuremath{\nAryPartOf{#1}{\ProjectionOp}_{#2}}%
+}
+\let\projni=\eni
+%
+\newcommand{\cna}[2][]{% first arg is optional (arity)
+  %\cna{x}    --> c_x
+  %\cna[n]{x} --> \nAryPartOf{n}{c}_x
+  \ifthenelse{\equal{#1}{}}{%
+    \ensuremath{\ConstantOp_{#2}}
+  }{%
+    \ensuremath{\nAryPartOf{#1}{\ConstantOp}_{#2}}
+  }
+}

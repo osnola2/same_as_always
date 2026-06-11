@@ -1,0 +1,3774 @@
+[1, 0, 0, 0, 2, 0, 0, 0, 0] : Unknown/Complex
+[1, 0, 0, 0, 2, 0, 0, 0, 1] : Unknown/Complex
+[1, 0, 0, 0, 2, 0, 0, 1, 0] : Unknown/Complex
+[1, 0, 0, 0, 2, 0, 0, 1, 1] : Unknown/Complex
+[1, 0, 0, 0, 2, 0, 0, 2, 0] : Unknown/Complex
+[1, 0, 0, 0, 2, 0, 0, 2, 1] : Unknown/Complex
+[1, 0, 0, 0, 2, 0, 1, 0, 0] : Unknown/Complex
+[1, 0, 0, 0, 2, 0, 1, 0, 1] : Unknown/Complex
+[1, 0, 0, 0, 2, 0, 1, 1, 0] : Unknown/Complex
+[1, 0, 0, 0, 2, 0, 1, 1, 1] : Unknown/Complex
+[1, 0, 0, 0, 2, 0, 1, 2, 0] : Unknown/Complex
+[1, 0, 0, 0, 2, 0, 1, 2, 1] : Unknown/Complex
+[1, 0, 0, 0, 2, 0, 2, 0, 0] : Unknown/Complex
+[1, 0, 0, 0, 2, 0, 2, 0, 1] : Unknown/Complex
+[1, 0, 0, 0, 2, 0, 2, 1, 0] : Unknown/Complex
+[1, 0, 0, 0, 2, 0, 2, 1, 1] : Unknown/Complex
+[1, 0, 0, 0, 2, 0, 2, 2, 0] : Unknown/Complex
+[1, 0, 0, 0, 2, 0, 2, 2, 1] : Unknown/Complex
+[1, 0, 0, 0, 2, 1, 0, 0, 0] : Unknown/Complex
+[1, 0, 0, 0, 2, 1, 0, 0, 1] : Unknown/Complex
+[1, 0, 0, 0, 2, 1, 0, 1, 0] : Unknown/Complex
+[1, 0, 0, 0, 2, 1, 0, 2, 0] : Unknown/Complex
+[1, 0, 0, 0, 2, 1, 1, 0, 0] : Unknown/Complex
+[1, 0, 0, 0, 2, 1, 1, 0, 1] : Unknown/Complex
+[1, 0, 0, 0, 2, 1, 1, 1, 0] : Unknown/Complex
+[1, 0, 0, 0, 2, 1, 1, 2, 0] : Unknown/Complex
+[1, 0, 0, 0, 2, 1, 2, 0, 0] : Unknown/Complex
+[1, 0, 0, 0, 2, 1, 2, 0, 1] : Unknown/Complex
+[1, 0, 0, 0, 2, 1, 2, 1, 0] : Unknown/Complex
+[1, 0, 0, 0, 2, 1, 2, 2, 0] : Unknown/Complex
+[1, 0, 0, 0, 2, 2, 0, 0, 0] : Unknown/Complex
+[1, 0, 0, 0, 2, 2, 0, 0, 1] : Unknown/Complex
+[1, 0, 0, 0, 2, 2, 0, 1, 0] : Unknown/Complex
+[1, 0, 0, 0, 2, 2, 0, 2, 0] : Unknown/Complex
+[1, 0, 0, 0, 2, 2, 1, 0, 0] : Unknown/Complex
+[1, 0, 0, 0, 2, 2, 1, 0, 1] : Unknown/Complex
+[1, 0, 0, 0, 2, 2, 1, 1, 0] : Unknown/Complex
+[1, 0, 0, 0, 2, 2, 1, 2, 0] : Unknown/Complex
+[1, 0, 0, 0, 2, 2, 2, 0, 0] : Unknown/Complex
+[1, 0, 0, 0, 2, 2, 2, 0, 1] : Unknown/Complex
+[1, 0, 0, 0, 2, 2, 2, 1, 0] : Unknown/Complex
+[1, 0, 0, 0, 2, 2, 2, 2, 0] : Unknown/Complex
+[1, 0, 0, 1, 2, 0, 0, 0, 0] : Unknown/Complex
+[1, 0, 0, 1, 2, 0, 0, 0, 1] : Unknown/Complex
+[1, 0, 0, 1, 2, 0, 0, 1, 0] : (((p ⊕ 1) → (p ∨ q)) → (¬q ∧ (p ∧ q)))
+[1, 0, 0, 1, 2, 0, 0, 1, 1] : (((p → q) ⊗ (p ⊕ 1)) ⊗ ((q → p) ⊗ (q → 1)))
+[1, 0, 0, 1, 2, 0, 0, 2, 0] : Unknown/Complex
+[1, 0, 0, 1, 2, 0, 0, 2, 1] : Unknown/Complex
+[1, 0, 0, 1, 2, 0, 1, 0, 0] : Unknown/Complex
+[1, 0, 0, 1, 2, 0, 1, 0, 1] : Unknown/Complex
+[1, 0, 0, 1, 2, 0, 1, 1, 0] : Unknown/Complex
+[1, 0, 0, 1, 2, 0, 1, 1, 1] : (((p ⊕ q) → (p ∨ q)) → (1 ⊗ (q → p)))
+[1, 0, 0, 1, 2, 0, 1, 2, 0] : (((q → p) → (q ∨ 1)) → (¬q ∧ (p ∧ q)))
+[1, 0, 0, 1, 2, 0, 1, 2, 1] : ((1 ⊗ (q → p)) ⊕ (¬q ∧ (p ∧ q)))
+[1, 0, 0, 1, 2, 0, 2, 0, 0] : Unknown/Complex
+[1, 0, 0, 1, 2, 0, 2, 0, 1] : Unknown/Complex
+[1, 0, 0, 1, 2, 0, 2, 1, 0] : Unknown/Complex
+[1, 0, 0, 1, 2, 0, 2, 1, 1] : Unknown/Complex
+[1, 0, 0, 1, 2, 0, 2, 2, 0] : Unknown/Complex
+[1, 0, 0, 1, 2, 0, 2, 2, 1] : ((1 ∨ (p ⊕ q)) ⊗ ((q → p) ⊗ (q → 1)))
+[1, 0, 0, 1, 2, 1, 0, 0, 0] : (((p ⊕ 1) → (p ∨ q)) → (¬p ∧ (p ∧ q)))
+[1, 0, 0, 1, 2, 1, 0, 0, 1] : (((p → q) ⊗ (p → 1)) ⊗ ((p ⊕ 1) ⊗ (q → p)))
+[1, 0, 0, 1, 2, 1, 0, 1, 0] : Unknown/Complex
+[1, 0, 0, 1, 2, 1, 0, 2, 0] : Unknown/Complex
+[1, 0, 0, 1, 2, 1, 1, 0, 0] : Unknown/Complex
+[1, 0, 0, 1, 2, 1, 1, 0, 1] : Unknown/Complex
+[1, 0, 0, 1, 2, 1, 1, 1, 0] : (((q → p) → (q ∨ 1)) → (¬p ∧ (p ∧ q)))
+[1, 0, 0, 1, 2, 1, 1, 2, 0] : Unknown/Complex
+[1, 0, 0, 1, 2, 1, 2, 0, 0] : Unknown/Complex
+[1, 0, 0, 1, 2, 1, 2, 0, 1] : Unknown/Complex
+[1, 0, 0, 1, 2, 1, 2, 1, 0] : Unknown/Complex
+[1, 0, 0, 1, 2, 2, 0, 0, 0] : Unknown/Complex
+[1, 0, 0, 1, 2, 2, 0, 0, 1] : (((p → q) ⊗ (p → 1)) ⊗ ((q ⊕ 1) → (p ⊕ p)))
+[1, 0, 0, 1, 2, 2, 0, 1, 0] : Unknown/Complex
+[1, 0, 0, 1, 2, 2, 0, 2, 0] : Unknown/Complex
+[1, 0, 0, 1, 2, 2, 1, 0, 0] : Unknown/Complex
+[1, 0, 0, 1, 2, 2, 1, 0, 1] : Unknown/Complex
+[1, 0, 0, 1, 2, 2, 1, 1, 0] : Unknown/Complex
+[1, 0, 0, 1, 2, 2, 1, 2, 0] : Unknown/Complex
+[1, 0, 0, 1, 2, 2, 2, 0, 0] : Unknown/Complex
+[1, 0, 0, 1, 2, 2, 2, 0, 1] : Unknown/Complex
+[1, 0, 0, 1, 2, 2, 2, 1, 0] : Unknown/Complex
+[1, 0, 0, 1, 2, 2, 2, 2, 0] : Unknown/Complex
+[1, 0, 0, 2, 0, 0, 0, 0, 0] : (((p ⊕ q) → ¬p) ⊗ ((q ⊕ 1) → p))
+[1, 0, 0, 2, 0, 0, 0, 0, 1] : Unknown/Complex
+[1, 0, 0, 2, 0, 0, 0, 1, 0] : Unknown/Complex
+[1, 0, 0, 2, 0, 0, 0, 1, 1] : Unknown/Complex
+[1, 0, 0, 2, 0, 0, 0, 2, 0] : Unknown/Complex
+[1, 0, 0, 2, 0, 0, 0, 2, 1] : Unknown/Complex
+[1, 0, 0, 2, 0, 0, 1, 0, 1] : Unknown/Complex
+[1, 0, 0, 2, 0, 0, 1, 1, 0] : ((¬q ∧ (p → 1)) ⊗ ((p → q) → 1))
+[1, 0, 0, 2, 0, 0, 1, 1, 1] : (((p ⊕ q) → 1) ⊗ ((q ⊕ 1) → p))
+[1, 0, 0, 2, 0, 0, 1, 2, 0] : Unknown/Complex
+[1, 0, 0, 2, 0, 0, 1, 2, 1] : Unknown/Complex
+[1, 0, 0, 2, 0, 0, 2, 0, 1] : (((q ∨ 1) → p) ⊗ ((q ⊕ q) → (q ⊗ 1)))
+[1, 0, 0, 2, 0, 0, 2, 1, 0] : (¬q ⊗ ((p → q) → 1))
+[1, 0, 0, 2, 0, 0, 2, 1, 1] : ((1 ∨ ¬q) ⊗ ((q ⊕ 1) → p))
+[1, 0, 0, 2, 0, 0, 2, 2, 0] : ((p → q) → (¬q ⊗ (p ∨ 1)))
+[1, 0, 0, 2, 0, 0, 2, 2, 1] : ((p ∨ ¬q) ⊗ ((p → q) → 1))
+[1, 0, 0, 2, 0, 1, 0, 0, 0] : Unknown/Complex
+[1, 0, 0, 2, 0, 1, 0, 0, 1] : Unknown/Complex
+[1, 0, 0, 2, 0, 1, 0, 1, 0] : Unknown/Complex
+[1, 0, 0, 2, 0, 1, 0, 1, 1] : Unknown/Complex
+[1, 0, 0, 2, 0, 1, 0, 2, 0] : Unknown/Complex
+[1, 0, 0, 2, 0, 1, 0, 2, 1] : Unknown/Complex
+[1, 0, 0, 2, 0, 1, 1, 0, 0] : (((p → 1) ⊗ (p ⊕ 1)) ⊗ ((q ⊕ q) → (q ⊗ 1)))
+[1, 0, 0, 2, 0, 1, 1, 0, 1] : (((p ⊕ q) → (q ∨ 1)) ⊗ ((q ⊕ 1) → (p ∧ 1)))
+[1, 0, 0, 2, 0, 1, 1, 1, 0] : Unknown/Complex
+[1, 0, 0, 2, 0, 1, 1, 1, 1] : (((p → q) → (q ∨ 1)) ⊗ ((p ⊕ q) → (p ∧ 1)))
+[1, 0, 0, 2, 0, 1, 1, 2, 0] : Unknown/Complex
+[1, 0, 0, 2, 0, 1, 1, 2, 1] : Unknown/Complex
+[1, 0, 0, 2, 0, 1, 2, 0, 0] : (((p ⊕ 1) → (q ⊕ q)) → (¬p ∧ (p ⊗ q)))
+[1, 0, 0, 2, 0, 1, 2, 0, 1] : ((p ⊕ 1) ⊗ ((q ⊕ q) → (q ⊗ 1)))
+[1, 0, 0, 2, 0, 1, 2, 1, 0] : (((p → q) ⊗ (q ⊕ 1)) → (¬p ∧ (p ⊗ q)))
+[1, 0, 0, 2, 0, 1, 2, 1, 1] : (((p → q) → 1) ∧ ((q ⊕ q) → (p ⊗ q)))
+[1, 0, 0, 2, 0, 1, 2, 2, 0] : Unknown/Complex
+[1, 0, 0, 2, 0, 1, 2, 2, 1] : (((p → q) → 1) ⊗ ((q ∧ 1) → (p ⊗ q)))
+[1, 0, 0, 2, 0, 2, 0, 0, 0] : Unknown/Complex
+[1, 0, 0, 2, 0, 2, 0, 0, 1] : Unknown/Complex
+[1, 0, 0, 2, 0, 2, 0, 1, 0] : Unknown/Complex
+[1, 0, 0, 2, 0, 2, 0, 1, 1] : Unknown/Complex
+[1, 0, 0, 2, 0, 2, 0, 2, 0] : Unknown/Complex
+[1, 0, 0, 2, 0, 2, 0, 2, 1] : Unknown/Complex
+[1, 0, 0, 2, 0, 2, 1, 0, 0] : Unknown/Complex
+[1, 0, 0, 2, 0, 2, 1, 0, 1] : Unknown/Complex
+[1, 0, 0, 2, 0, 2, 1, 1, 0] : Unknown/Complex
+[1, 0, 0, 2, 0, 2, 1, 1, 1] : Unknown/Complex
+[1, 0, 0, 2, 0, 2, 1, 2, 0] : Unknown/Complex
+[1, 0, 0, 2, 0, 2, 1, 2, 1] : Unknown/Complex
+[1, 0, 0, 2, 0, 2, 2, 0, 0] : Unknown/Complex
+[1, 0, 0, 2, 0, 2, 2, 0, 1] : Unknown/Complex
+[1, 0, 0, 2, 0, 2, 2, 1, 0] : Unknown/Complex
+[1, 0, 0, 2, 0, 2, 2, 1, 1] : Unknown/Complex
+[1, 0, 0, 2, 0, 2, 2, 2, 0] : Unknown/Complex
+[1, 0, 0, 2, 0, 2, 2, 2, 1] : Unknown/Complex
+[1, 0, 0, 2, 2, 0, 0, 0, 0] : (((p ∨ q) → ¬p) ⊗ ((p ⊕ 1) ⊗ (q → p)))
+[1, 0, 0, 2, 2, 0, 0, 0, 1] : Unknown/Complex
+[1, 0, 0, 2, 2, 0, 0, 1, 0] : Unknown/Complex
+[1, 0, 0, 2, 2, 0, 0, 1, 1] : Unknown/Complex
+[1, 0, 0, 2, 2, 0, 0, 2, 0] : Unknown/Complex
+[1, 0, 0, 2, 2, 0, 0, 2, 1] : Unknown/Complex
+[1, 0, 0, 2, 2, 0, 1, 0, 0] : Unknown/Complex
+[1, 0, 0, 2, 2, 0, 1, 0, 1] : Unknown/Complex
+[1, 0, 0, 2, 2, 0, 1, 1, 0] : (((p ⊕ 1) → (p ∨ q)) → (¬q ∧ (p ∧ 1)))
+[1, 0, 0, 2, 2, 0, 1, 1, 1] : ((¬p ∨ (p ∨ q)) → (1 ⊗ (q → p)))
+[1, 0, 0, 2, 2, 0, 1, 2, 0] : Unknown/Complex
+[1, 0, 0, 2, 2, 0, 1, 2, 1] : Unknown/Complex
+[1, 0, 0, 2, 2, 0, 2, 0, 0] : Unknown/Complex
+[1, 0, 0, 2, 2, 0, 2, 0, 1] : Unknown/Complex
+[1, 0, 0, 2, 2, 0, 2, 1, 0] : ((p → ¬q) ⊗ ((p ⊕ 1) ⊗ (q → p)))
+[1, 0, 0, 2, 2, 0, 2, 1, 1] : (((p ∧ 1) → (p ⊗ q)) → (1 ⊗ (q → p)))
+[1, 0, 0, 2, 2, 0, 2, 2, 0] : (((p ⊕ 1) → q) → (p ∧ ¬q))
+[1, 0, 0, 2, 2, 0, 2, 2, 1] : ((p ∧ ¬q) ⊕ (1 ⊗ (q → p)))
+[1, 0, 0, 2, 2, 1, 0, 0, 0] : ((p → ¬p) ⊗ ((p ⊕ 1) ⊗ (q → p)))
+[1, 0, 0, 2, 2, 1, 0, 0, 1] : (((p ⊗ p) → (q ⊗ 1)) ⊗ ((p ⊕ 1) ⊗ (q → p)))
+[1, 0, 0, 2, 2, 1, 0, 1, 0] : Unknown/Complex
+[1, 0, 0, 2, 2, 1, 0, 2, 0] : Unknown/Complex
+[1, 0, 0, 2, 2, 1, 1, 0, 0] : Unknown/Complex
+[1, 0, 0, 2, 2, 1, 1, 0, 1] : Unknown/Complex
+[1, 0, 0, 2, 2, 1, 1, 1, 0] : (((q → p) → (q ∨ 1)) → (p ∧ ¬p))
+[1, 0, 0, 2, 2, 1, 1, 2, 0] : Unknown/Complex
+[1, 0, 0, 2, 2, 1, 2, 0, 0] : Unknown/Complex
+[1, 0, 0, 2, 2, 1, 2, 0, 1] : Unknown/Complex
+[1, 0, 0, 2, 2, 1, 2, 1, 0] : (((p ⊕ 1) → q) → (p ∧ ¬p))
+[1, 0, 0, 2, 2, 1, 2, 2, 0] : ((¬p ∨ (p ⊗ q)) → (¬q ⊗ (p ⊕ 1)))
+[1, 0, 0, 2, 2, 2, 0, 0, 0] : ((p → ¬p) ⊗ ((q ⊕ 1) → (p ⊕ p)))
+[1, 0, 0, 2, 2, 2, 0, 0, 1] : (((p ⊗ p) → (q ⊗ 1)) ⊗ ((q ⊕ 1) → (p ⊕ p)))
+[1, 0, 0, 2, 2, 2, 0, 1, 0] : Unknown/Complex
+[1, 0, 0, 2, 2, 2, 0, 2, 0] : Unknown/Complex
+[1, 0, 0, 2, 2, 2, 1, 0, 0] : (((p ⊕ p) → (p ⊗ p)) → (1 ⊗ ¬q))
+[1, 0, 0, 2, 2, 2, 1, 0, 1] : Unknown/Complex
+[1, 0, 0, 2, 2, 2, 1, 1, 0] : Unknown/Complex
+[1, 0, 0, 2, 2, 2, 1, 2, 0] : Unknown/Complex
+[1, 0, 0, 2, 2, 2, 2, 0, 0] : Unknown/Complex
+[1, 0, 0, 2, 2, 2, 2, 0, 1] : Unknown/Complex
+[1, 0, 0, 2, 2, 2, 2, 1, 0] : (((p ⊗ p) → ¬q) ⊗ ((q ⊕ 1) → (p ⊕ p)))
+[1, 0, 0, 2, 2, 2, 2, 2, 0] : Unknown/Complex
+[1, 0, 1, 0, 2, 0, 0, 0, 0] : Unknown/Complex
+[1, 0, 1, 0, 2, 0, 0, 0, 1] : Unknown/Complex
+[1, 0, 1, 0, 2, 0, 0, 1, 0] : Unknown/Complex
+[1, 0, 1, 0, 2, 0, 0, 1, 1] : Unknown/Complex
+[1, 0, 1, 0, 2, 0, 0, 2, 0] : Unknown/Complex
+[1, 0, 1, 0, 2, 0, 0, 2, 1] : Unknown/Complex
+[1, 0, 1, 0, 2, 0, 1, 0, 0] : Unknown/Complex
+[1, 0, 1, 0, 2, 0, 1, 1, 0] : Unknown/Complex
+[1, 0, 1, 0, 2, 0, 1, 1, 1] : Unknown/Complex
+[1, 0, 1, 0, 2, 0, 1, 2, 0] : Unknown/Complex
+[1, 0, 1, 0, 2, 0, 2, 0, 0] : Unknown/Complex
+[1, 0, 1, 0, 2, 0, 2, 0, 1] : Unknown/Complex
+[1, 0, 1, 0, 2, 0, 2, 1, 0] : Unknown/Complex
+[1, 0, 1, 0, 2, 0, 2, 1, 1] : Unknown/Complex
+[1, 0, 1, 0, 2, 0, 2, 2, 0] : Unknown/Complex
+[1, 0, 1, 0, 2, 0, 2, 2, 1] : Unknown/Complex
+[1, 0, 1, 0, 2, 1, 0, 0, 0] : Unknown/Complex
+[1, 0, 1, 0, 2, 1, 0, 0, 1] : Unknown/Complex
+[1, 0, 1, 0, 2, 1, 0, 1, 0] : Unknown/Complex
+[1, 0, 1, 0, 2, 1, 0, 2, 0] : Unknown/Complex
+[1, 0, 1, 0, 2, 1, 1, 0, 0] : Unknown/Complex
+[1, 0, 1, 0, 2, 1, 1, 0, 1] : Unknown/Complex
+[1, 0, 1, 0, 2, 1, 1, 1, 0] : Unknown/Complex
+[1, 0, 1, 0, 2, 1, 1, 2, 0] : Unknown/Complex
+[1, 0, 1, 0, 2, 1, 2, 0, 0] : Unknown/Complex
+[1, 0, 1, 0, 2, 1, 2, 0, 1] : Unknown/Complex
+[1, 0, 1, 0, 2, 1, 2, 1, 0] : Unknown/Complex
+[1, 0, 1, 0, 2, 1, 2, 2, 0] : Unknown/Complex
+[1, 0, 1, 0, 2, 2, 0, 0, 0] : Unknown/Complex
+[1, 0, 1, 0, 2, 2, 0, 0, 1] : Unknown/Complex
+[1, 0, 1, 0, 2, 2, 0, 1, 0] : Unknown/Complex
+[1, 0, 1, 0, 2, 2, 0, 2, 0] : Unknown/Complex
+[1, 0, 1, 0, 2, 2, 1, 0, 0] : Unknown/Complex
+[1, 0, 1, 0, 2, 2, 1, 1, 0] : Unknown/Complex
+[1, 0, 1, 0, 2, 2, 1, 2, 0] : Unknown/Complex
+[1, 0, 1, 0, 2, 2, 2, 0, 0] : Unknown/Complex
+[1, 0, 1, 0, 2, 2, 2, 0, 1] : Unknown/Complex
+[1, 0, 1, 0, 2, 2, 2, 1, 0] : Unknown/Complex
+[1, 0, 1, 0, 2, 2, 2, 2, 0] : Unknown/Complex
+[1, 0, 1, 1, 2, 0, 0, 0, 0] : Unknown/Complex
+[1, 0, 1, 1, 2, 0, 0, 0, 1] : Unknown/Complex
+[1, 0, 1, 1, 2, 0, 0, 1, 0] : Unknown/Complex
+[1, 0, 1, 1, 2, 0, 0, 1, 1] : Unknown/Complex
+[1, 0, 1, 1, 2, 0, 0, 2, 0] : Unknown/Complex
+[1, 0, 1, 1, 2, 0, 0, 2, 1] : Unknown/Complex
+[1, 0, 1, 1, 2, 0, 1, 0, 0] : Unknown/Complex
+[1, 0, 1, 1, 2, 0, 1, 0, 1] : Unknown/Complex
+[1, 0, 1, 1, 2, 0, 1, 1, 0] : Unknown/Complex
+[1, 0, 1, 1, 2, 0, 1, 1, 1] : Unknown/Complex
+[1, 0, 1, 1, 2, 0, 1, 2, 0] : Unknown/Complex
+[1, 0, 1, 1, 2, 0, 1, 2, 1] : Unknown/Complex
+[1, 0, 1, 1, 2, 0, 2, 0, 0] : Unknown/Complex
+[1, 0, 1, 1, 2, 0, 2, 0, 1] : Unknown/Complex
+[1, 0, 1, 1, 2, 0, 2, 1, 0] : Unknown/Complex
+[1, 0, 1, 1, 2, 0, 2, 1, 1] : Unknown/Complex
+[1, 0, 1, 1, 2, 0, 2, 2, 0] : Unknown/Complex
+[1, 0, 1, 1, 2, 0, 2, 2, 1] : Unknown/Complex
+[1, 0, 1, 1, 2, 1, 0, 0, 0] : Unknown/Complex
+[1, 0, 1, 1, 2, 1, 0, 0, 1] : Unknown/Complex
+[1, 0, 1, 1, 2, 1, 0, 1, 0] : Unknown/Complex
+[1, 0, 1, 1, 2, 1, 0, 2, 0] : Unknown/Complex
+[1, 0, 1, 1, 2, 1, 1, 0, 0] : Unknown/Complex
+[1, 0, 1, 1, 2, 1, 1, 1, 0] : Unknown/Complex
+[1, 0, 1, 1, 2, 1, 1, 2, 0] : Unknown/Complex
+[1, 0, 1, 1, 2, 1, 2, 0, 0] : Unknown/Complex
+[1, 0, 1, 1, 2, 1, 2, 0, 1] : Unknown/Complex
+[1, 0, 1, 1, 2, 1, 2, 1, 0] : Unknown/Complex
+[1, 0, 1, 1, 2, 1, 2, 2, 0] : Unknown/Complex
+[1, 0, 1, 1, 2, 2, 0, 0, 0] : Unknown/Complex
+[1, 0, 1, 1, 2, 2, 0, 0, 1] : Unknown/Complex
+[1, 0, 1, 1, 2, 2, 0, 1, 0] : Unknown/Complex
+[1, 0, 1, 1, 2, 2, 0, 2, 0] : Unknown/Complex
+[1, 0, 1, 1, 2, 2, 1, 0, 0] : Unknown/Complex
+[1, 0, 1, 1, 2, 2, 1, 0, 1] : Unknown/Complex
+[1, 0, 1, 1, 2, 2, 1, 1, 0] : Unknown/Complex
+[1, 0, 1, 1, 2, 2, 1, 2, 0] : Unknown/Complex
+[1, 0, 1, 1, 2, 2, 2, 0, 0] : Unknown/Complex
+[1, 0, 1, 1, 2, 2, 2, 0, 1] : Unknown/Complex
+[1, 0, 1, 1, 2, 2, 2, 1, 0] : Unknown/Complex
+[1, 0, 1, 1, 2, 2, 2, 2, 0] : Unknown/Complex
+[1, 0, 1, 2, 0, 0, 0, 0, 0] : Unknown/Complex
+[1, 0, 1, 2, 0, 0, 0, 0, 1] : Unknown/Complex
+[1, 0, 1, 2, 0, 0, 0, 1, 0] : Unknown/Complex
+[1, 0, 1, 2, 0, 0, 0, 1, 1] : Unknown/Complex
+[1, 0, 1, 2, 0, 0, 0, 2, 0] : Unknown/Complex
+[1, 0, 1, 2, 0, 0, 0, 2, 1] : Unknown/Complex
+[1, 0, 1, 2, 0, 0, 1, 0, 0] : Unknown/Complex
+[1, 0, 1, 2, 0, 0, 1, 1, 0] : Unknown/Complex
+[1, 0, 1, 2, 0, 0, 1, 1, 1] : Unknown/Complex
+[1, 0, 1, 2, 0, 0, 1, 2, 0] : Unknown/Complex
+[1, 0, 1, 2, 0, 0, 2, 0, 0] : (((p ⊕ 1) → (q ⊕ q)) → (¬p ⊗ (q ⊗ 1)))
+[1, 0, 1, 2, 0, 0, 2, 0, 1] : Unknown/Complex
+[1, 0, 1, 2, 0, 0, 2, 1, 0] : (((p → q) ⊗ (q ⊕ 1)) → (¬p ⊗ (q ⊗ 1)))
+[1, 0, 1, 2, 0, 0, 2, 1, 1] : Unknown/Complex
+[1, 0, 1, 2, 0, 0, 2, 2, 0] : Unknown/Complex
+[1, 0, 1, 2, 0, 0, 2, 2, 1] : Unknown/Complex
+[1, 0, 1, 2, 0, 1, 0, 0, 0] : Unknown/Complex
+[1, 0, 1, 2, 0, 1, 0, 0, 1] : Unknown/Complex
+[1, 0, 1, 2, 0, 1, 0, 1, 0] : Unknown/Complex
+[1, 0, 1, 2, 0, 1, 0, 1, 1] : Unknown/Complex
+[1, 0, 1, 2, 0, 1, 0, 2, 0] : Unknown/Complex
+[1, 0, 1, 2, 0, 1, 0, 2, 1] : Unknown/Complex
+[1, 0, 1, 2, 0, 1, 1, 0, 0] : Unknown/Complex
+[1, 0, 1, 2, 0, 1, 1, 0, 1] : ((p ∨ (p → q)) → ((q ⊕ 1) → (q ⊗ 1)))
+[1, 0, 1, 2, 0, 1, 1, 1, 0] : Unknown/Complex
+[1, 0, 1, 2, 0, 1, 1, 1, 1] : Unknown/Complex
+[1, 0, 1, 2, 0, 1, 1, 2, 0] : Unknown/Complex
+[1, 0, 1, 2, 0, 1, 1, 2, 1] : Unknown/Complex
+[1, 0, 1, 2, 0, 1, 2, 0, 0] : (((p ⊕ 1) → (q ⊕ q)) → (¬p ∧ (q ⊗ 1)))
+[1, 0, 1, 2, 0, 1, 2, 0, 1] : ((p ⊕ 1) ∧ ((q ⊕ q) → (q ⊗ 1)))
+[1, 0, 1, 2, 0, 1, 2, 1, 0] : (((p → q) ⊗ (q ⊕ 1)) → (¬p ∧ (q ⊗ 1)))
+[1, 0, 1, 2, 0, 1, 2, 1, 1] : ((q ∨ ¬q) ⊗ ((p → q) → 1))
+[1, 0, 1, 2, 0, 1, 2, 2, 0] : Unknown/Complex
+[1, 0, 1, 2, 0, 1, 2, 2, 1] : ((¬q ∨ (p ∨ q)) ⊗ ((p → q) → 1))
+[1, 0, 1, 2, 0, 2, 0, 0, 0] : Unknown/Complex
+[1, 0, 1, 2, 0, 2, 0, 0, 1] : Unknown/Complex
+[1, 0, 1, 2, 0, 2, 0, 1, 0] : Unknown/Complex
+[1, 0, 1, 2, 0, 2, 0, 1, 1] : Unknown/Complex
+[1, 0, 1, 2, 0, 2, 0, 2, 0] : Unknown/Complex
+[1, 0, 1, 2, 0, 2, 0, 2, 1] : Unknown/Complex
+[1, 0, 1, 2, 0, 2, 1, 0, 0] : Unknown/Complex
+[1, 0, 1, 2, 0, 2, 1, 1, 0] : Unknown/Complex
+[1, 0, 1, 2, 0, 2, 1, 1, 1] : Unknown/Complex
+[1, 0, 1, 2, 0, 2, 1, 2, 0] : Unknown/Complex
+[1, 0, 1, 2, 0, 2, 2, 0, 0] : Unknown/Complex
+[1, 0, 1, 2, 0, 2, 2, 0, 1] : Unknown/Complex
+[1, 0, 1, 2, 0, 2, 2, 1, 0] : Unknown/Complex
+[1, 0, 1, 2, 0, 2, 2, 1, 1] : Unknown/Complex
+[1, 0, 1, 2, 0, 2, 2, 2, 0] : Unknown/Complex
+[1, 0, 1, 2, 0, 2, 2, 2, 1] : Unknown/Complex
+[1, 0, 1, 2, 2, 0, 0, 0, 0] : Unknown/Complex
+[1, 0, 1, 2, 2, 0, 0, 0, 1] : Unknown/Complex
+[1, 0, 1, 2, 2, 0, 0, 1, 0] : Unknown/Complex
+[1, 0, 1, 2, 2, 0, 0, 1, 1] : Unknown/Complex
+[1, 0, 1, 2, 2, 0, 0, 2, 0] : Unknown/Complex
+[1, 0, 1, 2, 2, 0, 0, 2, 1] : Unknown/Complex
+[1, 0, 1, 2, 2, 0, 1, 0, 0] : Unknown/Complex
+[1, 0, 1, 2, 2, 0, 1, 1, 0] : Unknown/Complex
+[1, 0, 1, 2, 2, 0, 1, 1, 1] : Unknown/Complex
+[1, 0, 1, 2, 2, 0, 1, 2, 0] : Unknown/Complex
+[1, 0, 1, 2, 2, 0, 2, 0, 0] : Unknown/Complex
+[1, 0, 1, 2, 2, 0, 2, 0, 1] : Unknown/Complex
+[1, 0, 1, 2, 2, 0, 2, 1, 0] : Unknown/Complex
+[1, 0, 1, 2, 2, 0, 2, 1, 1] : Unknown/Complex
+[1, 0, 1, 2, 2, 0, 2, 2, 0] : Unknown/Complex
+[1, 0, 1, 2, 2, 0, 2, 2, 1] : Unknown/Complex
+[1, 0, 1, 2, 2, 1, 0, 0, 0] : Unknown/Complex
+[1, 0, 1, 2, 2, 1, 0, 0, 1] : Unknown/Complex
+[1, 0, 1, 2, 2, 1, 0, 1, 0] : Unknown/Complex
+[1, 0, 1, 2, 2, 1, 0, 2, 0] : Unknown/Complex
+[1, 0, 1, 2, 2, 1, 1, 0, 0] : Unknown/Complex
+[1, 0, 1, 2, 2, 1, 1, 0, 1] : Unknown/Complex
+[1, 0, 1, 2, 2, 1, 1, 1, 0] : Unknown/Complex
+[1, 0, 1, 2, 2, 1, 1, 2, 0] : Unknown/Complex
+[1, 0, 1, 2, 2, 1, 2, 0, 1] : Unknown/Complex
+[1, 0, 1, 2, 2, 1, 2, 1, 0] : (((p ⊕ q) → (p ∨ 1)) → (¬q ⊗ (p ⊕ 1)))
+[1, 0, 1, 2, 2, 1, 2, 2, 0] : Unknown/Complex
+[1, 0, 1, 2, 2, 2, 0, 0, 0] : Unknown/Complex
+[1, 0, 1, 2, 2, 2, 0, 0, 1] : Unknown/Complex
+[1, 0, 1, 2, 2, 2, 0, 1, 0] : Unknown/Complex
+[1, 0, 1, 2, 2, 2, 0, 2, 0] : Unknown/Complex
+[1, 0, 1, 2, 2, 2, 1, 0, 0] : Unknown/Complex
+[1, 0, 1, 2, 2, 2, 1, 1, 0] : Unknown/Complex
+[1, 0, 1, 2, 2, 2, 1, 2, 0] : Unknown/Complex
+[1, 0, 1, 2, 2, 2, 2, 0, 0] : Unknown/Complex
+[1, 0, 1, 2, 2, 2, 2, 0, 1] : Unknown/Complex
+[1, 0, 1, 2, 2, 2, 2, 1, 0] : Unknown/Complex
+[1, 0, 1, 2, 2, 2, 2, 2, 0] : Unknown/Complex
+[1, 0, 2, 0, 2, 0, 0, 0, 0] : Unknown/Complex
+[1, 0, 2, 0, 2, 0, 0, 0, 1] : Unknown/Complex
+[1, 0, 2, 0, 2, 0, 0, 1, 0] : Unknown/Complex
+[1, 0, 2, 0, 2, 0, 0, 1, 1] : Unknown/Complex
+[1, 0, 2, 0, 2, 0, 0, 2, 0] : Unknown/Complex
+[1, 0, 2, 0, 2, 0, 0, 2, 1] : Unknown/Complex
+[1, 0, 2, 0, 2, 0, 1, 0, 0] : Unknown/Complex
+[1, 0, 2, 0, 2, 0, 1, 0, 1] : Unknown/Complex
+[1, 0, 2, 0, 2, 0, 1, 1, 0] : Unknown/Complex
+[1, 0, 2, 0, 2, 0, 1, 1, 1] : Unknown/Complex
+[1, 0, 2, 0, 2, 0, 1, 2, 0] : Unknown/Complex
+[1, 0, 2, 0, 2, 0, 1, 2, 1] : Unknown/Complex
+[1, 0, 2, 0, 2, 0, 2, 0, 0] : Unknown/Complex
+[1, 0, 2, 0, 2, 0, 2, 0, 1] : Unknown/Complex
+[1, 0, 2, 0, 2, 0, 2, 1, 0] : Unknown/Complex
+[1, 0, 2, 0, 2, 0, 2, 1, 1] : Unknown/Complex
+[1, 0, 2, 0, 2, 0, 2, 2, 0] : Unknown/Complex
+[1, 0, 2, 0, 2, 0, 2, 2, 1] : Unknown/Complex
+[1, 0, 2, 0, 2, 1, 0, 0, 0] : Unknown/Complex
+[1, 0, 2, 0, 2, 1, 0, 0, 1] : Unknown/Complex
+[1, 0, 2, 0, 2, 1, 0, 1, 0] : Unknown/Complex
+[1, 0, 2, 0, 2, 1, 0, 2, 0] : Unknown/Complex
+[1, 0, 2, 0, 2, 1, 1, 0, 0] : Unknown/Complex
+[1, 0, 2, 0, 2, 1, 1, 0, 1] : Unknown/Complex
+[1, 0, 2, 0, 2, 1, 1, 1, 0] : Unknown/Complex
+[1, 0, 2, 0, 2, 1, 1, 2, 0] : Unknown/Complex
+[1, 0, 2, 0, 2, 1, 2, 0, 0] : Unknown/Complex
+[1, 0, 2, 0, 2, 1, 2, 0, 1] : Unknown/Complex
+[1, 0, 2, 0, 2, 1, 2, 2, 0] : Unknown/Complex
+[1, 0, 2, 0, 2, 2, 0, 0, 0] : Unknown/Complex
+[1, 0, 2, 0, 2, 2, 0, 0, 1] : Unknown/Complex
+[1, 0, 2, 0, 2, 2, 0, 1, 0] : Unknown/Complex
+[1, 0, 2, 0, 2, 2, 0, 2, 0] : Unknown/Complex
+[1, 0, 2, 0, 2, 2, 1, 0, 0] : Unknown/Complex
+[1, 0, 2, 0, 2, 2, 1, 0, 1] : Unknown/Complex
+[1, 0, 2, 0, 2, 2, 1, 1, 0] : Unknown/Complex
+[1, 0, 2, 0, 2, 2, 1, 2, 0] : Unknown/Complex
+[1, 0, 2, 0, 2, 2, 2, 0, 0] : Unknown/Complex
+[1, 0, 2, 0, 2, 2, 2, 0, 1] : Unknown/Complex
+[1, 0, 2, 0, 2, 2, 2, 1, 0] : Unknown/Complex
+[1, 0, 2, 0, 2, 2, 2, 2, 0] : Unknown/Complex
+[1, 0, 2, 1, 2, 0, 0, 0, 0] : Unknown/Complex
+[1, 0, 2, 1, 2, 0, 0, 0, 1] : Unknown/Complex
+[1, 0, 2, 1, 2, 0, 0, 1, 0] : Unknown/Complex
+[1, 0, 2, 1, 2, 0, 0, 1, 1] : Unknown/Complex
+[1, 0, 2, 1, 2, 0, 0, 2, 0] : Unknown/Complex
+[1, 0, 2, 1, 2, 0, 0, 2, 1] : Unknown/Complex
+[1, 0, 2, 1, 2, 0, 1, 0, 0] : Unknown/Complex
+[1, 0, 2, 1, 2, 0, 1, 0, 1] : Unknown/Complex
+[1, 0, 2, 1, 2, 0, 1, 1, 0] : Unknown/Complex
+[1, 0, 2, 1, 2, 0, 1, 1, 1] : Unknown/Complex
+[1, 0, 2, 1, 2, 0, 1, 2, 0] : Unknown/Complex
+[1, 0, 2, 1, 2, 0, 1, 2, 1] : Unknown/Complex
+[1, 0, 2, 1, 2, 0, 2, 0, 0] : Unknown/Complex
+[1, 0, 2, 1, 2, 0, 2, 0, 1] : Unknown/Complex
+[1, 0, 2, 1, 2, 0, 2, 1, 0] : Unknown/Complex
+[1, 0, 2, 1, 2, 0, 2, 1, 1] : Unknown/Complex
+[1, 0, 2, 1, 2, 0, 2, 2, 0] : Unknown/Complex
+[1, 0, 2, 1, 2, 0, 2, 2, 1] : Unknown/Complex
+[1, 0, 2, 1, 2, 1, 0, 0, 0] : Unknown/Complex
+[1, 0, 2, 1, 2, 1, 0, 0, 1] : Unknown/Complex
+[1, 0, 2, 1, 2, 1, 0, 1, 0] : Unknown/Complex
+[1, 0, 2, 1, 2, 1, 0, 2, 0] : Unknown/Complex
+[1, 0, 2, 1, 2, 1, 1, 0, 0] : Unknown/Complex
+[1, 0, 2, 1, 2, 1, 1, 0, 1] : Unknown/Complex
+[1, 0, 2, 1, 2, 1, 1, 1, 0] : Unknown/Complex
+[1, 0, 2, 1, 2, 1, 1, 2, 0] : Unknown/Complex
+[1, 0, 2, 1, 2, 1, 2, 0, 0] : Unknown/Complex
+[1, 0, 2, 1, 2, 1, 2, 0, 1] : Unknown/Complex
+[1, 0, 2, 1, 2, 1, 2, 1, 0] : Unknown/Complex
+[1, 0, 2, 1, 2, 1, 2, 2, 0] : Unknown/Complex
+[1, 0, 2, 1, 2, 2, 0, 0, 0] : Unknown/Complex
+[1, 0, 2, 1, 2, 2, 0, 0, 1] : Unknown/Complex
+[1, 0, 2, 1, 2, 2, 0, 1, 0] : Unknown/Complex
+[1, 0, 2, 1, 2, 2, 0, 2, 0] : Unknown/Complex
+[1, 0, 2, 1, 2, 2, 1, 0, 0] : Unknown/Complex
+[1, 0, 2, 1, 2, 2, 1, 0, 1] : Unknown/Complex
+[1, 0, 2, 1, 2, 2, 1, 1, 0] : Unknown/Complex
+[1, 0, 2, 1, 2, 2, 1, 2, 0] : Unknown/Complex
+[1, 0, 2, 1, 2, 2, 2, 0, 0] : Unknown/Complex
+[1, 0, 2, 1, 2, 2, 2, 0, 1] : Unknown/Complex
+[1, 0, 2, 1, 2, 2, 2, 1, 0] : Unknown/Complex
+[1, 0, 2, 1, 2, 2, 2, 2, 0] : Unknown/Complex
+[1, 0, 2, 2, 0, 0, 0, 0, 0] : Unknown/Complex
+[1, 0, 2, 2, 0, 0, 0, 0, 1] : Unknown/Complex
+[1, 0, 2, 2, 0, 0, 0, 1, 0] : Unknown/Complex
+[1, 0, 2, 2, 0, 0, 0, 1, 1] : Unknown/Complex
+[1, 0, 2, 2, 0, 0, 0, 2, 0] : Unknown/Complex
+[1, 0, 2, 2, 0, 0, 0, 2, 1] : Unknown/Complex
+[1, 0, 2, 2, 0, 0, 1, 0, 0] : Unknown/Complex
+[1, 0, 2, 2, 0, 0, 1, 0, 1] : Unknown/Complex
+[1, 0, 2, 2, 0, 0, 1, 1, 0] : Unknown/Complex
+[1, 0, 2, 2, 0, 0, 1, 1, 1] : Unknown/Complex
+[1, 0, 2, 2, 0, 0, 1, 2, 0] : Unknown/Complex
+[1, 0, 2, 2, 0, 0, 1, 2, 1] : Unknown/Complex
+[1, 0, 2, 2, 0, 0, 2, 0, 0] : Unknown/Complex
+[1, 0, 2, 2, 0, 0, 2, 0, 1] : Unknown/Complex
+[1, 0, 2, 2, 0, 0, 2, 1, 0] : Unknown/Complex
+[1, 0, 2, 2, 0, 0, 2, 1, 1] : Unknown/Complex
+[1, 0, 2, 2, 0, 0, 2, 2, 0] : Unknown/Complex
+[1, 0, 2, 2, 0, 0, 2, 2, 1] : Unknown/Complex
+[1, 0, 2, 2, 0, 1, 0, 0, 0] : Unknown/Complex
+[1, 0, 2, 2, 0, 1, 0, 0, 1] : Unknown/Complex
+[1, 0, 2, 2, 0, 1, 0, 1, 0] : Unknown/Complex
+[1, 0, 2, 2, 0, 1, 0, 1, 1] : Unknown/Complex
+[1, 0, 2, 2, 0, 1, 0, 2, 0] : Unknown/Complex
+[1, 0, 2, 2, 0, 1, 0, 2, 1] : Unknown/Complex
+[1, 0, 2, 2, 0, 1, 1, 0, 0] : Unknown/Complex
+[1, 0, 2, 2, 0, 1, 1, 0, 1] : Unknown/Complex
+[1, 0, 2, 2, 0, 1, 1, 1, 0] : Unknown/Complex
+[1, 0, 2, 2, 0, 1, 1, 1, 1] : Unknown/Complex
+[1, 0, 2, 2, 0, 1, 1, 2, 0] : Unknown/Complex
+[1, 0, 2, 2, 0, 1, 1, 2, 1] : Unknown/Complex
+[1, 0, 2, 2, 0, 1, 2, 0, 0] : (((p ⊕ 1) → (q ⊕ q)) → (¬p ⊗ (q ⊗ q)))
+[1, 0, 2, 2, 0, 1, 2, 0, 1] : Unknown/Complex
+[1, 0, 2, 2, 0, 1, 2, 1, 0] : (((p → q) ⊗ (q ⊕ 1)) → (¬p ⊗ (q ⊗ q)))
+[1, 0, 2, 2, 0, 1, 2, 1, 1] : Unknown/Complex
+[1, 0, 2, 2, 0, 1, 2, 2, 0] : Unknown/Complex
+[1, 0, 2, 2, 0, 1, 2, 2, 1] : Unknown/Complex
+[1, 0, 2, 2, 0, 2, 0, 0, 0] : Unknown/Complex
+[1, 0, 2, 2, 0, 2, 0, 0, 1] : Unknown/Complex
+[1, 0, 2, 2, 0, 2, 0, 1, 0] : Unknown/Complex
+[1, 0, 2, 2, 0, 2, 0, 1, 1] : Unknown/Complex
+[1, 0, 2, 2, 0, 2, 0, 2, 0] : Unknown/Complex
+[1, 0, 2, 2, 0, 2, 0, 2, 1] : Unknown/Complex
+[1, 0, 2, 2, 0, 2, 1, 0, 0] : Unknown/Complex
+[1, 0, 2, 2, 0, 2, 1, 0, 1] : Unknown/Complex
+[1, 0, 2, 2, 0, 2, 1, 1, 0] : Unknown/Complex
+[1, 0, 2, 2, 0, 2, 1, 1, 1] : Unknown/Complex
+[1, 0, 2, 2, 0, 2, 1, 2, 0] : Unknown/Complex
+[1, 0, 2, 2, 0, 2, 1, 2, 1] : Unknown/Complex
+[1, 0, 2, 2, 0, 2, 2, 0, 0] : Unknown/Complex
+[1, 0, 2, 2, 0, 2, 2, 0, 1] : (((p ⊕ 1) → (q ⊕ q)) → ((p → 1) ⊗ (q ⊗ q)))
+[1, 0, 2, 2, 0, 2, 2, 1, 0] : Unknown/Complex
+[1, 0, 2, 2, 0, 2, 2, 1, 1] : (((p → q) ⊗ (q ⊕ 1)) → ((p → 1) ⊗ (q ⊗ q)))
+[1, 0, 2, 2, 0, 2, 2, 2, 0] : Unknown/Complex
+[1, 0, 2, 2, 0, 2, 2, 2, 1] : Unknown/Complex
+[1, 0, 2, 2, 2, 0, 0, 0, 0] : Unknown/Complex
+[1, 0, 2, 2, 2, 0, 0, 0, 1] : Unknown/Complex
+[1, 0, 2, 2, 2, 0, 0, 1, 0] : Unknown/Complex
+[1, 0, 2, 2, 2, 0, 0, 1, 1] : Unknown/Complex
+[1, 0, 2, 2, 2, 0, 0, 2, 0] : Unknown/Complex
+[1, 0, 2, 2, 2, 0, 0, 2, 1] : Unknown/Complex
+[1, 0, 2, 2, 2, 0, 1, 0, 0] : Unknown/Complex
+[1, 0, 2, 2, 2, 0, 1, 0, 1] : Unknown/Complex
+[1, 0, 2, 2, 2, 0, 1, 1, 0] : Unknown/Complex
+[1, 0, 2, 2, 2, 0, 1, 1, 1] : Unknown/Complex
+[1, 0, 2, 2, 2, 0, 1, 2, 0] : Unknown/Complex
+[1, 0, 2, 2, 2, 0, 1, 2, 1] : Unknown/Complex
+[1, 0, 2, 2, 2, 0, 2, 0, 0] : Unknown/Complex
+[1, 0, 2, 2, 2, 0, 2, 0, 1] : Unknown/Complex
+[1, 0, 2, 2, 2, 0, 2, 1, 0] : Unknown/Complex
+[1, 0, 2, 2, 2, 0, 2, 1, 1] : Unknown/Complex
+[1, 0, 2, 2, 2, 0, 2, 2, 0] : Unknown/Complex
+[1, 0, 2, 2, 2, 0, 2, 2, 1] : Unknown/Complex
+[1, 0, 2, 2, 2, 1, 0, 0, 0] : Unknown/Complex
+[1, 0, 2, 2, 2, 1, 0, 0, 1] : Unknown/Complex
+[1, 0, 2, 2, 2, 1, 0, 1, 0] : Unknown/Complex
+[1, 0, 2, 2, 2, 1, 0, 2, 0] : Unknown/Complex
+[1, 0, 2, 2, 2, 1, 1, 0, 0] : Unknown/Complex
+[1, 0, 2, 2, 2, 1, 1, 0, 1] : Unknown/Complex
+[1, 0, 2, 2, 2, 1, 1, 1, 0] : Unknown/Complex
+[1, 0, 2, 2, 2, 1, 1, 2, 0] : Unknown/Complex
+[1, 0, 2, 2, 2, 1, 2, 0, 0] : Unknown/Complex
+[1, 0, 2, 2, 2, 1, 2, 0, 1] : Unknown/Complex
+[1, 0, 2, 2, 2, 1, 2, 1, 0] : Unknown/Complex
+[1, 0, 2, 2, 2, 1, 2, 2, 0] : Unknown/Complex
+[1, 0, 2, 2, 2, 2, 0, 0, 0] : Unknown/Complex
+[1, 0, 2, 2, 2, 2, 0, 0, 1] : Unknown/Complex
+[1, 0, 2, 2, 2, 2, 0, 1, 0] : Unknown/Complex
+[1, 0, 2, 2, 2, 2, 0, 2, 0] : Unknown/Complex
+[1, 0, 2, 2, 2, 2, 1, 0, 0] : Unknown/Complex
+[1, 0, 2, 2, 2, 2, 1, 0, 1] : Unknown/Complex
+[1, 0, 2, 2, 2, 2, 1, 1, 0] : Unknown/Complex
+[1, 0, 2, 2, 2, 2, 1, 2, 0] : Unknown/Complex
+[1, 0, 2, 2, 2, 2, 2, 0, 0] : Unknown/Complex
+[1, 0, 2, 2, 2, 2, 2, 0, 1] : Unknown/Complex
+[1, 0, 2, 2, 2, 2, 2, 1, 0] : Unknown/Complex
+[1, 0, 2, 2, 2, 2, 2, 2, 0] : Unknown/Complex
+[1, 1, 0, 0, 2, 0, 0, 0, 0] : Unknown/Complex
+[1, 1, 0, 0, 2, 0, 0, 0, 1] : Unknown/Complex
+[1, 1, 0, 0, 2, 0, 0, 1, 0] : (((p → q) → (q ∨ 1)) → (¬q ∧ (p ∧ q)))
+[1, 1, 0, 0, 2, 0, 0, 1, 1] : (((p → q) ⊗ (q → p)) ⊗ ((q → 1) ⊗ (q ⊕ 1)))
+[1, 1, 0, 0, 2, 0, 0, 2, 0] : Unknown/Complex
+[1, 1, 0, 0, 2, 0, 0, 2, 1] : (((p ⊕ 1) → (q ⊕ q)) ⊗ ((q → p) ⊗ (q → 1)))
+[1, 1, 0, 0, 2, 0, 1, 0, 0] : Unknown/Complex
+[1, 1, 0, 0, 2, 0, 1, 0, 1] : Unknown/Complex
+[1, 1, 0, 0, 2, 0, 1, 1, 0] : Unknown/Complex
+[1, 1, 0, 0, 2, 0, 1, 1, 1] : Unknown/Complex
+[1, 1, 0, 0, 2, 0, 1, 2, 0] : Unknown/Complex
+[1, 1, 0, 0, 2, 0, 1, 2, 1] : Unknown/Complex
+[1, 1, 0, 0, 2, 0, 2, 0, 0] : Unknown/Complex
+[1, 1, 0, 0, 2, 0, 2, 0, 1] : Unknown/Complex
+[1, 1, 0, 0, 2, 0, 2, 1, 0] : Unknown/Complex
+[1, 1, 0, 0, 2, 0, 2, 1, 1] : Unknown/Complex
+[1, 1, 0, 0, 2, 0, 2, 2, 0] : Unknown/Complex
+[1, 1, 0, 0, 2, 0, 2, 2, 1] : Unknown/Complex
+[1, 1, 0, 0, 2, 1, 0, 0, 0] : (((p → q) → (q ∨ 1)) → (¬p ∧ (p ∧ q)))
+[1, 1, 0, 0, 2, 1, 0, 0, 1] : (((p → q) ⊗ (p → q)) ⊗ ((p ⊕ 1) ⊗ (q → 1)))
+[1, 1, 0, 0, 2, 1, 0, 1, 0] : Unknown/Complex
+[1, 1, 0, 0, 2, 1, 0, 2, 0] : Unknown/Complex
+[1, 1, 0, 0, 2, 1, 1, 0, 0] : Unknown/Complex
+[1, 1, 0, 0, 2, 1, 1, 0, 1] : Unknown/Complex
+[1, 1, 0, 0, 2, 1, 1, 1, 0] : Unknown/Complex
+[1, 1, 0, 0, 2, 1, 1, 2, 0] : Unknown/Complex
+[1, 1, 0, 0, 2, 1, 2, 0, 0] : Unknown/Complex
+[1, 1, 0, 0, 2, 1, 2, 0, 1] : Unknown/Complex
+[1, 1, 0, 0, 2, 1, 2, 1, 0] : Unknown/Complex
+[1, 1, 0, 0, 2, 1, 2, 2, 0] : Unknown/Complex
+[1, 1, 0, 0, 2, 2, 0, 0, 0] : Unknown/Complex
+[1, 1, 0, 0, 2, 2, 0, 0, 1] : Unknown/Complex
+[1, 1, 0, 0, 2, 2, 0, 1, 0] : Unknown/Complex
+[1, 1, 0, 0, 2, 2, 0, 2, 0] : Unknown/Complex
+[1, 1, 0, 0, 2, 2, 1, 0, 0] : Unknown/Complex
+[1, 1, 0, 0, 2, 2, 1, 0, 1] : Unknown/Complex
+[1, 1, 0, 0, 2, 2, 1, 1, 0] : Unknown/Complex
+[1, 1, 0, 0, 2, 2, 1, 2, 0] : Unknown/Complex
+[1, 1, 0, 0, 2, 2, 2, 0, 0] : Unknown/Complex
+[1, 1, 0, 0, 2, 2, 2, 0, 1] : Unknown/Complex
+[1, 1, 0, 0, 2, 2, 2, 1, 0] : Unknown/Complex
+[1, 1, 0, 0, 2, 2, 2, 2, 0] : Unknown/Complex
+[1, 1, 0, 1, 2, 0, 0, 0, 0] : (((p → q) ⊗ (p ⊕ 1)) ⊗ ((p ∨ q) → ¬q))
+[1, 1, 0, 1, 2, 0, 0, 0, 1] : Unknown/Complex
+[1, 1, 0, 1, 2, 0, 0, 1, 0] : ((q → ¬q) ⊗ ((p → q) ⊗ (p ⊕ 1)))
+[1, 1, 0, 1, 2, 0, 0, 1, 1] : ((p ∨ (q ∨ 1)) → ((p ∧ q) ⊗ (q → 1)))
+[1, 1, 0, 1, 2, 0, 0, 2, 0] : Unknown/Complex
+[1, 1, 0, 1, 2, 0, 0, 2, 1] : (((p ∨ 1) → (q ⊕ q)) ⊗ ((q → p) ⊗ (q → 1)))
+[1, 1, 0, 1, 2, 0, 1, 0, 0] : Unknown/Complex
+[1, 1, 0, 1, 2, 0, 1, 0, 1] : Unknown/Complex
+[1, 1, 0, 1, 2, 0, 1, 1, 0] : ((p → ¬q) ⊗ ((q → p) ⊗ (q ⊕ 1)))
+[1, 1, 0, 1, 2, 0, 1, 1, 1] : ((¬q ∨ (p ∨ q)) → (1 ⊗ (q → p)))
+[1, 1, 0, 1, 2, 0, 1, 2, 0] : ((q ∨ 1) → (¬q ∧ (p ∧ q)))
+[1, 1, 0, 1, 2, 0, 1, 2, 1] : ((q ∧ ¬q) ⊕ (1 ⊗ (q → p)))
+[1, 1, 0, 1, 2, 0, 2, 0, 0] : Unknown/Complex
+[1, 1, 0, 1, 2, 0, 2, 0, 1] : Unknown/Complex
+[1, 1, 0, 1, 2, 0, 2, 1, 0] : ((1 ∨ (p ⊕ q)) ⊗ ((p ∨ q) → ¬q))
+[1, 1, 0, 1, 2, 0, 2, 1, 1] : Unknown/Complex
+[1, 1, 0, 1, 2, 0, 2, 2, 0] : ((q → ¬q) ⊗ (1 ∨ (p ⊕ q)))
+[1, 1, 0, 1, 2, 0, 2, 2, 1] : ((p ∨ (q ⊕ 1)) ⊗ ((q → p) ⊗ (q → 1)))
+[1, 1, 0, 1, 2, 1, 0, 0, 0] : ((p → ¬p) ⊗ ((q → p) ⊗ (q ⊕ 1)))
+[1, 1, 0, 1, 2, 1, 0, 0, 1] : ((p ∨ (q ∨ 1)) → ((p → q) ⊗ (p ∧ 1)))
+[1, 1, 0, 1, 2, 1, 0, 1, 0] : ((p → (q ∧ 1)) ⊗ ((p ⊕ 1) ⊗ (q → 1)))
+[1, 1, 0, 1, 2, 1, 0, 2, 0] : Unknown/Complex
+[1, 1, 0, 1, 2, 1, 1, 0, 0] : (((p ⊗ q) ⊕ (q ∨ 1)) → (¬p ∧ (p ∧ q)))
+[1, 1, 0, 1, 2, 1, 1, 0, 1] : (((p ⊗ q) ⊕ (q ∨ 1)) → ((p → q) ⊗ (p ∧ 1)))
+[1, 1, 0, 1, 2, 1, 1, 1, 0] : ((q ∨ 1) → (¬p ∧ (p ∧ q)))
+[1, 1, 0, 1, 2, 1, 1, 2, 0] : (((p ⊗ q) → ¬q) ∧ ((q → p) ⊗ (q ⊕ 1)))
+[1, 1, 0, 1, 2, 1, 2, 0, 0] : Unknown/Complex
+[1, 1, 0, 1, 2, 1, 2, 0, 1] : Unknown/Complex
+[1, 1, 0, 1, 2, 1, 2, 1, 0] : ((¬p ∧ (p ∧ q)) ⊕ (¬q ∧ (p ∨ 1)))
+[1, 1, 0, 1, 2, 1, 2, 2, 0] : (((p ∨ 1) → (q ⊗ q)) → (¬p ∧ (p ∧ q)))
+[1, 1, 0, 1, 2, 2, 0, 0, 0] : Unknown/Complex
+[1, 1, 0, 1, 2, 2, 0, 0, 1] : (((p → q) ⊗ (p → 1)) ⊗ ((q ∨ 1) → (p ⊕ p)))
+[1, 1, 0, 1, 2, 2, 0, 1, 0] : Unknown/Complex
+[1, 1, 0, 1, 2, 2, 1, 0, 0] : Unknown/Complex
+[1, 1, 0, 1, 2, 2, 1, 0, 1] : Unknown/Complex
+[1, 1, 0, 1, 2, 2, 1, 1, 0] : Unknown/Complex
+[1, 1, 0, 1, 2, 2, 1, 2, 0] : Unknown/Complex
+[1, 1, 0, 1, 2, 2, 2, 0, 0] : Unknown/Complex
+[1, 1, 0, 1, 2, 2, 2, 0, 1] : Unknown/Complex
+[1, 1, 0, 1, 2, 2, 2, 1, 0] : Unknown/Complex
+[1, 1, 0, 1, 2, 2, 2, 2, 0] : Unknown/Complex
+[1, 1, 0, 2, 0, 0, 0, 0, 0] : ((¬q ∧ (p ⊕ 1)) ⊗ ((p ⊕ q) → ¬p))
+[1, 1, 0, 2, 0, 0, 0, 0, 1] : Unknown/Complex
+[1, 1, 0, 2, 0, 0, 0, 1, 0] : Unknown/Complex
+[1, 1, 0, 2, 0, 0, 0, 1, 1] : Unknown/Complex
+[1, 1, 0, 2, 0, 0, 0, 2, 0] : Unknown/Complex
+[1, 1, 0, 2, 0, 0, 0, 2, 1] : Unknown/Complex
+[1, 1, 0, 2, 0, 0, 1, 0, 0] : ((1 ∨ (p ⊕ q)) → (¬q ⊗ (p ∧ 1)))
+[1, 1, 0, 2, 0, 0, 1, 0, 1] : Unknown/Complex
+[1, 1, 0, 2, 0, 0, 1, 1, 0] : (((p → q) → 1) ⊗ ((p ⊕ q) → 1))
+[1, 1, 0, 2, 0, 0, 1, 1, 1] : (((p → q) → (p ∨ 1)) ⊗ ((p ⊕ q) → 1))
+[1, 1, 0, 2, 0, 0, 1, 2, 0] : Unknown/Complex
+[1, 1, 0, 2, 0, 0, 1, 2, 1] : Unknown/Complex
+[1, 1, 0, 2, 0, 0, 2, 0, 0] : ((¬p ∨ ¬q) ⊗ (¬q ∧ (p ⊕ 1)))
+[1, 1, 0, 2, 0, 0, 2, 0, 1] : Unknown/Complex
+[1, 1, 0, 2, 0, 0, 2, 1, 0] : ((1 ∨ (p ⊕ q)) → (p ⊗ ¬q))
+[1, 1, 0, 2, 0, 0, 2, 1, 1] : Unknown/Complex
+[1, 1, 0, 2, 0, 0, 2, 2, 0] : Unknown/Complex
+[1, 1, 0, 2, 0, 0, 2, 2, 1] : ((1 ∨ (p ⊕ q)) → ((p → q) → (p ⊗ 1)))
+[1, 1, 0, 2, 0, 1, 0, 0, 0] : Unknown/Complex
+[1, 1, 0, 2, 0, 1, 0, 0, 1] : Unknown/Complex
+[1, 1, 0, 2, 0, 1, 0, 1, 0] : Unknown/Complex
+[1, 1, 0, 2, 0, 1, 0, 1, 1] : Unknown/Complex
+[1, 1, 0, 2, 0, 1, 0, 2, 0] : Unknown/Complex
+[1, 1, 0, 2, 0, 1, 0, 2, 1] : Unknown/Complex
+[1, 1, 0, 2, 0, 1, 1, 0, 0] : Unknown/Complex
+[1, 1, 0, 2, 0, 1, 1, 0, 1] : Unknown/Complex
+[1, 1, 0, 2, 0, 1, 1, 1, 0] : Unknown/Complex
+[1, 1, 0, 2, 0, 1, 1, 1, 1] : Unknown/Complex
+[1, 1, 0, 2, 0, 1, 1, 2, 0] : Unknown/Complex
+[1, 1, 0, 2, 0, 1, 1, 2, 1] : Unknown/Complex
+[1, 1, 0, 2, 0, 1, 2, 0, 0] : Unknown/Complex
+[1, 1, 0, 2, 0, 1, 2, 0, 1] : Unknown/Complex
+[1, 1, 0, 2, 0, 1, 2, 1, 0] : Unknown/Complex
+[1, 1, 0, 2, 0, 1, 2, 1, 1] : Unknown/Complex
+[1, 1, 0, 2, 0, 1, 2, 2, 0] : Unknown/Complex
+[1, 1, 0, 2, 0, 1, 2, 2, 1] : Unknown/Complex
+[1, 1, 0, 2, 0, 2, 0, 0, 0] : Unknown/Complex
+[1, 1, 0, 2, 0, 2, 0, 0, 1] : Unknown/Complex
+[1, 1, 0, 2, 0, 2, 0, 1, 0] : Unknown/Complex
+[1, 1, 0, 2, 0, 2, 0, 1, 1] : Unknown/Complex
+[1, 1, 0, 2, 0, 2, 0, 2, 0] : Unknown/Complex
+[1, 1, 0, 2, 0, 2, 0, 2, 1] : Unknown/Complex
+[1, 1, 0, 2, 0, 2, 1, 0, 0] : Unknown/Complex
+[1, 1, 0, 2, 0, 2, 1, 0, 1] : Unknown/Complex
+[1, 1, 0, 2, 0, 2, 1, 1, 0] : Unknown/Complex
+[1, 1, 0, 2, 0, 2, 1, 1, 1] : Unknown/Complex
+[1, 1, 0, 2, 0, 2, 1, 2, 0] : Unknown/Complex
+[1, 1, 0, 2, 0, 2, 1, 2, 1] : Unknown/Complex
+[1, 1, 0, 2, 0, 2, 2, 0, 0] : Unknown/Complex
+[1, 1, 0, 2, 0, 2, 2, 0, 1] : Unknown/Complex
+[1, 1, 0, 2, 0, 2, 2, 1, 0] : Unknown/Complex
+[1, 1, 0, 2, 0, 2, 2, 1, 1] : Unknown/Complex
+[1, 1, 0, 2, 0, 2, 2, 2, 0] : Unknown/Complex
+[1, 1, 0, 2, 0, 2, 2, 2, 1] : Unknown/Complex
+[1, 1, 0, 2, 2, 0, 0, 0, 0] : (((p ∨ q) → ¬p) ⊗ ((q ∨ 1) → p))
+[1, 1, 0, 2, 2, 0, 0, 0, 1] : Unknown/Complex
+[1, 1, 0, 2, 2, 0, 0, 1, 0] : Unknown/Complex
+[1, 1, 0, 2, 2, 0, 0, 1, 1] : Unknown/Complex
+[1, 1, 0, 2, 2, 0, 0, 2, 0] : Unknown/Complex
+[1, 1, 0, 2, 2, 0, 0, 2, 1] : Unknown/Complex
+[1, 1, 0, 2, 2, 0, 1, 0, 0] : (((p ∨ q) → ¬q) ⊗ ((p → 1) ⊗ (p ⊕ 1)))
+[1, 1, 0, 2, 2, 0, 1, 0, 1] : Unknown/Complex
+[1, 1, 0, 2, 2, 0, 1, 1, 0] : ((¬p ∨ (p ∨ q)) → (1 ∧ ¬q))
+[1, 1, 0, 2, 2, 0, 1, 1, 1] : (((p ∨ q) → 1) ⊗ ((q ∨ 1) → p))
+[1, 1, 0, 2, 2, 0, 1, 2, 0] : Unknown/Complex
+[1, 1, 0, 2, 2, 0, 1, 2, 1] : Unknown/Complex
+[1, 1, 0, 2, 2, 0, 2, 0, 0] : Unknown/Complex
+[1, 1, 0, 2, 2, 0, 2, 0, 1] : Unknown/Complex
+[1, 1, 0, 2, 2, 0, 2, 1, 0] : ((p ⊕ 1) ⊗ ((p ∨ q) → ¬q))
+[1, 1, 0, 2, 2, 0, 2, 1, 1] : (((p ⊗ q) ⊕ (q ∨ 1)) → ((p ∧ 1) ⊗ (q → p)))
+[1, 1, 0, 2, 2, 0, 2, 2, 0] : ((p ⊕ 1) ⊗ (q → ¬q))
+[1, 1, 0, 2, 2, 0, 2, 2, 1] : ((q → 1) ⊗ ((q ∨ 1) → p))
+[1, 1, 0, 2, 2, 1, 0, 0, 0] : ((p → ¬p) ⊗ ((q ∨ 1) → p))
+[1, 1, 0, 2, 2, 1, 0, 0, 1] : (((p ⊗ p) → (q ⊗ 1)) ⊗ ((q ∨ 1) → p))
+[1, 1, 0, 2, 2, 1, 0, 1, 0] : (((p ⊗ p) → (q ∧ 1)) ⊗ ((p ⊕ 1) ⊗ (q → 1)))
+[1, 1, 0, 2, 2, 1, 0, 2, 0] : Unknown/Complex
+[1, 1, 0, 2, 2, 1, 1, 0, 0] : (((p ⊗ q) ⊕ (q ∨ 1)) → (p ∧ ¬p))
+[1, 1, 0, 2, 2, 1, 1, 0, 1] : Unknown/Complex
+[1, 1, 0, 2, 2, 1, 1, 1, 0] : ((q ∨ 1) → (p ∧ ¬p))
+[1, 1, 0, 2, 2, 1, 1, 2, 0] : Unknown/Complex
+[1, 1, 0, 2, 2, 1, 2, 0, 0] : Unknown/Complex
+[1, 1, 0, 2, 2, 1, 2, 0, 1] : Unknown/Complex
+[1, 1, 0, 2, 2, 1, 2, 1, 0] : ((p ⊕ 1) ⊗ ((p ∨ 1) → ¬q))
+[1, 1, 0, 2, 2, 1, 2, 2, 0] : ((¬p ∨ (p ⊗ q)) → (1 ∧ ¬q))
+[1, 1, 0, 2, 2, 2, 0, 0, 0] : ((p → ¬p) ⊗ ((q ∨ 1) → (p ⊕ p)))
+[1, 1, 0, 2, 2, 2, 0, 0, 1] : (((p ⊗ p) → (q ⊗ 1)) ⊗ ((q ∨ 1) → (p ⊕ p)))
+[1, 1, 0, 2, 2, 2, 0, 1, 0] : Unknown/Complex
+[1, 1, 0, 2, 2, 2, 0, 2, 0] : Unknown/Complex
+[1, 1, 0, 2, 2, 2, 1, 0, 0] : Unknown/Complex
+[1, 1, 0, 2, 2, 2, 1, 0, 1] : Unknown/Complex
+[1, 1, 0, 2, 2, 2, 1, 1, 0] : (((p ⊕ p) → (p ⊗ p)) → (1 ∧ ¬q))
+[1, 1, 0, 2, 2, 2, 1, 2, 0] : Unknown/Complex
+[1, 1, 0, 2, 2, 2, 2, 0, 0] : Unknown/Complex
+[1, 1, 0, 2, 2, 2, 2, 0, 1] : Unknown/Complex
+[1, 1, 0, 2, 2, 2, 2, 1, 0] : (((p ⊗ p) → ¬q) ⊗ ((q ∨ 1) → (p ⊕ p)))
+[1, 1, 0, 2, 2, 2, 2, 2, 0] : Unknown/Complex
+[1, 1, 1, 0, 2, 0, 0, 0, 0] : Unknown/Complex
+[1, 1, 1, 0, 2, 0, 0, 0, 1] : Unknown/Complex
+[1, 1, 1, 0, 2, 0, 0, 1, 0] : Unknown/Complex
+[1, 1, 1, 0, 2, 0, 0, 1, 1] : Unknown/Complex
+[1, 1, 1, 0, 2, 0, 0, 2, 0] : Unknown/Complex
+[1, 1, 1, 0, 2, 0, 0, 2, 1] : Unknown/Complex
+[1, 1, 1, 0, 2, 0, 1, 0, 0] : Unknown/Complex
+[1, 1, 1, 0, 2, 0, 1, 0, 1] : Unknown/Complex
+[1, 1, 1, 0, 2, 0, 1, 1, 0] : Unknown/Complex
+[1, 1, 1, 0, 2, 0, 1, 2, 0] : Unknown/Complex
+[1, 1, 1, 0, 2, 0, 1, 2, 1] : Unknown/Complex
+[1, 1, 1, 0, 2, 0, 2, 0, 0] : Unknown/Complex
+[1, 1, 1, 0, 2, 0, 2, 0, 1] : Unknown/Complex
+[1, 1, 1, 0, 2, 0, 2, 1, 0] : Unknown/Complex
+[1, 1, 1, 0, 2, 0, 2, 1, 1] : Unknown/Complex
+[1, 1, 1, 0, 2, 0, 2, 2, 0] : Unknown/Complex
+[1, 1, 1, 0, 2, 0, 2, 2, 1] : Unknown/Complex
+[1, 1, 1, 0, 2, 1, 0, 0, 0] : Unknown/Complex
+[1, 1, 1, 0, 2, 1, 0, 0, 1] : (((p ⊕ q) → (p ∨ q)) → (1 ⊗ (p → q)))
+[1, 1, 1, 0, 2, 1, 0, 1, 0] : (((p → q) → (p ∨ 1)) → (¬q ∧ (p ∧ q)))
+[1, 1, 1, 0, 2, 1, 0, 2, 0] : Unknown/Complex
+[1, 1, 1, 0, 2, 1, 1, 0, 0] : Unknown/Complex
+[1, 1, 1, 0, 2, 1, 1, 0, 1] : Unknown/Complex
+[1, 1, 1, 0, 2, 1, 1, 1, 0] : Unknown/Complex
+[1, 1, 1, 0, 2, 1, 1, 2, 0] : Unknown/Complex
+[1, 1, 1, 0, 2, 1, 2, 0, 0] : Unknown/Complex
+[1, 1, 1, 0, 2, 1, 2, 0, 1] : Unknown/Complex
+[1, 1, 1, 0, 2, 1, 2, 1, 0] : Unknown/Complex
+[1, 1, 1, 0, 2, 1, 2, 2, 0] : Unknown/Complex
+[1, 1, 1, 0, 2, 2, 0, 0, 0] : (((p → q) → (p ∨ 1)) → (¬p ∧ (p ∧ q)))
+[1, 1, 1, 0, 2, 2, 0, 0, 1] : ((1 ⊗ (p → q)) ⊕ (¬p ∧ (p ∧ q)))
+[1, 1, 1, 0, 2, 2, 0, 1, 0] : Unknown/Complex
+[1, 1, 1, 0, 2, 2, 0, 2, 0] : Unknown/Complex
+[1, 1, 1, 0, 2, 2, 1, 0, 0] : Unknown/Complex
+[1, 1, 1, 0, 2, 2, 1, 0, 1] : Unknown/Complex
+[1, 1, 1, 0, 2, 2, 1, 1, 0] : Unknown/Complex
+[1, 1, 1, 0, 2, 2, 1, 2, 0] : Unknown/Complex
+[1, 1, 1, 0, 2, 2, 2, 0, 0] : Unknown/Complex
+[1, 1, 1, 0, 2, 2, 2, 0, 1] : Unknown/Complex
+[1, 1, 1, 0, 2, 2, 2, 1, 0] : Unknown/Complex
+[1, 1, 1, 0, 2, 2, 2, 2, 0] : Unknown/Complex
+[1, 1, 1, 1, 2, 0, 0, 0, 0] : Unknown/Complex
+[1, 1, 1, 1, 2, 0, 0, 0, 1] : Unknown/Complex
+[1, 1, 1, 1, 2, 0, 0, 1, 0] : (((p ⊗ q) ⊕ (p ∨ 1)) → (¬q ∧ (p ∧ q)))
+[1, 1, 1, 1, 2, 0, 0, 1, 1] : (((p ⊗ q) ⊕ (p ∨ 1)) → ((p ∧ q) ⊗ (q → 1)))
+[1, 1, 1, 1, 2, 0, 0, 2, 0] : Unknown/Complex
+[1, 1, 1, 1, 2, 0, 0, 2, 1] : Unknown/Complex
+[1, 1, 1, 1, 2, 0, 1, 0, 0] : Unknown/Complex
+[1, 1, 1, 1, 2, 0, 1, 0, 1] : Unknown/Complex
+[1, 1, 1, 1, 2, 0, 1, 1, 0] : ((1 → (p ⊗ q)) → (¬q ∧ (p ∧ q)))
+[1, 1, 1, 1, 2, 0, 1, 1, 1] : ((1 → (p ⊗ q)) → ((p ∧ q) ⊗ (q → 1)))
+[1, 1, 1, 1, 2, 0, 1, 2, 0] : (((p ⊕ 1) ∧ (q ∨ 1)) → (¬q ∧ (p ∧ q)))
+[1, 1, 1, 1, 2, 0, 1, 2, 1] : (((p ⊕ 1) ∧ (q ∨ 1)) → ((p ∧ q) ⊗ (q → 1)))
+[1, 1, 1, 1, 2, 0, 2, 0, 0] : Unknown/Complex
+[1, 1, 1, 1, 2, 0, 2, 0, 1] : Unknown/Complex
+[1, 1, 1, 1, 2, 0, 2, 1, 0] : Unknown/Complex
+[1, 1, 1, 1, 2, 0, 2, 1, 1] : Unknown/Complex
+[1, 1, 1, 1, 2, 0, 2, 2, 0] : (((p ∨ 1) → (p ⊗ q)) → (¬q ∧ (p ∧ q)))
+[1, 1, 1, 1, 2, 0, 2, 2, 1] : (((p ∨ 1) → (p ⊗ q)) → ((p ∧ q) ⊗ (q → 1)))
+[1, 1, 1, 1, 2, 1, 0, 0, 0] : ((p → ¬q) ⊗ ((p → q) ⊗ (p ⊕ 1)))
+[1, 1, 1, 1, 2, 1, 0, 0, 1] : ((¬p ∨ (p ∨ q)) → (1 ⊗ (p → q)))
+[1, 1, 1, 1, 2, 1, 0, 1, 0] : ((p ∨ 1) → (¬q ∧ (p ∧ q)))
+[1, 1, 1, 1, 2, 1, 0, 2, 0] : Unknown/Complex
+[1, 1, 1, 1, 2, 1, 1, 0, 0] : ((1 → (p ⊗ q)) → (¬p ∧ (p ∧ q)))
+[1, 1, 1, 1, 2, 1, 1, 0, 1] : ((1 → (p ⊗ q)) → ((p → q) ⊗ (p ∧ 1)))
+[1, 1, 1, 1, 2, 1, 1, 1, 0] : ((p → ¬q) ⊗ (1 → (p ∧ q)))
+[1, 1, 1, 1, 2, 1, 1, 2, 0] : ((1 ∨ (p ⊗ q)) → (¬q ∧ (p ∧ q)))
+[1, 1, 1, 1, 2, 1, 2, 0, 0] : Unknown/Complex
+[1, 1, 1, 1, 2, 1, 2, 0, 1] : Unknown/Complex
+[1, 1, 1, 1, 2, 1, 2, 1, 0] : ((p → ¬q) ⊗ ((p ∧ q) ⊕ (p ∨ 1)))
+[1, 1, 1, 1, 2, 1, 2, 2, 0] : (((p → q) ∧ (p ∨ 1)) → (¬q ∧ (p ∧ q)))
+[1, 1, 1, 1, 2, 2, 0, 0, 0] : ((p ∨ 1) → (¬p ∧ (p ∧ q)))
+[1, 1, 1, 1, 2, 2, 0, 0, 1] : ((p ∧ ¬p) ⊕ (1 ⊗ (p → q)))
+[1, 1, 1, 1, 2, 2, 0, 1, 0] : (((p ⊗ p) → ¬q) ∧ ((p → q) ⊗ (p ⊕ 1)))
+[1, 1, 1, 1, 2, 2, 0, 2, 0] : Unknown/Complex
+[1, 1, 1, 1, 2, 2, 1, 0, 0] : (((p ∨ 1) ∧ (q ⊕ 1)) → (¬p ∧ (p ∧ q)))
+[1, 1, 1, 1, 2, 2, 1, 0, 1] : (((p ∨ 1) ∧ (q ⊕ 1)) → ((p → q) ⊗ (p ∧ 1)))
+[1, 1, 1, 1, 2, 2, 1, 1, 0] : ((1 ∨ (p ⊗ q)) → (¬p ∧ (p ∧ q)))
+[1, 1, 1, 1, 2, 2, 1, 2, 0] : Unknown/Complex
+[1, 1, 1, 1, 2, 2, 2, 0, 0] : Unknown/Complex
+[1, 1, 1, 1, 2, 2, 2, 0, 1] : Unknown/Complex
+[1, 1, 1, 1, 2, 2, 2, 1, 0] : (((p ⊗ p) → ¬q) ⊗ ((p ∧ q) ⊕ (p ∨ 1)))
+[1, 1, 1, 1, 2, 2, 2, 2, 0] : Unknown/Complex
+[1, 1, 1, 2, 0, 0, 0, 0, 0] : (((p → q) → 1) ⊗ ((p ⊕ q) → ¬p))
+[1, 1, 1, 2, 0, 0, 0, 0, 1] : Unknown/Complex
+[1, 1, 1, 2, 0, 0, 0, 1, 0] : Unknown/Complex
+[1, 1, 1, 2, 0, 0, 0, 1, 1] : Unknown/Complex
+[1, 1, 1, 2, 0, 0, 0, 2, 0] : Unknown/Complex
+[1, 1, 1, 2, 0, 0, 0, 2, 1] : Unknown/Complex
+[1, 1, 1, 2, 0, 0, 1, 0, 1] : Unknown/Complex
+[1, 1, 1, 2, 0, 0, 1, 1, 0] : Unknown/Complex
+[1, 1, 1, 2, 0, 0, 1, 2, 0] : Unknown/Complex
+[1, 1, 1, 2, 0, 0, 1, 2, 1] : Unknown/Complex
+[1, 1, 1, 2, 0, 0, 2, 0, 1] : Unknown/Complex
+[1, 1, 1, 2, 0, 0, 2, 1, 0] : ((1 → (p ∧ q)) → (p ⊗ ¬q))
+[1, 1, 1, 2, 0, 0, 2, 1, 1] : (((p ⊕ p) → (q ⊕ q)) → ((p ⊕ 1) → (p ⊗ 1)))
+[1, 1, 1, 2, 0, 0, 2, 2, 0] : (((p → q) ⊗ (p → q)) → (1 ⊗ ¬p))
+[1, 1, 1, 2, 0, 0, 2, 2, 1] : ((1 → (p ∧ q)) → ((p → q) → (p ⊗ 1)))
+[1, 1, 1, 2, 0, 1, 0, 0, 0] : Unknown/Complex
+[1, 1, 1, 2, 0, 1, 0, 0, 1] : Unknown/Complex
+[1, 1, 1, 2, 0, 1, 0, 1, 0] : Unknown/Complex
+[1, 1, 1, 2, 0, 1, 0, 1, 1] : Unknown/Complex
+[1, 1, 1, 2, 0, 1, 0, 2, 0] : Unknown/Complex
+[1, 1, 1, 2, 0, 1, 0, 2, 1] : Unknown/Complex
+[1, 1, 1, 2, 0, 1, 1, 0, 0] : Unknown/Complex
+[1, 1, 1, 2, 0, 1, 1, 0, 1] : Unknown/Complex
+[1, 1, 1, 2, 0, 1, 1, 1, 0] : Unknown/Complex
+[1, 1, 1, 2, 0, 1, 1, 1, 1] : (((p → q) → 1) ⊗ ((p ⊕ q) → (q ∨ 1)))
+[1, 1, 1, 2, 0, 1, 1, 2, 0] : Unknown/Complex
+[1, 1, 1, 2, 0, 1, 1, 2, 1] : Unknown/Complex
+[1, 1, 1, 2, 0, 1, 2, 0, 0] : Unknown/Complex
+[1, 1, 1, 2, 0, 1, 2, 0, 1] : Unknown/Complex
+[1, 1, 1, 2, 0, 1, 2, 1, 0] : (((p → q) → 1) ⊗ ((p ∧ q) → (q ⊗ 1)))
+[1, 1, 1, 2, 0, 1, 2, 1, 1] : ((1 ∨ (p ⊕ q)) → ((p → q) → (q ⊗ 1)))
+[1, 1, 1, 2, 0, 1, 2, 2, 0] : Unknown/Complex
+[1, 1, 1, 2, 0, 1, 2, 2, 1] : (((p → q) → 1) ⊗ ((p ⊕ q) → (p ∨ q)))
+[1, 1, 1, 2, 0, 2, 0, 0, 0] : Unknown/Complex
+[1, 1, 1, 2, 0, 2, 0, 0, 1] : Unknown/Complex
+[1, 1, 1, 2, 0, 2, 0, 1, 0] : Unknown/Complex
+[1, 1, 1, 2, 0, 2, 0, 1, 1] : Unknown/Complex
+[1, 1, 1, 2, 0, 2, 0, 2, 0] : Unknown/Complex
+[1, 1, 1, 2, 0, 2, 0, 2, 1] : Unknown/Complex
+[1, 1, 1, 2, 0, 2, 1, 0, 0] : Unknown/Complex
+[1, 1, 1, 2, 0, 2, 1, 0, 1] : Unknown/Complex
+[1, 1, 1, 2, 0, 2, 1, 1, 0] : Unknown/Complex
+[1, 1, 1, 2, 0, 2, 1, 2, 0] : Unknown/Complex
+[1, 1, 1, 2, 0, 2, 1, 2, 1] : Unknown/Complex
+[1, 1, 1, 2, 0, 2, 2, 0, 0] : Unknown/Complex
+[1, 1, 1, 2, 0, 2, 2, 0, 1] : Unknown/Complex
+[1, 1, 1, 2, 0, 2, 2, 1, 0] : Unknown/Complex
+[1, 1, 1, 2, 0, 2, 2, 1, 1] : Unknown/Complex
+[1, 1, 1, 2, 0, 2, 2, 2, 0] : Unknown/Complex
+[1, 1, 1, 2, 0, 2, 2, 2, 1] : Unknown/Complex
+[1, 1, 1, 2, 2, 0, 0, 0, 0] : (((p ∨ q) → ¬p) ⊗ ((p ⊕ 1) ∧ (q → 1)))
+[1, 1, 1, 2, 2, 0, 0, 0, 1] : Unknown/Complex
+[1, 1, 1, 2, 2, 0, 0, 1, 0] : Unknown/Complex
+[1, 1, 1, 2, 2, 0, 0, 1, 1] : Unknown/Complex
+[1, 1, 1, 2, 2, 0, 0, 2, 0] : Unknown/Complex
+[1, 1, 1, 2, 2, 0, 0, 2, 1] : Unknown/Complex
+[1, 1, 1, 2, 2, 0, 1, 0, 0] : Unknown/Complex
+[1, 1, 1, 2, 2, 0, 1, 0, 1] : Unknown/Complex
+[1, 1, 1, 2, 2, 0, 1, 1, 0] : (((p ⊗ q) ⊕ (p ∨ 1)) → (¬q ∧ (p ∧ 1)))
+[1, 1, 1, 2, 2, 0, 1, 2, 0] : Unknown/Complex
+[1, 1, 1, 2, 2, 0, 1, 2, 1] : Unknown/Complex
+[1, 1, 1, 2, 2, 0, 2, 0, 0] : Unknown/Complex
+[1, 1, 1, 2, 2, 0, 2, 0, 1] : Unknown/Complex
+[1, 1, 1, 2, 2, 0, 2, 1, 0] : ((1 → (p ⊗ q)) → (p ∧ ¬q))
+[1, 1, 1, 2, 2, 0, 2, 1, 1] : ((1 → (p ⊗ q)) → ((p ∧ 1) ⊗ (q → p)))
+[1, 1, 1, 2, 2, 0, 2, 2, 0] : (((p ⊕ p) → (q ⊗ q)) → (1 ⊗ ¬p))
+[1, 1, 1, 2, 2, 0, 2, 2, 1] : ((1 → (p ⊗ q)) → (p ⊗ (q → 1)))
+[1, 1, 1, 2, 2, 1, 0, 0, 0] : ((p ⊕ 1) ⊗ ((p ∨ q) → ¬p))
+[1, 1, 1, 2, 2, 1, 0, 0, 1] : (((p ⊗ p) → (q ⊗ q)) ⊗ ((p ⊕ 1) ∧ (q → 1)))
+[1, 1, 1, 2, 2, 1, 0, 1, 0] : (((p ⊗ p) → (q ∧ 1)) ⊗ ((p ⊕ 1) ∧ (q → 1)))
+[1, 1, 1, 2, 2, 1, 0, 2, 0] : Unknown/Complex
+[1, 1, 1, 2, 2, 1, 1, 0, 0] : ((1 → (p ⊗ q)) → (p ∧ ¬p))
+[1, 1, 1, 2, 2, 1, 1, 0, 1] : Unknown/Complex
+[1, 1, 1, 2, 2, 1, 1, 1, 0] : ((p ⊕ 1) ⊗ ((q ∨ 1) → ¬p))
+[1, 1, 1, 2, 2, 1, 1, 2, 0] : Unknown/Complex
+[1, 1, 1, 2, 2, 1, 2, 0, 0] : Unknown/Complex
+[1, 1, 1, 2, 2, 1, 2, 0, 1] : Unknown/Complex
+[1, 1, 1, 2, 2, 1, 2, 1, 0] : ((p ⊕ 1) ⊗ (p → ¬q))
+[1, 1, 1, 2, 2, 1, 2, 2, 0] : ((p ⊕ 1) ⊗ ((p ⊗ q) → ¬q))
+[1, 1, 1, 2, 2, 2, 0, 0, 1] : ((p ⊕ 1) ⊗ ((p ⊗ p) → (q ⊗ 1)))
+[1, 1, 1, 2, 2, 2, 0, 1, 0] : (((p ⊕ 1) → (p ⊗ p)) → (¬q ∧ (p ⊗ q)))
+[1, 1, 1, 2, 2, 2, 0, 2, 0] : Unknown/Complex
+[1, 1, 1, 2, 2, 2, 1, 0, 0] : (((p ∨ 1) ∧ (q ⊕ 1)) → (p ∧ ¬p))
+[1, 1, 1, 2, 2, 2, 1, 0, 1] : ((¬q ∨ (p → q)) ⊗ ((p → 1) ⊗ (p ⊕ 1)))
+[1, 1, 1, 2, 2, 2, 1, 1, 0] : ((1 ∨ (p ⊗ q)) → (p ∧ ¬p))
+[1, 1, 1, 2, 2, 2, 1, 2, 0] : Unknown/Complex
+[1, 1, 1, 2, 2, 2, 2, 0, 0] : Unknown/Complex
+[1, 1, 1, 2, 2, 2, 2, 0, 1] : Unknown/Complex
+[1, 1, 1, 2, 2, 2, 2, 1, 0] : ((p ⊕ 1) ⊗ ((p ⊗ p) → ¬q))
+[1, 1, 1, 2, 2, 2, 2, 2, 0] : Unknown/Complex
+[1, 1, 2, 0, 2, 0, 0, 0, 0] : Unknown/Complex
+[1, 1, 2, 0, 2, 0, 0, 0, 1] : Unknown/Complex
+[1, 1, 2, 0, 2, 0, 0, 1, 0] : Unknown/Complex
+[1, 1, 2, 0, 2, 0, 0, 1, 1] : Unknown/Complex
+[1, 1, 2, 0, 2, 0, 0, 2, 0] : Unknown/Complex
+[1, 1, 2, 0, 2, 0, 0, 2, 1] : Unknown/Complex
+[1, 1, 2, 0, 2, 0, 1, 0, 0] : Unknown/Complex
+[1, 1, 2, 0, 2, 0, 1, 0, 1] : Unknown/Complex
+[1, 1, 2, 0, 2, 0, 1, 1, 0] : Unknown/Complex
+[1, 1, 2, 0, 2, 0, 1, 1, 1] : Unknown/Complex
+[1, 1, 2, 0, 2, 0, 1, 2, 0] : Unknown/Complex
+[1, 1, 2, 0, 2, 0, 1, 2, 1] : Unknown/Complex
+[1, 1, 2, 0, 2, 0, 2, 0, 0] : Unknown/Complex
+[1, 1, 2, 0, 2, 0, 2, 0, 1] : Unknown/Complex
+[1, 1, 2, 0, 2, 0, 2, 1, 0] : Unknown/Complex
+[1, 1, 2, 0, 2, 0, 2, 1, 1] : Unknown/Complex
+[1, 1, 2, 0, 2, 0, 2, 2, 0] : Unknown/Complex
+[1, 1, 2, 0, 2, 0, 2, 2, 1] : Unknown/Complex
+[1, 1, 2, 0, 2, 1, 0, 0, 0] : Unknown/Complex
+[1, 1, 2, 0, 2, 1, 0, 0, 1] : Unknown/Complex
+[1, 1, 2, 0, 2, 1, 0, 1, 0] : Unknown/Complex
+[1, 1, 2, 0, 2, 1, 0, 2, 0] : Unknown/Complex
+[1, 1, 2, 0, 2, 1, 1, 0, 0] : Unknown/Complex
+[1, 1, 2, 0, 2, 1, 1, 0, 1] : Unknown/Complex
+[1, 1, 2, 0, 2, 1, 1, 1, 0] : Unknown/Complex
+[1, 1, 2, 0, 2, 1, 1, 2, 0] : Unknown/Complex
+[1, 1, 2, 0, 2, 1, 2, 0, 0] : Unknown/Complex
+[1, 1, 2, 0, 2, 1, 2, 0, 1] : Unknown/Complex
+[1, 1, 2, 0, 2, 1, 2, 1, 0] : Unknown/Complex
+[1, 1, 2, 0, 2, 1, 2, 2, 0] : Unknown/Complex
+[1, 1, 2, 0, 2, 2, 0, 0, 0] : Unknown/Complex
+[1, 1, 2, 0, 2, 2, 0, 0, 1] : ((1 ∨ (p ⊕ q)) ⊗ ((p → q) ⊗ (p → 1)))
+[1, 1, 2, 0, 2, 2, 0, 2, 0] : Unknown/Complex
+[1, 1, 2, 0, 2, 2, 1, 0, 0] : Unknown/Complex
+[1, 1, 2, 0, 2, 2, 1, 0, 1] : Unknown/Complex
+[1, 1, 2, 0, 2, 2, 1, 1, 0] : Unknown/Complex
+[1, 1, 2, 0, 2, 2, 1, 2, 0] : Unknown/Complex
+[1, 1, 2, 0, 2, 2, 2, 0, 0] : Unknown/Complex
+[1, 1, 2, 0, 2, 2, 2, 0, 1] : Unknown/Complex
+[1, 1, 2, 0, 2, 2, 2, 1, 0] : Unknown/Complex
+[1, 1, 2, 0, 2, 2, 2, 2, 0] : Unknown/Complex
+[1, 1, 2, 1, 2, 0, 0, 0, 0] : Unknown/Complex
+[1, 1, 2, 1, 2, 0, 0, 0, 1] : Unknown/Complex
+[1, 1, 2, 1, 2, 0, 0, 1, 0] : Unknown/Complex
+[1, 1, 2, 1, 2, 0, 0, 1, 1] : Unknown/Complex
+[1, 1, 2, 1, 2, 0, 0, 2, 0] : Unknown/Complex
+[1, 1, 2, 1, 2, 0, 0, 2, 1] : Unknown/Complex
+[1, 1, 2, 1, 2, 0, 1, 0, 0] : Unknown/Complex
+[1, 1, 2, 1, 2, 0, 1, 0, 1] : Unknown/Complex
+[1, 1, 2, 1, 2, 0, 1, 1, 0] : Unknown/Complex
+[1, 1, 2, 1, 2, 0, 1, 1, 1] : Unknown/Complex
+[1, 1, 2, 1, 2, 0, 1, 2, 0] : Unknown/Complex
+[1, 1, 2, 1, 2, 0, 1, 2, 1] : Unknown/Complex
+[1, 1, 2, 1, 2, 0, 2, 0, 0] : Unknown/Complex
+[1, 1, 2, 1, 2, 0, 2, 0, 1] : Unknown/Complex
+[1, 1, 2, 1, 2, 0, 2, 1, 0] : Unknown/Complex
+[1, 1, 2, 1, 2, 0, 2, 1, 1] : Unknown/Complex
+[1, 1, 2, 1, 2, 0, 2, 2, 0] : Unknown/Complex
+[1, 1, 2, 1, 2, 0, 2, 2, 1] : Unknown/Complex
+[1, 1, 2, 1, 2, 1, 0, 0, 0] : ((1 ∨ (p ⊕ q)) ⊗ ((p ∨ q) → ¬p))
+[1, 1, 2, 1, 2, 1, 0, 0, 1] : Unknown/Complex
+[1, 1, 2, 1, 2, 1, 0, 1, 0] : ((¬p ∧ (q ∨ 1)) ⊕ (¬q ∧ (p ∧ q)))
+[1, 1, 2, 1, 2, 1, 0, 2, 0] : Unknown/Complex
+[1, 1, 2, 1, 2, 1, 1, 0, 0] : Unknown/Complex
+[1, 1, 2, 1, 2, 1, 1, 0, 1] : Unknown/Complex
+[1, 1, 2, 1, 2, 1, 1, 1, 0] : ((p → ¬q) ⊗ ((p ∧ q) ⊕ (q ∨ 1)))
+[1, 1, 2, 1, 2, 1, 1, 2, 0] : (((p ⊗ q) → ¬q) ⊗ ((p ∧ q) ⊕ (q ∨ 1)))
+[1, 1, 2, 1, 2, 1, 2, 0, 0] : Unknown/Complex
+[1, 1, 2, 1, 2, 1, 2, 0, 1] : Unknown/Complex
+[1, 1, 2, 1, 2, 1, 2, 1, 0] : ((p → ¬q) ⊗ (1 ∨ (p ⊕ q)))
+[1, 1, 2, 1, 2, 1, 2, 2, 0] : ((1 ∨ (p ⊕ q)) ⊗ ((p ⊗ q) → ¬q))
+[1, 1, 2, 1, 2, 2, 0, 0, 0] : ((p → ¬p) ⊗ (1 ∨ (p ⊕ q)))
+[1, 1, 2, 1, 2, 2, 0, 0, 1] : ((p ⊕ (q ∨ 1)) ⊗ ((p → q) ⊗ (p → 1)))
+[1, 1, 2, 1, 2, 2, 0, 1, 0] : (((q ∨ 1) → (p ⊗ p)) → (¬q ∧ (p ∧ q)))
+[1, 1, 2, 1, 2, 2, 0, 2, 0] : Unknown/Complex
+[1, 1, 2, 1, 2, 2, 1, 0, 0] : (((q ∨ 1) → (p ⊗ q)) → (¬p ∧ (p ∧ q)))
+[1, 1, 2, 1, 2, 2, 1, 0, 1] : (((q ∨ 1) → (p ⊗ q)) → ((p → q) ⊗ (p ∧ 1)))
+[1, 1, 2, 1, 2, 2, 1, 1, 0] : (((p ⊗ p) → ¬q) ⊗ ((p ∧ q) ⊕ (q ∨ 1)))
+[1, 1, 2, 1, 2, 2, 1, 2, 0] : Unknown/Complex
+[1, 1, 2, 1, 2, 2, 2, 0, 0] : Unknown/Complex
+[1, 1, 2, 1, 2, 2, 2, 0, 1] : Unknown/Complex
+[1, 1, 2, 1, 2, 2, 2, 1, 0] : ((1 ∨ (p ⊕ q)) ⊗ ((p ⊗ p) → ¬q))
+[1, 1, 2, 1, 2, 2, 2, 2, 0] : Unknown/Complex
+[1, 1, 2, 2, 0, 0, 0, 0, 0] : Unknown/Complex
+[1, 1, 2, 2, 0, 0, 0, 0, 1] : Unknown/Complex
+[1, 1, 2, 2, 0, 0, 0, 1, 0] : Unknown/Complex
+[1, 1, 2, 2, 0, 0, 0, 1, 1] : Unknown/Complex
+[1, 1, 2, 2, 0, 0, 0, 2, 0] : Unknown/Complex
+[1, 1, 2, 2, 0, 0, 0, 2, 1] : Unknown/Complex
+[1, 1, 2, 2, 0, 0, 1, 0, 1] : Unknown/Complex
+[1, 1, 2, 2, 0, 0, 1, 1, 0] : Unknown/Complex
+[1, 1, 2, 2, 0, 0, 1, 1, 1] : Unknown/Complex
+[1, 1, 2, 2, 0, 0, 1, 2, 0] : Unknown/Complex
+[1, 1, 2, 2, 0, 0, 1, 2, 1] : Unknown/Complex
+[1, 1, 2, 2, 0, 0, 2, 0, 1] : Unknown/Complex
+[1, 1, 2, 2, 0, 0, 2, 1, 0] : (((p ⊕ p) → ¬q) ⊗ ((p → q) → (q ∨ 1)))
+[1, 1, 2, 2, 0, 0, 2, 1, 1] : Unknown/Complex
+[1, 1, 2, 2, 0, 0, 2, 2, 0] : Unknown/Complex
+[1, 1, 2, 2, 0, 0, 2, 2, 1] : Unknown/Complex
+[1, 1, 2, 2, 0, 1, 0, 0, 0] : (((p → q) → (q ∨ 1)) ⊗ ((p ⊕ q) → ¬p))
+[1, 1, 2, 2, 0, 1, 0, 0, 1] : Unknown/Complex
+[1, 1, 2, 2, 0, 1, 0, 1, 0] : Unknown/Complex
+[1, 1, 2, 2, 0, 1, 0, 1, 1] : Unknown/Complex
+[1, 1, 2, 2, 0, 1, 0, 2, 0] : Unknown/Complex
+[1, 1, 2, 2, 0, 1, 0, 2, 1] : Unknown/Complex
+[1, 1, 2, 2, 0, 1, 1, 0, 0] : (((p → q) → (q ∨ 1)) ⊗ ((q ⊕ 1) → ¬p))
+[1, 1, 2, 2, 0, 1, 1, 0, 1] : Unknown/Complex
+[1, 1, 2, 2, 0, 1, 1, 1, 0] : Unknown/Complex
+[1, 1, 2, 2, 0, 1, 1, 1, 1] : Unknown/Complex
+[1, 1, 2, 2, 0, 1, 1, 2, 0] : Unknown/Complex
+[1, 1, 2, 2, 0, 1, 1, 2, 1] : Unknown/Complex
+[1, 1, 2, 2, 0, 1, 2, 0, 0] : (((p ⊕ 1) → (q ⊕ q)) → (q ⊗ ¬p))
+[1, 1, 2, 2, 0, 1, 2, 0, 1] : (((p ⊕ p) → (q ⊕ q)) → ((p ⊕ 1) → (q ⊗ 1)))
+[1, 1, 2, 2, 0, 1, 2, 1, 0] : (((p → q) ⊗ (q → p)) → (1 ⊗ ¬q))
+[1, 1, 2, 2, 0, 1, 2, 1, 1] : ((1 → (p ∧ q)) → ((p → q) → (q ⊗ 1)))
+[1, 1, 2, 2, 0, 1, 2, 2, 0] : (((p → q) ⊗ (p → q)) → (¬p ⊗ (q ∨ 1)))
+[1, 1, 2, 2, 0, 1, 2, 2, 1] : (((p → q) ⊗ (p → q)) → ((p ⊕ 1) → (q ⊗ 1)))
+[1, 1, 2, 2, 0, 2, 0, 0, 0] : Unknown/Complex
+[1, 1, 2, 2, 0, 2, 0, 0, 1] : Unknown/Complex
+[1, 1, 2, 2, 0, 2, 0, 1, 0] : Unknown/Complex
+[1, 1, 2, 2, 0, 2, 0, 1, 1] : Unknown/Complex
+[1, 1, 2, 2, 0, 2, 0, 2, 0] : Unknown/Complex
+[1, 1, 2, 2, 0, 2, 0, 2, 1] : Unknown/Complex
+[1, 1, 2, 2, 0, 2, 1, 0, 0] : Unknown/Complex
+[1, 1, 2, 2, 0, 2, 1, 0, 1] : Unknown/Complex
+[1, 1, 2, 2, 0, 2, 1, 1, 0] : Unknown/Complex
+[1, 1, 2, 2, 0, 2, 1, 1, 1] : Unknown/Complex
+[1, 1, 2, 2, 0, 2, 1, 2, 0] : Unknown/Complex
+[1, 1, 2, 2, 0, 2, 1, 2, 1] : Unknown/Complex
+[1, 1, 2, 2, 0, 2, 2, 0, 0] : Unknown/Complex
+[1, 1, 2, 2, 0, 2, 2, 0, 1] : (((p ⊕ 1) → (q ⊕ q)) → ((q → p) → (q ⊗ 1)))
+[1, 1, 2, 2, 0, 2, 2, 1, 0] : Unknown/Complex
+[1, 1, 2, 2, 0, 2, 2, 1, 1] : (((p → q) ⊗ (q → p)) → ((q ⊕ 1) → (q ⊗ 1)))
+[1, 1, 2, 2, 0, 2, 2, 2, 0] : Unknown/Complex
+[1, 1, 2, 2, 0, 2, 2, 2, 1] : Unknown/Complex
+[1, 1, 2, 2, 2, 0, 0, 0, 0] : Unknown/Complex
+[1, 1, 2, 2, 2, 0, 0, 0, 1] : Unknown/Complex
+[1, 1, 2, 2, 2, 0, 0, 1, 0] : Unknown/Complex
+[1, 1, 2, 2, 2, 0, 0, 1, 1] : Unknown/Complex
+[1, 1, 2, 2, 2, 0, 0, 2, 0] : Unknown/Complex
+[1, 1, 2, 2, 2, 0, 0, 2, 1] : Unknown/Complex
+[1, 1, 2, 2, 2, 0, 1, 0, 0] : Unknown/Complex
+[1, 1, 2, 2, 2, 0, 1, 0, 1] : Unknown/Complex
+[1, 1, 2, 2, 2, 0, 1, 1, 0] : Unknown/Complex
+[1, 1, 2, 2, 2, 0, 1, 1, 1] : Unknown/Complex
+[1, 1, 2, 2, 2, 0, 1, 2, 0] : Unknown/Complex
+[1, 1, 2, 2, 2, 0, 1, 2, 1] : Unknown/Complex
+[1, 1, 2, 2, 2, 0, 2, 0, 0] : Unknown/Complex
+[1, 1, 2, 2, 2, 0, 2, 0, 1] : Unknown/Complex
+[1, 1, 2, 2, 2, 0, 2, 1, 0] : Unknown/Complex
+[1, 1, 2, 2, 2, 0, 2, 1, 1] : Unknown/Complex
+[1, 1, 2, 2, 2, 0, 2, 2, 0] : Unknown/Complex
+[1, 1, 2, 2, 2, 0, 2, 2, 1] : Unknown/Complex
+[1, 1, 2, 2, 2, 1, 0, 0, 0] : ((p ⊕ (q ∨ 1)) ⊗ ((p ∨ q) → ¬p))
+[1, 1, 2, 2, 2, 1, 0, 0, 1] : Unknown/Complex
+[1, 1, 2, 2, 2, 1, 0, 1, 0] : Unknown/Complex
+[1, 1, 2, 2, 2, 1, 0, 2, 0] : Unknown/Complex
+[1, 1, 2, 2, 2, 1, 1, 0, 0] : (((p ∧ 1) → (p ⊗ q)) → (¬p ∧ (q ∨ 1)))
+[1, 1, 2, 2, 2, 1, 1, 0, 1] : Unknown/Complex
+[1, 1, 2, 2, 2, 1, 1, 1, 0] : ((p ⊕ (q ∨ 1)) ⊗ ((q ∨ 1) → ¬p))
+[1, 1, 2, 2, 2, 1, 1, 2, 0] : Unknown/Complex
+[1, 1, 2, 2, 2, 1, 2, 0, 0] : Unknown/Complex
+[1, 1, 2, 2, 2, 1, 2, 0, 1] : Unknown/Complex
+[1, 1, 2, 2, 2, 1, 2, 1, 0] : ((p → ¬q) ⊗ (p ⊕ (q ∨ 1)))
+[1, 1, 2, 2, 2, 1, 2, 2, 0] : ((p → (q ⊗ q)) → (¬p ∧ (q ∨ 1)))
+[1, 1, 2, 2, 2, 2, 0, 0, 0] : ((p → ¬p) ⊗ (p ⊕ (q ∨ 1)))
+[1, 1, 2, 2, 2, 2, 0, 0, 1] : (((p ⊕ 1) → (p ⊗ p)) → (q ⊗ 1))
+[1, 1, 2, 2, 2, 2, 0, 1, 0] : Unknown/Complex
+[1, 1, 2, 2, 2, 2, 0, 2, 0] : Unknown/Complex
+[1, 1, 2, 2, 2, 2, 1, 0, 0] : (((p ⊕ q) → (p ⊗ p)) → (1 ⊗ ¬q))
+[1, 1, 2, 2, 2, 2, 1, 0, 1] : (((p ⊕ q) → (p ⊗ p)) → ((q ⊕ 1) → (q ⊗ 1)))
+[1, 1, 2, 2, 2, 2, 1, 1, 0] : (((q → p) ∧ (q ∨ 1)) → (p ∧ ¬p))
+[1, 1, 2, 2, 2, 2, 1, 2, 0] : Unknown/Complex
+[1, 1, 2, 2, 2, 2, 2, 0, 0] : Unknown/Complex
+[1, 1, 2, 2, 2, 2, 2, 0, 1] : Unknown/Complex
+[1, 1, 2, 2, 2, 2, 2, 1, 0] : ((p ⊕ (q ∨ 1)) ⊗ ((p ⊗ p) → ¬q))
+[1, 1, 2, 2, 2, 2, 2, 2, 0] : Unknown/Complex
+[1, 2, 0, 0, 0, 0, 0, 0, 0] : (((p ⊕ q) → ¬q) ⊗ ((p ⊕ 1) → q))
+[1, 2, 0, 0, 0, 0, 0, 0, 1] : Unknown/Complex
+[1, 2, 0, 0, 0, 0, 0, 1, 0] : Unknown/Complex
+[1, 2, 0, 0, 0, 0, 0, 1, 1] : Unknown/Complex
+[1, 2, 0, 0, 0, 0, 0, 2, 0] : Unknown/Complex
+[1, 2, 0, 0, 0, 0, 0, 2, 1] : Unknown/Complex
+[1, 2, 0, 0, 0, 0, 1, 0, 0] : Unknown/Complex
+[1, 2, 0, 0, 0, 0, 1, 0, 1] : Unknown/Complex
+[1, 2, 0, 0, 0, 0, 1, 1, 0] : Unknown/Complex
+[1, 2, 0, 0, 0, 0, 1, 1, 1] : Unknown/Complex
+[1, 2, 0, 0, 0, 0, 1, 2, 0] : Unknown/Complex
+[1, 2, 0, 0, 0, 0, 1, 2, 1] : Unknown/Complex
+[1, 2, 0, 0, 0, 0, 2, 0, 0] : Unknown/Complex
+[1, 2, 0, 0, 0, 0, 2, 0, 1] : Unknown/Complex
+[1, 2, 0, 0, 0, 0, 2, 1, 0] : Unknown/Complex
+[1, 2, 0, 0, 0, 0, 2, 1, 1] : Unknown/Complex
+[1, 2, 0, 0, 0, 0, 2, 2, 0] : Unknown/Complex
+[1, 2, 0, 0, 0, 0, 2, 2, 1] : Unknown/Complex
+[1, 2, 0, 0, 0, 1, 0, 0, 0] : Unknown/Complex
+[1, 2, 0, 0, 0, 1, 0, 0, 1] : Unknown/Complex
+[1, 2, 0, 0, 0, 1, 0, 1, 0] : Unknown/Complex
+[1, 2, 0, 0, 0, 1, 0, 1, 1] : Unknown/Complex
+[1, 2, 0, 0, 0, 1, 0, 2, 0] : Unknown/Complex
+[1, 2, 0, 0, 0, 1, 0, 2, 1] : Unknown/Complex
+[1, 2, 0, 0, 0, 1, 1, 0, 0] : Unknown/Complex
+[1, 2, 0, 0, 0, 1, 1, 0, 1] : Unknown/Complex
+[1, 2, 0, 0, 0, 1, 1, 1, 0] : Unknown/Complex
+[1, 2, 0, 0, 0, 1, 1, 1, 1] : Unknown/Complex
+[1, 2, 0, 0, 0, 1, 1, 2, 0] : Unknown/Complex
+[1, 2, 0, 0, 0, 1, 1, 2, 1] : Unknown/Complex
+[1, 2, 0, 0, 0, 1, 2, 0, 0] : Unknown/Complex
+[1, 2, 0, 0, 0, 1, 2, 0, 1] : Unknown/Complex
+[1, 2, 0, 0, 0, 1, 2, 1, 0] : Unknown/Complex
+[1, 2, 0, 0, 0, 1, 2, 1, 1] : Unknown/Complex
+[1, 2, 0, 0, 0, 1, 2, 2, 0] : Unknown/Complex
+[1, 2, 0, 0, 0, 1, 2, 2, 1] : Unknown/Complex
+[1, 2, 0, 0, 0, 2, 0, 0, 0] : Unknown/Complex
+[1, 2, 0, 0, 0, 2, 0, 0, 1] : Unknown/Complex
+[1, 2, 0, 0, 0, 2, 0, 1, 0] : Unknown/Complex
+[1, 2, 0, 0, 0, 2, 0, 1, 1] : Unknown/Complex
+[1, 2, 0, 0, 0, 2, 0, 2, 0] : Unknown/Complex
+[1, 2, 0, 0, 0, 2, 0, 2, 1] : Unknown/Complex
+[1, 2, 0, 0, 0, 2, 1, 0, 0] : Unknown/Complex
+[1, 2, 0, 0, 0, 2, 1, 0, 1] : Unknown/Complex
+[1, 2, 0, 0, 0, 2, 1, 1, 0] : Unknown/Complex
+[1, 2, 0, 0, 0, 2, 1, 1, 1] : Unknown/Complex
+[1, 2, 0, 0, 0, 2, 1, 2, 0] : Unknown/Complex
+[1, 2, 0, 0, 0, 2, 1, 2, 1] : Unknown/Complex
+[1, 2, 0, 0, 0, 2, 2, 0, 0] : Unknown/Complex
+[1, 2, 0, 0, 0, 2, 2, 0, 1] : Unknown/Complex
+[1, 2, 0, 0, 0, 2, 2, 1, 0] : Unknown/Complex
+[1, 2, 0, 0, 0, 2, 2, 1, 1] : Unknown/Complex
+[1, 2, 0, 0, 0, 2, 2, 2, 0] : Unknown/Complex
+[1, 2, 0, 0, 0, 2, 2, 2, 1] : Unknown/Complex
+[1, 2, 0, 0, 2, 0, 0, 0, 0] : (((p → q) ⊗ (q ⊕ 1)) ⊗ ((p ∨ q) → ¬q))
+[1, 2, 0, 0, 2, 0, 0, 0, 1] : Unknown/Complex
+[1, 2, 0, 0, 2, 0, 0, 1, 0] : ((q → ¬q) ⊗ ((p → q) ⊗ (q ⊕ 1)))
+[1, 2, 0, 0, 2, 0, 0, 1, 1] : (((p → q) ⊗ (q ⊕ 1)) ⊗ ((q ⊗ q) → (p ⊗ 1)))
+[1, 2, 0, 0, 2, 0, 0, 2, 0] : ((q → ¬q) ⊗ ((p ⊕ 1) → (q ⊕ q)))
+[1, 2, 0, 0, 2, 0, 0, 2, 1] : (((p ⊕ 1) → (q ⊕ q)) ⊗ ((q ⊗ q) → (p ⊗ 1)))
+[1, 2, 0, 0, 2, 0, 1, 0, 0] : Unknown/Complex
+[1, 2, 0, 0, 2, 0, 1, 0, 1] : Unknown/Complex
+[1, 2, 0, 0, 2, 0, 1, 1, 0] : Unknown/Complex
+[1, 2, 0, 0, 2, 0, 1, 1, 1] : Unknown/Complex
+[1, 2, 0, 0, 2, 0, 1, 2, 0] : Unknown/Complex
+[1, 2, 0, 0, 2, 0, 1, 2, 1] : Unknown/Complex
+[1, 2, 0, 0, 2, 0, 2, 0, 0] : Unknown/Complex
+[1, 2, 0, 0, 2, 0, 2, 0, 1] : Unknown/Complex
+[1, 2, 0, 0, 2, 0, 2, 1, 0] : Unknown/Complex
+[1, 2, 0, 0, 2, 0, 2, 1, 1] : Unknown/Complex
+[1, 2, 0, 0, 2, 0, 2, 2, 0] : Unknown/Complex
+[1, 2, 0, 0, 2, 0, 2, 2, 1] : Unknown/Complex
+[1, 2, 0, 0, 2, 1, 0, 0, 0] : Unknown/Complex
+[1, 2, 0, 0, 2, 1, 0, 0, 1] : Unknown/Complex
+[1, 2, 0, 0, 2, 1, 0, 1, 0] : Unknown/Complex
+[1, 2, 0, 0, 2, 1, 0, 2, 0] : Unknown/Complex
+[1, 2, 0, 0, 2, 1, 1, 0, 0] : Unknown/Complex
+[1, 2, 0, 0, 2, 1, 1, 0, 1] : Unknown/Complex
+[1, 2, 0, 0, 2, 1, 1, 1, 0] : Unknown/Complex
+[1, 2, 0, 0, 2, 1, 1, 2, 0] : Unknown/Complex
+[1, 2, 0, 0, 2, 1, 2, 0, 0] : Unknown/Complex
+[1, 2, 0, 0, 2, 1, 2, 0, 1] : Unknown/Complex
+[1, 2, 0, 0, 2, 1, 2, 1, 0] : Unknown/Complex
+[1, 2, 0, 0, 2, 1, 2, 2, 0] : Unknown/Complex
+[1, 2, 0, 0, 2, 2, 0, 0, 0] : Unknown/Complex
+[1, 2, 0, 0, 2, 2, 0, 0, 1] : Unknown/Complex
+[1, 2, 0, 0, 2, 2, 0, 1, 0] : Unknown/Complex
+[1, 2, 0, 0, 2, 2, 0, 2, 0] : Unknown/Complex
+[1, 2, 0, 0, 2, 2, 1, 0, 0] : Unknown/Complex
+[1, 2, 0, 0, 2, 2, 1, 0, 1] : Unknown/Complex
+[1, 2, 0, 0, 2, 2, 1, 1, 0] : Unknown/Complex
+[1, 2, 0, 0, 2, 2, 1, 2, 0] : Unknown/Complex
+[1, 2, 0, 0, 2, 2, 2, 0, 0] : Unknown/Complex
+[1, 2, 0, 0, 2, 2, 2, 0, 1] : Unknown/Complex
+[1, 2, 0, 0, 2, 2, 2, 1, 0] : Unknown/Complex
+[1, 2, 0, 0, 2, 2, 2, 2, 0] : Unknown/Complex
+[1, 2, 0, 1, 0, 0, 0, 0, 0] : ((¬p ∧ (q ⊕ 1)) ⊗ ((p ⊕ q) → ¬q))
+[1, 2, 0, 1, 0, 0, 0, 0, 1] : Unknown/Complex
+[1, 2, 0, 1, 0, 0, 0, 1, 0] : Unknown/Complex
+[1, 2, 0, 1, 0, 0, 0, 1, 1] : Unknown/Complex
+[1, 2, 0, 1, 0, 0, 0, 2, 0] : Unknown/Complex
+[1, 2, 0, 1, 0, 0, 0, 2, 1] : Unknown/Complex
+[1, 2, 0, 1, 0, 0, 1, 0, 0] : (((p ⊕ q) → ¬q) ⊗ ((q → p) → 1))
+[1, 2, 0, 1, 0, 0, 1, 0, 1] : Unknown/Complex
+[1, 2, 0, 1, 0, 0, 1, 1, 0] : Unknown/Complex
+[1, 2, 0, 1, 0, 0, 1, 1, 1] : Unknown/Complex
+[1, 2, 0, 1, 0, 0, 1, 2, 0] : Unknown/Complex
+[1, 2, 0, 1, 0, 0, 1, 2, 1] : Unknown/Complex
+[1, 2, 0, 1, 0, 0, 2, 0, 0] : Unknown/Complex
+[1, 2, 0, 1, 0, 0, 2, 0, 1] : Unknown/Complex
+[1, 2, 0, 1, 0, 0, 2, 1, 0] : (((p ⊕ q) → ¬q) ⊗ ((p ⊕ 1) → (p ∨ q)))
+[1, 2, 0, 1, 0, 0, 2, 1, 1] : Unknown/Complex
+[1, 2, 0, 1, 0, 0, 2, 2, 0] : Unknown/Complex
+[1, 2, 0, 1, 0, 0, 2, 2, 1] : Unknown/Complex
+[1, 2, 0, 1, 0, 1, 0, 0, 0] : Unknown/Complex
+[1, 2, 0, 1, 0, 1, 0, 0, 1] : Unknown/Complex
+[1, 2, 0, 1, 0, 1, 0, 1, 0] : Unknown/Complex
+[1, 2, 0, 1, 0, 1, 0, 1, 1] : Unknown/Complex
+[1, 2, 0, 1, 0, 1, 0, 2, 0] : Unknown/Complex
+[1, 2, 0, 1, 0, 1, 0, 2, 1] : Unknown/Complex
+[1, 2, 0, 1, 0, 1, 1, 0, 0] : Unknown/Complex
+[1, 2, 0, 1, 0, 1, 1, 0, 1] : Unknown/Complex
+[1, 2, 0, 1, 0, 1, 1, 1, 0] : Unknown/Complex
+[1, 2, 0, 1, 0, 1, 1, 1, 1] : Unknown/Complex
+[1, 2, 0, 1, 0, 1, 1, 2, 0] : Unknown/Complex
+[1, 2, 0, 1, 0, 1, 1, 2, 1] : Unknown/Complex
+[1, 2, 0, 1, 0, 1, 2, 0, 0] : Unknown/Complex
+[1, 2, 0, 1, 0, 1, 2, 0, 1] : Unknown/Complex
+[1, 2, 0, 1, 0, 1, 2, 1, 0] : Unknown/Complex
+[1, 2, 0, 1, 0, 1, 2, 1, 1] : Unknown/Complex
+[1, 2, 0, 1, 0, 1, 2, 2, 0] : Unknown/Complex
+[1, 2, 0, 1, 0, 1, 2, 2, 1] : Unknown/Complex
+[1, 2, 0, 1, 0, 2, 0, 0, 0] : Unknown/Complex
+[1, 2, 0, 1, 0, 2, 0, 0, 1] : Unknown/Complex
+[1, 2, 0, 1, 0, 2, 0, 1, 0] : Unknown/Complex
+[1, 2, 0, 1, 0, 2, 0, 1, 1] : Unknown/Complex
+[1, 2, 0, 1, 0, 2, 0, 2, 0] : Unknown/Complex
+[1, 2, 0, 1, 0, 2, 0, 2, 1] : Unknown/Complex
+[1, 2, 0, 1, 0, 2, 1, 0, 0] : Unknown/Complex
+[1, 2, 0, 1, 0, 2, 1, 0, 1] : Unknown/Complex
+[1, 2, 0, 1, 0, 2, 1, 1, 0] : Unknown/Complex
+[1, 2, 0, 1, 0, 2, 1, 1, 1] : Unknown/Complex
+[1, 2, 0, 1, 0, 2, 1, 2, 0] : Unknown/Complex
+[1, 2, 0, 1, 0, 2, 1, 2, 1] : Unknown/Complex
+[1, 2, 0, 1, 0, 2, 2, 0, 0] : Unknown/Complex
+[1, 2, 0, 1, 0, 2, 2, 0, 1] : Unknown/Complex
+[1, 2, 0, 1, 0, 2, 2, 1, 0] : Unknown/Complex
+[1, 2, 0, 1, 0, 2, 2, 1, 1] : Unknown/Complex
+[1, 2, 0, 1, 0, 2, 2, 2, 0] : Unknown/Complex
+[1, 2, 0, 1, 0, 2, 2, 2, 1] : Unknown/Complex
+[1, 2, 0, 1, 2, 0, 0, 0, 0] : (((p ∨ 1) → q) ⊗ ((p ∨ q) → ¬q))
+[1, 2, 0, 1, 2, 0, 0, 0, 1] : Unknown/Complex
+[1, 2, 0, 1, 2, 0, 0, 1, 0] : ((q → ¬q) ⊗ ((p ∨ 1) → q))
+[1, 2, 0, 1, 2, 0, 0, 1, 1] : (((p ∨ 1) → q) ⊗ ((q ⊗ q) → (p ⊗ 1)))
+[1, 2, 0, 1, 2, 0, 0, 2, 0] : ((q → ¬q) ⊗ ((p ∨ 1) → (q ⊕ q)))
+[1, 2, 0, 1, 2, 0, 0, 2, 1] : (((p ∨ 1) → (q ⊕ q)) ⊗ ((q ⊗ q) → (p ⊗ 1)))
+[1, 2, 0, 1, 2, 0, 1, 0, 0] : (((p ∨ q) → ¬q) ⊗ ((p → 1) ∧ (q ⊕ 1)))
+[1, 2, 0, 1, 2, 0, 1, 0, 1] : Unknown/Complex
+[1, 2, 0, 1, 2, 0, 1, 1, 0] : ((q ⊕ 1) ⊗ ((p ∨ q) → ¬q))
+[1, 2, 0, 1, 2, 0, 1, 1, 1] : (((p → 1) ∧ (q ⊕ 1)) ⊗ ((q ⊗ q) → (p ⊗ p)))
+[1, 2, 0, 1, 2, 0, 1, 2, 1] : ((q ⊕ 1) ⊗ ((q ⊗ q) → (p ⊗ 1)))
+[1, 2, 0, 1, 2, 0, 2, 0, 0] : Unknown/Complex
+[1, 2, 0, 1, 2, 0, 2, 0, 1] : Unknown/Complex
+[1, 2, 0, 1, 2, 0, 2, 1, 0] : ((p ∨ (q ⊕ 1)) ⊗ ((p ∨ q) → ¬q))
+[1, 2, 0, 1, 2, 0, 2, 1, 1] : Unknown/Complex
+[1, 2, 0, 1, 2, 0, 2, 2, 0] : ((q → ¬q) ⊗ (p ∨ (q ⊕ 1)))
+[1, 2, 0, 1, 2, 0, 2, 2, 1] : (((q ⊕ 1) → (q ⊗ q)) → (p ⊗ 1))
+[1, 2, 0, 1, 2, 1, 0, 0, 0] : Unknown/Complex
+[1, 2, 0, 1, 2, 1, 0, 0, 1] : Unknown/Complex
+[1, 2, 0, 1, 2, 1, 0, 1, 0] : (((p → 1) ⊗ (q ⊕ 1)) ⊗ ((q ⊗ q) → (p ∧ 1)))
+[1, 2, 0, 1, 2, 1, 0, 2, 0] : Unknown/Complex
+[1, 2, 0, 1, 2, 1, 1, 0, 0] : Unknown/Complex
+[1, 2, 0, 1, 2, 1, 1, 0, 1] : Unknown/Complex
+[1, 2, 0, 1, 2, 1, 1, 1, 0] : (((p → 1) ∧ (q ⊕ 1)) ⊗ ((q ⊗ q) → (p ∧ 1)))
+[1, 2, 0, 1, 2, 1, 1, 2, 0] : (((q ⊕ 1) → (q ⊗ q)) → (¬p ∧ (p ⊗ q)))
+[1, 2, 0, 1, 2, 1, 2, 0, 0] : Unknown/Complex
+[1, 2, 0, 1, 2, 1, 2, 0, 1] : Unknown/Complex
+[1, 2, 0, 1, 2, 1, 2, 1, 0] : Unknown/Complex
+[1, 2, 0, 1, 2, 1, 2, 2, 0] : Unknown/Complex
+[1, 2, 0, 1, 2, 2, 0, 0, 0] : Unknown/Complex
+[1, 2, 0, 1, 2, 2, 0, 0, 1] : Unknown/Complex
+[1, 2, 0, 1, 2, 2, 0, 1, 0] : Unknown/Complex
+[1, 2, 0, 1, 2, 2, 0, 2, 0] : Unknown/Complex
+[1, 2, 0, 1, 2, 2, 1, 0, 0] : Unknown/Complex
+[1, 2, 0, 1, 2, 2, 1, 0, 1] : Unknown/Complex
+[1, 2, 0, 1, 2, 2, 1, 1, 0] : Unknown/Complex
+[1, 2, 0, 1, 2, 2, 1, 2, 0] : Unknown/Complex
+[1, 2, 0, 1, 2, 2, 2, 0, 0] : Unknown/Complex
+[1, 2, 0, 1, 2, 2, 2, 0, 1] : Unknown/Complex
+[1, 2, 0, 1, 2, 2, 2, 1, 0] : Unknown/Complex
+[1, 2, 0, 1, 2, 2, 2, 2, 0] : Unknown/Complex
+[1, 2, 0, 2, 0, 0, 0, 0, 0] : Unknown/Complex
+[1, 2, 0, 2, 0, 0, 0, 0, 1] : Unknown/Complex
+[1, 2, 0, 2, 0, 0, 0, 1, 0] : Unknown/Complex
+[1, 2, 0, 2, 0, 0, 0, 1, 1] : Unknown/Complex
+[1, 2, 0, 2, 0, 0, 0, 2, 0] : Unknown/Complex
+[1, 2, 0, 2, 0, 0, 0, 2, 1] : Unknown/Complex
+[1, 2, 0, 2, 0, 0, 1, 0, 0] : Unknown/Complex
+[1, 2, 0, 2, 0, 0, 1, 0, 1] : Unknown/Complex
+[1, 2, 0, 2, 0, 0, 1, 1, 0] : Unknown/Complex
+[1, 2, 0, 2, 0, 0, 1, 1, 1] : Unknown/Complex
+[1, 2, 0, 2, 0, 0, 1, 2, 0] : Unknown/Complex
+[1, 2, 0, 2, 0, 0, 1, 2, 1] : Unknown/Complex
+[1, 2, 0, 2, 0, 0, 2, 0, 0] : Unknown/Complex
+[1, 2, 0, 2, 0, 0, 2, 0, 1] : Unknown/Complex
+[1, 2, 0, 2, 0, 0, 2, 1, 0] : Unknown/Complex
+[1, 2, 0, 2, 0, 0, 2, 1, 1] : Unknown/Complex
+[1, 2, 0, 2, 0, 0, 2, 2, 0] : Unknown/Complex
+[1, 2, 0, 2, 0, 0, 2, 2, 1] : Unknown/Complex
+[1, 2, 0, 2, 0, 1, 0, 0, 0] : Unknown/Complex
+[1, 2, 0, 2, 0, 1, 0, 0, 1] : Unknown/Complex
+[1, 2, 0, 2, 0, 1, 0, 1, 0] : Unknown/Complex
+[1, 2, 0, 2, 0, 1, 0, 1, 1] : Unknown/Complex
+[1, 2, 0, 2, 0, 1, 0, 2, 0] : Unknown/Complex
+[1, 2, 0, 2, 0, 1, 0, 2, 1] : Unknown/Complex
+[1, 2, 0, 2, 0, 1, 1, 0, 0] : Unknown/Complex
+[1, 2, 0, 2, 0, 1, 1, 0, 1] : Unknown/Complex
+[1, 2, 0, 2, 0, 1, 1, 1, 0] : Unknown/Complex
+[1, 2, 0, 2, 0, 1, 1, 1, 1] : Unknown/Complex
+[1, 2, 0, 2, 0, 1, 1, 2, 0] : Unknown/Complex
+[1, 2, 0, 2, 0, 1, 1, 2, 1] : Unknown/Complex
+[1, 2, 0, 2, 0, 1, 2, 0, 0] : Unknown/Complex
+[1, 2, 0, 2, 0, 1, 2, 0, 1] : Unknown/Complex
+[1, 2, 0, 2, 0, 1, 2, 1, 0] : Unknown/Complex
+[1, 2, 0, 2, 0, 1, 2, 1, 1] : Unknown/Complex
+[1, 2, 0, 2, 0, 1, 2, 2, 0] : Unknown/Complex
+[1, 2, 0, 2, 0, 1, 2, 2, 1] : Unknown/Complex
+[1, 2, 0, 2, 0, 2, 0, 0, 0] : Unknown/Complex
+[1, 2, 0, 2, 0, 2, 0, 0, 1] : Unknown/Complex
+[1, 2, 0, 2, 0, 2, 0, 1, 0] : Unknown/Complex
+[1, 2, 0, 2, 0, 2, 0, 1, 1] : Unknown/Complex
+[1, 2, 0, 2, 0, 2, 0, 2, 0] : Unknown/Complex
+[1, 2, 0, 2, 0, 2, 0, 2, 1] : Unknown/Complex
+[1, 2, 0, 2, 0, 2, 1, 0, 0] : Unknown/Complex
+[1, 2, 0, 2, 0, 2, 1, 0, 1] : Unknown/Complex
+[1, 2, 0, 2, 0, 2, 1, 1, 0] : Unknown/Complex
+[1, 2, 0, 2, 0, 2, 1, 1, 1] : Unknown/Complex
+[1, 2, 0, 2, 0, 2, 1, 2, 0] : Unknown/Complex
+[1, 2, 0, 2, 0, 2, 1, 2, 1] : Unknown/Complex
+[1, 2, 0, 2, 0, 2, 2, 0, 0] : Unknown/Complex
+[1, 2, 0, 2, 0, 2, 2, 0, 1] : Unknown/Complex
+[1, 2, 0, 2, 0, 2, 2, 1, 0] : Unknown/Complex
+[1, 2, 0, 2, 0, 2, 2, 1, 1] : Unknown/Complex
+[1, 2, 0, 2, 0, 2, 2, 2, 0] : Unknown/Complex
+[1, 2, 0, 2, 0, 2, 2, 2, 1] : Unknown/Complex
+[1, 2, 0, 2, 2, 0, 0, 0, 0] : Unknown/Complex
+[1, 2, 0, 2, 2, 0, 0, 0, 1] : Unknown/Complex
+[1, 2, 0, 2, 2, 0, 0, 1, 0] : Unknown/Complex
+[1, 2, 0, 2, 2, 0, 0, 1, 1] : Unknown/Complex
+[1, 2, 0, 2, 2, 0, 0, 2, 0] : Unknown/Complex
+[1, 2, 0, 2, 2, 0, 0, 2, 1] : Unknown/Complex
+[1, 2, 0, 2, 2, 0, 1, 0, 0] : Unknown/Complex
+[1, 2, 0, 2, 2, 0, 1, 0, 1] : Unknown/Complex
+[1, 2, 0, 2, 2, 0, 1, 1, 0] : Unknown/Complex
+[1, 2, 0, 2, 2, 0, 1, 1, 1] : Unknown/Complex
+[1, 2, 0, 2, 2, 0, 1, 2, 0] : Unknown/Complex
+[1, 2, 0, 2, 2, 0, 1, 2, 1] : Unknown/Complex
+[1, 2, 0, 2, 2, 0, 2, 0, 0] : Unknown/Complex
+[1, 2, 0, 2, 2, 0, 2, 0, 1] : Unknown/Complex
+[1, 2, 0, 2, 2, 0, 2, 1, 0] : ((p ⊕ (q ⊕ 1)) ⊗ ((p ∨ q) → ¬q))
+[1, 2, 0, 2, 2, 0, 2, 1, 1] : Unknown/Complex
+[1, 2, 0, 2, 2, 0, 2, 2, 0] : ((q ∨ 1) → (¬q ∧ (p ⊕ q)))
+[1, 2, 0, 2, 2, 0, 2, 2, 1] : ((p ⊕ (q ⊕ 1)) ⊗ ((q ⊗ q) → (p ⊗ 1)))
+[1, 2, 0, 2, 2, 1, 0, 0, 0] : Unknown/Complex
+[1, 2, 0, 2, 2, 1, 0, 0, 1] : Unknown/Complex
+[1, 2, 0, 2, 2, 1, 0, 1, 0] : Unknown/Complex
+[1, 2, 0, 2, 2, 1, 0, 2, 0] : Unknown/Complex
+[1, 2, 0, 2, 2, 1, 1, 0, 0] : Unknown/Complex
+[1, 2, 0, 2, 2, 1, 1, 0, 1] : Unknown/Complex
+[1, 2, 0, 2, 2, 1, 1, 1, 0] : Unknown/Complex
+[1, 2, 0, 2, 2, 1, 1, 2, 0] : (((q ⊕ 1) → (q ⊗ q)) → (p ∧ ¬p))
+[1, 2, 0, 2, 2, 1, 2, 0, 0] : Unknown/Complex
+[1, 2, 0, 2, 2, 1, 2, 0, 1] : Unknown/Complex
+[1, 2, 0, 2, 2, 1, 2, 1, 0] : Unknown/Complex
+[1, 2, 0, 2, 2, 1, 2, 2, 0] : Unknown/Complex
+[1, 2, 0, 2, 2, 2, 0, 0, 0] : Unknown/Complex
+[1, 2, 0, 2, 2, 2, 0, 0, 1] : Unknown/Complex
+[1, 2, 0, 2, 2, 2, 0, 1, 0] : Unknown/Complex
+[1, 2, 0, 2, 2, 2, 0, 2, 0] : Unknown/Complex
+[1, 2, 0, 2, 2, 2, 1, 0, 0] : Unknown/Complex
+[1, 2, 0, 2, 2, 2, 1, 0, 1] : Unknown/Complex
+[1, 2, 0, 2, 2, 2, 1, 1, 0] : Unknown/Complex
+[1, 2, 0, 2, 2, 2, 1, 2, 0] : Unknown/Complex
+[1, 2, 0, 2, 2, 2, 2, 0, 0] : Unknown/Complex
+[1, 2, 0, 2, 2, 2, 2, 0, 1] : Unknown/Complex
+[1, 2, 0, 2, 2, 2, 2, 1, 0] : Unknown/Complex
+[1, 2, 0, 2, 2, 2, 2, 2, 0] : Unknown/Complex
+[1, 2, 1, 0, 0, 0, 0, 0, 1] : Unknown/Complex
+[1, 2, 1, 0, 0, 0, 0, 1, 0] : (((p ⊕ p) → (p ⊗ 1)) ⊗ ((q → 1) ⊗ (q ⊕ 1)))
+[1, 2, 1, 0, 0, 0, 0, 1, 1] : (((p ⊕ p) → (p ⊗ q)) ⊗ ((q → 1) ⊗ (q ⊕ 1)))
+[1, 2, 1, 0, 0, 0, 0, 2, 0] : Unknown/Complex
+[1, 2, 1, 0, 0, 0, 0, 2, 1] : Unknown/Complex
+[1, 2, 1, 0, 0, 0, 1, 0, 0] : Unknown/Complex
+[1, 2, 1, 0, 0, 0, 1, 1, 0] : Unknown/Complex
+[1, 2, 1, 0, 0, 0, 1, 1, 1] : ((q ∨ (q → p)) → ((p ⊕ 1) → (p ⊗ 1)))
+[1, 2, 1, 0, 0, 0, 1, 2, 0] : Unknown/Complex
+[1, 2, 1, 0, 0, 0, 2, 0, 0] : Unknown/Complex
+[1, 2, 1, 0, 0, 0, 2, 0, 1] : Unknown/Complex
+[1, 2, 1, 0, 0, 0, 2, 1, 0] : Unknown/Complex
+[1, 2, 1, 0, 0, 0, 2, 1, 1] : Unknown/Complex
+[1, 2, 1, 0, 0, 0, 2, 2, 0] : Unknown/Complex
+[1, 2, 1, 0, 0, 0, 2, 2, 1] : Unknown/Complex
+[1, 2, 1, 0, 0, 1, 0, 0, 0] : ((¬p ∧ (q → 1)) ⊗ ((p ⊕ 1) → q))
+[1, 2, 1, 0, 0, 1, 0, 0, 1] : (((p ⊕ q) → 1) ⊗ ((p ⊕ 1) → q))
+[1, 2, 1, 0, 0, 1, 0, 1, 0] : Unknown/Complex
+[1, 2, 1, 0, 0, 1, 0, 1, 1] : (((p ⊕ p) → (p ⊗ q)) ∧ ((q → 1) ⊗ (q ⊕ 1)))
+[1, 2, 1, 0, 0, 1, 0, 2, 0] : Unknown/Complex
+[1, 2, 1, 0, 0, 1, 0, 2, 1] : Unknown/Complex
+[1, 2, 1, 0, 0, 1, 1, 0, 0] : Unknown/Complex
+[1, 2, 1, 0, 0, 1, 1, 0, 1] : Unknown/Complex
+[1, 2, 1, 0, 0, 1, 1, 1, 0] : Unknown/Complex
+[1, 2, 1, 0, 0, 1, 1, 1, 1] : Unknown/Complex
+[1, 2, 1, 0, 0, 1, 1, 2, 0] : Unknown/Complex
+[1, 2, 1, 0, 0, 1, 1, 2, 1] : Unknown/Complex
+[1, 2, 1, 0, 0, 1, 2, 0, 0] : Unknown/Complex
+[1, 2, 1, 0, 0, 1, 2, 0, 1] : Unknown/Complex
+[1, 2, 1, 0, 0, 1, 2, 1, 0] : Unknown/Complex
+[1, 2, 1, 0, 0, 1, 2, 1, 1] : Unknown/Complex
+[1, 2, 1, 0, 0, 1, 2, 2, 0] : Unknown/Complex
+[1, 2, 1, 0, 0, 1, 2, 2, 1] : Unknown/Complex
+[1, 2, 1, 0, 0, 2, 0, 0, 0] : Unknown/Complex
+[1, 2, 1, 0, 0, 2, 0, 0, 1] : Unknown/Complex
+[1, 2, 1, 0, 0, 2, 0, 1, 0] : Unknown/Complex
+[1, 2, 1, 0, 0, 2, 0, 1, 1] : Unknown/Complex
+[1, 2, 1, 0, 0, 2, 0, 2, 0] : Unknown/Complex
+[1, 2, 1, 0, 0, 2, 0, 2, 1] : Unknown/Complex
+[1, 2, 1, 0, 0, 2, 1, 0, 0] : Unknown/Complex
+[1, 2, 1, 0, 0, 2, 1, 1, 0] : Unknown/Complex
+[1, 2, 1, 0, 0, 2, 1, 1, 1] : Unknown/Complex
+[1, 2, 1, 0, 0, 2, 1, 2, 0] : Unknown/Complex
+[1, 2, 1, 0, 0, 2, 2, 0, 0] : Unknown/Complex
+[1, 2, 1, 0, 0, 2, 2, 0, 1] : Unknown/Complex
+[1, 2, 1, 0, 0, 2, 2, 1, 0] : Unknown/Complex
+[1, 2, 1, 0, 0, 2, 2, 1, 1] : Unknown/Complex
+[1, 2, 1, 0, 0, 2, 2, 2, 0] : Unknown/Complex
+[1, 2, 1, 0, 0, 2, 2, 2, 1] : Unknown/Complex
+[1, 2, 1, 0, 2, 0, 0, 0, 0] : Unknown/Complex
+[1, 2, 1, 0, 2, 0, 0, 0, 1] : Unknown/Complex
+[1, 2, 1, 0, 2, 0, 0, 1, 0] : Unknown/Complex
+[1, 2, 1, 0, 2, 0, 0, 1, 1] : Unknown/Complex
+[1, 2, 1, 0, 2, 0, 0, 2, 0] : (((q ⊕ q) → (q ⊗ q)) → (1 ⊗ ¬p))
+[1, 2, 1, 0, 2, 0, 0, 2, 1] : Unknown/Complex
+[1, 2, 1, 0, 2, 0, 1, 0, 0] : Unknown/Complex
+[1, 2, 1, 0, 2, 0, 1, 1, 0] : Unknown/Complex
+[1, 2, 1, 0, 2, 0, 1, 1, 1] : Unknown/Complex
+[1, 2, 1, 0, 2, 0, 1, 2, 0] : Unknown/Complex
+[1, 2, 1, 0, 2, 0, 2, 0, 0] : Unknown/Complex
+[1, 2, 1, 0, 2, 0, 2, 0, 1] : Unknown/Complex
+[1, 2, 1, 0, 2, 0, 2, 1, 0] : Unknown/Complex
+[1, 2, 1, 0, 2, 0, 2, 1, 1] : Unknown/Complex
+[1, 2, 1, 0, 2, 0, 2, 2, 0] : Unknown/Complex
+[1, 2, 1, 0, 2, 0, 2, 2, 1] : Unknown/Complex
+[1, 2, 1, 0, 2, 1, 0, 0, 0] : (((p → q) ⊗ (q ⊕ 1)) ⊗ ((p ∨ 1) → ¬q))
+[1, 2, 1, 0, 2, 1, 0, 0, 1] : ((¬q ∨ (p ∨ q)) → (1 ⊗ (p → q)))
+[1, 2, 1, 0, 2, 1, 0, 1, 0] : (((p → q) → (p ∨ 1)) → (q ∧ ¬q))
+[1, 2, 1, 0, 2, 1, 0, 2, 0] : Unknown/Complex
+[1, 2, 1, 0, 2, 1, 1, 0, 0] : Unknown/Complex
+[1, 2, 1, 0, 2, 1, 1, 0, 1] : Unknown/Complex
+[1, 2, 1, 0, 2, 1, 1, 1, 0] : Unknown/Complex
+[1, 2, 1, 0, 2, 1, 1, 2, 0] : Unknown/Complex
+[1, 2, 1, 0, 2, 1, 2, 0, 0] : Unknown/Complex
+[1, 2, 1, 0, 2, 1, 2, 0, 1] : Unknown/Complex
+[1, 2, 1, 0, 2, 1, 2, 1, 0] : Unknown/Complex
+[1, 2, 1, 0, 2, 1, 2, 2, 0] : Unknown/Complex
+[1, 2, 1, 0, 2, 2, 0, 0, 0] : Unknown/Complex
+[1, 2, 1, 0, 2, 2, 0, 0, 1] : Unknown/Complex
+[1, 2, 1, 0, 2, 2, 0, 1, 0] : Unknown/Complex
+[1, 2, 1, 0, 2, 2, 0, 2, 0] : Unknown/Complex
+[1, 2, 1, 0, 2, 2, 1, 0, 0] : Unknown/Complex
+[1, 2, 1, 0, 2, 2, 1, 1, 0] : Unknown/Complex
+[1, 2, 1, 0, 2, 2, 1, 2, 0] : Unknown/Complex
+[1, 2, 1, 0, 2, 2, 2, 0, 0] : Unknown/Complex
+[1, 2, 1, 0, 2, 2, 2, 0, 1] : Unknown/Complex
+[1, 2, 1, 0, 2, 2, 2, 1, 0] : Unknown/Complex
+[1, 2, 1, 0, 2, 2, 2, 2, 0] : Unknown/Complex
+[1, 2, 1, 1, 0, 0, 0, 0, 0] : ((1 ∨ (p ⊕ q)) → (¬p ⊗ (q ∧ 1)))
+[1, 2, 1, 1, 0, 0, 0, 0, 1] : Unknown/Complex
+[1, 2, 1, 1, 0, 0, 0, 1, 0] : Unknown/Complex
+[1, 2, 1, 1, 0, 0, 0, 1, 1] : Unknown/Complex
+[1, 2, 1, 1, 0, 0, 0, 2, 0] : Unknown/Complex
+[1, 2, 1, 1, 0, 0, 0, 2, 1] : Unknown/Complex
+[1, 2, 1, 1, 0, 0, 1, 0, 1] : Unknown/Complex
+[1, 2, 1, 1, 0, 0, 1, 1, 0] : Unknown/Complex
+[1, 2, 1, 1, 0, 0, 1, 1, 1] : Unknown/Complex
+[1, 2, 1, 1, 0, 0, 1, 2, 0] : Unknown/Complex
+[1, 2, 1, 1, 0, 0, 1, 2, 1] : Unknown/Complex
+[1, 2, 1, 1, 0, 0, 2, 0, 1] : Unknown/Complex
+[1, 2, 1, 1, 0, 0, 2, 1, 0] : (((p ⊕ 1) → ¬q) ⊗ ((p ⊕ 1) → (p ∨ q)))
+[1, 2, 1, 1, 0, 0, 2, 1, 1] : Unknown/Complex
+[1, 2, 1, 1, 0, 0, 2, 2, 0] : Unknown/Complex
+[1, 2, 1, 1, 0, 0, 2, 2, 1] : Unknown/Complex
+[1, 2, 1, 1, 0, 1, 0, 0, 0] : (((p ⊕ q) → 1) ⊗ ((q → p) → 1))
+[1, 2, 1, 1, 0, 1, 0, 0, 1] : (((p ⊕ q) → 1) ⊗ ((q → p) → (q ∨ 1)))
+[1, 2, 1, 1, 0, 1, 0, 1, 0] : Unknown/Complex
+[1, 2, 1, 1, 0, 1, 0, 1, 1] : Unknown/Complex
+[1, 2, 1, 1, 0, 1, 0, 2, 0] : Unknown/Complex
+[1, 2, 1, 1, 0, 1, 0, 2, 1] : Unknown/Complex
+[1, 2, 1, 1, 0, 1, 1, 0, 0] : Unknown/Complex
+[1, 2, 1, 1, 0, 1, 1, 1, 0] : Unknown/Complex
+[1, 2, 1, 1, 0, 1, 1, 1, 1] : (((p ⊕ q) → 1) ⊗ ((p ⊕ 1) → (p ∨ q)))
+[1, 2, 1, 1, 0, 1, 1, 2, 0] : Unknown/Complex
+[1, 2, 1, 1, 0, 1, 2, 0, 0] : Unknown/Complex
+[1, 2, 1, 1, 0, 1, 2, 0, 1] : Unknown/Complex
+[1, 2, 1, 1, 0, 1, 2, 1, 0] : Unknown/Complex
+[1, 2, 1, 1, 0, 1, 2, 1, 1] : Unknown/Complex
+[1, 2, 1, 1, 0, 1, 2, 2, 0] : Unknown/Complex
+[1, 2, 1, 1, 0, 1, 2, 2, 1] : Unknown/Complex
+[1, 2, 1, 1, 0, 2, 0, 0, 0] : Unknown/Complex
+[1, 2, 1, 1, 0, 2, 0, 0, 1] : Unknown/Complex
+[1, 2, 1, 1, 0, 2, 0, 1, 0] : Unknown/Complex
+[1, 2, 1, 1, 0, 2, 0, 1, 1] : Unknown/Complex
+[1, 2, 1, 1, 0, 2, 0, 2, 0] : Unknown/Complex
+[1, 2, 1, 1, 0, 2, 0, 2, 1] : Unknown/Complex
+[1, 2, 1, 1, 0, 2, 1, 0, 0] : Unknown/Complex
+[1, 2, 1, 1, 0, 2, 1, 0, 1] : Unknown/Complex
+[1, 2, 1, 1, 0, 2, 1, 1, 0] : Unknown/Complex
+[1, 2, 1, 1, 0, 2, 1, 1, 1] : Unknown/Complex
+[1, 2, 1, 1, 0, 2, 1, 2, 0] : Unknown/Complex
+[1, 2, 1, 1, 0, 2, 1, 2, 1] : Unknown/Complex
+[1, 2, 1, 1, 0, 2, 2, 0, 0] : Unknown/Complex
+[1, 2, 1, 1, 0, 2, 2, 0, 1] : Unknown/Complex
+[1, 2, 1, 1, 0, 2, 2, 1, 0] : Unknown/Complex
+[1, 2, 1, 1, 0, 2, 2, 1, 1] : Unknown/Complex
+[1, 2, 1, 1, 0, 2, 2, 2, 0] : Unknown/Complex
+[1, 2, 1, 1, 0, 2, 2, 2, 1] : Unknown/Complex
+[1, 2, 1, 1, 2, 0, 0, 0, 0] : (((p ∨ q) → ¬p) ⊗ ((q → 1) ⊗ (q ⊕ 1)))
+[1, 2, 1, 1, 2, 0, 0, 0, 1] : Unknown/Complex
+[1, 2, 1, 1, 2, 0, 0, 1, 0] : (((p ⊗ q) ⊕ (p ∨ 1)) → (q ∧ ¬q))
+[1, 2, 1, 1, 2, 0, 0, 1, 1] : Unknown/Complex
+[1, 2, 1, 1, 2, 0, 0, 2, 0] : Unknown/Complex
+[1, 2, 1, 1, 2, 0, 0, 2, 1] : Unknown/Complex
+[1, 2, 1, 1, 2, 0, 1, 0, 0] : Unknown/Complex
+[1, 2, 1, 1, 2, 0, 1, 0, 1] : Unknown/Complex
+[1, 2, 1, 1, 2, 0, 1, 1, 0] : ((1 → (p ⊗ q)) → (q ∧ ¬q))
+[1, 2, 1, 1, 2, 0, 1, 1, 1] : Unknown/Complex
+[1, 2, 1, 1, 2, 0, 1, 2, 0] : (((p ⊕ 1) ∧ (q ∨ 1)) → (q ∧ ¬q))
+[1, 2, 1, 1, 2, 0, 1, 2, 1] : ((¬p ∨ (q → p)) ⊗ ((q → 1) ⊗ (q ⊕ 1)))
+[1, 2, 1, 1, 2, 0, 2, 0, 0] : Unknown/Complex
+[1, 2, 1, 1, 2, 0, 2, 0, 1] : Unknown/Complex
+[1, 2, 1, 1, 2, 0, 2, 1, 0] : (((q ∧ 1) → (p ⊗ q)) → (¬q ∧ (p ∨ 1)))
+[1, 2, 1, 1, 2, 0, 2, 1, 1] : Unknown/Complex
+[1, 2, 1, 1, 2, 0, 2, 2, 0] : (((p ⊕ q) → (q ⊗ q)) → (1 ⊗ ¬p))
+[1, 2, 1, 1, 2, 0, 2, 2, 1] : (((p ⊕ q) → (q ⊗ q)) → ((p ⊕ 1) → (p ⊗ 1)))
+[1, 2, 1, 1, 2, 1, 0, 0, 0] : ((¬q ∨ (p ∨ q)) → (1 ∧ ¬p))
+[1, 2, 1, 1, 2, 1, 0, 0, 1] : (((p ∨ 1) → q) ⊗ ((p ∨ q) → 1))
+[1, 2, 1, 1, 2, 1, 0, 1, 0] : ((p ∨ 1) → (q ∧ ¬q))
+[1, 2, 1, 1, 2, 1, 0, 2, 0] : (((q ⊕ q) → (q ⊗ q)) → (1 ∧ ¬p))
+[1, 2, 1, 1, 2, 1, 1, 0, 0] : (((p ⊗ q) ⊕ (q ∨ 1)) → (¬p ∧ (q ∧ 1)))
+[1, 2, 1, 1, 2, 1, 1, 1, 0] : ((q ⊕ 1) ⊗ ((p ∨ 1) → ¬q))
+[1, 2, 1, 1, 2, 1, 1, 2, 0] : ((1 ∨ (p ⊗ q)) → (q ∧ ¬q))
+[1, 2, 1, 1, 2, 1, 2, 0, 0] : Unknown/Complex
+[1, 2, 1, 1, 2, 1, 2, 0, 1] : Unknown/Complex
+[1, 2, 1, 1, 2, 1, 2, 1, 0] : ((p ∨ (q ⊕ 1)) ⊗ ((p ∨ 1) → ¬q))
+[1, 2, 1, 1, 2, 1, 2, 2, 0] : (((p → q) ∧ (p ∨ 1)) → (q ∧ ¬q))
+[1, 2, 1, 1, 2, 2, 0, 0, 0] : Unknown/Complex
+[1, 2, 1, 1, 2, 2, 0, 0, 1] : Unknown/Complex
+[1, 2, 1, 1, 2, 2, 0, 1, 0] : Unknown/Complex
+[1, 2, 1, 1, 2, 2, 0, 2, 0] : Unknown/Complex
+[1, 2, 1, 1, 2, 2, 1, 0, 0] : Unknown/Complex
+[1, 2, 1, 1, 2, 2, 1, 0, 1] : Unknown/Complex
+[1, 2, 1, 1, 2, 2, 1, 1, 0] : Unknown/Complex
+[1, 2, 1, 1, 2, 2, 1, 2, 0] : Unknown/Complex
+[1, 2, 1, 1, 2, 2, 2, 0, 0] : Unknown/Complex
+[1, 2, 1, 1, 2, 2, 2, 0, 1] : Unknown/Complex
+[1, 2, 1, 1, 2, 2, 2, 1, 0] : Unknown/Complex
+[1, 2, 1, 1, 2, 2, 2, 2, 0] : Unknown/Complex
+[1, 2, 1, 2, 0, 0, 0, 0, 0] : Unknown/Complex
+[1, 2, 1, 2, 0, 0, 0, 0, 1] : Unknown/Complex
+[1, 2, 1, 2, 0, 0, 0, 1, 0] : Unknown/Complex
+[1, 2, 1, 2, 0, 0, 0, 1, 1] : Unknown/Complex
+[1, 2, 1, 2, 0, 0, 0, 2, 0] : Unknown/Complex
+[1, 2, 1, 2, 0, 0, 0, 2, 1] : Unknown/Complex
+[1, 2, 1, 2, 0, 0, 1, 1, 0] : Unknown/Complex
+[1, 2, 1, 2, 0, 0, 1, 1, 1] : Unknown/Complex
+[1, 2, 1, 2, 0, 0, 1, 2, 0] : Unknown/Complex
+[1, 2, 1, 2, 0, 0, 2, 0, 1] : Unknown/Complex
+[1, 2, 1, 2, 0, 0, 2, 1, 0] : Unknown/Complex
+[1, 2, 1, 2, 0, 0, 2, 1, 1] : Unknown/Complex
+[1, 2, 1, 2, 0, 0, 2, 2, 0] : Unknown/Complex
+[1, 2, 1, 2, 0, 0, 2, 2, 1] : Unknown/Complex
+[1, 2, 1, 2, 0, 1, 0, 0, 0] : Unknown/Complex
+[1, 2, 1, 2, 0, 1, 0, 0, 1] : Unknown/Complex
+[1, 2, 1, 2, 0, 1, 0, 1, 0] : Unknown/Complex
+[1, 2, 1, 2, 0, 1, 0, 1, 1] : Unknown/Complex
+[1, 2, 1, 2, 0, 1, 0, 2, 0] : Unknown/Complex
+[1, 2, 1, 2, 0, 1, 0, 2, 1] : Unknown/Complex
+[1, 2, 1, 2, 0, 1, 1, 0, 0] : Unknown/Complex
+[1, 2, 1, 2, 0, 1, 1, 0, 1] : Unknown/Complex
+[1, 2, 1, 2, 0, 1, 1, 1, 0] : Unknown/Complex
+[1, 2, 1, 2, 0, 1, 1, 1, 1] : Unknown/Complex
+[1, 2, 1, 2, 0, 1, 1, 2, 0] : Unknown/Complex
+[1, 2, 1, 2, 0, 1, 1, 2, 1] : Unknown/Complex
+[1, 2, 1, 2, 0, 1, 2, 0, 0] : Unknown/Complex
+[1, 2, 1, 2, 0, 1, 2, 0, 1] : Unknown/Complex
+[1, 2, 1, 2, 0, 1, 2, 1, 0] : Unknown/Complex
+[1, 2, 1, 2, 0, 1, 2, 1, 1] : Unknown/Complex
+[1, 2, 1, 2, 0, 1, 2, 2, 0] : Unknown/Complex
+[1, 2, 1, 2, 0, 1, 2, 2, 1] : Unknown/Complex
+[1, 2, 1, 2, 0, 2, 0, 0, 0] : Unknown/Complex
+[1, 2, 1, 2, 0, 2, 0, 0, 1] : Unknown/Complex
+[1, 2, 1, 2, 0, 2, 0, 1, 0] : Unknown/Complex
+[1, 2, 1, 2, 0, 2, 0, 1, 1] : Unknown/Complex
+[1, 2, 1, 2, 0, 2, 0, 2, 0] : Unknown/Complex
+[1, 2, 1, 2, 0, 2, 0, 2, 1] : Unknown/Complex
+[1, 2, 1, 2, 0, 2, 1, 0, 0] : Unknown/Complex
+[1, 2, 1, 2, 0, 2, 1, 1, 0] : Unknown/Complex
+[1, 2, 1, 2, 0, 2, 1, 1, 1] : Unknown/Complex
+[1, 2, 1, 2, 0, 2, 1, 2, 0] : Unknown/Complex
+[1, 2, 1, 2, 0, 2, 2, 0, 0] : Unknown/Complex
+[1, 2, 1, 2, 0, 2, 2, 0, 1] : Unknown/Complex
+[1, 2, 1, 2, 0, 2, 2, 1, 0] : Unknown/Complex
+[1, 2, 1, 2, 0, 2, 2, 1, 1] : Unknown/Complex
+[1, 2, 1, 2, 0, 2, 2, 2, 0] : Unknown/Complex
+[1, 2, 1, 2, 0, 2, 2, 2, 1] : Unknown/Complex
+[1, 2, 1, 2, 2, 0, 0, 0, 0] : Unknown/Complex
+[1, 2, 1, 2, 2, 0, 0, 0, 1] : Unknown/Complex
+[1, 2, 1, 2, 2, 0, 0, 1, 0] : Unknown/Complex
+[1, 2, 1, 2, 2, 0, 0, 1, 1] : Unknown/Complex
+[1, 2, 1, 2, 2, 0, 0, 2, 0] : Unknown/Complex
+[1, 2, 1, 2, 2, 0, 0, 2, 1] : Unknown/Complex
+[1, 2, 1, 2, 2, 0, 1, 1, 0] : Unknown/Complex
+[1, 2, 1, 2, 2, 0, 1, 1, 1] : Unknown/Complex
+[1, 2, 1, 2, 2, 0, 1, 2, 0] : Unknown/Complex
+[1, 2, 1, 2, 2, 0, 2, 0, 0] : Unknown/Complex
+[1, 2, 1, 2, 2, 0, 2, 0, 1] : Unknown/Complex
+[1, 2, 1, 2, 2, 0, 2, 1, 0] : ((1 → (p ⊗ q)) → (¬q ∧ (p ⊕ q)))
+[1, 2, 1, 2, 2, 0, 2, 1, 1] : Unknown/Complex
+[1, 2, 1, 2, 2, 0, 2, 2, 0] : (((p ⊕ 1) → (q ⊗ q)) → (¬p ⊗ (q ∧ 1)))
+[1, 2, 1, 2, 2, 0, 2, 2, 1] : Unknown/Complex
+[1, 2, 1, 2, 2, 1, 0, 0, 0] : Unknown/Complex
+[1, 2, 1, 2, 2, 1, 0, 0, 1] : Unknown/Complex
+[1, 2, 1, 2, 2, 1, 0, 1, 0] : Unknown/Complex
+[1, 2, 1, 2, 2, 1, 0, 2, 0] : Unknown/Complex
+[1, 2, 1, 2, 2, 1, 1, 0, 0] : Unknown/Complex
+[1, 2, 1, 2, 2, 1, 1, 0, 1] : Unknown/Complex
+[1, 2, 1, 2, 2, 1, 1, 1, 0] : ((p ⊕ (q ⊕ 1)) ⊗ ((p → 1) ⊗ (q → 1)))
+[1, 2, 1, 2, 2, 1, 1, 2, 0] : Unknown/Complex
+[1, 2, 1, 2, 2, 1, 2, 0, 0] : Unknown/Complex
+[1, 2, 1, 2, 2, 1, 2, 0, 1] : Unknown/Complex
+[1, 2, 1, 2, 2, 1, 2, 1, 0] : ((p ∨ 1) → (¬q ∧ (p ⊕ q)))
+[1, 2, 1, 2, 2, 1, 2, 2, 0] : ((1 ∨ (p ⊗ q)) → (¬q ∧ (p ⊕ q)))
+[1, 2, 1, 2, 2, 2, 0, 0, 0] : Unknown/Complex
+[1, 2, 1, 2, 2, 2, 0, 0, 1] : Unknown/Complex
+[1, 2, 1, 2, 2, 2, 0, 1, 0] : (((p ⊕ 1) → (p ⊗ p)) → (q ∧ ¬q))
+[1, 2, 1, 2, 2, 2, 0, 2, 0] : Unknown/Complex
+[1, 2, 1, 2, 2, 2, 1, 0, 0] : Unknown/Complex
+[1, 2, 1, 2, 2, 2, 1, 1, 0] : Unknown/Complex
+[1, 2, 1, 2, 2, 2, 1, 2, 0] : Unknown/Complex
+[1, 2, 1, 2, 2, 2, 2, 0, 0] : Unknown/Complex
+[1, 2, 1, 2, 2, 2, 2, 0, 1] : Unknown/Complex
+[1, 2, 1, 2, 2, 2, 2, 1, 0] : (((p ⊕ 1) → (p ⊗ p)) → (¬q ∧ (p ⊕ q)))
+[1, 2, 1, 2, 2, 2, 2, 2, 0] : Unknown/Complex
+[1, 2, 2, 0, 0, 0, 0, 0, 1] : (((p ⊕ p) → (p ⊗ 1)) ⊗ ((p ∨ 1) → q))
+[1, 2, 2, 0, 0, 0, 0, 1, 0] : (((q ⊕ 1) → (p ⊕ p)) → (¬q ∧ (p ⊗ q)))
+[1, 2, 2, 0, 0, 0, 0, 1, 1] : ((q ⊕ 1) ⊗ ((p ⊕ p) → (p ⊗ 1)))
+[1, 2, 2, 0, 0, 0, 0, 2, 0] : Unknown/Complex
+[1, 2, 2, 0, 0, 0, 0, 2, 1] : Unknown/Complex
+[1, 2, 2, 0, 0, 0, 1, 0, 0] : (((q ⊕ 1) → (p ⊕ p)) → (¬q ⊗ (p ⊗ 1)))
+[1, 2, 2, 0, 0, 0, 1, 0, 1] : Unknown/Complex
+[1, 2, 2, 0, 0, 0, 1, 1, 0] : (((q ⊕ 1) → (p ⊕ p)) → (¬q ∧ (p ⊗ 1)))
+[1, 2, 2, 0, 0, 0, 1, 1, 1] : ((q ⊕ 1) ∧ ((p ⊕ p) → (p ⊗ 1)))
+[1, 2, 2, 0, 0, 0, 1, 2, 0] : Unknown/Complex
+[1, 2, 2, 0, 0, 0, 1, 2, 1] : Unknown/Complex
+[1, 2, 2, 0, 0, 0, 2, 0, 0] : Unknown/Complex
+[1, 2, 2, 0, 0, 0, 2, 0, 1] : Unknown/Complex
+[1, 2, 2, 0, 0, 0, 2, 1, 0] : (((q ⊕ 1) → (p ⊕ p)) → (¬q ⊗ (p ⊗ p)))
+[1, 2, 2, 0, 0, 0, 2, 1, 1] : Unknown/Complex
+[1, 2, 2, 0, 0, 0, 2, 2, 0] : Unknown/Complex
+[1, 2, 2, 0, 0, 0, 2, 2, 1] : (((q ⊕ 1) → (p ⊕ p)) → ((p ⊗ p) ⊗ (q → 1)))
+[1, 2, 2, 0, 0, 1, 0, 0, 0] : (¬p ⊗ ((p ⊕ 1) → q))
+[1, 2, 2, 0, 0, 1, 0, 0, 1] : ((1 ∨ ¬p) ⊗ ((p ⊕ 1) → q))
+[1, 2, 2, 0, 0, 1, 0, 1, 0] : (((p ⊕ 1) ⊗ (q → p)) → (¬q ∧ (p ⊗ q)))
+[1, 2, 2, 0, 0, 1, 0, 1, 1] : (((p ⊕ p) → (p ⊗ q)) ∧ ((q → p) → 1))
+[1, 2, 2, 0, 0, 1, 0, 2, 0] : Unknown/Complex
+[1, 2, 2, 0, 0, 1, 0, 2, 1] : Unknown/Complex
+[1, 2, 2, 0, 0, 1, 1, 0, 0] : (((p ⊕ 1) ⊗ (q → p)) → (¬q ⊗ (p ⊗ 1)))
+[1, 2, 2, 0, 0, 1, 1, 0, 1] : Unknown/Complex
+[1, 2, 2, 0, 0, 1, 1, 1, 0] : (((p ⊕ 1) ⊗ (q → p)) → (¬q ∧ (p ⊗ 1)))
+[1, 2, 2, 0, 0, 1, 1, 1, 1] : ((p ∨ ¬p) ⊗ ((q → p) → 1))
+[1, 2, 2, 0, 0, 1, 1, 2, 0] : Unknown/Complex
+[1, 2, 2, 0, 0, 1, 1, 2, 1] : Unknown/Complex
+[1, 2, 2, 0, 0, 1, 2, 0, 0] : Unknown/Complex
+[1, 2, 2, 0, 0, 1, 2, 0, 1] : Unknown/Complex
+[1, 2, 2, 0, 0, 1, 2, 1, 0] : (((p ⊕ 1) ⊗ (q → p)) → (¬q ⊗ (p ⊗ p)))
+[1, 2, 2, 0, 0, 1, 2, 1, 1] : Unknown/Complex
+[1, 2, 2, 0, 0, 1, 2, 2, 0] : Unknown/Complex
+[1, 2, 2, 0, 0, 1, 2, 2, 1] : (((p ⊕ 1) ⊗ (q → p)) → ((p ⊗ p) ⊗ (q → 1)))
+[1, 2, 2, 0, 0, 2, 0, 0, 0] : ((q → p) → (¬p ⊗ (q ∨ 1)))
+[1, 2, 2, 0, 0, 2, 0, 0, 1] : ((q ∨ ¬p) ⊗ ((q → p) → 1))
+[1, 2, 2, 0, 0, 2, 0, 1, 0] : Unknown/Complex
+[1, 2, 2, 0, 0, 2, 0, 1, 1] : (((p ⊕ 1) ⊗ (q → p)) → (1 ∧ (p ⊗ q)))
+[1, 2, 2, 0, 0, 2, 0, 2, 0] : Unknown/Complex
+[1, 2, 2, 0, 0, 2, 0, 2, 1] : Unknown/Complex
+[1, 2, 2, 0, 0, 2, 1, 0, 0] : Unknown/Complex
+[1, 2, 2, 0, 0, 2, 1, 0, 1] : Unknown/Complex
+[1, 2, 2, 0, 0, 2, 1, 1, 0] : Unknown/Complex
+[1, 2, 2, 0, 0, 2, 1, 1, 1] : ((¬p ∨ (p ∨ q)) ⊗ ((q → p) → 1))
+[1, 2, 2, 0, 0, 2, 1, 2, 0] : Unknown/Complex
+[1, 2, 2, 0, 0, 2, 1, 2, 1] : Unknown/Complex
+[1, 2, 2, 0, 0, 2, 2, 0, 0] : Unknown/Complex
+[1, 2, 2, 0, 0, 2, 2, 0, 1] : Unknown/Complex
+[1, 2, 2, 0, 0, 2, 2, 1, 0] : Unknown/Complex
+[1, 2, 2, 0, 0, 2, 2, 1, 1] : Unknown/Complex
+[1, 2, 2, 0, 0, 2, 2, 2, 0] : Unknown/Complex
+[1, 2, 2, 0, 0, 2, 2, 2, 1] : Unknown/Complex
+[1, 2, 2, 0, 2, 0, 0, 0, 0] : Unknown/Complex
+[1, 2, 2, 0, 2, 0, 0, 0, 1] : Unknown/Complex
+[1, 2, 2, 0, 2, 0, 0, 1, 0] : Unknown/Complex
+[1, 2, 2, 0, 2, 0, 0, 1, 1] : Unknown/Complex
+[1, 2, 2, 0, 2, 0, 0, 2, 0] : Unknown/Complex
+[1, 2, 2, 0, 2, 0, 0, 2, 1] : Unknown/Complex
+[1, 2, 2, 0, 2, 0, 1, 0, 0] : Unknown/Complex
+[1, 2, 2, 0, 2, 0, 1, 0, 1] : Unknown/Complex
+[1, 2, 2, 0, 2, 0, 1, 1, 1] : Unknown/Complex
+[1, 2, 2, 0, 2, 0, 1, 2, 0] : Unknown/Complex
+[1, 2, 2, 0, 2, 0, 1, 2, 1] : Unknown/Complex
+[1, 2, 2, 0, 2, 0, 2, 0, 0] : Unknown/Complex
+[1, 2, 2, 0, 2, 0, 2, 0, 1] : Unknown/Complex
+[1, 2, 2, 0, 2, 0, 2, 1, 0] : Unknown/Complex
+[1, 2, 2, 0, 2, 0, 2, 1, 1] : Unknown/Complex
+[1, 2, 2, 0, 2, 0, 2, 2, 0] : Unknown/Complex
+[1, 2, 2, 0, 2, 0, 2, 2, 1] : Unknown/Complex
+[1, 2, 2, 0, 2, 1, 0, 0, 0] : ((p → ¬q) ⊗ ((p → q) ⊗ (q ⊕ 1)))
+[1, 2, 2, 0, 2, 1, 0, 0, 1] : (((q ∧ 1) → (p ⊗ q)) → (1 ⊗ (p → q)))
+[1, 2, 2, 0, 2, 1, 0, 1, 0] : (((q ⊕ 1) → p) → (q ∧ ¬q))
+[1, 2, 2, 0, 2, 1, 0, 2, 0] : (((p ⊗ q) → ¬q) ⊗ ((p ⊕ 1) → (q ⊕ q)))
+[1, 2, 2, 0, 2, 1, 1, 0, 0] : Unknown/Complex
+[1, 2, 2, 0, 2, 1, 1, 0, 1] : Unknown/Complex
+[1, 2, 2, 0, 2, 1, 1, 1, 0] : (((p ⊕ q) → (q ∨ 1)) → (¬p ⊗ (q ⊕ 1)))
+[1, 2, 2, 0, 2, 1, 1, 2, 0] : Unknown/Complex
+[1, 2, 2, 0, 2, 1, 2, 0, 0] : Unknown/Complex
+[1, 2, 2, 0, 2, 1, 2, 0, 1] : Unknown/Complex
+[1, 2, 2, 0, 2, 1, 2, 1, 0] : Unknown/Complex
+[1, 2, 2, 0, 2, 1, 2, 2, 0] : Unknown/Complex
+[1, 2, 2, 0, 2, 2, 0, 0, 0] : (((q ⊕ 1) → p) → (q ∧ ¬p))
+[1, 2, 2, 0, 2, 2, 0, 0, 1] : ((p ∨ ¬q) → (1 ⊗ (p → q)))
+[1, 2, 2, 0, 2, 2, 0, 1, 0] : ((¬q ∨ (p ⊗ q)) → (¬p ⊗ (q ⊕ 1)))
+[1, 2, 2, 0, 2, 2, 0, 2, 0] : Unknown/Complex
+[1, 2, 2, 0, 2, 2, 1, 0, 0] : Unknown/Complex
+[1, 2, 2, 0, 2, 2, 1, 0, 1] : Unknown/Complex
+[1, 2, 2, 0, 2, 2, 1, 1, 0] : Unknown/Complex
+[1, 2, 2, 0, 2, 2, 1, 2, 0] : Unknown/Complex
+[1, 2, 2, 0, 2, 2, 2, 0, 0] : Unknown/Complex
+[1, 2, 2, 0, 2, 2, 2, 0, 1] : Unknown/Complex
+[1, 2, 2, 0, 2, 2, 2, 1, 0] : Unknown/Complex
+[1, 2, 2, 0, 2, 2, 2, 2, 0] : Unknown/Complex
+[1, 2, 2, 1, 0, 0, 0, 0, 0] : ((¬p ∨ ¬q) ⊗ (¬p ∧ (q ⊕ 1)))
+[1, 2, 2, 1, 0, 0, 0, 0, 1] : Unknown/Complex
+[1, 2, 2, 1, 0, 0, 0, 1, 0] : Unknown/Complex
+[1, 2, 2, 1, 0, 0, 0, 1, 1] : Unknown/Complex
+[1, 2, 2, 1, 0, 0, 0, 2, 0] : Unknown/Complex
+[1, 2, 2, 1, 0, 0, 0, 2, 1] : Unknown/Complex
+[1, 2, 2, 1, 0, 0, 1, 0, 1] : Unknown/Complex
+[1, 2, 2, 1, 0, 0, 1, 1, 0] : Unknown/Complex
+[1, 2, 2, 1, 0, 0, 1, 1, 1] : Unknown/Complex
+[1, 2, 2, 1, 0, 0, 1, 2, 0] : Unknown/Complex
+[1, 2, 2, 1, 0, 0, 1, 2, 1] : Unknown/Complex
+[1, 2, 2, 1, 0, 0, 2, 0, 1] : Unknown/Complex
+[1, 2, 2, 1, 0, 0, 2, 1, 0] : (((q ⊕ 1) → (p ⊕ p)) → (p ⊗ ¬q))
+[1, 2, 2, 1, 0, 0, 2, 1, 1] : (((q ⊕ q) → (p ⊕ p)) → ((q ⊕ 1) → (p ⊗ 1)))
+[1, 2, 2, 1, 0, 0, 2, 2, 0] : Unknown/Complex
+[1, 2, 2, 1, 0, 0, 2, 2, 1] : (((q ⊕ 1) → (p ⊕ p)) → ((p → q) → (p ⊗ 1)))
+[1, 2, 2, 1, 0, 1, 0, 0, 0] : ((1 ∨ (p ⊕ q)) → (q ⊗ ¬p))
+[1, 2, 2, 1, 0, 1, 0, 0, 1] : Unknown/Complex
+[1, 2, 2, 1, 0, 1, 0, 1, 0] : Unknown/Complex
+[1, 2, 2, 1, 0, 1, 0, 1, 1] : Unknown/Complex
+[1, 2, 2, 1, 0, 1, 0, 2, 0] : Unknown/Complex
+[1, 2, 2, 1, 0, 1, 0, 2, 1] : Unknown/Complex
+[1, 2, 2, 1, 0, 1, 1, 0, 0] : ((1 → (p ∧ q)) → (q ⊗ ¬p))
+[1, 2, 2, 1, 0, 1, 1, 0, 1] : (((q ⊕ q) → (p ⊕ p)) → ((q ⊕ 1) → (q ⊗ 1)))
+[1, 2, 2, 1, 0, 1, 1, 1, 0] : (((p ∧ q) → (p ⊗ 1)) ⊗ ((q → p) → 1))
+[1, 2, 2, 1, 0, 1, 1, 1, 1] : ((1 ∨ (p ⊕ q)) → ((q → p) → (p ⊗ 1)))
+[1, 2, 2, 1, 0, 1, 1, 2, 0] : Unknown/Complex
+[1, 2, 2, 1, 0, 1, 1, 2, 1] : Unknown/Complex
+[1, 2, 2, 1, 0, 1, 2, 0, 0] : (((p ⊕ 1) → (p ∨ q)) ⊗ ((q ⊕ q) → ¬p))
+[1, 2, 2, 1, 0, 1, 2, 0, 1] : Unknown/Complex
+[1, 2, 2, 1, 0, 1, 2, 1, 0] : (((p → q) ⊗ (p ⊕ 1)) → (q ⊗ ¬p))
+[1, 2, 2, 1, 0, 1, 2, 1, 1] : ((1 → (p ∧ q)) → ((q → p) → (p ⊗ 1)))
+[1, 2, 2, 1, 0, 1, 2, 2, 0] : Unknown/Complex
+[1, 2, 2, 1, 0, 1, 2, 2, 1] : (((p → q) ⊗ (p ⊕ 1)) → ((q → p) → (p ⊗ 1)))
+[1, 2, 2, 1, 0, 2, 0, 0, 0] : Unknown/Complex
+[1, 2, 2, 1, 0, 2, 0, 0, 1] : ((1 ∨ (p ⊕ q)) → ((q → p) → (q ⊗ 1)))
+[1, 2, 2, 1, 0, 2, 0, 1, 0] : Unknown/Complex
+[1, 2, 2, 1, 0, 2, 0, 1, 1] : Unknown/Complex
+[1, 2, 2, 1, 0, 2, 0, 2, 0] : Unknown/Complex
+[1, 2, 2, 1, 0, 2, 0, 2, 1] : Unknown/Complex
+[1, 2, 2, 1, 0, 2, 1, 0, 0] : (((q → p) ⊗ (q → p)) → (1 ⊗ ¬q))
+[1, 2, 2, 1, 0, 2, 1, 0, 1] : ((1 → (p ∧ q)) → ((q → p) → (q ⊗ 1)))
+[1, 2, 2, 1, 0, 2, 1, 1, 0] : Unknown/Complex
+[1, 2, 2, 1, 0, 2, 1, 1, 1] : (((p ⊕ q) → (p ∨ q)) ⊗ ((q → p) → 1))
+[1, 2, 2, 1, 0, 2, 1, 2, 0] : Unknown/Complex
+[1, 2, 2, 1, 0, 2, 1, 2, 1] : Unknown/Complex
+[1, 2, 2, 1, 0, 2, 2, 0, 0] : Unknown/Complex
+[1, 2, 2, 1, 0, 2, 2, 0, 1] : Unknown/Complex
+[1, 2, 2, 1, 0, 2, 2, 1, 0] : (((p → q) ⊗ (q → p)) → (¬p ⊗ (q ∨ 1)))
+[1, 2, 2, 1, 0, 2, 2, 1, 1] : (((p → q) ⊗ (p ⊕ 1)) → ((q → p) → (q ⊗ 1)))
+[1, 2, 2, 1, 0, 2, 2, 2, 0] : Unknown/Complex
+[1, 2, 2, 1, 0, 2, 2, 2, 1] : Unknown/Complex
+[1, 2, 2, 1, 2, 0, 0, 0, 0] : Unknown/Complex
+[1, 2, 2, 1, 2, 0, 0, 0, 1] : Unknown/Complex
+[1, 2, 2, 1, 2, 0, 0, 1, 0] : Unknown/Complex
+[1, 2, 2, 1, 2, 0, 0, 1, 1] : Unknown/Complex
+[1, 2, 2, 1, 2, 0, 0, 2, 0] : Unknown/Complex
+[1, 2, 2, 1, 2, 0, 0, 2, 1] : Unknown/Complex
+[1, 2, 2, 1, 2, 0, 1, 0, 0] : Unknown/Complex
+[1, 2, 2, 1, 2, 0, 1, 0, 1] : Unknown/Complex
+[1, 2, 2, 1, 2, 0, 1, 1, 0] : Unknown/Complex
+[1, 2, 2, 1, 2, 0, 1, 1, 1] : Unknown/Complex
+[1, 2, 2, 1, 2, 0, 1, 2, 0] : Unknown/Complex
+[1, 2, 2, 1, 2, 0, 1, 2, 1] : Unknown/Complex
+[1, 2, 2, 1, 2, 0, 2, 0, 0] : Unknown/Complex
+[1, 2, 2, 1, 2, 0, 2, 0, 1] : Unknown/Complex
+[1, 2, 2, 1, 2, 0, 2, 1, 0] : Unknown/Complex
+[1, 2, 2, 1, 2, 0, 2, 1, 1] : Unknown/Complex
+[1, 2, 2, 1, 2, 0, 2, 2, 0] : Unknown/Complex
+[1, 2, 2, 1, 2, 0, 2, 2, 1] : Unknown/Complex
+[1, 2, 2, 1, 2, 1, 0, 0, 0] : ((q ⊕ 1) ⊗ ((p ∨ q) → ¬p))
+[1, 2, 2, 1, 2, 1, 0, 0, 1] : (((p ⊗ q) ⊕ (p ∨ 1)) → ((p → q) ⊗ (q ∧ 1)))
+[1, 2, 2, 1, 2, 1, 0, 1, 0] : ((q ⊕ 1) ⊗ ((q ∨ 1) → ¬p))
+[1, 2, 2, 1, 2, 1, 0, 2, 0] : (((p ⊗ q) → ¬q) ⊗ ((p ∨ 1) → (q ⊕ q)))
+[1, 2, 2, 1, 2, 1, 1, 0, 0] : ((1 → (p ⊗ q)) → (q ∧ ¬p))
+[1, 2, 2, 1, 2, 1, 1, 0, 1] : ((1 → (p ⊗ q)) → ((p → q) ⊗ (q ∧ 1)))
+[1, 2, 2, 1, 2, 1, 1, 1, 0] : ((q ⊕ 1) ⊗ (p → ¬q))
+[1, 2, 2, 1, 2, 1, 1, 2, 0] : ((q ⊕ 1) ⊗ ((p ⊗ q) → ¬q))
+[1, 2, 2, 1, 2, 1, 2, 0, 0] : Unknown/Complex
+[1, 2, 2, 1, 2, 1, 2, 0, 1] : Unknown/Complex
+[1, 2, 2, 1, 2, 1, 2, 1, 0] : ((p → ¬q) ⊗ (p ∨ (q ⊕ 1)))
+[1, 2, 2, 1, 2, 1, 2, 2, 0] : ((p → (q ⊗ q)) → (¬p ⊗ (q ⊕ 1)))
+[1, 2, 2, 1, 2, 2, 0, 0, 0] : ((p ∨ 1) → (q ∧ ¬p))
+[1, 2, 2, 1, 2, 2, 0, 0, 1] : ((p → 1) ⊗ ((p ∨ 1) → q))
+[1, 2, 2, 1, 2, 2, 0, 1, 0] : ((¬q ∨ (p ⊗ q)) → (1 ∧ ¬p))
+[1, 2, 2, 1, 2, 2, 0, 2, 0] : Unknown/Complex
+[1, 2, 2, 1, 2, 2, 1, 0, 0] : (((p ∨ 1) ∧ (q ⊕ 1)) → (q ∧ ¬p))
+[1, 2, 2, 1, 2, 2, 1, 0, 1] : ((1 → (p ⊗ q)) → (q ⊗ (p → 1)))
+[1, 2, 2, 1, 2, 2, 1, 1, 0] : ((q ⊕ 1) ⊗ ((p ⊗ p) → ¬q))
+[1, 2, 2, 1, 2, 2, 1, 2, 0] : Unknown/Complex
+[1, 2, 2, 1, 2, 2, 2, 0, 0] : Unknown/Complex
+[1, 2, 2, 1, 2, 2, 2, 0, 1] : Unknown/Complex
+[1, 2, 2, 1, 2, 2, 2, 1, 0] : ((p ∨ (q ⊕ 1)) ⊗ ((p ⊗ p) → ¬q))
+[1, 2, 2, 1, 2, 2, 2, 2, 0] : Unknown/Complex
+[1, 2, 2, 2, 0, 0, 0, 0, 0] : Unknown/Complex
+[1, 2, 2, 2, 0, 0, 0, 0, 1] : Unknown/Complex
+[1, 2, 2, 2, 0, 0, 0, 1, 0] : Unknown/Complex
+[1, 2, 2, 2, 0, 0, 0, 1, 1] : Unknown/Complex
+[1, 2, 2, 2, 0, 0, 0, 2, 0] : Unknown/Complex
+[1, 2, 2, 2, 0, 0, 0, 2, 1] : Unknown/Complex
+[1, 2, 2, 2, 0, 0, 1, 0, 1] : Unknown/Complex
+[1, 2, 2, 2, 0, 0, 1, 1, 0] : Unknown/Complex
+[1, 2, 2, 2, 0, 0, 1, 1, 1] : Unknown/Complex
+[1, 2, 2, 2, 0, 0, 1, 2, 0] : Unknown/Complex
+[1, 2, 2, 2, 0, 0, 1, 2, 1] : Unknown/Complex
+[1, 2, 2, 2, 0, 0, 2, 0, 1] : Unknown/Complex
+[1, 2, 2, 2, 0, 0, 2, 1, 0] : Unknown/Complex
+[1, 2, 2, 2, 0, 0, 2, 1, 1] : Unknown/Complex
+[1, 2, 2, 2, 0, 0, 2, 2, 0] : Unknown/Complex
+[1, 2, 2, 2, 0, 0, 2, 2, 1] : Unknown/Complex
+[1, 2, 2, 2, 0, 1, 0, 0, 0] : Unknown/Complex
+[1, 2, 2, 2, 0, 1, 0, 0, 1] : Unknown/Complex
+[1, 2, 2, 2, 0, 1, 0, 1, 0] : Unknown/Complex
+[1, 2, 2, 2, 0, 1, 0, 1, 1] : Unknown/Complex
+[1, 2, 2, 2, 0, 1, 0, 2, 0] : Unknown/Complex
+[1, 2, 2, 2, 0, 1, 0, 2, 1] : Unknown/Complex
+[1, 2, 2, 2, 0, 1, 1, 0, 0] : Unknown/Complex
+[1, 2, 2, 2, 0, 1, 1, 0, 1] : Unknown/Complex
+[1, 2, 2, 2, 0, 1, 1, 1, 0] : Unknown/Complex
+[1, 2, 2, 2, 0, 1, 1, 1, 1] : Unknown/Complex
+[1, 2, 2, 2, 0, 1, 1, 2, 0] : Unknown/Complex
+[1, 2, 2, 2, 0, 1, 1, 2, 1] : Unknown/Complex
+[1, 2, 2, 2, 0, 1, 2, 0, 0] : Unknown/Complex
+[1, 2, 2, 2, 0, 1, 2, 0, 1] : Unknown/Complex
+[1, 2, 2, 2, 0, 1, 2, 1, 0] : Unknown/Complex
+[1, 2, 2, 2, 0, 1, 2, 1, 1] : Unknown/Complex
+[1, 2, 2, 2, 0, 1, 2, 2, 0] : Unknown/Complex
+[1, 2, 2, 2, 0, 1, 2, 2, 1] : Unknown/Complex
+[1, 2, 2, 2, 0, 2, 0, 0, 0] : Unknown/Complex
+[1, 2, 2, 2, 0, 2, 0, 0, 1] : Unknown/Complex
+[1, 2, 2, 2, 0, 2, 0, 1, 0] : Unknown/Complex
+[1, 2, 2, 2, 0, 2, 0, 1, 1] : Unknown/Complex
+[1, 2, 2, 2, 0, 2, 0, 2, 0] : Unknown/Complex
+[1, 2, 2, 2, 0, 2, 0, 2, 1] : Unknown/Complex
+[1, 2, 2, 2, 0, 2, 1, 0, 0] : Unknown/Complex
+[1, 2, 2, 2, 0, 2, 1, 0, 1] : Unknown/Complex
+[1, 2, 2, 2, 0, 2, 1, 1, 0] : Unknown/Complex
+[1, 2, 2, 2, 0, 2, 1, 1, 1] : Unknown/Complex
+[1, 2, 2, 2, 0, 2, 1, 2, 0] : Unknown/Complex
+[1, 2, 2, 2, 0, 2, 1, 2, 1] : Unknown/Complex
+[1, 2, 2, 2, 0, 2, 2, 0, 0] : Unknown/Complex
+[1, 2, 2, 2, 0, 2, 2, 0, 1] : Unknown/Complex
+[1, 2, 2, 2, 0, 2, 2, 1, 0] : Unknown/Complex
+[1, 2, 2, 2, 0, 2, 2, 1, 1] : Unknown/Complex
+[1, 2, 2, 2, 0, 2, 2, 2, 0] : Unknown/Complex
+[1, 2, 2, 2, 0, 2, 2, 2, 1] : Unknown/Complex
+[1, 2, 2, 2, 2, 0, 0, 0, 0] : Unknown/Complex
+[1, 2, 2, 2, 2, 0, 0, 0, 1] : Unknown/Complex
+[1, 2, 2, 2, 2, 0, 0, 1, 0] : Unknown/Complex
+[1, 2, 2, 2, 2, 0, 0, 1, 1] : Unknown/Complex
+[1, 2, 2, 2, 2, 0, 0, 2, 0] : Unknown/Complex
+[1, 2, 2, 2, 2, 0, 0, 2, 1] : Unknown/Complex
+[1, 2, 2, 2, 2, 0, 1, 0, 0] : Unknown/Complex
+[1, 2, 2, 2, 2, 0, 1, 0, 1] : Unknown/Complex
+[1, 2, 2, 2, 2, 0, 1, 1, 0] : Unknown/Complex
+[1, 2, 2, 2, 2, 0, 1, 1, 1] : Unknown/Complex
+[1, 2, 2, 2, 2, 0, 1, 2, 0] : Unknown/Complex
+[1, 2, 2, 2, 2, 0, 1, 2, 1] : Unknown/Complex
+[1, 2, 2, 2, 2, 0, 2, 0, 0] : Unknown/Complex
+[1, 2, 2, 2, 2, 0, 2, 0, 1] : Unknown/Complex
+[1, 2, 2, 2, 2, 0, 2, 1, 0] : Unknown/Complex
+[1, 2, 2, 2, 2, 0, 2, 1, 1] : Unknown/Complex
+[1, 2, 2, 2, 2, 0, 2, 2, 0] : Unknown/Complex
+[1, 2, 2, 2, 2, 0, 2, 2, 1] : Unknown/Complex
+[1, 2, 2, 2, 2, 1, 0, 0, 0] : ((p ⊕ (q ⊕ 1)) ⊗ ((p ∨ q) → ¬p))
+[1, 2, 2, 2, 2, 1, 0, 0, 1] : Unknown/Complex
+[1, 2, 2, 2, 2, 1, 0, 1, 0] : Unknown/Complex
+[1, 2, 2, 2, 2, 1, 0, 2, 0] : Unknown/Complex
+[1, 2, 2, 2, 2, 1, 1, 0, 0] : ((1 → (p ⊗ q)) → (¬p ∧ (p ⊕ q)))
+[1, 2, 2, 2, 2, 1, 1, 0, 1] : Unknown/Complex
+[1, 2, 2, 2, 2, 1, 1, 1, 0] : ((q ∨ 1) → (¬p ∧ (p ⊕ q)))
+[1, 2, 2, 2, 2, 1, 1, 2, 0] : (((q ⊕ 1) → (q ⊗ q)) → (¬p ∧ (p ⊕ q)))
+[1, 2, 2, 2, 2, 1, 2, 0, 0] : Unknown/Complex
+[1, 2, 2, 2, 2, 1, 2, 0, 1] : Unknown/Complex
+[1, 2, 2, 2, 2, 1, 2, 1, 0] : ((p → ¬q) ⊗ (p ⊕ (q ⊕ 1)))
+[1, 2, 2, 2, 2, 1, 2, 2, 0] : ((p → (q ⊗ q)) → (¬p ∧ (q ⊕ 1)))
+[1, 2, 2, 2, 2, 2, 0, 0, 0] : ((p ∨ 1) → (¬p ∧ (p ⊕ q)))
+[1, 2, 2, 2, 2, 2, 0, 0, 1] : ((p ⊕ (q ⊕ 1)) ⊗ ((p ⊗ p) → (q ⊗ 1)))
+[1, 2, 2, 2, 2, 2, 0, 1, 0] : Unknown/Complex
+[1, 2, 2, 2, 2, 2, 0, 2, 0] : Unknown/Complex
+[1, 2, 2, 2, 2, 2, 1, 0, 0] : (((p ∨ 1) ∧ (q ⊕ 1)) → (¬p ∧ (p ⊕ q)))
+[1, 2, 2, 2, 2, 2, 1, 0, 1] : Unknown/Complex
+[1, 2, 2, 2, 2, 2, 1, 1, 0] : ((1 ∨ (p ⊗ q)) → (¬p ∧ (p ⊕ q)))
+[1, 2, 2, 2, 2, 2, 1, 2, 0] : Unknown/Complex
+[1, 2, 2, 2, 2, 2, 2, 0, 0] : Unknown/Complex
+[1, 2, 2, 2, 2, 2, 2, 0, 1] : Unknown/Complex
+[1, 2, 2, 2, 2, 2, 2, 1, 0] : ((p ⊕ (q ⊕ 1)) ⊗ ((p ⊗ p) → ¬q))
+[1, 2, 2, 2, 2, 2, 2, 2, 0] : Unknown/Complex
+[2, 0, 0, 0, 0, 0, 0, 0, 1] : (((p ⊕ p) → q) ⊗ ((q ⊕ q) → (p ⊗ 1)))
+[2, 0, 0, 0, 0, 0, 0, 1, 1] : (((p ⊕ p) → q) ∧ ((q ⊕ q) → (p ⊗ 1)))
+[2, 0, 0, 0, 0, 0, 0, 2, 1] : Unknown/Complex
+[2, 0, 0, 0, 0, 0, 1, 0, 0] : ((¬q ⊗ ¬q) ⊗ ((p ⊕ p) → (p ⊗ 1)))
+[2, 0, 0, 0, 0, 0, 1, 0, 1] : (((p ⊕ p) → (p ⊗ 1)) ⊗ ((q ⊕ q) → (p ⊗ q)))
+[2, 0, 0, 0, 0, 0, 1, 1, 0] : ((¬q ⊗ (q → p)) ∧ ((p ⊕ p) → (p ⊗ 1)))
+[2, 0, 0, 0, 0, 0, 1, 1, 1] : (((p ⊕ p) ⊕ (q ⊕ q)) → (p ⊗ 1))
+[2, 0, 0, 0, 0, 0, 1, 2, 0] : Unknown/Complex
+[2, 0, 0, 0, 0, 0, 1, 2, 1] : Unknown/Complex
+[2, 0, 0, 0, 0, 0, 2, 0, 1] : Unknown/Complex
+[2, 0, 0, 0, 0, 0, 2, 1, 1] : (((p ⊕ p) → (p ⊗ p)) ⊗ ((q ⊕ q) → (p ⊗ 1)))
+[2, 0, 0, 0, 0, 0, 2, 2, 1] : (((p ⊕ p) ⊕ (q ⊕ q)) → ((p ⊗ p) ⊗ (q → 1)))
+[2, 0, 0, 0, 0, 1, 0, 0, 1] : (((p ⊕ p) → q) ⊗ ((q ⊕ q) → (p ∧ 1)))
+[2, 0, 0, 0, 0, 1, 0, 1, 1] : (((p ⊕ p) ⊕ (q ⊕ q)) → (1 ∧ (p ⊗ q)))
+[2, 0, 0, 0, 0, 1, 0, 2, 1] : Unknown/Complex
+[2, 0, 0, 0, 0, 1, 1, 0, 0] : Unknown/Complex
+[2, 0, 0, 0, 0, 1, 1, 0, 1] : Unknown/Complex
+[2, 0, 0, 0, 0, 1, 1, 1, 0] : Unknown/Complex
+[2, 0, 0, 0, 0, 1, 1, 1, 1] : (((p ⊕ p) ⊕ (q ⊕ q)) → ((p ∨ q) ⊗ (p ∧ 1)))
+[2, 0, 0, 0, 0, 1, 1, 2, 0] : Unknown/Complex
+[2, 0, 0, 0, 0, 1, 1, 2, 1] : Unknown/Complex
+[2, 0, 0, 0, 0, 1, 2, 0, 1] : Unknown/Complex
+[2, 0, 0, 0, 0, 1, 2, 1, 1] : Unknown/Complex
+[2, 0, 0, 0, 0, 1, 2, 2, 1] : Unknown/Complex
+[2, 0, 0, 0, 0, 2, 0, 0, 1] : Unknown/Complex
+[2, 0, 0, 0, 0, 2, 0, 1, 1] : Unknown/Complex
+[2, 0, 0, 0, 0, 2, 0, 2, 1] : Unknown/Complex
+[2, 0, 0, 0, 0, 2, 1, 0, 0] : Unknown/Complex
+[2, 0, 0, 0, 0, 2, 1, 0, 1] : Unknown/Complex
+[2, 0, 0, 0, 0, 2, 1, 1, 0] : Unknown/Complex
+[2, 0, 0, 0, 0, 2, 1, 1, 1] : Unknown/Complex
+[2, 0, 0, 0, 0, 2, 1, 2, 0] : Unknown/Complex
+[2, 0, 0, 0, 0, 2, 1, 2, 1] : Unknown/Complex
+[2, 0, 0, 0, 0, 2, 2, 0, 1] : Unknown/Complex
+[2, 0, 0, 0, 0, 2, 2, 1, 1] : Unknown/Complex
+[2, 0, 0, 0, 0, 2, 2, 2, 1] : Unknown/Complex
+[2, 0, 0, 0, 2, 0, 0, 0, 1] : Unknown/Complex
+[2, 0, 0, 0, 2, 0, 0, 1, 1] : Unknown/Complex
+[2, 0, 0, 0, 2, 0, 0, 2, 1] : Unknown/Complex
+[2, 0, 0, 0, 2, 0, 1, 0, 0] : Unknown/Complex
+[2, 0, 0, 0, 2, 0, 1, 0, 1] : Unknown/Complex
+[2, 0, 0, 0, 2, 0, 1, 1, 0] : Unknown/Complex
+[2, 0, 0, 0, 2, 0, 1, 1, 1] : Unknown/Complex
+[2, 0, 0, 0, 2, 0, 1, 2, 0] : Unknown/Complex
+[2, 0, 0, 0, 2, 0, 1, 2, 1] : Unknown/Complex
+[2, 0, 0, 0, 2, 0, 2, 0, 1] : Unknown/Complex
+[2, 0, 0, 0, 2, 0, 2, 1, 1] : Unknown/Complex
+[2, 0, 0, 0, 2, 0, 2, 2, 1] : Unknown/Complex
+[2, 0, 0, 0, 2, 1, 0, 0, 1] : Unknown/Complex
+[2, 0, 0, 0, 2, 1, 1, 0, 0] : Unknown/Complex
+[2, 0, 0, 0, 2, 1, 1, 0, 1] : Unknown/Complex
+[2, 0, 0, 0, 2, 1, 1, 1, 0] : Unknown/Complex
+[2, 0, 0, 0, 2, 1, 1, 2, 0] : Unknown/Complex
+[2, 0, 0, 0, 2, 1, 2, 0, 1] : Unknown/Complex
+[2, 0, 0, 0, 2, 2, 0, 0, 1] : Unknown/Complex
+[2, 0, 0, 0, 2, 2, 1, 0, 0] : Unknown/Complex
+[2, 0, 0, 0, 2, 2, 1, 0, 1] : Unknown/Complex
+[2, 0, 0, 0, 2, 2, 1, 1, 0] : Unknown/Complex
+[2, 0, 0, 0, 2, 2, 1, 2, 0] : Unknown/Complex
+[2, 0, 0, 0, 2, 2, 2, 0, 1] : Unknown/Complex
+[2, 0, 0, 1, 0, 0, 0, 0, 1] : ((p → q) ⊗ ((q ⊕ q) → (p ⊗ 1)))
+[2, 0, 0, 1, 0, 0, 0, 1, 1] : ((p → q) ∧ ((q ⊕ q) → (p ⊗ 1)))
+[2, 0, 0, 1, 0, 0, 0, 2, 1] : Unknown/Complex
+[2, 0, 0, 1, 0, 0, 1, 0, 1] : ((1 ∨ ¬p) ⊗ ((q ⊕ q) → (p ⊗ q)))
+[2, 0, 0, 1, 0, 0, 1, 1, 0] : ((p ⊕ (q ⊕ q)) → (¬q ∧ (p ⊗ 1)))
+[2, 0, 0, 1, 0, 0, 1, 1, 1] : ((p ⊕ (q ⊕ q)) → (p ⊗ 1))
+[2, 0, 0, 1, 0, 0, 1, 2, 0] : Unknown/Complex
+[2, 0, 0, 1, 0, 0, 1, 2, 1] : Unknown/Complex
+[2, 0, 0, 1, 0, 0, 2, 0, 1] : (((p ⊕ q) → (p ⊗ p)) ⊗ ((q ⊕ q) → (q ⊗ 1)))
+[2, 0, 0, 1, 0, 0, 2, 1, 1] : (((p ∧ 1) ⊕ (q ⊕ q)) → (p ⊗ 1))
+[2, 0, 0, 1, 0, 0, 2, 2, 1] : ((p ⊕ (q ⊕ q)) → ((p ⊗ p) ⊗ (q → 1)))
+[2, 0, 0, 1, 0, 1, 0, 0, 1] : ((p ⊕ (q ⊕ q)) → (p ∧ (q ⊗ 1)))
+[2, 0, 0, 1, 0, 1, 0, 1, 1] : ((p ⊕ (q ⊕ q)) → (1 ∧ (p ⊗ q)))
+[2, 0, 0, 1, 0, 1, 0, 2, 1] : Unknown/Complex
+[2, 0, 0, 1, 0, 1, 1, 0, 0] : (((p ∧ 1) ⊕ (q ⊕ q)) → (¬p ∧ (p ⊗ q)))
+[2, 0, 0, 1, 0, 1, 1, 0, 1] : (((p ∧ 1) ⊕ (q ⊕ q)) → (p ∧ (q ⊗ 1)))
+[2, 0, 0, 1, 0, 1, 1, 1, 0] : Unknown/Complex
+[2, 0, 0, 1, 0, 1, 1, 1, 1] : ((1 ∨ ¬p) ∧ ((q ⊕ q) → (p ⊗ q)))
+[2, 0, 0, 1, 0, 1, 1, 2, 0] : Unknown/Complex
+[2, 0, 0, 1, 0, 1, 1, 2, 1] : Unknown/Complex
+[2, 0, 0, 1, 0, 1, 2, 0, 1] : Unknown/Complex
+[2, 0, 0, 1, 0, 1, 2, 1, 1] : ((¬p ∨ (p ∨ q)) ⊗ ((q ⊕ q) → (p ∧ 1)))
+[2, 0, 0, 1, 0, 2, 0, 0, 1] : Unknown/Complex
+[2, 0, 0, 1, 0, 2, 0, 1, 1] : Unknown/Complex
+[2, 0, 0, 1, 0, 2, 0, 2, 1] : Unknown/Complex
+[2, 0, 0, 1, 0, 2, 1, 0, 0] : Unknown/Complex
+[2, 0, 0, 1, 0, 2, 1, 0, 1] : Unknown/Complex
+[2, 0, 0, 1, 0, 2, 1, 1, 0] : Unknown/Complex
+[2, 0, 0, 1, 0, 2, 1, 1, 1] : Unknown/Complex
+[2, 0, 0, 1, 0, 2, 1, 2, 0] : Unknown/Complex
+[2, 0, 0, 1, 0, 2, 1, 2, 1] : Unknown/Complex
+[2, 0, 0, 1, 0, 2, 2, 0, 1] : Unknown/Complex
+[2, 0, 0, 1, 0, 2, 2, 1, 1] : Unknown/Complex
+[2, 0, 0, 1, 0, 2, 2, 2, 1] : Unknown/Complex
+[2, 0, 0, 1, 2, 0, 0, 0, 1] : (((p → q) ⊗ (p → 1)) ⊗ ((q → p) ⊗ (q → p)))
+[2, 0, 0, 1, 2, 0, 0, 1, 1] : ((p → (q ∧ 1)) ⊗ ((q → p) ⊗ (q → p)))
+[2, 0, 0, 1, 2, 0, 0, 2, 1] : Unknown/Complex
+[2, 0, 0, 1, 2, 0, 1, 0, 0] : Unknown/Complex
+[2, 0, 0, 1, 2, 0, 1, 0, 1] : Unknown/Complex
+[2, 0, 0, 1, 2, 0, 1, 1, 0] : Unknown/Complex
+[2, 0, 0, 1, 2, 0, 1, 1, 1] : Unknown/Complex
+[2, 0, 0, 1, 2, 0, 1, 2, 0] : Unknown/Complex
+[2, 0, 0, 1, 2, 0, 1, 2, 1] : Unknown/Complex
+[2, 0, 0, 1, 2, 0, 2, 0, 1] : Unknown/Complex
+[2, 0, 0, 1, 2, 0, 2, 1, 1] : Unknown/Complex
+[2, 0, 0, 1, 2, 0, 2, 2, 1] : Unknown/Complex
+[2, 0, 0, 1, 2, 1, 0, 0, 1] : (((q → p) → (p ∨ q)) → ((p → q) ⊗ (p ∧ 1)))
+[2, 0, 0, 1, 2, 1, 1, 0, 0] : Unknown/Complex
+[2, 0, 0, 1, 2, 1, 1, 0, 1] : Unknown/Complex
+[2, 0, 0, 1, 2, 1, 1, 1, 0] : Unknown/Complex
+[2, 0, 0, 1, 2, 1, 1, 2, 0] : Unknown/Complex
+[2, 0, 0, 1, 2, 1, 2, 0, 1] : Unknown/Complex
+[2, 0, 0, 1, 2, 2, 0, 0, 1] : (((p → q) ⊗ (p → 1)) ⊗ ((q ⊕ q) → (p ⊕ p)))
+[2, 0, 0, 1, 2, 2, 1, 0, 0] : Unknown/Complex
+[2, 0, 0, 1, 2, 2, 1, 0, 1] : Unknown/Complex
+[2, 0, 0, 1, 2, 2, 1, 1, 0] : Unknown/Complex
+[2, 0, 0, 1, 2, 2, 1, 2, 0] : Unknown/Complex
+[2, 0, 0, 1, 2, 2, 2, 0, 1] : Unknown/Complex
+[2, 0, 0, 2, 0, 0, 0, 0, 1] : ((p → (p → q)) ⊗ ((q ⊕ q) → (p ⊗ 1)))
+[2, 0, 0, 2, 0, 0, 0, 1, 1] : ((p → (p → q)) ∧ ((q ⊕ q) → (p ⊗ 1)))
+[2, 0, 0, 2, 0, 0, 0, 2, 1] : Unknown/Complex
+[2, 0, 0, 2, 0, 0, 1, 0, 1] : ((p → (q ∨ 1)) ⊗ ((q ⊕ q) → (p ⊗ 1)))
+[2, 0, 0, 2, 0, 0, 1, 1, 0] : ((p ∨ ¬q) ⊗ (¬q ∧ (p → 1)))
+[2, 0, 0, 2, 0, 0, 1, 1, 1] : ((p → 1) ⊗ ((q ⊕ q) → (p ⊗ p)))
+[2, 0, 0, 2, 0, 0, 1, 2, 0] : Unknown/Complex
+[2, 0, 0, 2, 0, 0, 1, 2, 1] : Unknown/Complex
+[2, 0, 0, 2, 0, 0, 2, 0, 1] : ((q ⊕ q) → (p ⊗ (q ⊗ 1)))
+[2, 0, 0, 2, 0, 0, 2, 1, 1] : ((q ⊕ q) → (p ⊗ 1))
+[2, 0, 0, 2, 0, 0, 2, 2, 1] : ((p ∨ ¬q) ⊗ (q → (p ⊗ 1)))
+[2, 0, 0, 2, 0, 1, 0, 0, 1] : (((p ⊗ p) ⊕ (q ⊕ q)) → (p ∧ (q ⊗ 1)))
+[2, 0, 0, 2, 0, 1, 0, 1, 1] : (((p ⊗ p) ⊕ (q ⊕ q)) → (1 ∧ (p ⊗ q)))
+[2, 0, 0, 2, 0, 1, 0, 2, 1] : Unknown/Complex
+[2, 0, 0, 2, 0, 1, 1, 0, 0] : (((p → 1) → (q ⊕ q)) → (¬p ∧ (p ⊗ q)))
+[2, 0, 0, 2, 0, 1, 1, 0, 1] : ((p → 1) ⊗ ((q ⊕ q) → (p ⊗ q)))
+[2, 0, 0, 2, 0, 1, 1, 1, 0] : (((q ⊕ q) → (p ⊗ q)) ∧ ((q ∨ 1) → ¬p))
+[2, 0, 0, 2, 0, 1, 1, 1, 1] : ((p → 1) ∧ ((q ⊕ q) → (p ⊗ q)))
+[2, 0, 0, 2, 0, 1, 1, 2, 0] : Unknown/Complex
+[2, 0, 0, 2, 0, 1, 1, 2, 1] : Unknown/Complex
+[2, 0, 0, 2, 0, 1, 2, 0, 1] : ((q ⊕ q) → (p ∧ (q ⊗ 1)))
+[2, 0, 0, 2, 0, 1, 2, 1, 1] : ((q ⊕ q) → (1 ∧ (p ⊗ q)))
+[2, 0, 0, 2, 0, 1, 2, 2, 1] : (((p → q) ⊗ (q ⊕ q)) → (1 ∧ (p ⊗ q)))
+[2, 0, 0, 2, 0, 2, 0, 0, 1] : Unknown/Complex
+[2, 0, 0, 2, 0, 2, 0, 1, 1] : Unknown/Complex
+[2, 0, 0, 2, 0, 2, 0, 2, 1] : Unknown/Complex
+[2, 0, 0, 2, 0, 2, 1, 0, 0] : Unknown/Complex
+[2, 0, 0, 2, 0, 2, 1, 0, 1] : Unknown/Complex
+[2, 0, 0, 2, 0, 2, 1, 1, 0] : Unknown/Complex
+[2, 0, 0, 2, 0, 2, 1, 1, 1] : Unknown/Complex
+[2, 0, 0, 2, 0, 2, 1, 2, 0] : Unknown/Complex
+[2, 0, 0, 2, 0, 2, 1, 2, 1] : Unknown/Complex
+[2, 0, 0, 2, 0, 2, 2, 0, 1] : Unknown/Complex
+[2, 0, 0, 2, 0, 2, 2, 1, 1] : Unknown/Complex
+[2, 0, 0, 2, 0, 2, 2, 2, 1] : Unknown/Complex
+[2, 0, 0, 2, 2, 0, 0, 0, 1] : (((p ⊗ p) → (q ⊗ 1)) ⊗ ((q → p) ⊗ (q → p)))
+[2, 0, 0, 2, 2, 0, 0, 1, 1] : (((p ⊗ p) → (q ∧ 1)) ⊗ ((q → p) ⊗ (q → p)))
+[2, 0, 0, 2, 2, 0, 0, 2, 1] : Unknown/Complex
+[2, 0, 0, 2, 2, 0, 1, 0, 0] : Unknown/Complex
+[2, 0, 0, 2, 2, 0, 1, 0, 1] : Unknown/Complex
+[2, 0, 0, 2, 2, 0, 1, 1, 0] : ((q → (p ∧ 1)) ⊗ ((p ∨ q) → (p ∧ 1)))
+[2, 0, 0, 2, 2, 0, 1, 1, 1] : ((p → 1) ⊗ ((q → p) ⊗ (q → p)))
+[2, 0, 0, 2, 2, 0, 1, 2, 0] : Unknown/Complex
+[2, 0, 0, 2, 2, 0, 1, 2, 1] : Unknown/Complex
+[2, 0, 0, 2, 2, 0, 2, 0, 1] : Unknown/Complex
+[2, 0, 0, 2, 2, 0, 2, 1, 1] : ((¬q ∨ (p → 1)) ⊗ ((q → p) ⊗ (q → p)))
+[2, 0, 0, 2, 2, 0, 2, 2, 1] : ((q → p) ⊗ (q → (p ∧ 1)))
+[2, 0, 0, 2, 2, 1, 0, 0, 1] : Unknown/Complex
+[2, 0, 0, 2, 2, 1, 1, 0, 0] : Unknown/Complex
+[2, 0, 0, 2, 2, 1, 1, 0, 1] : Unknown/Complex
+[2, 0, 0, 2, 2, 1, 1, 1, 0] : (((q ⊕ q) → (p ⊕ p)) ⊗ ((q ∨ 1) → ¬p))
+[2, 0, 0, 2, 2, 1, 1, 2, 0] : Unknown/Complex
+[2, 0, 0, 2, 2, 1, 2, 0, 1] : Unknown/Complex
+[2, 0, 0, 2, 2, 2, 0, 0, 1] : (((p ⊗ p) → (q ⊗ 1)) ⊗ ((q ⊕ q) → (p ⊕ p)))
+[2, 0, 0, 2, 2, 2, 1, 0, 0] : Unknown/Complex
+[2, 0, 0, 2, 2, 2, 1, 0, 1] : Unknown/Complex
+[2, 0, 0, 2, 2, 2, 1, 1, 0] : Unknown/Complex
+[2, 0, 0, 2, 2, 2, 1, 2, 0] : Unknown/Complex
+[2, 0, 0, 2, 2, 2, 2, 0, 1] : Unknown/Complex
+[2, 0, 1, 0, 0, 0, 0, 0, 0] : ((¬p ⊗ ¬p) ⊗ ((q ⊕ q) → (q ⊗ 1)))
+[2, 0, 1, 0, 0, 0, 0, 0, 1] : (((p ⊕ p) → (p ⊗ q)) ⊗ ((q ⊕ q) → (q ⊗ 1)))
+[2, 0, 1, 0, 0, 0, 0, 1, 0] : Unknown/Complex
+[2, 0, 1, 0, 0, 0, 0, 1, 1] : Unknown/Complex
+[2, 0, 1, 0, 0, 0, 0, 2, 0] : Unknown/Complex
+[2, 0, 1, 0, 0, 0, 0, 2, 1] : Unknown/Complex
+[2, 0, 1, 0, 0, 0, 1, 0, 0] : (((p ⊕ p) → (p ⊗ 1)) ⊗ ((q ⊕ q) → (q ⊗ 1)))
+[2, 0, 1, 0, 0, 0, 1, 0, 1] : (((p ⊕ p) → (p ⊗ 1)) ∧ ((q ⊕ q) → (q ⊗ 1)))
+[2, 0, 1, 0, 0, 0, 1, 1, 0] : Unknown/Complex
+[2, 0, 1, 0, 0, 0, 1, 1, 1] : Unknown/Complex
+[2, 0, 1, 0, 0, 0, 1, 2, 0] : Unknown/Complex
+[2, 0, 1, 0, 0, 0, 1, 2, 1] : Unknown/Complex
+[2, 0, 1, 0, 0, 0, 2, 0, 0] : Unknown/Complex
+[2, 0, 1, 0, 0, 0, 2, 0, 1] : (((p ⊕ p) → (p ⊗ p)) ⊗ ((q ⊕ q) → (q ⊗ 1)))
+[2, 0, 1, 0, 0, 0, 2, 1, 0] : Unknown/Complex
+[2, 0, 1, 0, 0, 0, 2, 1, 1] : Unknown/Complex
+[2, 0, 1, 0, 0, 0, 2, 2, 0] : Unknown/Complex
+[2, 0, 1, 0, 0, 0, 2, 2, 1] : Unknown/Complex
+[2, 0, 1, 0, 0, 1, 0, 0, 0] : ((¬p ⊗ (p → q)) ∧ ((q ⊕ q) → (q ⊗ 1)))
+[2, 0, 1, 0, 0, 1, 0, 0, 1] : (((p ⊕ p) ⊕ (q ⊕ q)) → (q ⊗ 1))
+[2, 0, 1, 0, 0, 1, 0, 1, 0] : Unknown/Complex
+[2, 0, 1, 0, 0, 1, 0, 1, 1] : (((p ⊕ p) ⊕ (q ⊕ q)) → ((p ∨ q) ⊗ (q ∧ 1)))
+[2, 0, 1, 0, 0, 1, 0, 2, 0] : Unknown/Complex
+[2, 0, 1, 0, 0, 1, 0, 2, 1] : Unknown/Complex
+[2, 0, 1, 0, 0, 1, 1, 0, 0] : Unknown/Complex
+[2, 0, 1, 0, 0, 1, 1, 0, 1] : Unknown/Complex
+[2, 0, 1, 0, 0, 1, 1, 1, 0] : Unknown/Complex
+[2, 0, 1, 0, 0, 1, 1, 1, 1] : (((p ⊕ p) ⊕ (q ⊕ q)) → (1 ⊗ (p ∨ q)))
+[2, 0, 1, 0, 0, 1, 1, 2, 0] : Unknown/Complex
+[2, 0, 1, 0, 0, 1, 1, 2, 1] : Unknown/Complex
+[2, 0, 1, 0, 0, 1, 2, 0, 0] : Unknown/Complex
+[2, 0, 1, 0, 0, 1, 2, 0, 1] : Unknown/Complex
+[2, 0, 1, 0, 0, 1, 2, 1, 0] : Unknown/Complex
+[2, 0, 1, 0, 0, 1, 2, 1, 1] : Unknown/Complex
+[2, 0, 1, 0, 0, 1, 2, 2, 0] : Unknown/Complex
+[2, 0, 1, 0, 0, 1, 2, 2, 1] : Unknown/Complex
+[2, 0, 1, 0, 0, 2, 0, 0, 0] : Unknown/Complex
+[2, 0, 1, 0, 0, 2, 0, 0, 1] : Unknown/Complex
+[2, 0, 1, 0, 0, 2, 0, 1, 0] : Unknown/Complex
+[2, 0, 1, 0, 0, 2, 0, 1, 1] : Unknown/Complex
+[2, 0, 1, 0, 0, 2, 0, 2, 0] : Unknown/Complex
+[2, 0, 1, 0, 0, 2, 0, 2, 1] : Unknown/Complex
+[2, 0, 1, 0, 0, 2, 1, 0, 0] : Unknown/Complex
+[2, 0, 1, 0, 0, 2, 1, 0, 1] : Unknown/Complex
+[2, 0, 1, 0, 0, 2, 1, 1, 0] : Unknown/Complex
+[2, 0, 1, 0, 0, 2, 1, 1, 1] : Unknown/Complex
+[2, 0, 1, 0, 0, 2, 1, 2, 0] : Unknown/Complex
+[2, 0, 1, 0, 0, 2, 1, 2, 1] : Unknown/Complex
+[2, 0, 1, 0, 0, 2, 2, 0, 0] : Unknown/Complex
+[2, 0, 1, 0, 0, 2, 2, 0, 1] : Unknown/Complex
+[2, 0, 1, 0, 0, 2, 2, 1, 0] : Unknown/Complex
+[2, 0, 1, 0, 0, 2, 2, 1, 1] : Unknown/Complex
+[2, 0, 1, 0, 0, 2, 2, 2, 0] : Unknown/Complex
+[2, 0, 1, 0, 0, 2, 2, 2, 1] : Unknown/Complex
+[2, 0, 1, 0, 2, 0, 0, 0, 0] : Unknown/Complex
+[2, 0, 1, 0, 2, 0, 0, 0, 1] : Unknown/Complex
+[2, 0, 1, 0, 2, 0, 0, 1, 0] : Unknown/Complex
+[2, 0, 1, 0, 2, 0, 0, 1, 1] : Unknown/Complex
+[2, 0, 1, 0, 2, 0, 0, 2, 0] : Unknown/Complex
+[2, 0, 1, 0, 2, 0, 0, 2, 1] : Unknown/Complex
+[2, 0, 1, 0, 2, 0, 1, 0, 0] : Unknown/Complex
+[2, 0, 1, 0, 2, 0, 1, 0, 1] : Unknown/Complex
+[2, 0, 1, 0, 2, 0, 1, 1, 0] : Unknown/Complex
+[2, 0, 1, 0, 2, 0, 1, 1, 1] : Unknown/Complex
+[2, 0, 1, 0, 2, 0, 1, 2, 0] : Unknown/Complex
+[2, 0, 1, 0, 2, 0, 1, 2, 1] : Unknown/Complex
+[2, 0, 1, 0, 2, 0, 2, 0, 0] : Unknown/Complex
+[2, 0, 1, 0, 2, 0, 2, 0, 1] : Unknown/Complex
+[2, 0, 1, 0, 2, 0, 2, 1, 0] : Unknown/Complex
+[2, 0, 1, 0, 2, 0, 2, 1, 1] : Unknown/Complex
+[2, 0, 1, 0, 2, 0, 2, 2, 0] : Unknown/Complex
+[2, 0, 1, 0, 2, 0, 2, 2, 1] : Unknown/Complex
+[2, 0, 1, 0, 2, 1, 0, 0, 0] : Unknown/Complex
+[2, 0, 1, 0, 2, 1, 0, 0, 1] : Unknown/Complex
+[2, 0, 1, 0, 2, 1, 0, 1, 0] : Unknown/Complex
+[2, 0, 1, 0, 2, 1, 0, 2, 0] : Unknown/Complex
+[2, 0, 1, 0, 2, 1, 1, 0, 0] : Unknown/Complex
+[2, 0, 1, 0, 2, 1, 1, 0, 1] : Unknown/Complex
+[2, 0, 1, 0, 2, 1, 1, 1, 0] : Unknown/Complex
+[2, 0, 1, 0, 2, 1, 1, 2, 0] : Unknown/Complex
+[2, 0, 1, 0, 2, 1, 2, 0, 0] : Unknown/Complex
+[2, 0, 1, 0, 2, 1, 2, 0, 1] : Unknown/Complex
+[2, 0, 1, 0, 2, 1, 2, 1, 0] : Unknown/Complex
+[2, 0, 1, 0, 2, 1, 2, 2, 0] : Unknown/Complex
+[2, 0, 1, 0, 2, 2, 0, 0, 0] : Unknown/Complex
+[2, 0, 1, 0, 2, 2, 0, 0, 1] : Unknown/Complex
+[2, 0, 1, 0, 2, 2, 0, 1, 0] : Unknown/Complex
+[2, 0, 1, 0, 2, 2, 0, 2, 0] : Unknown/Complex
+[2, 0, 1, 0, 2, 2, 1, 0, 0] : Unknown/Complex
+[2, 0, 1, 0, 2, 2, 1, 0, 1] : Unknown/Complex
+[2, 0, 1, 0, 2, 2, 1, 1, 0] : Unknown/Complex
+[2, 0, 1, 0, 2, 2, 1, 2, 0] : Unknown/Complex
+[2, 0, 1, 0, 2, 2, 2, 0, 0] : Unknown/Complex
+[2, 0, 1, 0, 2, 2, 2, 0, 1] : Unknown/Complex
+[2, 0, 1, 0, 2, 2, 2, 1, 0] : Unknown/Complex
+[2, 0, 1, 0, 2, 2, 2, 2, 0] : Unknown/Complex
+[2, 0, 1, 1, 0, 0, 0, 0, 0] : (¬p ⊗ ((q ⊕ q) → (q ⊗ 1)))
+[2, 0, 1, 1, 0, 0, 0, 0, 1] : ((¬p ∨ (p ⊗ q)) ⊗ ((q ⊕ q) → (q ⊗ 1)))
+[2, 0, 1, 1, 0, 0, 0, 1, 0] : Unknown/Complex
+[2, 0, 1, 1, 0, 0, 0, 1, 1] : Unknown/Complex
+[2, 0, 1, 1, 0, 0, 0, 2, 0] : Unknown/Complex
+[2, 0, 1, 1, 0, 0, 0, 2, 1] : Unknown/Complex
+[2, 0, 1, 1, 0, 0, 1, 0, 0] : ((1 ∨ ¬p) ⊗ ((q ⊕ q) → (q ⊗ 1)))
+[2, 0, 1, 1, 0, 0, 1, 0, 1] : Unknown/Complex
+[2, 0, 1, 1, 0, 0, 1, 1, 0] : Unknown/Complex
+[2, 0, 1, 1, 0, 0, 1, 1, 1] : Unknown/Complex
+[2, 0, 1, 1, 0, 0, 1, 2, 0] : Unknown/Complex
+[2, 0, 1, 1, 0, 0, 1, 2, 1] : Unknown/Complex
+[2, 0, 1, 1, 0, 0, 2, 0, 0] : Unknown/Complex
+[2, 0, 1, 1, 0, 0, 2, 0, 1] : ((p ∨ ¬p) ⊗ ((q ⊕ q) → (q ⊗ 1)))
+[2, 0, 1, 1, 0, 0, 2, 1, 0] : Unknown/Complex
+[2, 0, 1, 1, 0, 0, 2, 1, 1] : Unknown/Complex
+[2, 0, 1, 1, 0, 0, 2, 2, 0] : Unknown/Complex
+[2, 0, 1, 1, 0, 0, 2, 2, 1] : Unknown/Complex
+[2, 0, 1, 1, 0, 1, 0, 0, 0] : (¬p ∧ ((q ⊕ q) → (q ⊗ 1)))
+[2, 0, 1, 1, 0, 1, 0, 0, 1] : ((p ⊕ (q ⊕ q)) → (q ⊗ 1))
+[2, 0, 1, 1, 0, 1, 0, 1, 0] : Unknown/Complex
+[2, 0, 1, 1, 0, 1, 0, 1, 1] : ((p ⊕ (q ⊕ q)) → ((p ∨ q) ⊗ (q ∧ 1)))
+[2, 0, 1, 1, 0, 1, 0, 2, 0] : Unknown/Complex
+[2, 0, 1, 1, 0, 1, 0, 2, 1] : Unknown/Complex
+[2, 0, 1, 1, 0, 1, 1, 0, 0] : (((p ∧ 1) ⊕ (q ⊕ q)) → (¬p ∧ (q ⊗ 1)))
+[2, 0, 1, 1, 0, 1, 1, 0, 1] : (((p ∧ 1) ⊕ (q ⊕ q)) → (q ⊗ 1))
+[2, 0, 1, 1, 0, 1, 1, 1, 0] : Unknown/Complex
+[2, 0, 1, 1, 0, 1, 1, 1, 1] : ((p ⊕ (q ⊕ q)) → (1 ⊗ (p ∨ q)))
+[2, 0, 1, 1, 0, 1, 1, 2, 0] : Unknown/Complex
+[2, 0, 1, 1, 0, 1, 1, 2, 1] : Unknown/Complex
+[2, 0, 1, 1, 0, 1, 2, 0, 0] : Unknown/Complex
+[2, 0, 1, 1, 0, 1, 2, 0, 1] : ((p ∨ ¬p) ∧ ((q ⊕ q) → (q ⊗ 1)))
+[2, 0, 1, 1, 0, 1, 2, 1, 0] : Unknown/Complex
+[2, 0, 1, 1, 0, 1, 2, 1, 1] : (((p ∧ 1) ⊕ (q ⊕ q)) → (1 ⊗ (p ∨ q)))
+[2, 0, 1, 1, 0, 1, 2, 2, 0] : Unknown/Complex
+[2, 0, 1, 1, 0, 1, 2, 2, 1] : Unknown/Complex
+[2, 0, 1, 1, 0, 2, 0, 0, 0] : Unknown/Complex
+[2, 0, 1, 1, 0, 2, 0, 0, 1] : Unknown/Complex
+[2, 0, 1, 1, 0, 2, 0, 1, 0] : Unknown/Complex
+[2, 0, 1, 1, 0, 2, 0, 1, 1] : Unknown/Complex
+[2, 0, 1, 1, 0, 2, 0, 2, 0] : Unknown/Complex
+[2, 0, 1, 1, 0, 2, 0, 2, 1] : Unknown/Complex
+[2, 0, 1, 1, 0, 2, 1, 0, 0] : Unknown/Complex
+[2, 0, 1, 1, 0, 2, 1, 0, 1] : Unknown/Complex
+[2, 0, 1, 1, 0, 2, 1, 1, 0] : Unknown/Complex
+[2, 0, 1, 1, 0, 2, 1, 1, 1] : Unknown/Complex
+[2, 0, 1, 1, 0, 2, 1, 2, 0] : Unknown/Complex
+[2, 0, 1, 1, 0, 2, 1, 2, 1] : Unknown/Complex
+[2, 0, 1, 1, 0, 2, 2, 0, 0] : Unknown/Complex
+[2, 0, 1, 1, 0, 2, 2, 0, 1] : Unknown/Complex
+[2, 0, 1, 1, 0, 2, 2, 1, 0] : Unknown/Complex
+[2, 0, 1, 1, 0, 2, 2, 1, 1] : Unknown/Complex
+[2, 0, 1, 1, 0, 2, 2, 2, 0] : Unknown/Complex
+[2, 0, 1, 1, 0, 2, 2, 2, 1] : Unknown/Complex
+[2, 0, 1, 1, 2, 0, 0, 0, 0] : Unknown/Complex
+[2, 0, 1, 1, 2, 0, 0, 0, 1] : Unknown/Complex
+[2, 0, 1, 1, 2, 0, 0, 1, 0] : Unknown/Complex
+[2, 0, 1, 1, 2, 0, 0, 1, 1] : Unknown/Complex
+[2, 0, 1, 1, 2, 0, 0, 2, 0] : Unknown/Complex
+[2, 0, 1, 1, 2, 0, 0, 2, 1] : Unknown/Complex
+[2, 0, 1, 1, 2, 0, 1, 0, 0] : Unknown/Complex
+[2, 0, 1, 1, 2, 0, 1, 0, 1] : Unknown/Complex
+[2, 0, 1, 1, 2, 0, 1, 1, 0] : Unknown/Complex
+[2, 0, 1, 1, 2, 0, 1, 1, 1] : Unknown/Complex
+[2, 0, 1, 1, 2, 0, 1, 2, 0] : Unknown/Complex
+[2, 0, 1, 1, 2, 0, 1, 2, 1] : Unknown/Complex
+[2, 0, 1, 1, 2, 0, 2, 0, 0] : Unknown/Complex
+[2, 0, 1, 1, 2, 0, 2, 0, 1] : Unknown/Complex
+[2, 0, 1, 1, 2, 0, 2, 1, 0] : Unknown/Complex
+[2, 0, 1, 1, 2, 0, 2, 1, 1] : Unknown/Complex
+[2, 0, 1, 1, 2, 0, 2, 2, 0] : Unknown/Complex
+[2, 0, 1, 1, 2, 0, 2, 2, 1] : Unknown/Complex
+[2, 0, 1, 1, 2, 1, 0, 0, 0] : Unknown/Complex
+[2, 0, 1, 1, 2, 1, 0, 0, 1] : Unknown/Complex
+[2, 0, 1, 1, 2, 1, 0, 1, 0] : Unknown/Complex
+[2, 0, 1, 1, 2, 1, 0, 2, 0] : Unknown/Complex
+[2, 0, 1, 1, 2, 1, 1, 0, 0] : Unknown/Complex
+[2, 0, 1, 1, 2, 1, 1, 0, 1] : Unknown/Complex
+[2, 0, 1, 1, 2, 1, 1, 1, 0] : Unknown/Complex
+[2, 0, 1, 1, 2, 1, 1, 2, 0] : Unknown/Complex
+[2, 0, 1, 1, 2, 1, 2, 0, 0] : Unknown/Complex
+[2, 0, 1, 1, 2, 1, 2, 0, 1] : Unknown/Complex
+[2, 0, 1, 1, 2, 1, 2, 1, 0] : Unknown/Complex
+[2, 0, 1, 1, 2, 1, 2, 2, 0] : Unknown/Complex
+[2, 0, 1, 1, 2, 2, 0, 0, 0] : Unknown/Complex
+[2, 0, 1, 1, 2, 2, 0, 0, 1] : Unknown/Complex
+[2, 0, 1, 1, 2, 2, 0, 1, 0] : Unknown/Complex
+[2, 0, 1, 1, 2, 2, 0, 2, 0] : Unknown/Complex
+[2, 0, 1, 1, 2, 2, 1, 0, 0] : Unknown/Complex
+[2, 0, 1, 1, 2, 2, 1, 0, 1] : Unknown/Complex
+[2, 0, 1, 1, 2, 2, 1, 1, 0] : Unknown/Complex
+[2, 0, 1, 1, 2, 2, 1, 2, 0] : Unknown/Complex
+[2, 0, 1, 1, 2, 2, 2, 0, 0] : Unknown/Complex
+[2, 0, 1, 1, 2, 2, 2, 0, 1] : Unknown/Complex
+[2, 0, 1, 1, 2, 2, 2, 1, 0] : Unknown/Complex
+[2, 0, 1, 1, 2, 2, 2, 2, 0] : Unknown/Complex
+[2, 0, 1, 2, 0, 0, 0, 0, 0] : (((p ⊗ p) ⊕ (q ⊕ q)) → (¬p ⊗ (q ⊗ 1)))
+[2, 0, 1, 2, 0, 0, 0, 0, 1] : Unknown/Complex
+[2, 0, 1, 2, 0, 0, 0, 1, 0] : Unknown/Complex
+[2, 0, 1, 2, 0, 0, 0, 1, 1] : Unknown/Complex
+[2, 0, 1, 2, 0, 0, 0, 2, 0] : Unknown/Complex
+[2, 0, 1, 2, 0, 0, 0, 2, 1] : Unknown/Complex
+[2, 0, 1, 2, 0, 0, 1, 0, 0] : (((p → 1) → (q ⊕ q)) → (¬p ⊗ (q ⊗ 1)))
+[2, 0, 1, 2, 0, 0, 1, 0, 1] : Unknown/Complex
+[2, 0, 1, 2, 0, 0, 1, 1, 0] : Unknown/Complex
+[2, 0, 1, 2, 0, 0, 1, 1, 1] : Unknown/Complex
+[2, 0, 1, 2, 0, 0, 1, 2, 0] : Unknown/Complex
+[2, 0, 1, 2, 0, 0, 1, 2, 1] : Unknown/Complex
+[2, 0, 1, 2, 0, 0, 2, 0, 0] : ((q ⊕ q) → (¬p ⊗ (q ⊗ 1)))
+[2, 0, 1, 2, 0, 0, 2, 0, 1] : ((¬p ∨ (q → p)) ⊗ ((q ⊕ q) → (q ⊗ 1)))
+[2, 0, 1, 2, 0, 0, 2, 1, 0] : (((p → q) ⊗ (q ⊕ q)) → (¬p ⊗ (q ⊗ 1)))
+[2, 0, 1, 2, 0, 0, 2, 1, 1] : ((p ⊕ (q → 1)) → ((q ⊕ q) → (p ⊗ 1)))
+[2, 0, 1, 2, 0, 0, 2, 2, 0] : Unknown/Complex
+[2, 0, 1, 2, 0, 0, 2, 2, 1] : Unknown/Complex
+[2, 0, 1, 2, 0, 1, 0, 0, 0] : ((p → ¬p) ⊗ ((q ⊕ q) → (q ⊗ 1)))
+[2, 0, 1, 2, 0, 1, 0, 0, 1] : (((p ⊗ p) ⊕ (q ⊕ q)) → (q ⊗ 1))
+[2, 0, 1, 2, 0, 1, 0, 1, 0] : Unknown/Complex
+[2, 0, 1, 2, 0, 1, 0, 1, 1] : (((p ⊗ p) ⊕ (q ⊕ q)) → ((p ∨ q) ⊗ (q ∧ 1)))
+[2, 0, 1, 2, 0, 1, 0, 2, 0] : Unknown/Complex
+[2, 0, 1, 2, 0, 1, 0, 2, 1] : Unknown/Complex
+[2, 0, 1, 2, 0, 1, 1, 0, 0] : ((p → 1) ⊗ ((q ⊕ q) → (q ⊗ 1)))
+[2, 0, 1, 2, 0, 1, 1, 0, 1] : ((p → 1) ∧ ((q ⊕ q) → (q ⊗ 1)))
+[2, 0, 1, 2, 0, 1, 1, 1, 0] : Unknown/Complex
+[2, 0, 1, 2, 0, 1, 1, 1, 1] : (((p ⊗ p) ⊕ (q ⊕ q)) → (1 ⊗ (p ∨ q)))
+[2, 0, 1, 2, 0, 1, 1, 2, 0] : Unknown/Complex
+[2, 0, 1, 2, 0, 1, 1, 2, 1] : Unknown/Complex
+[2, 0, 1, 2, 0, 1, 2, 0, 0] : ((q ⊕ q) → (¬p ∧ (q ⊗ 1)))
+[2, 0, 1, 2, 0, 1, 2, 1, 0] : (((p → q) ⊗ (q ⊕ q)) → (¬p ∧ (q ⊗ 1)))
+[2, 0, 1, 2, 0, 1, 2, 1, 1] : ((q ⊕ q) → (1 ⊗ (p ∨ q)))
+[2, 0, 1, 2, 0, 1, 2, 2, 0] : Unknown/Complex
+[2, 0, 1, 2, 0, 1, 2, 2, 1] : (((p → q) ⊗ (q ⊕ q)) → (1 ⊗ (p ∨ q)))
+[2, 0, 1, 2, 0, 2, 0, 0, 0] : Unknown/Complex
+[2, 0, 1, 2, 0, 2, 0, 0, 1] : Unknown/Complex
+[2, 0, 1, 2, 0, 2, 0, 1, 0] : Unknown/Complex
+[2, 0, 1, 2, 0, 2, 0, 1, 1] : Unknown/Complex
+[2, 0, 1, 2, 0, 2, 0, 2, 0] : Unknown/Complex
+[2, 0, 1, 2, 0, 2, 0, 2, 1] : Unknown/Complex
+[2, 0, 1, 2, 0, 2, 1, 0, 0] : Unknown/Complex
+[2, 0, 1, 2, 0, 2, 1, 0, 1] : Unknown/Complex
+[2, 0, 1, 2, 0, 2, 1, 1, 0] : Unknown/Complex
+[2, 0, 1, 2, 0, 2, 1, 1, 1] : Unknown/Complex
+[2, 0, 1, 2, 0, 2, 1, 2, 0] : Unknown/Complex
+[2, 0, 1, 2, 0, 2, 1, 2, 1] : Unknown/Complex
+[2, 0, 1, 2, 0, 2, 2, 0, 0] : Unknown/Complex
+[2, 0, 1, 2, 0, 2, 2, 0, 1] : ((¬p ∧ (p ⊗ q)) ⊕ ((q ⊕ q) → (q ⊗ 1)))
+[2, 0, 1, 2, 0, 2, 2, 1, 0] : Unknown/Complex
+[2, 0, 1, 2, 0, 2, 2, 1, 1] : Unknown/Complex
+[2, 0, 1, 2, 0, 2, 2, 2, 0] : Unknown/Complex
+[2, 0, 1, 2, 0, 2, 2, 2, 1] : Unknown/Complex
+[2, 0, 1, 2, 2, 0, 0, 0, 0] : Unknown/Complex
+[2, 0, 1, 2, 2, 0, 0, 0, 1] : Unknown/Complex
+[2, 0, 1, 2, 2, 0, 0, 1, 0] : Unknown/Complex
+[2, 0, 1, 2, 2, 0, 0, 1, 1] : Unknown/Complex
+[2, 0, 1, 2, 2, 0, 0, 2, 0] : Unknown/Complex
+[2, 0, 1, 2, 2, 0, 0, 2, 1] : Unknown/Complex
+[2, 0, 1, 2, 2, 0, 1, 0, 0] : Unknown/Complex
+[2, 0, 1, 2, 2, 0, 1, 0, 1] : Unknown/Complex
+[2, 0, 1, 2, 2, 0, 1, 1, 0] : Unknown/Complex
+[2, 0, 1, 2, 2, 0, 1, 1, 1] : Unknown/Complex
+[2, 0, 1, 2, 2, 0, 1, 2, 0] : Unknown/Complex
+[2, 0, 1, 2, 2, 0, 1, 2, 1] : Unknown/Complex
+[2, 0, 1, 2, 2, 0, 2, 0, 0] : Unknown/Complex
+[2, 0, 1, 2, 2, 0, 2, 0, 1] : Unknown/Complex
+[2, 0, 1, 2, 2, 0, 2, 1, 0] : Unknown/Complex
+[2, 0, 1, 2, 2, 0, 2, 1, 1] : Unknown/Complex
+[2, 0, 1, 2, 2, 0, 2, 2, 0] : Unknown/Complex
+[2, 0, 1, 2, 2, 0, 2, 2, 1] : Unknown/Complex
+[2, 0, 1, 2, 2, 1, 0, 0, 0] : Unknown/Complex
+[2, 0, 1, 2, 2, 1, 0, 0, 1] : Unknown/Complex
+[2, 0, 1, 2, 2, 1, 0, 1, 0] : Unknown/Complex
+[2, 0, 1, 2, 2, 1, 0, 2, 0] : Unknown/Complex
+[2, 0, 1, 2, 2, 1, 1, 0, 0] : Unknown/Complex
+[2, 0, 1, 2, 2, 1, 1, 0, 1] : Unknown/Complex
+[2, 0, 1, 2, 2, 1, 1, 1, 0] : Unknown/Complex
+[2, 0, 1, 2, 2, 1, 1, 2, 0] : Unknown/Complex
+[2, 0, 1, 2, 2, 1, 2, 0, 0] : Unknown/Complex
+[2, 0, 1, 2, 2, 1, 2, 0, 1] : Unknown/Complex
+[2, 0, 1, 2, 2, 1, 2, 1, 0] : (((p ⊕ q) → (p ∨ 1)) → (¬q ⊗ (q → p)))
+[2, 0, 1, 2, 2, 1, 2, 2, 0] : Unknown/Complex
+[2, 0, 1, 2, 2, 2, 0, 0, 0] : Unknown/Complex
+[2, 0, 1, 2, 2, 2, 0, 0, 1] : Unknown/Complex
+[2, 0, 1, 2, 2, 2, 0, 1, 0] : Unknown/Complex
+[2, 0, 1, 2, 2, 2, 0, 2, 0] : Unknown/Complex
+[2, 0, 1, 2, 2, 2, 1, 0, 0] : Unknown/Complex
+[2, 0, 1, 2, 2, 2, 1, 0, 1] : Unknown/Complex
+[2, 0, 1, 2, 2, 2, 1, 1, 0] : Unknown/Complex
+[2, 0, 1, 2, 2, 2, 1, 2, 0] : Unknown/Complex
+[2, 0, 1, 2, 2, 2, 2, 0, 0] : Unknown/Complex
+[2, 0, 1, 2, 2, 2, 2, 0, 1] : (((p ⊕ p) → (p ⊗ p)) → ((q ⊕ q) → (q ⊗ 1)))
+[2, 0, 1, 2, 2, 2, 2, 1, 0] : Unknown/Complex
+[2, 0, 1, 2, 2, 2, 2, 2, 0] : Unknown/Complex
+[2, 0, 2, 0, 0, 0, 0, 0, 1] : Unknown/Complex
+[2, 0, 2, 0, 0, 0, 0, 1, 1] : Unknown/Complex
+[2, 0, 2, 0, 0, 0, 0, 2, 1] : Unknown/Complex
+[2, 0, 2, 0, 0, 0, 1, 0, 0] : Unknown/Complex
+[2, 0, 2, 0, 0, 0, 1, 0, 1] : (((p ⊕ p) → (p ⊗ 1)) ⊗ ((q ⊕ q) → (q ⊗ q)))
+[2, 0, 2, 0, 0, 0, 1, 1, 0] : Unknown/Complex
+[2, 0, 2, 0, 0, 0, 1, 1, 1] : Unknown/Complex
+[2, 0, 2, 0, 0, 0, 1, 2, 0] : Unknown/Complex
+[2, 0, 2, 0, 0, 0, 1, 2, 1] : Unknown/Complex
+[2, 0, 2, 0, 0, 0, 2, 0, 1] : Unknown/Complex
+[2, 0, 2, 0, 0, 0, 2, 1, 1] : Unknown/Complex
+[2, 0, 2, 0, 0, 0, 2, 2, 1] : Unknown/Complex
+[2, 0, 2, 0, 0, 1, 0, 0, 1] : (((p ⊕ p) → (q ⊗ 1)) ⊗ ((q ⊕ q) → (q ⊗ q)))
+[2, 0, 2, 0, 0, 1, 0, 1, 1] : Unknown/Complex
+[2, 0, 2, 0, 0, 1, 0, 2, 1] : Unknown/Complex
+[2, 0, 2, 0, 0, 1, 1, 0, 0] : Unknown/Complex
+[2, 0, 2, 0, 0, 1, 1, 0, 1] : Unknown/Complex
+[2, 0, 2, 0, 0, 1, 1, 1, 0] : Unknown/Complex
+[2, 0, 2, 0, 0, 1, 1, 1, 1] : Unknown/Complex
+[2, 0, 2, 0, 0, 1, 1, 2, 0] : Unknown/Complex
+[2, 0, 2, 0, 0, 1, 1, 2, 1] : Unknown/Complex
+[2, 0, 2, 0, 0, 1, 2, 0, 1] : Unknown/Complex
+[2, 0, 2, 0, 0, 1, 2, 2, 1] : Unknown/Complex
+[2, 0, 2, 0, 0, 2, 0, 0, 1] : (((p ⊕ p) ⊕ (q ⊕ q)) → ((p → 1) ⊗ (q ⊗ q)))
+[2, 0, 2, 0, 0, 2, 0, 1, 1] : Unknown/Complex
+[2, 0, 2, 0, 0, 2, 0, 2, 1] : Unknown/Complex
+[2, 0, 2, 0, 0, 2, 1, 0, 0] : Unknown/Complex
+[2, 0, 2, 0, 0, 2, 1, 0, 1] : Unknown/Complex
+[2, 0, 2, 0, 0, 2, 1, 1, 0] : Unknown/Complex
+[2, 0, 2, 0, 0, 2, 1, 1, 1] : Unknown/Complex
+[2, 0, 2, 0, 0, 2, 1, 2, 0] : Unknown/Complex
+[2, 0, 2, 0, 0, 2, 1, 2, 1] : Unknown/Complex
+[2, 0, 2, 0, 0, 2, 2, 0, 1] : Unknown/Complex
+[2, 0, 2, 0, 0, 2, 2, 1, 1] : Unknown/Complex
+[2, 0, 2, 0, 0, 2, 2, 2, 1] : Unknown/Complex
+[2, 0, 2, 0, 2, 0, 0, 0, 1] : Unknown/Complex
+[2, 0, 2, 0, 2, 0, 0, 1, 1] : Unknown/Complex
+[2, 0, 2, 0, 2, 0, 0, 2, 1] : Unknown/Complex
+[2, 0, 2, 0, 2, 0, 1, 0, 0] : Unknown/Complex
+[2, 0, 2, 0, 2, 0, 1, 0, 1] : Unknown/Complex
+[2, 0, 2, 0, 2, 0, 1, 1, 0] : Unknown/Complex
+[2, 0, 2, 0, 2, 0, 1, 1, 1] : Unknown/Complex
+[2, 0, 2, 0, 2, 0, 1, 2, 0] : Unknown/Complex
+[2, 0, 2, 0, 2, 0, 1, 2, 1] : Unknown/Complex
+[2, 0, 2, 0, 2, 0, 2, 0, 1] : Unknown/Complex
+[2, 0, 2, 0, 2, 0, 2, 1, 1] : Unknown/Complex
+[2, 0, 2, 0, 2, 0, 2, 2, 1] : Unknown/Complex
+[2, 0, 2, 0, 2, 1, 0, 0, 1] : Unknown/Complex
+[2, 0, 2, 0, 2, 1, 1, 0, 0] : Unknown/Complex
+[2, 0, 2, 0, 2, 1, 1, 0, 1] : Unknown/Complex
+[2, 0, 2, 0, 2, 1, 1, 1, 0] : Unknown/Complex
+[2, 0, 2, 0, 2, 1, 1, 2, 0] : Unknown/Complex
+[2, 0, 2, 0, 2, 1, 2, 0, 1] : Unknown/Complex
+[2, 0, 2, 0, 2, 2, 0, 0, 1] : Unknown/Complex
+[2, 0, 2, 0, 2, 2, 1, 0, 0] : Unknown/Complex
+[2, 0, 2, 0, 2, 2, 1, 0, 1] : Unknown/Complex
+[2, 0, 2, 0, 2, 2, 1, 1, 0] : Unknown/Complex
+[2, 0, 2, 0, 2, 2, 1, 2, 0] : Unknown/Complex
+[2, 0, 2, 0, 2, 2, 2, 0, 1] : Unknown/Complex
+[2, 0, 2, 1, 0, 0, 0, 0, 1] : Unknown/Complex
+[2, 0, 2, 1, 0, 0, 0, 1, 1] : Unknown/Complex
+[2, 0, 2, 1, 0, 0, 0, 2, 1] : Unknown/Complex
+[2, 0, 2, 1, 0, 0, 1, 0, 0] : Unknown/Complex
+[2, 0, 2, 1, 0, 0, 1, 0, 1] : Unknown/Complex
+[2, 0, 2, 1, 0, 0, 1, 1, 0] : Unknown/Complex
+[2, 0, 2, 1, 0, 0, 1, 1, 1] : Unknown/Complex
+[2, 0, 2, 1, 0, 0, 1, 2, 0] : Unknown/Complex
+[2, 0, 2, 1, 0, 0, 1, 2, 1] : Unknown/Complex
+[2, 0, 2, 1, 0, 0, 2, 0, 1] : Unknown/Complex
+[2, 0, 2, 1, 0, 0, 2, 1, 1] : Unknown/Complex
+[2, 0, 2, 1, 0, 0, 2, 2, 1] : Unknown/Complex
+[2, 0, 2, 1, 0, 1, 0, 0, 1] : ((¬p ∨ (q ⊗ 1)) ⊗ ((q ⊕ q) → (q ⊗ q)))
+[2, 0, 2, 1, 0, 1, 0, 1, 1] : Unknown/Complex
+[2, 0, 2, 1, 0, 1, 0, 2, 1] : Unknown/Complex
+[2, 0, 2, 1, 0, 1, 1, 0, 0] : (((p ∧ 1) ⊕ (q ⊕ q)) → (¬p ⊗ (q ⊗ q)))
+[2, 0, 2, 1, 0, 1, 1, 0, 1] : ((1 ∨ ¬p) ⊗ ((q ⊕ q) → (q ⊗ q)))
+[2, 0, 2, 1, 0, 1, 1, 1, 0] : Unknown/Complex
+[2, 0, 2, 1, 0, 1, 1, 1, 1] : Unknown/Complex
+[2, 0, 2, 1, 0, 1, 1, 2, 0] : Unknown/Complex
+[2, 0, 2, 1, 0, 1, 1, 2, 1] : Unknown/Complex
+[2, 0, 2, 1, 0, 1, 2, 0, 1] : Unknown/Complex
+[2, 0, 2, 1, 0, 1, 2, 1, 1] : Unknown/Complex
+[2, 0, 2, 1, 0, 1, 2, 2, 1] : Unknown/Complex
+[2, 0, 2, 1, 0, 2, 0, 0, 1] : ((p ⊕ (q ⊕ q)) → ((p → 1) ⊗ (q ⊗ q)))
+[2, 0, 2, 1, 0, 2, 0, 1, 1] : Unknown/Complex
+[2, 0, 2, 1, 0, 2, 0, 2, 1] : Unknown/Complex
+[2, 0, 2, 1, 0, 2, 1, 0, 0] : Unknown/Complex
+[2, 0, 2, 1, 0, 2, 1, 0, 1] : (((p ∧ 1) ⊕ (q ⊕ q)) → ((p → 1) ⊗ (q ⊗ q)))
+[2, 0, 2, 1, 0, 2, 1, 1, 0] : Unknown/Complex
+[2, 0, 2, 1, 0, 2, 1, 1, 1] : Unknown/Complex
+[2, 0, 2, 1, 0, 2, 1, 2, 0] : Unknown/Complex
+[2, 0, 2, 1, 0, 2, 1, 2, 1] : Unknown/Complex
+[2, 0, 2, 1, 0, 2, 2, 0, 1] : Unknown/Complex
+[2, 0, 2, 1, 0, 2, 2, 1, 1] : Unknown/Complex
+[2, 0, 2, 1, 0, 2, 2, 2, 1] : Unknown/Complex
+[2, 0, 2, 1, 2, 0, 0, 0, 1] : Unknown/Complex
+[2, 0, 2, 1, 2, 0, 0, 1, 1] : Unknown/Complex
+[2, 0, 2, 1, 2, 0, 0, 2, 1] : Unknown/Complex
+[2, 0, 2, 1, 2, 0, 1, 0, 0] : Unknown/Complex
+[2, 0, 2, 1, 2, 0, 1, 0, 1] : Unknown/Complex
+[2, 0, 2, 1, 2, 0, 1, 1, 0] : Unknown/Complex
+[2, 0, 2, 1, 2, 0, 1, 1, 1] : Unknown/Complex
+[2, 0, 2, 1, 2, 0, 1, 2, 0] : Unknown/Complex
+[2, 0, 2, 1, 2, 0, 1, 2, 1] : Unknown/Complex
+[2, 0, 2, 1, 2, 0, 2, 0, 1] : Unknown/Complex
+[2, 0, 2, 1, 2, 0, 2, 1, 1] : Unknown/Complex
+[2, 0, 2, 1, 2, 0, 2, 2, 1] : Unknown/Complex
+[2, 0, 2, 1, 2, 1, 0, 0, 1] : Unknown/Complex
+[2, 0, 2, 1, 2, 1, 1, 0, 0] : Unknown/Complex
+[2, 0, 2, 1, 2, 1, 1, 0, 1] : Unknown/Complex
+[2, 0, 2, 1, 2, 1, 1, 1, 0] : Unknown/Complex
+[2, 0, 2, 1, 2, 1, 1, 2, 0] : Unknown/Complex
+[2, 0, 2, 1, 2, 1, 2, 0, 1] : Unknown/Complex
+[2, 0, 2, 1, 2, 2, 0, 0, 1] : Unknown/Complex
+[2, 0, 2, 1, 2, 2, 1, 0, 0] : Unknown/Complex
+[2, 0, 2, 1, 2, 2, 1, 0, 1] : Unknown/Complex
+[2, 0, 2, 1, 2, 2, 1, 1, 0] : Unknown/Complex
+[2, 0, 2, 1, 2, 2, 1, 2, 0] : Unknown/Complex
+[2, 0, 2, 1, 2, 2, 2, 0, 1] : Unknown/Complex
+[2, 0, 2, 2, 0, 0, 0, 0, 1] : Unknown/Complex
+[2, 0, 2, 2, 0, 0, 0, 1, 1] : Unknown/Complex
+[2, 0, 2, 2, 0, 0, 0, 2, 1] : Unknown/Complex
+[2, 0, 2, 2, 0, 0, 1, 0, 0] : Unknown/Complex
+[2, 0, 2, 2, 0, 0, 1, 0, 1] : Unknown/Complex
+[2, 0, 2, 2, 0, 0, 1, 1, 0] : Unknown/Complex
+[2, 0, 2, 2, 0, 0, 1, 1, 1] : Unknown/Complex
+[2, 0, 2, 2, 0, 0, 1, 2, 0] : Unknown/Complex
+[2, 0, 2, 2, 0, 0, 1, 2, 1] : Unknown/Complex
+[2, 0, 2, 2, 0, 0, 2, 0, 1] : Unknown/Complex
+[2, 0, 2, 2, 0, 0, 2, 1, 1] : (((q → p) ⊕ (q → p)) → ((q ⊕ q) → (p ⊗ 1)))
+[2, 0, 2, 2, 0, 0, 2, 2, 1] : Unknown/Complex
+[2, 0, 2, 2, 0, 1, 0, 0, 1] : Unknown/Complex
+[2, 0, 2, 2, 0, 1, 0, 1, 1] : Unknown/Complex
+[2, 0, 2, 2, 0, 1, 0, 2, 1] : Unknown/Complex
+[2, 0, 2, 2, 0, 1, 1, 0, 0] : (((p → 1) → (q ⊕ q)) → (¬p ⊗ (q ⊗ q)))
+[2, 0, 2, 2, 0, 1, 1, 0, 1] : Unknown/Complex
+[2, 0, 2, 2, 0, 1, 1, 1, 0] : Unknown/Complex
+[2, 0, 2, 2, 0, 1, 1, 1, 1] : Unknown/Complex
+[2, 0, 2, 2, 0, 1, 1, 2, 0] : Unknown/Complex
+[2, 0, 2, 2, 0, 1, 1, 2, 1] : Unknown/Complex
+[2, 0, 2, 2, 0, 1, 2, 0, 1] : (((q ⊗ q) → (p ∧ 1)) → (¬q ⊗ ¬q))
+[2, 0, 2, 2, 0, 1, 2, 1, 1] : ((q → (q → p)) → ((q ⊕ q) → (p ⊗ 1)))
+[2, 0, 2, 2, 0, 1, 2, 2, 1] : Unknown/Complex
+[2, 0, 2, 2, 0, 2, 0, 0, 1] : (((p ⊗ p) ⊕ (q ⊕ q)) → ((p → 1) ⊗ (q ⊗ q)))
+[2, 0, 2, 2, 0, 2, 0, 1, 1] : Unknown/Complex
+[2, 0, 2, 2, 0, 2, 0, 2, 1] : Unknown/Complex
+[2, 0, 2, 2, 0, 2, 1, 0, 0] : Unknown/Complex
+[2, 0, 2, 2, 0, 2, 1, 0, 1] : ((p → 1) ⊗ ((q ⊕ q) → (q ⊗ q)))
+[2, 0, 2, 2, 0, 2, 1, 1, 0] : Unknown/Complex
+[2, 0, 2, 2, 0, 2, 1, 1, 1] : Unknown/Complex
+[2, 0, 2, 2, 0, 2, 1, 2, 0] : Unknown/Complex
+[2, 0, 2, 2, 0, 2, 1, 2, 1] : Unknown/Complex
+[2, 0, 2, 2, 0, 2, 2, 0, 1] : ((q ⊕ q) → ((p → 1) ⊗ (q ⊗ q)))
+[2, 0, 2, 2, 0, 2, 2, 1, 1] : (((p → q) ⊗ (q ⊕ q)) → ((p → 1) ⊗ (q ⊗ q)))
+[2, 0, 2, 2, 0, 2, 2, 2, 1] : Unknown/Complex
+[2, 0, 2, 2, 2, 0, 0, 0, 1] : Unknown/Complex
+[2, 0, 2, 2, 2, 0, 0, 1, 1] : Unknown/Complex
+[2, 0, 2, 2, 2, 0, 0, 2, 1] : Unknown/Complex
+[2, 0, 2, 2, 2, 0, 1, 0, 0] : Unknown/Complex
+[2, 0, 2, 2, 2, 0, 1, 0, 1] : Unknown/Complex
+[2, 0, 2, 2, 2, 0, 1, 1, 0] : Unknown/Complex
+[2, 0, 2, 2, 2, 0, 1, 1, 1] : Unknown/Complex
+[2, 0, 2, 2, 2, 0, 1, 2, 0] : Unknown/Complex
+[2, 0, 2, 2, 2, 0, 1, 2, 1] : Unknown/Complex
+[2, 0, 2, 2, 2, 0, 2, 0, 1] : Unknown/Complex
+[2, 0, 2, 2, 2, 0, 2, 1, 1] : Unknown/Complex
+[2, 0, 2, 2, 2, 0, 2, 2, 1] : Unknown/Complex
+[2, 0, 2, 2, 2, 1, 0, 0, 1] : Unknown/Complex
+[2, 0, 2, 2, 2, 1, 1, 0, 0] : Unknown/Complex
+[2, 0, 2, 2, 2, 1, 1, 0, 1] : Unknown/Complex
+[2, 0, 2, 2, 2, 1, 1, 1, 0] : Unknown/Complex
+[2, 0, 2, 2, 2, 1, 1, 2, 0] : Unknown/Complex
+[2, 0, 2, 2, 2, 1, 2, 0, 1] : Unknown/Complex
+[2, 0, 2, 2, 2, 2, 0, 0, 1] : Unknown/Complex
+[2, 0, 2, 2, 2, 2, 1, 0, 0] : Unknown/Complex
+[2, 0, 2, 2, 2, 2, 1, 0, 1] : Unknown/Complex
+[2, 0, 2, 2, 2, 2, 1, 1, 0] : Unknown/Complex
+[2, 0, 2, 2, 2, 2, 1, 2, 0] : Unknown/Complex
+[2, 0, 2, 2, 2, 2, 2, 0, 1] : Unknown/Complex
+[2, 1, 0, 0, 0, 0, 0, 0, 1] : ((p → q) ⊗ ((p ⊕ q) → (p ⊗ 1)))
+[2, 1, 0, 0, 0, 0, 0, 1, 1] : ((p ⊕ (p ⊕ q)) → (p ⊗ (q ∧ 1)))
+[2, 1, 0, 0, 0, 0, 0, 2, 1] : Unknown/Complex
+[2, 1, 0, 0, 0, 0, 1, 0, 0] : (¬q ⊗ ((p ⊕ p) → (p ⊗ 1)))
+[2, 1, 0, 0, 0, 0, 1, 0, 1] : ((¬q ∨ (p ⊗ q)) ⊗ ((p ⊕ p) → (p ⊗ 1)))
+[2, 1, 0, 0, 0, 0, 1, 1, 0] : (¬q ∧ ((p ⊕ p) → (p ⊗ 1)))
+[2, 1, 0, 0, 0, 0, 1, 1, 1] : ((p ⊕ (p ⊕ q)) → (p ⊗ 1))
+[2, 1, 0, 0, 0, 0, 1, 2, 0] : Unknown/Complex
+[2, 1, 0, 0, 0, 0, 1, 2, 1] : Unknown/Complex
+[2, 1, 0, 0, 0, 0, 2, 0, 1] : Unknown/Complex
+[2, 1, 0, 0, 0, 0, 2, 1, 1] : ((¬q ∨ (p ⊗ 1)) ⊗ ((p ⊕ p) → (p ⊗ p)))
+[2, 1, 0, 0, 0, 0, 2, 2, 1] : ((p ⊕ (p ⊕ q)) → ((p ⊗ p) ⊗ (q → 1)))
+[2, 1, 0, 0, 0, 1, 0, 0, 1] : ((q → p) ∧ ((p ⊕ p) → (q ⊗ 1)))
+[2, 1, 0, 0, 0, 1, 0, 1, 1] : ((p ⊕ (p ⊕ q)) → (1 ∧ (p ⊗ q)))
+[2, 1, 0, 0, 0, 1, 0, 2, 1] : Unknown/Complex
+[2, 1, 0, 0, 0, 1, 1, 0, 0] : Unknown/Complex
+[2, 1, 0, 0, 0, 1, 1, 0, 1] : Unknown/Complex
+[2, 1, 0, 0, 0, 1, 1, 1, 0] : Unknown/Complex
+[2, 1, 0, 0, 0, 1, 1, 1, 1] : ((p ⊕ (p ⊕ q)) → ((p ∨ q) ⊗ (p ∧ 1)))
+[2, 1, 0, 0, 0, 1, 1, 2, 0] : Unknown/Complex
+[2, 1, 0, 0, 0, 1, 1, 2, 1] : Unknown/Complex
+[2, 1, 0, 0, 0, 1, 2, 0, 1] : Unknown/Complex
+[2, 1, 0, 0, 0, 1, 2, 1, 1] : Unknown/Complex
+[2, 1, 0, 0, 0, 1, 2, 2, 1] : Unknown/Complex
+[2, 1, 0, 0, 0, 2, 0, 0, 1] : Unknown/Complex
+[2, 1, 0, 0, 0, 2, 0, 1, 1] : Unknown/Complex
+[2, 1, 0, 0, 0, 2, 0, 2, 1] : Unknown/Complex
+[2, 1, 0, 0, 0, 2, 1, 0, 0] : Unknown/Complex
+[2, 1, 0, 0, 0, 2, 1, 0, 1] : Unknown/Complex
+[2, 1, 0, 0, 0, 2, 1, 1, 0] : Unknown/Complex
+[2, 1, 0, 0, 0, 2, 1, 1, 1] : Unknown/Complex
+[2, 1, 0, 0, 0, 2, 1, 2, 0] : Unknown/Complex
+[2, 1, 0, 0, 0, 2, 1, 2, 1] : Unknown/Complex
+[2, 1, 0, 0, 0, 2, 2, 0, 1] : Unknown/Complex
+[2, 1, 0, 0, 0, 2, 2, 1, 1] : Unknown/Complex
+[2, 1, 0, 0, 0, 2, 2, 2, 1] : Unknown/Complex
+[2, 1, 0, 0, 2, 0, 0, 0, 1] : (((p → q) ⊗ (p → q)) ⊗ ((q → p) ⊗ (q → 1)))
+[2, 1, 0, 0, 2, 0, 0, 1, 1] : (((p → q) → (p ∨ q)) → ((p ∧ q) ⊗ (q → 1)))
+[2, 1, 0, 0, 2, 0, 0, 2, 1] : (((p ⊕ p) → (q ⊕ q)) ⊗ ((q → p) ⊗ (q → 1)))
+[2, 1, 0, 0, 2, 0, 1, 0, 0] : Unknown/Complex
+[2, 1, 0, 0, 2, 0, 1, 0, 1] : Unknown/Complex
+[2, 1, 0, 0, 2, 0, 1, 1, 0] : Unknown/Complex
+[2, 1, 0, 0, 2, 0, 1, 1, 1] : Unknown/Complex
+[2, 1, 0, 0, 2, 0, 1, 2, 0] : Unknown/Complex
+[2, 1, 0, 0, 2, 0, 1, 2, 1] : Unknown/Complex
+[2, 1, 0, 0, 2, 0, 2, 0, 1] : Unknown/Complex
+[2, 1, 0, 0, 2, 0, 2, 1, 1] : Unknown/Complex
+[2, 1, 0, 0, 2, 0, 2, 2, 1] : Unknown/Complex
+[2, 1, 0, 0, 2, 1, 0, 0, 1] : ((p → (q ∧ 1)) ⊗ ((p → q) ⊗ (q → p)))
+[2, 1, 0, 0, 2, 1, 1, 0, 0] : Unknown/Complex
+[2, 1, 0, 0, 2, 1, 1, 0, 1] : Unknown/Complex
+[2, 1, 0, 0, 2, 1, 1, 1, 0] : Unknown/Complex
+[2, 1, 0, 0, 2, 1, 1, 2, 0] : Unknown/Complex
+[2, 1, 0, 0, 2, 1, 2, 0, 1] : Unknown/Complex
+[2, 1, 0, 0, 2, 2, 0, 0, 1] : Unknown/Complex
+[2, 1, 0, 0, 2, 2, 1, 0, 0] : Unknown/Complex
+[2, 1, 0, 0, 2, 2, 1, 0, 1] : Unknown/Complex
+[2, 1, 0, 0, 2, 2, 1, 1, 0] : Unknown/Complex
+[2, 1, 0, 0, 2, 2, 1, 2, 0] : Unknown/Complex
+[2, 1, 0, 0, 2, 2, 2, 0, 1] : Unknown/Complex
+[2, 1, 0, 1, 0, 0, 0, 0, 1] : ((p ⊕ q) → (p ⊗ (q ⊗ 1)))
+[2, 1, 0, 1, 0, 0, 0, 1, 1] : ((p ⊕ q) → (p ⊗ (q ∧ 1)))
+[2, 1, 0, 1, 0, 0, 0, 2, 1] : Unknown/Complex
+[2, 1, 0, 1, 0, 0, 1, 0, 0] : (¬q ⊗ (1 ∨ ¬p))
+[2, 1, 0, 1, 0, 0, 1, 0, 1] : ((1 ∨ ¬p) ⊗ (¬q ∨ (p ⊗ q)))
+[2, 1, 0, 1, 0, 0, 1, 1, 0] : (¬q ∧ ((p ⊕ q) → (p ⊗ 1)))
+[2, 1, 0, 1, 0, 0, 1, 1, 1] : ((p ⊕ q) → (p ⊗ 1))
+[2, 1, 0, 1, 0, 0, 1, 2, 0] : (((p → q) → ¬q) ⊗ ((p ∧ 1) → (p ⊗ q)))
+[2, 1, 0, 1, 0, 0, 1, 2, 1] : ((q → (p ⊗ 1)) ⊗ ((p ∧ 1) → (p ⊗ q)))
+[2, 1, 0, 1, 0, 0, 2, 0, 1] : Unknown/Complex
+[2, 1, 0, 1, 0, 0, 2, 1, 1] : ((q ⊕ (p ∧ 1)) → (p ⊗ 1))
+[2, 1, 0, 1, 0, 0, 2, 2, 1] : ((p ∨ ¬p) ⊗ (q → (p ⊗ 1)))
+[2, 1, 0, 1, 0, 1, 0, 0, 1] : ((p ⊕ q) → (p ∧ (q ⊗ 1)))
+[2, 1, 0, 1, 0, 1, 0, 1, 1] : ((p ⊕ q) → (1 ∧ (p ⊗ q)))
+[2, 1, 0, 1, 0, 1, 0, 2, 1] : Unknown/Complex
+[2, 1, 0, 1, 0, 1, 1, 0, 0] : ((q ⊕ (p ∧ 1)) → (¬p ∧ (p ⊗ q)))
+[2, 1, 0, 1, 0, 1, 1, 0, 1] : ((q ⊕ (p ∧ 1)) → (p ∧ (q ⊗ 1)))
+[2, 1, 0, 1, 0, 1, 1, 1, 0] : Unknown/Complex
+[2, 1, 0, 1, 0, 1, 1, 1, 1] : ((p ⊕ q) → ((p ∨ q) ⊗ (p ∧ 1)))
+[2, 1, 0, 1, 0, 1, 1, 2, 0] : Unknown/Complex
+[2, 1, 0, 1, 0, 1, 1, 2, 1] : Unknown/Complex
+[2, 1, 0, 1, 0, 1, 2, 0, 1] : Unknown/Complex
+[2, 1, 0, 1, 0, 1, 2, 1, 1] : ((¬p ∨ (p ∨ q)) ⊗ (¬q ∨ (p ∧ 1)))
+[2, 1, 0, 1, 0, 1, 2, 2, 1] : (((p → q) ∧ (p ⊕ q)) → (1 ∧ (p ⊗ q)))
+[2, 1, 0, 1, 0, 2, 0, 0, 1] : Unknown/Complex
+[2, 1, 0, 1, 0, 2, 0, 1, 1] : Unknown/Complex
+[2, 1, 0, 1, 0, 2, 1, 0, 0] : Unknown/Complex
+[2, 1, 0, 1, 0, 2, 1, 0, 1] : Unknown/Complex
+[2, 1, 0, 1, 0, 2, 1, 1, 0] : Unknown/Complex
+[2, 1, 0, 1, 0, 2, 1, 1, 1] : Unknown/Complex
+[2, 1, 0, 1, 0, 2, 1, 2, 0] : Unknown/Complex
+[2, 1, 0, 1, 0, 2, 1, 2, 1] : Unknown/Complex
+[2, 1, 0, 1, 0, 2, 2, 0, 1] : Unknown/Complex
+[2, 1, 0, 1, 0, 2, 2, 1, 1] : Unknown/Complex
+[2, 1, 0, 1, 0, 2, 2, 2, 1] : Unknown/Complex
+[2, 1, 0, 1, 2, 0, 0, 0, 1] : (((p → q) ⊗ (q → p)) ⊗ ((p ∨ q) → 1))
+[2, 1, 0, 1, 2, 0, 0, 1, 1] : ((p → q) ⊗ ((q → p) ⊗ (q → 1)))
+[2, 1, 0, 1, 2, 0, 0, 2, 1] : ((p → (q ⊕ q)) ⊗ ((q → p) ⊗ (q → 1)))
+[2, 1, 0, 1, 2, 0, 1, 0, 0] : Unknown/Complex
+[2, 1, 0, 1, 2, 0, 1, 0, 1] : Unknown/Complex
+[2, 1, 0, 1, 2, 0, 1, 1, 0] : (((p ⊕ q) → (q ∨ 1)) → (¬p ∧ ¬q))
+[2, 1, 0, 1, 2, 0, 1, 1, 1] : ((1 ∨ (p → q)) ⊗ ((q → p) ⊗ (q → 1)))
+[2, 1, 0, 1, 2, 0, 1, 2, 0] : ((q ∨ (p ∧ 1)) → (¬q ∧ (p ∧ q)))
+[2, 1, 0, 1, 2, 0, 1, 2, 1] : ((q ∨ (p ∧ 1)) → ((p ∧ q) ⊗ (q → 1)))
+[2, 1, 0, 1, 2, 0, 2, 0, 1] : Unknown/Complex
+[2, 1, 0, 1, 2, 0, 2, 1, 1] : Unknown/Complex
+[2, 1, 0, 1, 2, 0, 2, 2, 1] : ((p ∨ (p → q)) ⊗ ((q → p) ⊗ (q → 1)))
+[2, 1, 0, 1, 2, 1, 0, 0, 1] : ((p → q) ⊗ ((p ∨ q) → (p ∧ 1)))
+[2, 1, 0, 1, 2, 1, 1, 0, 0] : (((p ∨ q) ∧ (q ⊕ 1)) → (¬p ∧ (p ∧ q)))
+[2, 1, 0, 1, 2, 1, 1, 0, 1] : (((p ∨ q) ∧ (q ⊕ 1)) → ((p → q) ⊗ (p ∧ 1)))
+[2, 1, 0, 1, 2, 1, 1, 1, 0] : ((q ∨ (p ∧ 1)) → (¬p ∧ (p ∧ q)))
+[2, 1, 0, 1, 2, 1, 1, 2, 0] : Unknown/Complex
+[2, 1, 0, 1, 2, 1, 2, 0, 1] : Unknown/Complex
+[2, 1, 0, 1, 2, 2, 0, 0, 1] : ((p ⊕ (q → p)) ⊗ ((p → q) ⊗ (p → 1)))
+[2, 1, 0, 1, 2, 2, 1, 0, 0] : Unknown/Complex
+[2, 1, 0, 1, 2, 2, 1, 0, 1] : Unknown/Complex
+[2, 1, 0, 1, 2, 2, 1, 1, 0] : Unknown/Complex
+[2, 1, 0, 1, 2, 2, 1, 2, 0] : Unknown/Complex
+[2, 1, 0, 1, 2, 2, 2, 0, 1] : Unknown/Complex
+[2, 1, 0, 2, 0, 0, 0, 0, 1] : Unknown/Complex
+[2, 1, 0, 2, 0, 0, 0, 1, 1] : Unknown/Complex
+[2, 1, 0, 2, 0, 0, 0, 2, 1] : Unknown/Complex
+[2, 1, 0, 2, 0, 0, 1, 0, 0] : (¬q ⊗ ((p ⊕ q) → 1))
+[2, 1, 0, 2, 0, 0, 1, 0, 1] : ((¬q ∨ (p ⊗ q)) ⊗ ((p ⊕ q) → 1))
+[2, 1, 0, 2, 0, 0, 1, 1, 0] : ((1 ∨ (p → q)) → (¬p ⊗ ¬q))
+[2, 1, 0, 2, 0, 0, 1, 1, 1] : ((p ∨ ¬q) ⊗ ((p ⊕ q) → 1))
+[2, 1, 0, 2, 0, 0, 1, 2, 0] : Unknown/Complex
+[2, 1, 0, 2, 0, 0, 1, 2, 1] : Unknown/Complex
+[2, 1, 0, 2, 0, 0, 2, 0, 1] : ((q ⊕ (p ∧ q)) → (p ⊗ (q ⊗ 1)))
+[2, 1, 0, 2, 0, 0, 2, 1, 1] : ((q ⊕ (p ∧ q)) → (p ⊗ 1))
+[2, 1, 0, 2, 0, 0, 2, 2, 1] : ((p → q) → ((p ⊕ q) → (p ⊗ 1)))
+[2, 1, 0, 2, 0, 1, 0, 0, 1] : (((p ⊕ q) → (p ∧ 1)) ⊗ ((p ⊕ q) → (q ∨ 1)))
+[2, 1, 0, 2, 0, 1, 0, 1, 1] : Unknown/Complex
+[2, 1, 0, 2, 0, 1, 0, 2, 1] : Unknown/Complex
+[2, 1, 0, 2, 0, 1, 1, 0, 0] : (((p ⊕ q) ⊗ (q ⊕ 1)) → (¬p ∧ (p ⊗ q)))
+[2, 1, 0, 2, 0, 1, 1, 0, 1] : (((p ⊕ q) ⊗ (q ⊕ 1)) → (p ∧ (q ⊗ 1)))
+[2, 1, 0, 2, 0, 1, 1, 1, 0] : Unknown/Complex
+[2, 1, 0, 2, 0, 1, 1, 1, 1] : (((p ⊕ q) → 1) ⊗ ((q ∧ 1) → (p ⊗ q)))
+[2, 1, 0, 2, 0, 1, 1, 2, 0] : Unknown/Complex
+[2, 1, 0, 2, 0, 1, 1, 2, 1] : Unknown/Complex
+[2, 1, 0, 2, 0, 1, 2, 0, 1] : ((q ⊕ (p ∧ q)) → (p ∧ (q ⊗ 1)))
+[2, 1, 0, 2, 0, 1, 2, 1, 1] : ((q ⊕ (p ∧ q)) → (1 ∧ (p ⊗ q)))
+[2, 1, 0, 2, 0, 1, 2, 2, 1] : (((p → q) ⊗ (p ⊕ q)) → (1 ∧ (p ⊗ q)))
+[2, 1, 0, 2, 0, 2, 0, 0, 1] : Unknown/Complex
+[2, 1, 0, 2, 0, 2, 0, 1, 1] : Unknown/Complex
+[2, 1, 0, 2, 0, 2, 0, 2, 1] : Unknown/Complex
+[2, 1, 0, 2, 0, 2, 1, 0, 0] : Unknown/Complex
+[2, 1, 0, 2, 0, 2, 1, 0, 1] : Unknown/Complex
+[2, 1, 0, 2, 0, 2, 1, 1, 0] : Unknown/Complex
+[2, 1, 0, 2, 0, 2, 1, 1, 1] : Unknown/Complex
+[2, 1, 0, 2, 0, 2, 1, 2, 0] : Unknown/Complex
+[2, 1, 0, 2, 0, 2, 1, 2, 1] : Unknown/Complex
+[2, 1, 0, 2, 0, 2, 2, 0, 1] : Unknown/Complex
+[2, 1, 0, 2, 0, 2, 2, 1, 1] : Unknown/Complex
+[2, 1, 0, 2, 0, 2, 2, 2, 1] : Unknown/Complex
+[2, 1, 0, 2, 2, 0, 0, 0, 1] : (((p ⊗ p) → (q ⊗ q)) ⊗ ((q → p) ⊗ (q → 1)))
+[2, 1, 0, 2, 2, 0, 0, 1, 1] : ((p → (p → q)) ⊗ ((q → p) ⊗ (q → 1)))
+[2, 1, 0, 2, 2, 0, 0, 2, 1] : (((p ⊗ p) → (q ⊕ q)) ⊗ ((q → p) ⊗ (q → 1)))
+[2, 1, 0, 2, 2, 0, 1, 0, 0] : ((p → ¬q) ⊗ ((p ∨ q) → (p ∧ 1)))
+[2, 1, 0, 2, 2, 0, 1, 0, 1] : Unknown/Complex
+[2, 1, 0, 2, 2, 0, 1, 1, 0] : ((p ∨ q) → (¬q ∧ (p ∧ 1)))
+[2, 1, 0, 2, 2, 0, 1, 1, 1] : ((p ∨ q) → (1 ⊗ (q → p)))
+[2, 1, 0, 2, 2, 0, 1, 2, 0] : ((q ∨ (p ⊗ 1)) → (¬q ∧ (p ∧ q)))
+[2, 1, 0, 2, 2, 0, 1, 2, 1] : ((1 ⊗ (q → p)) ⊕ (¬q ∧ (p → q)))
+[2, 1, 0, 2, 2, 0, 2, 0, 1] : Unknown/Complex
+[2, 1, 0, 2, 2, 0, 2, 1, 1] : ((q ⊕ (p ⊗ q)) → (1 ⊗ (q → p)))
+[2, 1, 0, 2, 2, 0, 2, 2, 1] : ((q → p) ⊗ (q → 1))
+[2, 1, 0, 2, 2, 1, 0, 0, 1] : ((q → p) ⊗ ((p ⊗ p) → (q ⊗ 1)))
+[2, 1, 0, 2, 2, 1, 1, 0, 0] : ((q ⊕ (p ⊗ 1)) → (p ∧ ¬p))
+[2, 1, 0, 2, 2, 1, 1, 0, 1] : ((q ⊕ (p ⊗ 1)) → ((p → q) ⊗ (p ∧ 1)))
+[2, 1, 0, 2, 2, 1, 1, 1, 0] : ((p → 1) ⊗ (q → (p ∧ 1)))
+[2, 1, 0, 2, 2, 1, 1, 2, 0] : Unknown/Complex
+[2, 1, 0, 2, 2, 1, 2, 0, 1] : ((q ⊕ (p ⊗ q)) → ((p → q) ⊗ (p ∧ 1)))
+[2, 1, 0, 2, 2, 2, 0, 0, 1] : ((p ⊕ (q → p)) ⊗ ((p ⊗ p) → (q ⊗ 1)))
+[2, 1, 0, 2, 2, 2, 1, 0, 0] : (((p ⊕ p) → (p ⊗ p)) → (¬q ⊗ (p → 1)))
+[2, 1, 0, 2, 2, 2, 1, 0, 1] : Unknown/Complex
+[2, 1, 0, 2, 2, 2, 1, 1, 0] : (((p ⊕ p) → (p ⊗ p)) → (¬q ∧ (p → 1)))
+[2, 1, 0, 2, 2, 2, 1, 2, 0] : Unknown/Complex
+[2, 1, 0, 2, 2, 2, 2, 0, 1] : Unknown/Complex
+[2, 1, 1, 0, 0, 0, 0, 0, 1] : ((1 ∨ ¬q) ⊗ ((p ⊕ p) → (p ⊗ q)))
+[2, 1, 1, 0, 0, 0, 0, 1, 0] : (((p ⊕ p) ⊕ (q ∧ 1)) → (¬q ∧ (p ⊗ q)))
+[2, 1, 1, 0, 0, 0, 0, 1, 1] : (((p ⊕ p) ⊕ (q ∧ 1)) → (p ⊗ (q ∧ 1)))
+[2, 1, 1, 0, 0, 0, 0, 2, 0] : Unknown/Complex
+[2, 1, 1, 0, 0, 0, 0, 2, 1] : Unknown/Complex
+[2, 1, 1, 0, 0, 0, 1, 0, 0] : ((1 ∨ ¬q) ⊗ ((p ⊕ p) → (p ⊗ 1)))
+[2, 1, 1, 0, 0, 0, 1, 0, 1] : Unknown/Complex
+[2, 1, 1, 0, 0, 0, 1, 1, 0] : (((p ⊕ p) ⊕ (q ∧ 1)) → (¬q ∧ (p ⊗ 1)))
+[2, 1, 1, 0, 0, 0, 1, 1, 1] : (((p ⊕ p) ⊕ (q ∧ 1)) → (p ⊗ 1))
+[2, 1, 1, 0, 0, 0, 1, 2, 0] : Unknown/Complex
+[2, 1, 1, 0, 0, 0, 1, 2, 1] : Unknown/Complex
+[2, 1, 1, 0, 0, 0, 2, 0, 0] : Unknown/Complex
+[2, 1, 1, 0, 0, 0, 2, 0, 1] : Unknown/Complex
+[2, 1, 1, 0, 0, 0, 2, 1, 0] : (((p ⊕ p) ⊕ (q ∧ 1)) → (¬q ⊗ (p ⊗ p)))
+[2, 1, 1, 0, 0, 0, 2, 1, 1] : ((1 ∨ ¬q) ⊗ ((p ⊕ p) → (p ⊗ p)))
+[2, 1, 1, 0, 0, 0, 2, 2, 0] : Unknown/Complex
+[2, 1, 1, 0, 0, 0, 2, 2, 1] : (((p ⊕ p) ⊕ (q ∧ 1)) → ((p ⊗ p) ⊗ (q → 1)))
+[2, 1, 1, 0, 0, 1, 0, 0, 0] : ((p ⊕ (p ⊕ q)) → (¬p ∧ (q ⊗ 1)))
+[2, 1, 1, 0, 0, 1, 0, 0, 1] : ((p ⊕ (p ⊕ q)) → (q ⊗ 1))
+[2, 1, 1, 0, 0, 1, 0, 1, 0] : Unknown/Complex
+[2, 1, 1, 0, 0, 1, 0, 1, 1] : ((1 ∨ ¬q) ∧ ((p ⊕ p) → (p ⊗ q)))
+[2, 1, 1, 0, 0, 1, 0, 2, 0] : Unknown/Complex
+[2, 1, 1, 0, 0, 1, 0, 2, 1] : Unknown/Complex
+[2, 1, 1, 0, 0, 1, 1, 0, 0] : Unknown/Complex
+[2, 1, 1, 0, 0, 1, 1, 0, 1] : Unknown/Complex
+[2, 1, 1, 0, 0, 1, 1, 1, 0] : Unknown/Complex
+[2, 1, 1, 0, 0, 1, 1, 1, 1] : ((p ⊕ (p ⊕ q)) → (1 ⊗ (p ∨ q)))
+[2, 1, 1, 0, 0, 1, 1, 2, 0] : Unknown/Complex
+[2, 1, 1, 0, 0, 1, 1, 2, 1] : Unknown/Complex
+[2, 1, 1, 0, 0, 1, 2, 0, 0] : Unknown/Complex
+[2, 1, 1, 0, 0, 1, 2, 0, 1] : Unknown/Complex
+[2, 1, 1, 0, 0, 1, 2, 1, 0] : Unknown/Complex
+[2, 1, 1, 0, 0, 1, 2, 1, 1] : Unknown/Complex
+[2, 1, 1, 0, 0, 1, 2, 2, 0] : Unknown/Complex
+[2, 1, 1, 0, 0, 1, 2, 2, 1] : Unknown/Complex
+[2, 1, 1, 0, 0, 2, 0, 0, 0] : Unknown/Complex
+[2, 1, 1, 0, 0, 2, 0, 0, 1] : Unknown/Complex
+[2, 1, 1, 0, 0, 2, 0, 1, 0] : Unknown/Complex
+[2, 1, 1, 0, 0, 2, 0, 1, 1] : Unknown/Complex
+[2, 1, 1, 0, 0, 2, 0, 2, 0] : Unknown/Complex
+[2, 1, 1, 0, 0, 2, 0, 2, 1] : Unknown/Complex
+[2, 1, 1, 0, 0, 2, 1, 0, 0] : Unknown/Complex
+[2, 1, 1, 0, 0, 2, 1, 0, 1] : Unknown/Complex
+[2, 1, 1, 0, 0, 2, 1, 1, 0] : Unknown/Complex
+[2, 1, 1, 0, 0, 2, 1, 1, 1] : Unknown/Complex
+[2, 1, 1, 0, 0, 2, 1, 2, 0] : Unknown/Complex
+[2, 1, 1, 0, 0, 2, 1, 2, 1] : Unknown/Complex
+[2, 1, 1, 0, 0, 2, 2, 0, 0] : Unknown/Complex
+[2, 1, 1, 0, 0, 2, 2, 0, 1] : Unknown/Complex
+[2, 1, 1, 0, 0, 2, 2, 1, 0] : Unknown/Complex
+[2, 1, 1, 0, 0, 2, 2, 1, 1] : Unknown/Complex
+[2, 1, 1, 0, 0, 2, 2, 2, 0] : Unknown/Complex
+[2, 1, 1, 0, 0, 2, 2, 2, 1] : Unknown/Complex
+[2, 1, 1, 0, 2, 0, 0, 0, 0] : Unknown/Complex
+[2, 1, 1, 0, 2, 0, 0, 0, 1] : Unknown/Complex
+[2, 1, 1, 0, 2, 0, 0, 1, 0] : Unknown/Complex
+[2, 1, 1, 0, 2, 0, 0, 1, 1] : Unknown/Complex
+[2, 1, 1, 0, 2, 0, 0, 2, 0] : Unknown/Complex
+[2, 1, 1, 0, 2, 0, 0, 2, 1] : Unknown/Complex
+[2, 1, 1, 0, 2, 0, 1, 0, 0] : Unknown/Complex
+[2, 1, 1, 0, 2, 0, 1, 0, 1] : Unknown/Complex
+[2, 1, 1, 0, 2, 0, 1, 1, 0] : Unknown/Complex
+[2, 1, 1, 0, 2, 0, 1, 1, 1] : Unknown/Complex
+[2, 1, 1, 0, 2, 0, 1, 2, 0] : Unknown/Complex
+[2, 1, 1, 0, 2, 0, 1, 2, 1] : Unknown/Complex
+[2, 1, 1, 0, 2, 0, 2, 0, 0] : Unknown/Complex
+[2, 1, 1, 0, 2, 0, 2, 0, 1] : Unknown/Complex
+[2, 1, 1, 0, 2, 0, 2, 1, 0] : Unknown/Complex
+[2, 1, 1, 0, 2, 0, 2, 1, 1] : Unknown/Complex
+[2, 1, 1, 0, 2, 0, 2, 2, 0] : Unknown/Complex
+[2, 1, 1, 0, 2, 0, 2, 2, 1] : Unknown/Complex
+[2, 1, 1, 0, 2, 1, 0, 0, 0] : Unknown/Complex
+[2, 1, 1, 0, 2, 1, 0, 0, 1] : Unknown/Complex
+[2, 1, 1, 0, 2, 1, 0, 1, 0] : Unknown/Complex
+[2, 1, 1, 0, 2, 1, 0, 2, 0] : Unknown/Complex
+[2, 1, 1, 0, 2, 1, 1, 0, 0] : Unknown/Complex
+[2, 1, 1, 0, 2, 1, 1, 0, 1] : Unknown/Complex
+[2, 1, 1, 0, 2, 1, 1, 1, 0] : Unknown/Complex
+[2, 1, 1, 0, 2, 1, 1, 2, 0] : Unknown/Complex
+[2, 1, 1, 0, 2, 1, 2, 0, 0] : Unknown/Complex
+[2, 1, 1, 0, 2, 1, 2, 0, 1] : Unknown/Complex
+[2, 1, 1, 0, 2, 1, 2, 1, 0] : Unknown/Complex
+[2, 1, 1, 0, 2, 1, 2, 2, 0] : Unknown/Complex
+[2, 1, 1, 0, 2, 2, 0, 0, 0] : Unknown/Complex
+[2, 1, 1, 0, 2, 2, 0, 0, 1] : Unknown/Complex
+[2, 1, 1, 0, 2, 2, 0, 1, 0] : Unknown/Complex
+[2, 1, 1, 0, 2, 2, 0, 2, 0] : Unknown/Complex
+[2, 1, 1, 0, 2, 2, 1, 0, 0] : Unknown/Complex
+[2, 1, 1, 0, 2, 2, 1, 0, 1] : Unknown/Complex
+[2, 1, 1, 0, 2, 2, 1, 1, 0] : Unknown/Complex
+[2, 1, 1, 0, 2, 2, 1, 2, 0] : Unknown/Complex
+[2, 1, 1, 0, 2, 2, 2, 0, 0] : Unknown/Complex
+[2, 1, 1, 0, 2, 2, 2, 0, 1] : Unknown/Complex
+[2, 1, 1, 0, 2, 2, 2, 1, 0] : Unknown/Complex
+[2, 1, 1, 0, 2, 2, 2, 2, 0] : Unknown/Complex
+[2, 1, 1, 1, 0, 0, 0, 0, 0] : (¬p ⊗ (1 ∨ ¬q))
+[2, 1, 1, 1, 0, 0, 0, 0, 1] : ((1 ∨ ¬q) ⊗ (¬p ∨ (p ⊗ q)))
+[2, 1, 1, 1, 0, 0, 0, 1, 0] : ((p ⊕ (q ∧ 1)) → (¬q ∧ (p ⊗ q)))
+[2, 1, 1, 1, 0, 0, 0, 1, 1] : ((p ⊕ (q ∧ 1)) → (p ⊗ (q ∧ 1)))
+[2, 1, 1, 1, 0, 0, 0, 2, 0] : Unknown/Complex
+[2, 1, 1, 1, 0, 0, 0, 2, 1] : Unknown/Complex
+[2, 1, 1, 1, 0, 0, 1, 0, 1] : (((p ⊕ 1) ⊗ (q ⊕ 1)) → (p ⊗ (q ⊗ 1)))
+[2, 1, 1, 1, 0, 0, 1, 1, 0] : ((p ⊕ (q ∧ 1)) → (¬q ∧ (p ⊗ 1)))
+[2, 1, 1, 1, 0, 0, 1, 1, 1] : ((p ⊕ (q ∧ 1)) → (p ⊗ 1))
+[2, 1, 1, 1, 0, 0, 1, 2, 0] : Unknown/Complex
+[2, 1, 1, 1, 0, 0, 1, 2, 1] : Unknown/Complex
+[2, 1, 1, 1, 0, 0, 2, 0, 1] : Unknown/Complex
+[2, 1, 1, 1, 0, 0, 2, 1, 0] : ((p ⊕ 1) → (¬q ⊗ (p ∨ 1)))
+[2, 1, 1, 1, 0, 0, 2, 1, 1] : ((1 ∨ ¬q) ⊗ (p ∨ ¬p))
+[2, 1, 1, 1, 0, 0, 2, 2, 0] : Unknown/Complex
+[2, 1, 1, 1, 0, 0, 2, 2, 1] : ((p ⊕ (q ∧ 1)) → ((p ⊗ p) ⊗ (q → 1)))
+[2, 1, 1, 1, 0, 1, 0, 0, 0] : (¬p ∧ ((p ⊕ q) → (q ⊗ 1)))
+[2, 1, 1, 1, 0, 1, 0, 0, 1] : ((p ⊕ q) → (q ⊗ 1))
+[2, 1, 1, 1, 0, 1, 0, 1, 0] : Unknown/Complex
+[2, 1, 1, 1, 0, 1, 0, 1, 1] : ((p ⊕ q) → ((p ∨ q) ⊗ (q ∧ 1)))
+[2, 1, 1, 1, 0, 1, 0, 2, 0] : Unknown/Complex
+[2, 1, 1, 1, 0, 1, 0, 2, 1] : Unknown/Complex
+[2, 1, 1, 1, 0, 1, 1, 0, 0] : ((q ⊕ (p ∧ 1)) → (¬p ∧ (q ⊗ 1)))
+[2, 1, 1, 1, 0, 1, 1, 0, 1] : ((q ⊕ (p ∧ 1)) → (q ⊗ 1))
+[2, 1, 1, 1, 0, 1, 1, 1, 0] : Unknown/Complex
+[2, 1, 1, 1, 0, 1, 1, 1, 1] : ((p ⊕ q) → (1 ⊗ (p ∨ q)))
+[2, 1, 1, 1, 0, 1, 1, 2, 0] : Unknown/Complex
+[2, 1, 1, 1, 0, 1, 1, 2, 1] : Unknown/Complex
+[2, 1, 1, 1, 0, 1, 2, 0, 0] : Unknown/Complex
+[2, 1, 1, 1, 0, 1, 2, 0, 1] : (((p ⊗ p) → (q ⊕ q)) → ((p ⊕ q) → (q ⊗ 1)))
+[2, 1, 1, 1, 0, 1, 2, 1, 0] : (((p → q) ∧ (p ⊕ q)) → (¬p ∧ (q ⊗ 1)))
+[2, 1, 1, 1, 0, 1, 2, 1, 1] : ((1 ∨ ¬q) ⊗ (¬p ∨ (p ∨ q)))
+[2, 1, 1, 1, 0, 1, 2, 2, 0] : Unknown/Complex
+[2, 1, 1, 1, 0, 1, 2, 2, 1] : (((p → q) ∧ (p ⊕ q)) → (1 ⊗ (p ∨ q)))
+[2, 1, 1, 1, 0, 2, 0, 0, 0] : (((q → p) → ¬p) ⊗ ((q ∧ 1) → (p ⊗ q)))
+[2, 1, 1, 1, 0, 2, 0, 0, 1] : ((p → (q ⊗ 1)) ⊗ ((q ∧ 1) → (p ⊗ q)))
+[2, 1, 1, 1, 0, 2, 0, 1, 0] : Unknown/Complex
+[2, 1, 1, 1, 0, 2, 0, 1, 1] : Unknown/Complex
+[2, 1, 1, 1, 0, 2, 0, 2, 0] : Unknown/Complex
+[2, 1, 1, 1, 0, 2, 0, 2, 1] : Unknown/Complex
+[2, 1, 1, 1, 0, 2, 1, 0, 0] : Unknown/Complex
+[2, 1, 1, 1, 0, 2, 1, 0, 1] : Unknown/Complex
+[2, 1, 1, 1, 0, 2, 1, 1, 0] : Unknown/Complex
+[2, 1, 1, 1, 0, 2, 1, 1, 1] : Unknown/Complex
+[2, 1, 1, 1, 0, 2, 1, 2, 0] : Unknown/Complex
+[2, 1, 1, 1, 0, 2, 1, 2, 1] : Unknown/Complex
+[2, 1, 1, 1, 0, 2, 2, 0, 0] : Unknown/Complex
+[2, 1, 1, 1, 0, 2, 2, 0, 1] : Unknown/Complex
+[2, 1, 1, 1, 0, 2, 2, 1, 0] : Unknown/Complex
+[2, 1, 1, 1, 0, 2, 2, 1, 1] : Unknown/Complex
+[2, 1, 1, 1, 0, 2, 2, 2, 0] : Unknown/Complex
+[2, 1, 1, 1, 0, 2, 2, 2, 1] : Unknown/Complex
+[2, 1, 1, 1, 2, 0, 0, 0, 0] : Unknown/Complex
+[2, 1, 1, 1, 2, 0, 0, 0, 1] : Unknown/Complex
+[2, 1, 1, 1, 2, 0, 0, 1, 0] : (((p ∨ q) ∧ (p ⊕ 1)) → (¬q ∧ (p ∧ q)))
+[2, 1, 1, 1, 2, 0, 0, 1, 1] : (((p ∨ q) ∧ (p ⊕ 1)) → ((p ∧ q) ⊗ (q → 1)))
+[2, 1, 1, 1, 2, 0, 0, 2, 0] : Unknown/Complex
+[2, 1, 1, 1, 2, 0, 0, 2, 1] : Unknown/Complex
+[2, 1, 1, 1, 2, 0, 1, 0, 0] : Unknown/Complex
+[2, 1, 1, 1, 2, 0, 1, 0, 1] : Unknown/Complex
+[2, 1, 1, 1, 2, 0, 1, 1, 0] : Unknown/Complex
+[2, 1, 1, 1, 2, 0, 1, 1, 1] : Unknown/Complex
+[2, 1, 1, 1, 2, 0, 1, 2, 0] : Unknown/Complex
+[2, 1, 1, 1, 2, 0, 1, 2, 1] : Unknown/Complex
+[2, 1, 1, 1, 2, 0, 2, 0, 0] : Unknown/Complex
+[2, 1, 1, 1, 2, 0, 2, 0, 1] : Unknown/Complex
+[2, 1, 1, 1, 2, 0, 2, 1, 0] : Unknown/Complex
+[2, 1, 1, 1, 2, 0, 2, 1, 1] : Unknown/Complex
+[2, 1, 1, 1, 2, 0, 2, 2, 0] : Unknown/Complex
+[2, 1, 1, 1, 2, 0, 2, 2, 1] : Unknown/Complex
+[2, 1, 1, 1, 2, 1, 0, 0, 0] : (((p ⊕ q) → (p ∨ 1)) → (¬p ∧ ¬q))
+[2, 1, 1, 1, 2, 1, 0, 0, 1] : ((1 ∨ (q → p)) ⊗ ((p → q) ⊗ (p → 1)))
+[2, 1, 1, 1, 2, 1, 0, 1, 0] : ((p ∨ (q ∧ 1)) → (¬q ∧ (p ∧ q)))
+[2, 1, 1, 1, 2, 1, 0, 2, 0] : Unknown/Complex
+[2, 1, 1, 1, 2, 1, 1, 0, 0] : Unknown/Complex
+[2, 1, 1, 1, 2, 1, 1, 0, 1] : Unknown/Complex
+[2, 1, 1, 1, 2, 1, 1, 1, 0] : Unknown/Complex
+[2, 1, 1, 1, 2, 1, 1, 2, 0] : Unknown/Complex
+[2, 1, 1, 1, 2, 1, 2, 0, 0] : Unknown/Complex
+[2, 1, 1, 1, 2, 1, 2, 0, 1] : Unknown/Complex
+[2, 1, 1, 1, 2, 1, 2, 1, 0] : Unknown/Complex
+[2, 1, 1, 1, 2, 1, 2, 2, 0] : Unknown/Complex
+[2, 1, 1, 1, 2, 2, 0, 0, 0] : ((p ∨ (q ∧ 1)) → (¬p ∧ (p ∧ q)))
+[2, 1, 1, 1, 2, 2, 0, 0, 1] : ((p ∨ (q ∧ 1)) → ((p → q) ⊗ (p ∧ 1)))
+[2, 1, 1, 1, 2, 2, 0, 1, 0] : Unknown/Complex
+[2, 1, 1, 1, 2, 2, 0, 2, 0] : Unknown/Complex
+[2, 1, 1, 1, 2, 2, 1, 0, 0] : Unknown/Complex
+[2, 1, 1, 1, 2, 2, 1, 0, 1] : Unknown/Complex
+[2, 1, 1, 1, 2, 2, 1, 1, 0] : Unknown/Complex
+[2, 1, 1, 1, 2, 2, 1, 2, 0] : Unknown/Complex
+[2, 1, 1, 1, 2, 2, 2, 0, 0] : Unknown/Complex
+[2, 1, 1, 1, 2, 2, 2, 0, 1] : Unknown/Complex
+[2, 1, 1, 1, 2, 2, 2, 1, 0] : Unknown/Complex
+[2, 1, 1, 1, 2, 2, 2, 2, 0] : Unknown/Complex
+[2, 1, 1, 2, 0, 0, 0, 0, 0] : ((1 ∨ ¬q) ⊗ ((p ⊕ q) → ¬p))
+[2, 1, 1, 2, 0, 0, 0, 0, 1] : Unknown/Complex
+[2, 1, 1, 2, 0, 0, 0, 1, 0] : Unknown/Complex
+[2, 1, 1, 2, 0, 0, 0, 1, 1] : Unknown/Complex
+[2, 1, 1, 2, 0, 0, 0, 2, 0] : Unknown/Complex
+[2, 1, 1, 2, 0, 0, 0, 2, 1] : Unknown/Complex
+[2, 1, 1, 2, 0, 0, 1, 0, 1] : Unknown/Complex
+[2, 1, 1, 2, 0, 0, 1, 1, 0] : Unknown/Complex
+[2, 1, 1, 2, 0, 0, 1, 1, 1] : (((p ⊗ p) ⊕ (q ⊕ q)) → ((p ⊕ 1) → (p ⊗ 1)))
+[2, 1, 1, 2, 0, 0, 1, 2, 0] : Unknown/Complex
+[2, 1, 1, 2, 0, 0, 1, 2, 1] : Unknown/Complex
+[2, 1, 1, 2, 0, 0, 2, 0, 1] : (((p ∧ q) ⊕ (q ∧ 1)) → (p ⊗ (q ⊗ 1)))
+[2, 1, 1, 2, 0, 0, 2, 1, 0] : ((p ⊕ (q ∧ 1)) → (p ⊗ ¬q))
+[2, 1, 1, 2, 0, 0, 2, 1, 1] : ((p ⊕ 1) → ((q ⊕ q) → (p ⊗ 1)))
+[2, 1, 1, 2, 0, 0, 2, 2, 0] : (((p → q) ⊗ (p ⊕ 1)) → (¬q ⊗ (p ∨ 1)))
+[2, 1, 1, 2, 0, 0, 2, 2, 1] : ((p ⊕ (q ∧ 1)) → ((p → q) → (p ⊗ 1)))
+[2, 1, 1, 2, 0, 1, 0, 0, 0] : (((p ⊕ q) → ¬p) ⊗ ((q ∧ 1) → (p ⊗ q)))
+[2, 1, 1, 2, 0, 1, 0, 0, 1] : ((p ∨ (p → q)) → ((p ⊕ q) → (q ⊗ 1)))
+[2, 1, 1, 2, 0, 1, 0, 1, 0] : Unknown/Complex
+[2, 1, 1, 2, 0, 1, 0, 1, 1] : Unknown/Complex
+[2, 1, 1, 2, 0, 1, 0, 2, 0] : Unknown/Complex
+[2, 1, 1, 2, 0, 1, 0, 2, 1] : Unknown/Complex
+[2, 1, 1, 2, 0, 1, 1, 0, 0] : (((p ⊕ q) ⊗ (q ⊕ 1)) → (¬p ∧ (q ⊗ 1)))
+[2, 1, 1, 2, 0, 1, 1, 0, 1] : ((q ∨ ¬q) ⊗ ((p ⊕ q) → 1))
+[2, 1, 1, 2, 0, 1, 1, 1, 0] : Unknown/Complex
+[2, 1, 1, 2, 0, 1, 1, 1, 1] : ((¬q ∨ (p ∨ q)) ⊗ ((p ⊕ q) → 1))
+[2, 1, 1, 2, 0, 1, 1, 2, 0] : Unknown/Complex
+[2, 1, 1, 2, 0, 1, 1, 2, 1] : Unknown/Complex
+[2, 1, 1, 2, 0, 1, 2, 0, 0] : ((1 ∨ (q → p)) → (¬q ⊗ ¬q))
+[2, 1, 1, 2, 0, 1, 2, 0, 1] : ((q ⊕ (p ∧ q)) → (q ⊗ 1))
+[2, 1, 1, 2, 0, 1, 2, 1, 0] : ((¬p ∨ ¬q) ⊗ ((q ∧ 1) → (p ⊗ q)))
+[2, 1, 1, 2, 0, 1, 2, 1, 1] : ((p → q) → ((p ⊕ q) → (q ⊗ 1)))
+[2, 1, 1, 2, 0, 1, 2, 2, 0] : Unknown/Complex
+[2, 1, 1, 2, 0, 1, 2, 2, 1] : (((p → q) ⊗ (p ⊕ q)) → (1 ⊗ (p ∨ q)))
+[2, 1, 1, 2, 0, 2, 0, 0, 0] : Unknown/Complex
+[2, 1, 1, 2, 0, 2, 0, 1, 0] : Unknown/Complex
+[2, 1, 1, 2, 0, 2, 0, 1, 1] : Unknown/Complex
+[2, 1, 1, 2, 0, 2, 0, 2, 0] : Unknown/Complex
+[2, 1, 1, 2, 0, 2, 0, 2, 1] : Unknown/Complex
+[2, 1, 1, 2, 0, 2, 1, 0, 0] : Unknown/Complex
+[2, 1, 1, 2, 0, 2, 1, 0, 1] : Unknown/Complex
+[2, 1, 1, 2, 0, 2, 1, 1, 0] : Unknown/Complex
+[2, 1, 1, 2, 0, 2, 1, 1, 1] : Unknown/Complex
+[2, 1, 1, 2, 0, 2, 1, 2, 0] : Unknown/Complex
+[2, 1, 1, 2, 0, 2, 1, 2, 1] : Unknown/Complex
+[2, 1, 1, 2, 0, 2, 2, 0, 0] : Unknown/Complex
+[2, 1, 1, 2, 0, 2, 2, 0, 1] : Unknown/Complex
+[2, 1, 1, 2, 0, 2, 2, 1, 0] : Unknown/Complex
+[2, 1, 1, 2, 0, 2, 2, 1, 1] : (((p ∧ q) → (q ⊗ 1)) ⊗ ((q ∧ 1) → (p ⊗ q)))
+[2, 1, 1, 2, 0, 2, 2, 2, 0] : Unknown/Complex
+[2, 1, 1, 2, 0, 2, 2, 2, 1] : Unknown/Complex
+[2, 1, 1, 2, 2, 0, 0, 0, 0] : ((1 ∨ (q → p)) ⊗ ((p ∨ q) → ¬p))
+[2, 1, 1, 2, 2, 0, 0, 0, 1] : Unknown/Complex
+[2, 1, 1, 2, 2, 0, 0, 1, 0] : Unknown/Complex
+[2, 1, 1, 2, 2, 0, 0, 1, 1] : Unknown/Complex
+[2, 1, 1, 2, 2, 0, 0, 2, 0] : Unknown/Complex
+[2, 1, 1, 2, 2, 0, 0, 2, 1] : Unknown/Complex
+[2, 1, 1, 2, 2, 0, 1, 0, 0] : Unknown/Complex
+[2, 1, 1, 2, 2, 0, 1, 0, 1] : Unknown/Complex
+[2, 1, 1, 2, 2, 0, 1, 1, 0] : ((1 ∨ (q → p)) ⊗ ((q ∨ 1) → ¬p))
+[2, 1, 1, 2, 2, 0, 1, 1, 1] : (((p ⊗ q) ⊕ (p ∨ 1)) → (1 ⊗ (q → p)))
+[2, 1, 1, 2, 2, 0, 1, 2, 0] : Unknown/Complex
+[2, 1, 1, 2, 2, 0, 1, 2, 1] : Unknown/Complex
+[2, 1, 1, 2, 2, 0, 2, 0, 0] : Unknown/Complex
+[2, 1, 1, 2, 2, 0, 2, 0, 1] : Unknown/Complex
+[2, 1, 1, 2, 2, 0, 2, 1, 0] : ((p → ¬q) ⊗ (1 ∨ (q → p)))
+[2, 1, 1, 2, 2, 0, 2, 1, 1] : ((1 → (p ⊗ q)) → (1 ⊗ (q → p)))
+[2, 1, 1, 2, 2, 0, 2, 2, 0] : ((q ∧ (p ⊕ 1)) → (p ∧ ¬q))
+[2, 1, 1, 2, 2, 0, 2, 2, 1] : ((q ∧ (p ⊕ 1)) → (p ⊗ (q → 1)))
+[2, 1, 1, 2, 2, 1, 0, 0, 0] : ((p → ¬p) ⊗ (1 ∨ (q → p)))
+[2, 1, 1, 2, 2, 1, 0, 0, 1] : ((1 ∨ (q → p)) ⊗ ((p ⊗ p) → (q ⊗ 1)))
+[2, 1, 1, 2, 2, 1, 0, 1, 0] : (((p ⊗ p) ⊕ (q ∧ 1)) → (¬q ∧ (p ∧ q)))
+[2, 1, 1, 2, 2, 1, 0, 2, 0] : Unknown/Complex
+[2, 1, 1, 2, 2, 1, 1, 0, 0] : (((p ⊕ q) → (p ∨ 1)) → (¬q ⊗ (p → 1)))
+[2, 1, 1, 2, 2, 1, 1, 0, 1] : (((p ∧ 1) → (p ⊗ q)) → ((p ∨ q) → (q ⊗ 1)))
+[2, 1, 1, 2, 2, 1, 1, 1, 0] : ((p ∨ (q ∧ 1)) → (¬q ∧ (p ∧ 1)))
+[2, 1, 1, 2, 2, 1, 1, 2, 0] : Unknown/Complex
+[2, 1, 1, 2, 2, 1, 2, 0, 0] : (((p ⊗ q) ⊕ (q ∧ 1)) → (p ∧ ¬p))
+[2, 1, 1, 2, 2, 1, 2, 0, 1] : (((p ⊗ q) ⊕ (q ∧ 1)) → ((p → q) ⊗ (p ∧ 1)))
+[2, 1, 1, 2, 2, 1, 2, 1, 0] : ((p ∨ 1) → (¬q ⊗ (p ⊕ 1)))
+[2, 1, 1, 2, 2, 1, 2, 2, 0] : ((q ∧ (p ∨ 1)) → (p ∧ ¬q))
+[2, 1, 1, 2, 2, 2, 0, 0, 0] : ((p → ¬p) ⊗ ((q ∧ 1) → p))
+[2, 1, 1, 2, 2, 2, 0, 0, 1] : (((q → p) → (p ⊗ p)) → (q ⊗ 1))
+[2, 1, 1, 2, 2, 2, 0, 1, 0] : Unknown/Complex
+[2, 1, 1, 2, 2, 2, 0, 2, 0] : Unknown/Complex
+[2, 1, 1, 2, 2, 2, 1, 0, 0] : (((p → 1) → (q ∧ 1)) → (p ∧ ¬p))
+[2, 1, 1, 2, 2, 2, 1, 0, 1] : (((p → 1) → (q ∧ 1)) → ((p → q) ⊗ (p ∧ 1)))
+[2, 1, 1, 2, 2, 2, 1, 1, 0] : Unknown/Complex
+[2, 1, 1, 2, 2, 2, 1, 2, 0] : Unknown/Complex
+[2, 1, 1, 2, 2, 2, 2, 0, 0] : (((p ∨ 1) ⊗ (q ⊕ q)) → (p ∧ ¬p))
+[2, 1, 1, 2, 2, 2, 2, 0, 1] : (((p ∨ 1) ⊗ (q ⊕ q)) → ((p → q) ⊗ (p ∧ 1)))
+[2, 1, 1, 2, 2, 2, 2, 1, 0] : ((q ∧ (p ∨ 1)) → (p ∧ ¬p))
+[2, 1, 1, 2, 2, 2, 2, 2, 0] : Unknown/Complex
+[2, 1, 2, 0, 0, 0, 0, 0, 1] : (((p ⊕ p) → (p ⊗ 1)) ⊗ ((p ⊕ q) → (q ⊗ q)))
+[2, 1, 2, 0, 0, 0, 0, 1, 1] : Unknown/Complex
+[2, 1, 2, 0, 0, 0, 0, 2, 1] : Unknown/Complex
+[2, 1, 2, 0, 0, 0, 1, 0, 0] : Unknown/Complex
+[2, 1, 2, 0, 0, 0, 1, 0, 1] : ((q ∨ ¬q) ⊗ ((p ⊕ p) → (p ⊗ 1)))
+[2, 1, 2, 0, 0, 0, 1, 1, 0] : Unknown/Complex
+[2, 1, 2, 0, 0, 0, 1, 1, 1] : ((q ∨ ¬q) ∧ ((p ⊕ p) → (p ⊗ 1)))
+[2, 1, 2, 0, 0, 0, 1, 2, 0] : Unknown/Complex
+[2, 1, 2, 0, 0, 0, 1, 2, 1] : Unknown/Complex
+[2, 1, 2, 0, 0, 0, 2, 0, 1] : Unknown/Complex
+[2, 1, 2, 0, 0, 0, 2, 1, 1] : Unknown/Complex
+[2, 1, 2, 0, 0, 0, 2, 2, 1] : Unknown/Complex
+[2, 1, 2, 0, 0, 1, 0, 0, 1] : (((p ⊕ p) ⊕ (q ∧ 1)) → (q ⊗ 1))
+[2, 1, 2, 0, 0, 1, 0, 1, 1] : ((¬q ∨ (p ∨ q)) ⊗ ((p ⊕ p) → (q ∧ 1)))
+[2, 1, 2, 0, 0, 1, 0, 2, 1] : Unknown/Complex
+[2, 1, 2, 0, 0, 1, 1, 0, 0] : Unknown/Complex
+[2, 1, 2, 0, 0, 1, 1, 0, 1] : Unknown/Complex
+[2, 1, 2, 0, 0, 1, 1, 1, 0] : Unknown/Complex
+[2, 1, 2, 0, 0, 1, 1, 1, 1] : (((p ⊕ p) ⊕ (q ∧ 1)) → (1 ⊗ (p ∨ q)))
+[2, 1, 2, 0, 0, 1, 1, 2, 0] : Unknown/Complex
+[2, 1, 2, 0, 0, 1, 1, 2, 1] : Unknown/Complex
+[2, 1, 2, 0, 0, 1, 2, 0, 1] : Unknown/Complex
+[2, 1, 2, 0, 0, 1, 2, 1, 1] : Unknown/Complex
+[2, 1, 2, 0, 0, 1, 2, 2, 1] : Unknown/Complex
+[2, 1, 2, 0, 0, 2, 0, 0, 1] : ((p ⊕ (p ⊕ q)) → ((p → 1) ⊗ (q ⊗ q)))
+[2, 1, 2, 0, 0, 2, 0, 2, 1] : Unknown/Complex
+[2, 1, 2, 0, 0, 2, 1, 0, 0] : Unknown/Complex
+[2, 1, 2, 0, 0, 2, 1, 0, 1] : Unknown/Complex
+[2, 1, 2, 0, 0, 2, 1, 1, 0] : Unknown/Complex
+[2, 1, 2, 0, 0, 2, 1, 1, 1] : Unknown/Complex
+[2, 1, 2, 0, 0, 2, 1, 2, 0] : Unknown/Complex
+[2, 1, 2, 0, 0, 2, 1, 2, 1] : Unknown/Complex
+[2, 1, 2, 0, 0, 2, 2, 0, 1] : Unknown/Complex
+[2, 1, 2, 0, 0, 2, 2, 1, 1] : Unknown/Complex
+[2, 1, 2, 0, 0, 2, 2, 2, 1] : Unknown/Complex
+[2, 1, 2, 0, 2, 0, 0, 0, 1] : Unknown/Complex
+[2, 1, 2, 0, 2, 0, 0, 1, 1] : Unknown/Complex
+[2, 1, 2, 0, 2, 0, 0, 2, 1] : Unknown/Complex
+[2, 1, 2, 0, 2, 0, 1, 0, 0] : Unknown/Complex
+[2, 1, 2, 0, 2, 0, 1, 0, 1] : Unknown/Complex
+[2, 1, 2, 0, 2, 0, 1, 1, 0] : Unknown/Complex
+[2, 1, 2, 0, 2, 0, 1, 1, 1] : Unknown/Complex
+[2, 1, 2, 0, 2, 0, 1, 2, 0] : Unknown/Complex
+[2, 1, 2, 0, 2, 0, 1, 2, 1] : Unknown/Complex
+[2, 1, 2, 0, 2, 0, 2, 0, 1] : Unknown/Complex
+[2, 1, 2, 0, 2, 0, 2, 1, 1] : Unknown/Complex
+[2, 1, 2, 0, 2, 0, 2, 2, 1] : Unknown/Complex
+[2, 1, 2, 0, 2, 1, 0, 0, 1] : Unknown/Complex
+[2, 1, 2, 0, 2, 1, 1, 0, 0] : Unknown/Complex
+[2, 1, 2, 0, 2, 1, 1, 0, 1] : Unknown/Complex
+[2, 1, 2, 0, 2, 1, 1, 1, 0] : Unknown/Complex
+[2, 1, 2, 0, 2, 1, 1, 2, 0] : Unknown/Complex
+[2, 1, 2, 0, 2, 1, 2, 0, 1] : Unknown/Complex
+[2, 1, 2, 0, 2, 2, 0, 0, 1] : Unknown/Complex
+[2, 1, 2, 0, 2, 2, 1, 0, 0] : Unknown/Complex
+[2, 1, 2, 0, 2, 2, 1, 0, 1] : Unknown/Complex
+[2, 1, 2, 0, 2, 2, 1, 1, 0] : Unknown/Complex
+[2, 1, 2, 0, 2, 2, 1, 2, 0] : Unknown/Complex
+[2, 1, 2, 0, 2, 2, 2, 0, 1] : Unknown/Complex
+[2, 1, 2, 1, 0, 0, 0, 0, 1] : Unknown/Complex
+[2, 1, 2, 1, 0, 0, 0, 1, 1] : Unknown/Complex
+[2, 1, 2, 1, 0, 0, 0, 2, 1] : Unknown/Complex
+[2, 1, 2, 1, 0, 0, 1, 0, 1] : Unknown/Complex
+[2, 1, 2, 1, 0, 0, 1, 1, 0] : Unknown/Complex
+[2, 1, 2, 1, 0, 0, 1, 1, 1] : (((q → p) ⊕ (q → p)) → ((p ⊕ q) → (p ⊗ 1)))
+[2, 1, 2, 1, 0, 0, 1, 2, 0] : Unknown/Complex
+[2, 1, 2, 1, 0, 0, 1, 2, 1] : Unknown/Complex
+[2, 1, 2, 1, 0, 0, 2, 0, 1] : Unknown/Complex
+[2, 1, 2, 1, 0, 0, 2, 1, 1] : (((q ∨ 1) → (p ⊕ p)) → ((q ⊕ 1) → (p ⊗ 1)))
+[2, 1, 2, 1, 0, 0, 2, 2, 1] : Unknown/Complex
+[2, 1, 2, 1, 0, 1, 0, 0, 1] : ((p ⊕ (q ∧ 1)) → (q ⊗ 1))
+[2, 1, 2, 1, 0, 1, 0, 1, 1] : ((¬p ∨ (q ∧ 1)) ⊗ (¬q ∨ (p ∨ q)))
+[2, 1, 2, 1, 0, 1, 0, 2, 1] : Unknown/Complex
+[2, 1, 2, 1, 0, 1, 1, 0, 0] : ((q ⊕ 1) → (¬p ⊗ (q ∨ 1)))
+[2, 1, 2, 1, 0, 1, 1, 0, 1] : ((1 ∨ ¬p) ⊗ (q ∨ ¬q))
+[2, 1, 2, 1, 0, 1, 1, 1, 0] : (((p ⊕ q) ∧ (q → p)) → (¬q ∧ (p ⊗ 1)))
+[2, 1, 2, 1, 0, 1, 1, 1, 1] : ((1 ∨ ¬p) ⊗ (¬q ∨ (p ∨ q)))
+[2, 1, 2, 1, 0, 1, 1, 2, 0] : Unknown/Complex
+[2, 1, 2, 1, 0, 1, 1, 2, 1] : Unknown/Complex
+[2, 1, 2, 1, 0, 1, 2, 0, 1] : (((p ∨ 1) → (q ⊕ q)) → ((p ⊕ 1) → (q ⊗ 1)))
+[2, 1, 2, 1, 0, 1, 2, 1, 1] : (((p ∨ 1) → q) → ((p ⊕ 1) → (q ⊗ 1)))
+[2, 1, 2, 1, 0, 1, 2, 2, 1] : (((p ⊕ q) ∧ (q → p)) → ((p ⊗ p) ⊗ (q → 1)))
+[2, 1, 2, 1, 0, 2, 0, 0, 1] : ((p → (q ⊗ 1)) ⊗ (q ∨ ¬q))
+[2, 1, 2, 1, 0, 2, 0, 1, 1] : (((p ⊕ q) ∧ (q → p)) → (1 ∧ (p ⊗ q)))
+[2, 1, 2, 1, 0, 2, 0, 2, 1] : Unknown/Complex
+[2, 1, 2, 1, 0, 2, 1, 0, 0] : Unknown/Complex
+[2, 1, 2, 1, 0, 2, 1, 0, 1] : ((q ⊕ (p ∧ 1)) → ((p → 1) ⊗ (q ⊗ q)))
+[2, 1, 2, 1, 0, 2, 1, 1, 0] : Unknown/Complex
+[2, 1, 2, 1, 0, 2, 1, 1, 1] : (((p ⊕ q) ∧ (q → p)) → (1 ⊗ (p ∨ q)))
+[2, 1, 2, 1, 0, 2, 1, 2, 0] : Unknown/Complex
+[2, 1, 2, 1, 0, 2, 1, 2, 1] : Unknown/Complex
+[2, 1, 2, 1, 0, 2, 2, 0, 1] : Unknown/Complex
+[2, 1, 2, 1, 0, 2, 2, 1, 1] : (((p → q) ∧ (p ⊕ q)) → ((p → 1) ⊗ (q ⊗ q)))
+[2, 1, 2, 1, 0, 2, 2, 2, 1] : Unknown/Complex
+[2, 1, 2, 1, 2, 0, 0, 0, 1] : Unknown/Complex
+[2, 1, 2, 1, 2, 0, 0, 1, 1] : Unknown/Complex
+[2, 1, 2, 1, 2, 0, 0, 2, 1] : Unknown/Complex
+[2, 1, 2, 1, 2, 0, 1, 0, 0] : Unknown/Complex
+[2, 1, 2, 1, 2, 0, 1, 0, 1] : Unknown/Complex
+[2, 1, 2, 1, 2, 0, 1, 1, 0] : Unknown/Complex
+[2, 1, 2, 1, 2, 0, 1, 1, 1] : Unknown/Complex
+[2, 1, 2, 1, 2, 0, 1, 2, 0] : Unknown/Complex
+[2, 1, 2, 1, 2, 0, 1, 2, 1] : Unknown/Complex
+[2, 1, 2, 1, 2, 0, 2, 0, 1] : Unknown/Complex
+[2, 1, 2, 1, 2, 0, 2, 1, 1] : Unknown/Complex
+[2, 1, 2, 1, 2, 0, 2, 2, 1] : Unknown/Complex
+[2, 1, 2, 1, 2, 1, 0, 0, 1] : Unknown/Complex
+[2, 1, 2, 1, 2, 1, 1, 0, 0] : Unknown/Complex
+[2, 1, 2, 1, 2, 1, 1, 0, 1] : Unknown/Complex
+[2, 1, 2, 1, 2, 1, 1, 1, 0] : Unknown/Complex
+[2, 1, 2, 1, 2, 1, 1, 2, 0] : Unknown/Complex
+[2, 1, 2, 1, 2, 1, 2, 0, 1] : Unknown/Complex
+[2, 1, 2, 1, 2, 2, 0, 0, 1] : ((q ∨ (q → p)) ⊗ ((p → q) ⊗ (p → 1)))
+[2, 1, 2, 1, 2, 2, 1, 0, 0] : Unknown/Complex
+[2, 1, 2, 1, 2, 2, 1, 0, 1] : Unknown/Complex
+[2, 1, 2, 1, 2, 2, 1, 1, 0] : Unknown/Complex
+[2, 1, 2, 1, 2, 2, 1, 2, 0] : Unknown/Complex
+[2, 1, 2, 1, 2, 2, 2, 0, 1] : Unknown/Complex
+[2, 1, 2, 2, 0, 0, 0, 0, 1] : Unknown/Complex
+[2, 1, 2, 2, 0, 0, 0, 1, 1] : Unknown/Complex
+[2, 1, 2, 2, 0, 0, 0, 2, 1] : Unknown/Complex
+[2, 1, 2, 2, 0, 0, 1, 0, 1] : Unknown/Complex
+[2, 1, 2, 2, 0, 0, 1, 1, 0] : Unknown/Complex
+[2, 1, 2, 2, 0, 0, 1, 1, 1] : Unknown/Complex
+[2, 1, 2, 2, 0, 0, 1, 2, 0] : Unknown/Complex
+[2, 1, 2, 2, 0, 0, 1, 2, 1] : Unknown/Complex
+[2, 1, 2, 2, 0, 0, 2, 0, 1] : Unknown/Complex
+[2, 1, 2, 2, 0, 0, 2, 1, 1] : ((p ⊕ (q → p)) → ((q ⊕ q) → (p ⊗ 1)))
+[2, 1, 2, 2, 0, 0, 2, 2, 1] : Unknown/Complex
+[2, 1, 2, 2, 0, 1, 0, 0, 1] : (((p ⊗ p) ⊕ (q ⊕ q)) → ((p ⊕ 1) → (q ⊗ 1)))
+[2, 1, 2, 2, 0, 1, 0, 1, 1] : Unknown/Complex
+[2, 1, 2, 2, 0, 1, 0, 2, 1] : Unknown/Complex
+[2, 1, 2, 2, 0, 1, 1, 0, 0] : ((q ∨ ¬q) ⊗ ((q ⊕ 1) → ¬p))
+[2, 1, 2, 2, 0, 1, 1, 0, 1] : ((p ⊕ (q ∧ 1)) → ((q ⊕ 1) → (q ⊗ 1)))
+[2, 1, 2, 2, 0, 1, 1, 1, 0] : Unknown/Complex
+[2, 1, 2, 2, 0, 1, 1, 1, 1] : (((p ⊗ p) ⊕ (q ⊕ q)) → ((q → p) → (p ⊗ 1)))
+[2, 1, 2, 2, 0, 1, 1, 2, 0] : Unknown/Complex
+[2, 1, 2, 2, 0, 1, 1, 2, 1] : Unknown/Complex
+[2, 1, 2, 2, 0, 1, 2, 0, 1] : ((q → (p ∧ 1)) → (¬q ⊗ ¬q))
+[2, 1, 2, 2, 0, 1, 2, 1, 1] : ((q → p) → ((q ⊕ q) → (p ⊗ 1)))
+[2, 1, 2, 2, 0, 1, 2, 2, 1] : ((¬q ∨ (p ∨ q)) ⊗ ((p ∧ q) → (p ⊗ 1)))
+[2, 1, 2, 2, 0, 2, 0, 0, 1] : (((p ⊗ p) ⊕ (q ⊕ q)) → ((q → p) → (q ⊗ 1)))
+[2, 1, 2, 2, 0, 2, 0, 1, 1] : Unknown/Complex
+[2, 1, 2, 2, 0, 2, 0, 2, 1] : Unknown/Complex
+[2, 1, 2, 2, 0, 2, 1, 0, 0] : Unknown/Complex
+[2, 1, 2, 2, 0, 2, 1, 0, 1] : (((p ⊕ q) ∧ (q → p)) → ((q ⊕ 1) → (q ⊗ 1)))
+[2, 1, 2, 2, 0, 2, 1, 1, 0] : Unknown/Complex
+[2, 1, 2, 2, 0, 2, 1, 1, 1] : Unknown/Complex
+[2, 1, 2, 2, 0, 2, 1, 2, 0] : Unknown/Complex
+[2, 1, 2, 2, 0, 2, 1, 2, 1] : Unknown/Complex
+[2, 1, 2, 2, 0, 2, 2, 0, 1] : ((q → p) → ((q ⊕ q) → (q ⊗ 1)))
+[2, 1, 2, 2, 0, 2, 2, 1, 1] : (((q → p) ⊗ (q ⊕ q)) → (1 ∧ (p ⊗ q)))
+[2, 1, 2, 2, 0, 2, 2, 2, 1] : Unknown/Complex
+[2, 1, 2, 2, 2, 0, 0, 0, 1] : Unknown/Complex
+[2, 1, 2, 2, 2, 0, 0, 1, 1] : Unknown/Complex
+[2, 1, 2, 2, 2, 0, 0, 2, 1] : Unknown/Complex
+[2, 1, 2, 2, 2, 0, 1, 0, 0] : Unknown/Complex
+[2, 1, 2, 2, 2, 0, 1, 0, 1] : Unknown/Complex
+[2, 1, 2, 2, 2, 0, 1, 1, 0] : Unknown/Complex
+[2, 1, 2, 2, 2, 0, 1, 1, 1] : Unknown/Complex
+[2, 1, 2, 2, 2, 0, 1, 2, 0] : Unknown/Complex
+[2, 1, 2, 2, 2, 0, 1, 2, 1] : Unknown/Complex
+[2, 1, 2, 2, 2, 0, 2, 0, 1] : Unknown/Complex
+[2, 1, 2, 2, 2, 0, 2, 1, 1] : Unknown/Complex
+[2, 1, 2, 2, 2, 0, 2, 2, 1] : (((q → p) ⊕ (q → p)) → ((q → p) ⊗ (q → 1)))
+[2, 1, 2, 2, 2, 1, 0, 0, 1] : Unknown/Complex
+[2, 1, 2, 2, 2, 1, 1, 0, 0] : Unknown/Complex
+[2, 1, 2, 2, 2, 1, 1, 0, 1] : Unknown/Complex
+[2, 1, 2, 2, 2, 1, 1, 1, 0] : ((q ∨ (q → p)) ⊗ ((q ∨ 1) → ¬p))
+[2, 1, 2, 2, 2, 1, 1, 2, 0] : Unknown/Complex
+[2, 1, 2, 2, 2, 1, 2, 0, 1] : Unknown/Complex
+[2, 1, 2, 2, 2, 2, 0, 0, 1] : ((q ∨ (q → p)) ⊗ ((p ⊗ p) → (q ⊗ 1)))
+[2, 1, 2, 2, 2, 2, 1, 0, 0] : Unknown/Complex
+[2, 1, 2, 2, 2, 2, 1, 0, 1] : (((p ⊕ 1) → (p ⊗ p)) → ((q ⊕ 1) → (q ⊗ 1)))
+[2, 1, 2, 2, 2, 2, 1, 1, 0] : Unknown/Complex
+[2, 1, 2, 2, 2, 2, 1, 2, 0] : Unknown/Complex
+[2, 1, 2, 2, 2, 2, 2, 0, 1] : (((p ⊕ q) → (p ⊗ p)) → ((q ⊕ q) → (q ⊗ 1)))
+[2, 2, 0, 0, 0, 0, 0, 0, 1] : ((q → (q → p)) ⊗ ((p ⊕ p) → (q ⊗ 1)))
+[2, 2, 0, 0, 0, 0, 0, 1, 1] : (((p ⊕ p) ⊕ (q ⊗ q)) → (p ⊗ (q ∧ 1)))
+[2, 2, 0, 0, 0, 0, 0, 2, 1] : Unknown/Complex
+[2, 2, 0, 0, 0, 0, 1, 0, 0] : (((p ⊕ p) → (p ⊗ 1)) ⊗ ((p ⊕ q) → ¬q))
+[2, 2, 0, 0, 0, 0, 1, 0, 1] : Unknown/Complex
+[2, 2, 0, 0, 0, 0, 1, 1, 0] : ((q → ¬q) ⊗ ((p ⊕ p) → (p ⊗ 1)))
+[2, 2, 0, 0, 0, 0, 1, 1, 1] : (((p ⊕ p) ⊕ (q ⊗ q)) → (p ⊗ 1))
+[2, 2, 0, 0, 0, 0, 1, 2, 0] : Unknown/Complex
+[2, 2, 0, 0, 0, 0, 1, 2, 1] : Unknown/Complex
+[2, 2, 0, 0, 0, 0, 2, 0, 1] : Unknown/Complex
+[2, 2, 0, 0, 0, 0, 2, 1, 1] : Unknown/Complex
+[2, 2, 0, 0, 0, 0, 2, 2, 1] : (((p ⊕ p) → (p ⊗ p)) ⊗ ((q ⊗ q) → (p ⊗ 1)))
+[2, 2, 0, 0, 0, 1, 0, 0, 1] : ((q → (q → p)) ∧ ((p ⊕ p) → (q ⊗ 1)))
+[2, 2, 0, 0, 0, 1, 0, 1, 1] : (((p ⊕ p) ⊕ (q ⊗ q)) → (1 ∧ (p ⊗ q)))
+[2, 2, 0, 0, 0, 1, 0, 2, 1] : Unknown/Complex
+[2, 2, 0, 0, 0, 1, 1, 0, 0] : Unknown/Complex
+[2, 2, 0, 0, 0, 1, 1, 0, 1] : Unknown/Complex
+[2, 2, 0, 0, 0, 1, 1, 1, 0] : Unknown/Complex
+[2, 2, 0, 0, 0, 1, 1, 1, 1] : (((p ⊕ p) ⊕ (q ⊗ q)) → ((p ∨ q) ⊗ (p ∧ 1)))
+[2, 2, 0, 0, 0, 1, 1, 2, 0] : Unknown/Complex
+[2, 2, 0, 0, 0, 1, 1, 2, 1] : Unknown/Complex
+[2, 2, 0, 0, 0, 1, 2, 0, 1] : Unknown/Complex
+[2, 2, 0, 0, 0, 1, 2, 1, 1] : Unknown/Complex
+[2, 2, 0, 0, 0, 1, 2, 2, 1] : Unknown/Complex
+[2, 2, 0, 0, 0, 2, 0, 0, 1] : Unknown/Complex
+[2, 2, 0, 0, 0, 2, 0, 1, 1] : Unknown/Complex
+[2, 2, 0, 0, 0, 2, 0, 2, 1] : Unknown/Complex
+[2, 2, 0, 0, 0, 2, 1, 0, 0] : Unknown/Complex
+[2, 2, 0, 0, 0, 2, 1, 0, 1] : Unknown/Complex
+[2, 2, 0, 0, 0, 2, 1, 1, 0] : Unknown/Complex
+[2, 2, 0, 0, 0, 2, 1, 1, 1] : Unknown/Complex
+[2, 2, 0, 0, 0, 2, 1, 2, 0] : Unknown/Complex
+[2, 2, 0, 0, 0, 2, 1, 2, 1] : Unknown/Complex
+[2, 2, 0, 0, 0, 2, 2, 0, 1] : Unknown/Complex
+[2, 2, 0, 0, 0, 2, 2, 1, 1] : Unknown/Complex
+[2, 2, 0, 0, 0, 2, 2, 2, 1] : Unknown/Complex
+[2, 2, 0, 0, 2, 0, 0, 0, 1] : (((p → q) ⊗ (p → q)) ⊗ ((q ⊗ q) → (p ⊗ 1)))
+[2, 2, 0, 0, 2, 0, 0, 1, 1] : Unknown/Complex
+[2, 2, 0, 0, 2, 0, 0, 2, 1] : (((p ⊕ p) → (q ⊕ q)) ⊗ ((q ⊗ q) → (p ⊗ 1)))
+[2, 2, 0, 0, 2, 0, 1, 0, 0] : Unknown/Complex
+[2, 2, 0, 0, 2, 0, 1, 0, 1] : Unknown/Complex
+[2, 2, 0, 0, 2, 0, 1, 1, 0] : Unknown/Complex
+[2, 2, 0, 0, 2, 0, 1, 1, 1] : Unknown/Complex
+[2, 2, 0, 0, 2, 0, 1, 2, 0] : Unknown/Complex
+[2, 2, 0, 0, 2, 0, 1, 2, 1] : Unknown/Complex
+[2, 2, 0, 0, 2, 0, 2, 0, 1] : Unknown/Complex
+[2, 2, 0, 0, 2, 0, 2, 1, 1] : Unknown/Complex
+[2, 2, 0, 0, 2, 0, 2, 2, 1] : Unknown/Complex
+[2, 2, 0, 0, 2, 1, 0, 0, 1] : (((p → q) ⊗ (p → q)) ⊗ ((q ⊗ q) → (p ∧ 1)))
+[2, 2, 0, 0, 2, 1, 1, 0, 0] : Unknown/Complex
+[2, 2, 0, 0, 2, 1, 1, 0, 1] : Unknown/Complex
+[2, 2, 0, 0, 2, 1, 1, 1, 0] : Unknown/Complex
+[2, 2, 0, 0, 2, 1, 1, 2, 0] : Unknown/Complex
+[2, 2, 0, 0, 2, 1, 2, 0, 1] : Unknown/Complex
+[2, 2, 0, 0, 2, 2, 0, 0, 1] : Unknown/Complex
+[2, 2, 0, 0, 2, 2, 1, 0, 0] : Unknown/Complex
+[2, 2, 0, 0, 2, 2, 1, 0, 1] : Unknown/Complex
+[2, 2, 0, 0, 2, 2, 1, 1, 0] : Unknown/Complex
+[2, 2, 0, 0, 2, 2, 1, 2, 0] : Unknown/Complex
+[2, 2, 0, 0, 2, 2, 2, 0, 1] : Unknown/Complex
+[2, 2, 0, 1, 0, 0, 0, 0, 1] : Unknown/Complex
+[2, 2, 0, 1, 0, 0, 0, 1, 1] : (((p ⊕ q) → (p ∨ 1)) ⊗ ((p ⊕ q) → (q ∧ 1)))
+[2, 2, 0, 1, 0, 0, 0, 2, 1] : Unknown/Complex
+[2, 2, 0, 1, 0, 0, 1, 0, 0] : ((1 ∨ ¬p) ⊗ ((p ⊕ q) → ¬q))
+[2, 2, 0, 1, 0, 0, 1, 0, 1] : Unknown/Complex
+[2, 2, 0, 1, 0, 0, 1, 1, 0] : (((p ⊕ q) → ¬q) ⊗ ((p ∧ 1) → (p ⊗ q)))
+[2, 2, 0, 1, 0, 0, 1, 1, 1] : ((p ⊕ (p ⊕ q)) → ((p ⊕ q) → (p ⊗ 1)))
+[2, 2, 0, 1, 0, 0, 1, 2, 0] : Unknown/Complex
+[2, 2, 0, 1, 0, 0, 2, 0, 1] : Unknown/Complex
+[2, 2, 0, 1, 0, 0, 2, 1, 1] : (((p ⊕ p) ⊕ (q ⊗ q)) → ((q ⊕ 1) → (p ⊗ 1)))
+[2, 2, 0, 1, 0, 0, 2, 2, 1] : (((p ⊕ p) ⊕ (q ⊗ q)) → ((p → q) → (p ⊗ 1)))
+[2, 2, 0, 1, 0, 1, 0, 0, 1] : Unknown/Complex
+[2, 2, 0, 1, 0, 1, 0, 1, 1] : Unknown/Complex
+[2, 2, 0, 1, 0, 1, 0, 2, 1] : Unknown/Complex
+[2, 2, 0, 1, 0, 1, 1, 0, 0] : Unknown/Complex
+[2, 2, 0, 1, 0, 1, 1, 0, 1] : Unknown/Complex
+[2, 2, 0, 1, 0, 1, 1, 1, 0] : Unknown/Complex
+[2, 2, 0, 1, 0, 1, 1, 1, 1] : Unknown/Complex
+[2, 2, 0, 1, 0, 1, 1, 2, 0] : Unknown/Complex
+[2, 2, 0, 1, 0, 1, 1, 2, 1] : Unknown/Complex
+[2, 2, 0, 1, 0, 1, 2, 0, 1] : Unknown/Complex
+[2, 2, 0, 1, 0, 1, 2, 1, 1] : Unknown/Complex
+[2, 2, 0, 1, 0, 1, 2, 2, 1] : Unknown/Complex
+[2, 2, 0, 1, 0, 2, 0, 0, 1] : Unknown/Complex
+[2, 2, 0, 1, 0, 2, 0, 1, 1] : Unknown/Complex
+[2, 2, 0, 1, 0, 2, 0, 2, 1] : Unknown/Complex
+[2, 2, 0, 1, 0, 2, 1, 0, 0] : Unknown/Complex
+[2, 2, 0, 1, 0, 2, 1, 0, 1] : Unknown/Complex
+[2, 2, 0, 1, 0, 2, 1, 1, 0] : Unknown/Complex
+[2, 2, 0, 1, 0, 2, 1, 1, 1] : Unknown/Complex
+[2, 2, 0, 1, 0, 2, 1, 2, 0] : Unknown/Complex
+[2, 2, 0, 1, 0, 2, 1, 2, 1] : Unknown/Complex
+[2, 2, 0, 1, 0, 2, 2, 0, 1] : Unknown/Complex
+[2, 2, 0, 1, 0, 2, 2, 1, 1] : Unknown/Complex
+[2, 2, 0, 1, 0, 2, 2, 2, 1] : Unknown/Complex
+[2, 2, 0, 1, 2, 0, 0, 0, 1] : (((p → q) ⊗ (p → 1)) ⊗ ((q ⊗ q) → (p ⊗ p)))
+[2, 2, 0, 1, 2, 0, 0, 1, 1] : ((p → q) ⊗ ((q ⊗ q) → (p ⊗ 1)))
+[2, 2, 0, 1, 2, 0, 0, 2, 1] : ((p → (q ⊕ q)) ⊗ ((q ⊗ q) → (p ⊗ 1)))
+[2, 2, 0, 1, 2, 0, 1, 0, 0] : ((1 ∨ (p → q)) ⊗ ((p ∨ q) → ¬q))
+[2, 2, 0, 1, 2, 0, 1, 0, 1] : Unknown/Complex
+[2, 2, 0, 1, 2, 0, 1, 1, 0] : ((q → ¬q) ⊗ (1 ∨ (p → q)))
+[2, 2, 0, 1, 2, 0, 1, 1, 1] : ((1 ∨ (p → q)) ⊗ ((q ⊗ q) → (p ⊗ 1)))
+[2, 2, 0, 1, 2, 0, 1, 2, 0] : ((q → ¬q) ⊗ ((p ∧ 1) → q))
+[2, 2, 0, 1, 2, 0, 1, 2, 1] : (((p → q) → (q ⊗ q)) → (p ⊗ 1))
+[2, 2, 0, 1, 2, 0, 2, 0, 1] : Unknown/Complex
+[2, 2, 0, 1, 2, 0, 2, 1, 1] : Unknown/Complex
+[2, 2, 0, 1, 2, 0, 2, 2, 1] : ((p ∨ (p → q)) ⊗ ((q ⊗ q) → (p ⊗ 1)))
+[2, 2, 0, 1, 2, 1, 0, 0, 1] : ((p ⊕ (q ⊗ q)) → ((p → q) ⊗ (p ∧ 1)))
+[2, 2, 0, 1, 2, 1, 1, 0, 0] : Unknown/Complex
+[2, 2, 0, 1, 2, 1, 1, 0, 1] : Unknown/Complex
+[2, 2, 0, 1, 2, 1, 1, 1, 0] : (((p ∧ 1) ⊕ (q ⊗ q)) → (¬p ∧ (p ∧ q)))
+[2, 2, 0, 1, 2, 1, 1, 2, 0] : Unknown/Complex
+[2, 2, 0, 1, 2, 1, 2, 0, 1] : Unknown/Complex
+[2, 2, 0, 1, 2, 2, 0, 0, 1] : (((p → q) ⊗ (p → 1)) ⊗ ((q → p) ⊕ (q → p)))
+[2, 2, 0, 1, 2, 2, 1, 0, 0] : Unknown/Complex
+[2, 2, 0, 1, 2, 2, 1, 0, 1] : Unknown/Complex
+[2, 2, 0, 1, 2, 2, 1, 1, 0] : Unknown/Complex
+[2, 2, 0, 1, 2, 2, 1, 2, 0] : Unknown/Complex
+[2, 2, 0, 1, 2, 2, 2, 0, 1] : Unknown/Complex
+[2, 2, 0, 2, 0, 0, 0, 0, 1] : (((p ⊕ q) ⊗ (p ⊕ q)) → (p ⊗ (q ⊗ 1)))
+[2, 2, 0, 2, 0, 0, 0, 1, 1] : (((p ⊕ q) ⊗ (p ⊕ q)) → (p ⊗ (q ∧ 1)))
+[2, 2, 0, 2, 0, 0, 0, 2, 1] : Unknown/Complex
+[2, 2, 0, 2, 0, 0, 1, 0, 0] : ((q ⊕ (p ∧ 1)) → (¬p ⊗ ¬q))
+[2, 2, 0, 2, 0, 0, 1, 0, 1] : Unknown/Complex
+[2, 2, 0, 2, 0, 0, 1, 1, 0] : (((p ⊕ q) ⊗ (p ⊕ q)) → (¬q ∧ (p ⊗ 1)))
+[2, 2, 0, 2, 0, 0, 1, 1, 1] : ((p ⊕ q) → ((p ⊕ q) → (p ⊗ 1)))
+[2, 2, 0, 2, 0, 0, 1, 2, 0] : Unknown/Complex
+[2, 2, 0, 2, 0, 0, 1, 2, 1] : Unknown/Complex
+[2, 2, 0, 2, 0, 0, 2, 0, 1] : Unknown/Complex
+[2, 2, 0, 2, 0, 0, 2, 1, 1] : ((q ⊕ (p ∧ q)) → ((p ⊕ q) → (p ⊗ 1)))
+[2, 2, 0, 2, 0, 0, 2, 2, 1] : (((p → q) ⊗ (p ⊕ q)) → ((p ⊕ q) → (p ⊗ 1)))
+[2, 2, 0, 2, 0, 1, 0, 0, 1] : (((p ⊕ q) ⊗ (p ⊕ q)) → (p ∧ (q ⊗ 1)))
+[2, 2, 0, 2, 0, 1, 0, 1, 1] : (((p ⊕ q) ⊗ (p ⊕ q)) → (1 ∧ (p ⊗ q)))
+[2, 2, 0, 2, 0, 1, 0, 2, 1] : Unknown/Complex
+[2, 2, 0, 2, 0, 1, 1, 0, 0] : Unknown/Complex
+[2, 2, 0, 2, 0, 1, 1, 0, 1] : Unknown/Complex
+[2, 2, 0, 2, 0, 1, 1, 1, 0] : Unknown/Complex
+[2, 2, 0, 2, 0, 1, 1, 1, 1] : (((p ⊕ q) ⊗ (p ⊕ q)) → ((p ∨ q) ⊗ (p ∧ 1)))
+[2, 2, 0, 2, 0, 1, 1, 2, 0] : Unknown/Complex
+[2, 2, 0, 2, 0, 1, 1, 2, 1] : Unknown/Complex
+[2, 2, 0, 2, 0, 1, 2, 0, 1] : Unknown/Complex
+[2, 2, 0, 2, 0, 1, 2, 1, 1] : Unknown/Complex
+[2, 2, 0, 2, 0, 1, 2, 2, 1] : Unknown/Complex
+[2, 2, 0, 2, 0, 2, 0, 0, 1] : Unknown/Complex
+[2, 2, 0, 2, 0, 2, 0, 1, 1] : Unknown/Complex
+[2, 2, 0, 2, 0, 2, 0, 2, 1] : Unknown/Complex
+[2, 2, 0, 2, 0, 2, 1, 0, 0] : Unknown/Complex
+[2, 2, 0, 2, 0, 2, 1, 0, 1] : Unknown/Complex
+[2, 2, 0, 2, 0, 2, 1, 1, 0] : Unknown/Complex
+[2, 2, 0, 2, 0, 2, 1, 1, 1] : Unknown/Complex
+[2, 2, 0, 2, 0, 2, 1, 2, 0] : Unknown/Complex
+[2, 2, 0, 2, 0, 2, 1, 2, 1] : Unknown/Complex
+[2, 2, 0, 2, 0, 2, 2, 0, 1] : Unknown/Complex
+[2, 2, 0, 2, 0, 2, 2, 1, 1] : Unknown/Complex
+[2, 2, 0, 2, 0, 2, 2, 2, 1] : Unknown/Complex
+[2, 2, 0, 2, 2, 0, 0, 2, 1] : (((p ⊗ p) → (q ⊕ q)) ⊗ ((q ⊗ q) → (p ⊗ 1)))
+[2, 2, 0, 2, 2, 0, 1, 2, 0] : ((q ∨ 1) → (¬q ∧ (p → q)))
+[2, 2, 0, 2, 2, 0, 1, 2, 1] : ((p → (q ⊕ 1)) ⊗ ((q ⊗ q) → (p ⊗ 1)))
+[2, 2, 0, 2, 2, 0, 2, 0, 1] : Unknown/Complex
+[2, 2, 0, 2, 2, 0, 2, 1, 1] : ((p ∨ q) → (¬q ∨ (p ⊗ 1)))
+[2, 2, 0, 2, 2, 1, 1, 2, 0] : (((q ⊕ 1) → (q ⊗ q)) → (¬p ∧ (q → p)))
+[2, 2, 0, 2, 2, 1, 2, 0, 1] : Unknown/Complex
+[2, 2, 0, 2, 2, 2, 0, 0, 1] : (((p ⊗ p) → (q ⊗ 1)) ⊗ ((q → p) ⊕ (q → p)))
+[2, 2, 0, 2, 2, 2, 1, 0, 0] : Unknown/Complex
+[2, 2, 0, 2, 2, 2, 1, 0, 1] : Unknown/Complex
+[2, 2, 0, 2, 2, 2, 1, 1, 0] : Unknown/Complex
+[2, 2, 0, 2, 2, 2, 1, 2, 0] : Unknown/Complex
+[2, 2, 0, 2, 2, 2, 2, 0, 1] : Unknown/Complex
+[2, 2, 1, 0, 0, 0, 0, 0, 1] : ((p ∨ (q → 1)) ⊗ ((p ⊕ p) → (q ⊗ 1)))
+[2, 2, 1, 0, 0, 0, 0, 1, 0] : (((p ⊕ p) → (p ⊗ q)) ∧ ((p ⊕ 1) → ¬q))
+[2, 2, 1, 0, 0, 0, 0, 1, 1] : ((q → 1) ⊗ ((p ⊕ p) → (p ⊗ q)))
+[2, 2, 1, 0, 0, 0, 0, 2, 0] : Unknown/Complex
+[2, 2, 1, 0, 0, 0, 0, 2, 1] : Unknown/Complex
+[2, 2, 1, 0, 0, 0, 1, 0, 0] : (((p ⊕ p) → (p ⊗ 1)) ⊗ ((p ⊕ 1) → ¬q))
+[2, 2, 1, 0, 0, 0, 1, 0, 1] : Unknown/Complex
+[2, 2, 1, 0, 0, 0, 1, 1, 0] : ((q → 1) ⊗ ((p ⊕ p) → (p ⊗ 1)))
+[2, 2, 1, 0, 0, 0, 1, 1, 1] : ((q → 1) ∧ ((p ⊕ p) → (p ⊗ 1)))
+[2, 2, 1, 0, 0, 0, 1, 2, 0] : Unknown/Complex
+[2, 2, 1, 0, 0, 0, 1, 2, 1] : Unknown/Complex
+[2, 2, 1, 0, 0, 0, 2, 0, 0] : Unknown/Complex
+[2, 2, 1, 0, 0, 0, 2, 0, 1] : Unknown/Complex
+[2, 2, 1, 0, 0, 0, 2, 1, 0] : (((p ⊕ p) → (p ⊗ p)) ⊗ ((p ⊕ 1) → ¬q))
+[2, 2, 1, 0, 0, 0, 2, 1, 1] : Unknown/Complex
+[2, 2, 1, 0, 0, 0, 2, 2, 0] : Unknown/Complex
+[2, 2, 1, 0, 0, 0, 2, 2, 1] : ((q → 1) ⊗ ((p ⊕ p) → (p ⊗ p)))
+[2, 2, 1, 0, 0, 1, 0, 0, 0] : ((q ∨ ¬p) ⊗ (¬p ∧ (q → 1)))
+[2, 2, 1, 0, 0, 1, 0, 0, 1] : ((q → 1) ⊗ ((p ⊕ p) → (q ⊗ q)))
+[2, 2, 1, 0, 0, 1, 0, 1, 0] : (((p ⊕ p) → (p ⊗ q)) ∧ ((p ∨ 1) → ¬q))
+[2, 2, 1, 0, 0, 1, 0, 1, 1] : ((q → 1) ∧ ((p ⊕ p) → (p ⊗ q)))
+[2, 2, 1, 0, 0, 1, 0, 2, 0] : Unknown/Complex
+[2, 2, 1, 0, 0, 1, 0, 2, 1] : Unknown/Complex
+[2, 2, 1, 0, 0, 1, 1, 0, 0] : Unknown/Complex
+[2, 2, 1, 0, 0, 1, 1, 0, 1] : Unknown/Complex
+[2, 2, 1, 0, 0, 1, 1, 1, 0] : Unknown/Complex
+[2, 2, 1, 0, 0, 1, 1, 1, 1] : (((p ⊕ p) ⊕ (q ⊗ q)) → (1 ⊗ (p ∨ q)))
+[2, 2, 1, 0, 0, 1, 1, 2, 0] : Unknown/Complex
+[2, 2, 1, 0, 0, 1, 1, 2, 1] : Unknown/Complex
+[2, 2, 1, 0, 0, 1, 2, 0, 0] : Unknown/Complex
+[2, 2, 1, 0, 0, 1, 2, 0, 1] : Unknown/Complex
+[2, 2, 1, 0, 0, 1, 2, 1, 0] : Unknown/Complex
+[2, 2, 1, 0, 0, 1, 2, 1, 1] : Unknown/Complex
+[2, 2, 1, 0, 0, 1, 2, 2, 0] : Unknown/Complex
+[2, 2, 1, 0, 0, 1, 2, 2, 1] : Unknown/Complex
+[2, 2, 1, 0, 0, 2, 0, 0, 0] : Unknown/Complex
+[2, 2, 1, 0, 0, 2, 0, 0, 1] : Unknown/Complex
+[2, 2, 1, 0, 0, 2, 0, 1, 0] : Unknown/Complex
+[2, 2, 1, 0, 0, 2, 0, 1, 1] : Unknown/Complex
+[2, 2, 1, 0, 0, 2, 0, 2, 0] : Unknown/Complex
+[2, 2, 1, 0, 0, 2, 0, 2, 1] : Unknown/Complex
+[2, 2, 1, 0, 0, 2, 1, 0, 0] : Unknown/Complex
+[2, 2, 1, 0, 0, 2, 1, 0, 1] : Unknown/Complex
+[2, 2, 1, 0, 0, 2, 1, 1, 0] : Unknown/Complex
+[2, 2, 1, 0, 0, 2, 1, 1, 1] : Unknown/Complex
+[2, 2, 1, 0, 0, 2, 1, 2, 0] : Unknown/Complex
+[2, 2, 1, 0, 0, 2, 1, 2, 1] : Unknown/Complex
+[2, 2, 1, 0, 0, 2, 2, 0, 0] : Unknown/Complex
+[2, 2, 1, 0, 0, 2, 2, 0, 1] : Unknown/Complex
+[2, 2, 1, 0, 0, 2, 2, 1, 0] : Unknown/Complex
+[2, 2, 1, 0, 0, 2, 2, 1, 1] : Unknown/Complex
+[2, 2, 1, 0, 0, 2, 2, 2, 0] : Unknown/Complex
+[2, 2, 1, 0, 0, 2, 2, 2, 1] : Unknown/Complex
+[2, 2, 1, 0, 2, 0, 0, 0, 0] : Unknown/Complex
+[2, 2, 1, 0, 2, 0, 0, 0, 1] : Unknown/Complex
+[2, 2, 1, 0, 2, 0, 0, 1, 0] : Unknown/Complex
+[2, 2, 1, 0, 2, 0, 0, 1, 1] : Unknown/Complex
+[2, 2, 1, 0, 2, 0, 0, 2, 0] : Unknown/Complex
+[2, 2, 1, 0, 2, 0, 0, 2, 1] : Unknown/Complex
+[2, 2, 1, 0, 2, 0, 1, 0, 0] : Unknown/Complex
+[2, 2, 1, 0, 2, 0, 1, 0, 1] : Unknown/Complex
+[2, 2, 1, 0, 2, 0, 1, 1, 0] : Unknown/Complex
+[2, 2, 1, 0, 2, 0, 1, 1, 1] : Unknown/Complex
+[2, 2, 1, 0, 2, 0, 1, 2, 0] : Unknown/Complex
+[2, 2, 1, 0, 2, 0, 1, 2, 1] : Unknown/Complex
+[2, 2, 1, 0, 2, 0, 2, 0, 0] : Unknown/Complex
+[2, 2, 1, 0, 2, 0, 2, 0, 1] : Unknown/Complex
+[2, 2, 1, 0, 2, 0, 2, 1, 0] : Unknown/Complex
+[2, 2, 1, 0, 2, 0, 2, 1, 1] : Unknown/Complex
+[2, 2, 1, 0, 2, 0, 2, 2, 0] : Unknown/Complex
+[2, 2, 1, 0, 2, 0, 2, 2, 1] : Unknown/Complex
+[2, 2, 1, 0, 2, 1, 0, 0, 0] : ((p → (q ∧ 1)) ⊗ ((p → q) ⊗ (q → 1)))
+[2, 2, 1, 0, 2, 1, 0, 0, 1] : ((p → q) ⊗ ((p → q) ⊗ (q → 1)))
+[2, 2, 1, 0, 2, 1, 0, 1, 0] : (((p ⊕ p) → (q ⊕ q)) ⊗ ((p ∨ 1) → ¬q))
+[2, 2, 1, 0, 2, 1, 0, 2, 0] : Unknown/Complex
+[2, 2, 1, 0, 2, 1, 1, 0, 0] : Unknown/Complex
+[2, 2, 1, 0, 2, 1, 1, 0, 1] : Unknown/Complex
+[2, 2, 1, 0, 2, 1, 1, 1, 0] : Unknown/Complex
+[2, 2, 1, 0, 2, 1, 1, 2, 0] : Unknown/Complex
+[2, 2, 1, 0, 2, 1, 2, 0, 0] : Unknown/Complex
+[2, 2, 1, 0, 2, 1, 2, 0, 1] : Unknown/Complex
+[2, 2, 1, 0, 2, 1, 2, 1, 0] : Unknown/Complex
+[2, 2, 1, 0, 2, 1, 2, 2, 0] : Unknown/Complex
+[2, 2, 1, 0, 2, 2, 0, 0, 0] : Unknown/Complex
+[2, 2, 1, 0, 2, 2, 0, 0, 1] : Unknown/Complex
+[2, 2, 1, 0, 2, 2, 0, 1, 0] : Unknown/Complex
+[2, 2, 1, 0, 2, 2, 0, 2, 0] : Unknown/Complex
+[2, 2, 1, 0, 2, 2, 1, 0, 0] : Unknown/Complex
+[2, 2, 1, 0, 2, 2, 1, 0, 1] : Unknown/Complex
+[2, 2, 1, 0, 2, 2, 1, 1, 0] : Unknown/Complex
+[2, 2, 1, 0, 2, 2, 1, 2, 0] : Unknown/Complex
+[2, 2, 1, 0, 2, 2, 2, 0, 0] : Unknown/Complex
+[2, 2, 1, 0, 2, 2, 2, 0, 1] : Unknown/Complex
+[2, 2, 1, 0, 2, 2, 2, 1, 0] : Unknown/Complex
+[2, 2, 1, 0, 2, 2, 2, 2, 0] : Unknown/Complex
+[2, 2, 1, 1, 0, 0, 0, 0, 0] : (¬p ⊗ ((p ⊕ q) → 1))
+[2, 2, 1, 1, 0, 0, 0, 0, 1] : ((¬p ∨ (p ⊗ q)) ⊗ ((p ⊕ q) → 1))
+[2, 2, 1, 1, 0, 0, 0, 1, 0] : (((p ⊕ q) ⊗ (p ⊕ 1)) → (¬q ∧ (p ⊗ q)))
+[2, 2, 1, 1, 0, 0, 0, 1, 1] : (((p ⊕ q) ⊗ (p ⊕ 1)) → (p ⊗ (q ∧ 1)))
+[2, 2, 1, 1, 0, 0, 0, 2, 0] : Unknown/Complex
+[2, 2, 1, 1, 0, 0, 0, 2, 1] : Unknown/Complex
+[2, 2, 1, 1, 0, 0, 1, 0, 1] : Unknown/Complex
+[2, 2, 1, 1, 0, 0, 1, 1, 0] : (((p ⊕ q) ⊗ (p ⊕ 1)) → (¬q ∧ (p ⊗ 1)))
+[2, 2, 1, 1, 0, 0, 1, 1, 1] : ((p ∨ ¬p) ⊗ ((p ⊕ q) → 1))
+[2, 2, 1, 1, 0, 0, 1, 2, 0] : Unknown/Complex
+[2, 2, 1, 1, 0, 0, 1, 2, 1] : Unknown/Complex
+[2, 2, 1, 1, 0, 0, 2, 0, 1] : Unknown/Complex
+[2, 2, 1, 1, 0, 0, 2, 1, 0] : ((p ∨ ¬p) ⊗ ((p ⊕ 1) → ¬q))
+[2, 2, 1, 1, 0, 0, 2, 1, 1] : ((q ⊕ (p ∧ 1)) → ((p ⊕ 1) → (p ⊗ 1)))
+[2, 2, 1, 1, 0, 0, 2, 2, 0] : Unknown/Complex
+[2, 2, 1, 1, 0, 0, 2, 2, 1] : (((p ⊕ p) ⊕ (q ⊗ 1)) → ((p → q) → (p ⊗ 1)))
+[2, 2, 1, 1, 0, 1, 0, 0, 0] : ((1 ∨ (q → p)) → (¬p ⊗ ¬q))
+[2, 2, 1, 1, 0, 1, 0, 0, 1] : ((q ∨ ¬p) ⊗ ((p ⊕ q) → 1))
+[2, 2, 1, 1, 0, 1, 0, 1, 0] : Unknown/Complex
+[2, 2, 1, 1, 0, 1, 0, 1, 1] : (((p ⊕ q) → 1) ⊗ ((p ∧ 1) → (p ⊗ q)))
+[2, 2, 1, 1, 0, 1, 0, 2, 0] : Unknown/Complex
+[2, 2, 1, 1, 0, 1, 0, 2, 1] : Unknown/Complex
+[2, 2, 1, 1, 0, 1, 1, 0, 0] : Unknown/Complex
+[2, 2, 1, 1, 0, 1, 1, 0, 1] : (((p ⊕ p) ⊕ (q ⊗ q)) → ((q ⊕ 1) → (q ⊗ 1)))
+[2, 2, 1, 1, 0, 1, 1, 1, 0] : Unknown/Complex
+[2, 2, 1, 1, 0, 1, 1, 1, 1] : ((¬p ∨ (p ∨ q)) ⊗ ((p ⊕ q) → 1))
+[2, 2, 1, 1, 0, 1, 1, 2, 0] : Unknown/Complex
+[2, 2, 1, 1, 0, 1, 1, 2, 1] : Unknown/Complex
+[2, 2, 1, 1, 0, 1, 2, 0, 0] : Unknown/Complex
+[2, 2, 1, 1, 0, 1, 2, 0, 1] : Unknown/Complex
+[2, 2, 1, 1, 0, 1, 2, 1, 0] : Unknown/Complex
+[2, 2, 1, 1, 0, 1, 2, 1, 1] : (((p ⊕ p) ⊕ (q ⊗ q)) → ((p → q) → (q ⊗ 1)))
+[2, 2, 1, 1, 0, 1, 2, 2, 0] : Unknown/Complex
+[2, 2, 1, 1, 0, 1, 2, 2, 1] : Unknown/Complex
+[2, 2, 1, 1, 0, 2, 0, 0, 0] : Unknown/Complex
+[2, 2, 1, 1, 0, 2, 0, 0, 1] : Unknown/Complex
+[2, 2, 1, 1, 0, 2, 0, 1, 0] : Unknown/Complex
+[2, 2, 1, 1, 0, 2, 0, 1, 1] : Unknown/Complex
+[2, 2, 1, 1, 0, 2, 0, 2, 0] : Unknown/Complex
+[2, 2, 1, 1, 0, 2, 0, 2, 1] : Unknown/Complex
+[2, 2, 1, 1, 0, 2, 1, 0, 0] : Unknown/Complex
+[2, 2, 1, 1, 0, 2, 1, 0, 1] : Unknown/Complex
+[2, 2, 1, 1, 0, 2, 1, 1, 0] : Unknown/Complex
+[2, 2, 1, 1, 0, 2, 1, 1, 1] : Unknown/Complex
+[2, 2, 1, 1, 0, 2, 1, 2, 0] : Unknown/Complex
+[2, 2, 1, 1, 0, 2, 1, 2, 1] : Unknown/Complex
+[2, 2, 1, 1, 0, 2, 2, 0, 0] : Unknown/Complex
+[2, 2, 1, 1, 0, 2, 2, 0, 1] : Unknown/Complex
+[2, 2, 1, 1, 0, 2, 2, 1, 0] : Unknown/Complex
+[2, 2, 1, 1, 0, 2, 2, 1, 1] : Unknown/Complex
+[2, 2, 1, 1, 0, 2, 2, 2, 0] : Unknown/Complex
+[2, 2, 1, 1, 0, 2, 2, 2, 1] : Unknown/Complex
+[2, 2, 1, 1, 2, 0, 0, 0, 0] : ((p → ¬q) ⊗ ((p → q) ⊗ (q → 1)))
+[2, 2, 1, 1, 2, 0, 0, 0, 1] : Unknown/Complex
+[2, 2, 1, 1, 2, 0, 0, 1, 0] : ((p ⊕ (q ⊗ 1)) → (q ∧ ¬q))
+[2, 2, 1, 1, 2, 0, 0, 1, 1] : ((p ⊕ (q ⊗ 1)) → ((p ∧ q) ⊗ (q → 1)))
+[2, 2, 1, 1, 2, 0, 0, 2, 0] : (((q ⊕ q) → (q ⊗ q)) → (¬p ⊗ (q → 1)))
+[2, 2, 1, 1, 2, 0, 0, 2, 1] : Unknown/Complex
+[2, 2, 1, 1, 2, 0, 1, 0, 0] : Unknown/Complex
+[2, 2, 1, 1, 2, 0, 1, 0, 1] : Unknown/Complex
+[2, 2, 1, 1, 2, 0, 1, 1, 0] : (((p ⊕ q) → (q ∨ 1)) → (¬p ⊗ (q → 1)))
+[2, 2, 1, 1, 2, 0, 1, 1, 1] : (((q ∧ 1) → (p ⊗ q)) → ((p ∨ q) → (p ⊗ 1)))
+[2, 2, 1, 1, 2, 0, 1, 2, 0] : (((p ⊕ 1) ⊗ (q ∨ 1)) → (q ∧ ¬q))
+[2, 2, 1, 1, 2, 0, 1, 2, 1] : (((p → q) → (q ⊗ q)) → ((p ⊕ 1) → (p ⊗ 1)))
+[2, 2, 1, 1, 2, 0, 2, 0, 0] : Unknown/Complex
+[2, 2, 1, 1, 2, 0, 2, 0, 1] : Unknown/Complex
+[2, 2, 1, 1, 2, 0, 2, 1, 0] : Unknown/Complex
+[2, 2, 1, 1, 2, 0, 2, 1, 1] : Unknown/Complex
+[2, 2, 1, 1, 2, 0, 2, 2, 0] : Unknown/Complex
+[2, 2, 1, 1, 2, 0, 2, 2, 1] : (((q ⊕ 1) → (q ⊗ q)) → ((p ⊕ 1) → (p ⊗ 1)))
+[2, 2, 1, 1, 2, 1, 0, 0, 0] : ((p → q) ⊗ ((p ∨ 1) → ¬q))
+[2, 2, 1, 1, 2, 1, 0, 0, 1] : ((p → q) ⊗ ((p ∨ q) → 1))
+[2, 2, 1, 1, 2, 1, 0, 1, 0] : ((q → 1) ⊗ (p → (q ∧ 1)))
+[2, 2, 1, 1, 2, 1, 0, 2, 0] : (((q ⊕ q) → (q ⊗ q)) → (¬p ∧ (q → 1)))
+[2, 2, 1, 1, 2, 1, 1, 0, 0] : ((1 ∨ (p → q)) ⊗ ((p ∨ 1) → ¬q))
+[2, 2, 1, 1, 2, 1, 1, 0, 1] : (((p ⊗ q) ⊕ (q ∨ 1)) → (1 ⊗ (p → q)))
+[2, 2, 1, 1, 2, 1, 1, 1, 0] : ((q ∨ (p ∧ 1)) → (¬p ∧ (q ∧ 1)))
+[2, 2, 1, 1, 2, 1, 1, 2, 0] : Unknown/Complex
+[2, 2, 1, 1, 2, 1, 2, 0, 0] : Unknown/Complex
+[2, 2, 1, 1, 2, 1, 2, 0, 1] : Unknown/Complex
+[2, 2, 1, 1, 2, 1, 2, 1, 0] : ((p ∨ (p → q)) ⊗ ((p ∨ 1) → ¬q))
+[2, 2, 1, 1, 2, 1, 2, 2, 0] : Unknown/Complex
+[2, 2, 1, 1, 2, 2, 0, 0, 0] : ((p ∨ (q ⊗ 1)) → (¬p ∧ (p ∧ q)))
+[2, 2, 1, 1, 2, 2, 0, 0, 1] : ((1 ⊗ (p → q)) ⊕ (¬p ∧ (q → p)))
+[2, 2, 1, 1, 2, 2, 0, 1, 0] : Unknown/Complex
+[2, 2, 1, 1, 2, 2, 0, 2, 0] : Unknown/Complex
+[2, 2, 1, 1, 2, 2, 1, 0, 0] : Unknown/Complex
+[2, 2, 1, 1, 2, 2, 1, 0, 1] : Unknown/Complex
+[2, 2, 1, 1, 2, 2, 1, 1, 0] : Unknown/Complex
+[2, 2, 1, 1, 2, 2, 1, 2, 0] : Unknown/Complex
+[2, 2, 1, 1, 2, 2, 2, 0, 0] : Unknown/Complex
+[2, 2, 1, 1, 2, 2, 2, 0, 1] : Unknown/Complex
+[2, 2, 1, 1, 2, 2, 2, 1, 0] : Unknown/Complex
+[2, 2, 1, 1, 2, 2, 2, 2, 0] : Unknown/Complex
+[2, 2, 1, 2, 0, 0, 0, 0, 0] : ((p ⊕ (q ∧ 1)) → (¬p ⊗ ¬q))
+[2, 2, 1, 2, 0, 0, 0, 0, 1] : Unknown/Complex
+[2, 2, 1, 2, 0, 0, 0, 1, 0] : Unknown/Complex
+[2, 2, 1, 2, 0, 0, 0, 1, 1] : Unknown/Complex
+[2, 2, 1, 2, 0, 0, 0, 2, 0] : Unknown/Complex
+[2, 2, 1, 2, 0, 0, 0, 2, 1] : Unknown/Complex
+[2, 2, 1, 2, 0, 0, 1, 1, 0] : (((p ⊕ q) → 1) ⊗ ((p ∧ q) → (p ⊗ 1)))
+[2, 2, 1, 2, 0, 0, 1, 1, 1] : ((p ⊕ (q ∧ 1)) → ((p ⊕ q) → (p ⊗ 1)))
+[2, 2, 1, 2, 0, 0, 1, 2, 0] : Unknown/Complex
+[2, 2, 1, 2, 0, 0, 1, 2, 1] : Unknown/Complex
+[2, 2, 1, 2, 0, 0, 2, 0, 1] : Unknown/Complex
+[2, 2, 1, 2, 0, 0, 2, 1, 0] : (((p → q) ⊗ (p ⊕ q)) → (1 ⊗ ¬p))
+[2, 2, 1, 2, 0, 0, 2, 1, 1] : ((q ⊕ (p ∧ q)) → ((p ⊕ 1) → (p ⊗ 1)))
+[2, 2, 1, 2, 0, 0, 2, 2, 0] : Unknown/Complex
+[2, 2, 1, 2, 0, 0, 2, 2, 1] : (((p → q) ⊗ (p ⊕ q)) → ((p ⊕ 1) → (p ⊗ 1)))
+[2, 2, 1, 2, 0, 1, 0, 0, 0] : (((p ⊕ q) ⊗ (p ⊕ q)) → (¬p ∧ (q ⊗ 1)))
+[2, 2, 1, 2, 0, 1, 0, 0, 1] : ((p ⊕ q) → ((p ⊕ q) → (q ⊗ 1)))
+[2, 2, 1, 2, 0, 1, 0, 1, 0] : Unknown/Complex
+[2, 2, 1, 2, 0, 1, 0, 1, 1] : (((p ⊕ q) ⊗ (p ⊕ q)) → ((p ∨ q) ⊗ (q ∧ 1)))
+[2, 2, 1, 2, 0, 1, 0, 2, 0] : Unknown/Complex
+[2, 2, 1, 2, 0, 1, 0, 2, 1] : Unknown/Complex
+[2, 2, 1, 2, 0, 1, 1, 0, 0] : (((p ⊕ q) → 1) ⊗ ((p ∧ q) → (q ⊗ 1)))
+[2, 2, 1, 2, 0, 1, 1, 0, 1] : ((q ⊕ (p ∧ 1)) → ((p ⊕ q) → (q ⊗ 1)))
+[2, 2, 1, 2, 0, 1, 1, 1, 0] : Unknown/Complex
+[2, 2, 1, 2, 0, 1, 1, 1, 1] : (((p ⊕ q) → 1) ⊗ ((p ⊕ q) → (p ∨ q)))
+[2, 2, 1, 2, 0, 1, 1, 2, 0] : Unknown/Complex
+[2, 2, 1, 2, 0, 1, 1, 2, 1] : Unknown/Complex
+[2, 2, 1, 2, 0, 1, 2, 0, 0] : Unknown/Complex
+[2, 2, 1, 2, 0, 1, 2, 0, 1] : ((q ⊕ (p ∧ q)) → ((p ⊕ q) → (q ⊗ 1)))
+[2, 2, 1, 2, 0, 1, 2, 1, 0] : Unknown/Complex
+[2, 2, 1, 2, 0, 1, 2, 1, 1] : (((p → q) ⊗ (p ⊕ q)) → ((p ⊕ q) → (q ⊗ 1)))
+[2, 2, 1, 2, 0, 1, 2, 2, 0] : Unknown/Complex
+[2, 2, 1, 2, 0, 1, 2, 2, 1] : Unknown/Complex
+[2, 2, 1, 2, 0, 2, 0, 0, 0] : Unknown/Complex
+[2, 2, 1, 2, 0, 2, 0, 0, 1] : Unknown/Complex
+[2, 2, 1, 2, 0, 2, 0, 1, 0] : Unknown/Complex
+[2, 2, 1, 2, 0, 2, 0, 1, 1] : Unknown/Complex
+[2, 2, 1, 2, 0, 2, 0, 2, 0] : Unknown/Complex
+[2, 2, 1, 2, 0, 2, 0, 2, 1] : Unknown/Complex
+[2, 2, 1, 2, 0, 2, 1, 0, 0] : Unknown/Complex
+[2, 2, 1, 2, 0, 2, 1, 0, 1] : Unknown/Complex
+[2, 2, 1, 2, 0, 2, 1, 1, 0] : Unknown/Complex
+[2, 2, 1, 2, 0, 2, 1, 1, 1] : Unknown/Complex
+[2, 2, 1, 2, 0, 2, 1, 2, 0] : Unknown/Complex
+[2, 2, 1, 2, 0, 2, 1, 2, 1] : Unknown/Complex
+[2, 2, 1, 2, 0, 2, 2, 0, 0] : Unknown/Complex
+[2, 2, 1, 2, 0, 2, 2, 0, 1] : Unknown/Complex
+[2, 2, 1, 2, 0, 2, 2, 1, 0] : Unknown/Complex
+[2, 2, 1, 2, 0, 2, 2, 1, 1] : Unknown/Complex
+[2, 2, 1, 2, 0, 2, 2, 2, 0] : Unknown/Complex
+[2, 2, 1, 2, 0, 2, 2, 2, 1] : Unknown/Complex
+[2, 2, 1, 2, 2, 0, 0, 2, 0] : Unknown/Complex
+[2, 2, 1, 2, 2, 0, 0, 2, 1] : Unknown/Complex
+[2, 2, 1, 2, 2, 0, 1, 2, 0] : (((p ⊕ 1) ⊗ (q ∨ 1)) → (¬q ∧ (p → q)))
+[2, 2, 1, 2, 2, 0, 1, 2, 1] : Unknown/Complex
+[2, 2, 1, 2, 2, 0, 2, 0, 0] : ((p → ¬q) ⊗ ((p ∨ 1) → ¬q))
+[2, 2, 1, 2, 2, 0, 2, 0, 1] : Unknown/Complex
+[2, 2, 1, 2, 2, 0, 2, 1, 0] : (q → (¬p ⊗ (q → 1)))
+[2, 2, 1, 2, 2, 0, 2, 1, 1] : ((p ⊕ (q ⊗ 1)) → (¬q ∨ (p ⊗ 1)))
+[2, 2, 1, 2, 2, 1, 0, 2, 0] : Unknown/Complex
+[2, 2, 1, 2, 2, 1, 1, 2, 0] : ((q ∧ ¬q) ⊕ ((p → 1) ⊗ (q → 1)))
+[2, 2, 1, 2, 2, 1, 2, 0, 0] : ((q ⊕ (p ⊗ q)) → (1 ∧ ¬p))
+[2, 2, 1, 2, 2, 1, 2, 0, 1] : ((q ⊕ (p ⊗ q)) → (1 ⊗ (p → q)))
+[2, 2, 1, 2, 2, 1, 2, 1, 0] : ((p ∨ 1) → ¬q)
+[2, 2, 1, 2, 2, 2, 0, 0, 0] : ((p ∨ 1) → (¬p ∧ (q → p)))
+[2, 2, 1, 2, 2, 2, 0, 0, 1] : ((p ⊕ (q → 1)) ⊗ ((p ⊗ p) → (q ⊗ 1)))
+[2, 2, 1, 2, 2, 2, 0, 1, 0] : (((p ⊕ 1) → (p ⊗ p)) → (¬q ∧ (p → q)))
+[2, 2, 1, 2, 2, 2, 0, 2, 0] : Unknown/Complex
+[2, 2, 1, 2, 2, 2, 1, 0, 0] : (((p → 1) → (q ∧ 1)) → (¬p ∧ (q → p)))
+[2, 2, 1, 2, 2, 2, 1, 0, 1] : Unknown/Complex
+[2, 2, 1, 2, 2, 2, 1, 1, 0] : ((p ∧ ¬p) ⊕ ((p → 1) ⊗ (q → 1)))
+[2, 2, 1, 2, 2, 2, 1, 2, 0] : Unknown/Complex
+[2, 2, 1, 2, 2, 2, 2, 0, 0] : (((p ∨ 1) ⊗ (q ⊕ q)) → (¬p ∧ (q → p)))
+[2, 2, 1, 2, 2, 2, 2, 0, 1] : Unknown/Complex
+[2, 2, 1, 2, 2, 2, 2, 1, 0] : ((q ⊗ (p ∨ 1)) → (p ∧ ¬p))
+[2, 2, 1, 2, 2, 2, 2, 2, 0] : (((p ⊕ 1) → (p ⊗ p)) → (q → ¬q))
+[2, 2, 2, 0, 0, 0, 0, 0, 1] : ((p ⊕ p) → (p ⊗ (q ⊗ 1)))
+[2, 2, 2, 0, 0, 0, 0, 1, 1] : ((p ⊕ p) → (p ⊗ (q ∧ 1)))
+[2, 2, 2, 0, 0, 0, 0, 2, 1] : Unknown/Complex
+[2, 2, 2, 0, 0, 0, 1, 0, 0] : ((p ⊕ p) → (¬q ⊗ (p ⊗ 1)))
+[2, 2, 2, 0, 0, 0, 1, 0, 1] : ((¬q ∨ (p → q)) ⊗ ((p ⊕ p) → (p ⊗ 1)))
+[2, 2, 2, 0, 0, 0, 1, 1, 0] : ((p ⊕ p) → (¬q ∧ (p ⊗ 1)))
+[2, 2, 2, 0, 0, 0, 1, 2, 0] : Unknown/Complex
+[2, 2, 2, 0, 0, 0, 1, 2, 1] : ((¬q ∨ (p → q)) → ((p ⊕ p) → (p ⊗ 1)))
+[2, 2, 2, 0, 0, 0, 2, 0, 1] : Unknown/Complex
+[2, 2, 2, 0, 0, 0, 2, 1, 1] : (((p ⊗ p) → (q ∧ 1)) → (¬p ⊗ ¬p))
+[2, 2, 2, 0, 0, 0, 2, 2, 1] : ((p ⊕ p) → ((p ⊗ p) ⊗ (q → 1)))
+[2, 2, 2, 0, 0, 1, 0, 0, 1] : ((p ⊕ p) → (q ⊗ 1))
+[2, 2, 2, 0, 0, 1, 0, 1, 1] : ((p ⊕ p) → (1 ∧ (p ⊗ q)))
+[2, 2, 2, 0, 0, 1, 0, 2, 1] : Unknown/Complex
+[2, 2, 2, 0, 0, 1, 1, 0, 0] : (((p ⊕ p) ⊗ (q → p)) → (¬q ⊗ (p ⊗ 1)))
+[2, 2, 2, 0, 0, 1, 1, 0, 1] : ((p → (q ⊕ 1)) → ((p ⊕ p) → (q ⊗ 1)))
+[2, 2, 2, 0, 0, 1, 1, 1, 0] : (((p ⊕ p) ⊗ (q → p)) → (¬q ∧ (p ⊗ 1)))
+[2, 2, 2, 0, 0, 1, 1, 1, 1] : ((p ⊕ p) → (1 ⊗ (p ∨ q)))
+[2, 2, 2, 0, 0, 1, 1, 2, 0] : Unknown/Complex
+[2, 2, 2, 0, 0, 1, 1, 2, 1] : Unknown/Complex
+[2, 2, 2, 0, 0, 1, 2, 0, 1] : (((p ⊗ p) → (q ⊕ q)) → ((p ⊕ p) → (q ⊗ 1)))
+[2, 2, 2, 0, 0, 1, 2, 1, 1] : ((p → (p → q)) → ((p ⊕ p) → (q ⊗ 1)))
+[2, 2, 2, 0, 0, 1, 2, 2, 1] : (((p ⊗ p) → (q ⊗ q)) → ((p ⊕ p) → (q ⊗ 1)))
+[2, 2, 2, 0, 0, 2, 0, 0, 1] : ((q ∨ ¬p) ⊗ (p → (q ⊗ 1)))
+[2, 2, 2, 0, 0, 2, 0, 1, 1] : (((p ⊕ p) ⊗ (q → p)) → (1 ∧ (p ⊗ q)))
+[2, 2, 2, 0, 0, 2, 0, 2, 1] : Unknown/Complex
+[2, 2, 2, 0, 0, 2, 1, 0, 0] : Unknown/Complex
+[2, 2, 2, 0, 0, 2, 1, 0, 1] : Unknown/Complex
+[2, 2, 2, 0, 0, 2, 1, 1, 0] : Unknown/Complex
+[2, 2, 2, 0, 0, 2, 1, 1, 1] : (((p ⊕ p) ⊗ (q → p)) → (1 ⊗ (p ∨ q)))
+[2, 2, 2, 0, 0, 2, 1, 2, 0] : Unknown/Complex
+[2, 2, 2, 0, 0, 2, 1, 2, 1] : Unknown/Complex
+[2, 2, 2, 0, 0, 2, 2, 0, 1] : Unknown/Complex
+[2, 2, 2, 0, 0, 2, 2, 1, 1] : Unknown/Complex
+[2, 2, 2, 0, 0, 2, 2, 2, 1] : Unknown/Complex
+[2, 2, 2, 0, 2, 0, 0, 0, 1] : Unknown/Complex
+[2, 2, 2, 0, 2, 0, 0, 1, 1] : Unknown/Complex
+[2, 2, 2, 0, 2, 0, 0, 2, 1] : Unknown/Complex
+[2, 2, 2, 0, 2, 0, 1, 0, 0] : Unknown/Complex
+[2, 2, 2, 0, 2, 0, 1, 0, 1] : Unknown/Complex
+[2, 2, 2, 0, 2, 0, 1, 1, 0] : Unknown/Complex
+[2, 2, 2, 0, 2, 0, 1, 1, 1] : Unknown/Complex
+[2, 2, 2, 0, 2, 0, 1, 2, 0] : Unknown/Complex
+[2, 2, 2, 0, 2, 0, 1, 2, 1] : (((q ⊕ q) → (q ⊗ q)) → ((p ⊕ p) → (p ⊗ 1)))
+[2, 2, 2, 0, 2, 0, 2, 0, 1] : Unknown/Complex
+[2, 2, 2, 0, 2, 0, 2, 1, 1] : Unknown/Complex
+[2, 2, 2, 0, 2, 0, 2, 2, 1] : Unknown/Complex
+[2, 2, 2, 0, 2, 1, 0, 0, 1] : ((¬p ∨ (q → 1)) ⊗ ((p → q) ⊗ (p → q)))
+[2, 2, 2, 0, 2, 1, 1, 0, 0] : Unknown/Complex
+[2, 2, 2, 0, 2, 1, 1, 0, 1] : Unknown/Complex
+[2, 2, 2, 0, 2, 1, 1, 1, 0] : (((p ⊕ q) → (q ∨ 1)) → (¬p ⊗ (p → q)))
+[2, 2, 2, 0, 2, 1, 1, 2, 0] : Unknown/Complex
+[2, 2, 2, 0, 2, 1, 2, 0, 1] : Unknown/Complex
+[2, 2, 2, 0, 2, 2, 0, 0, 1] : ((p → q) ⊗ (p → (q ∧ 1)))
+[2, 2, 2, 0, 2, 2, 1, 0, 0] : Unknown/Complex
+[2, 2, 2, 0, 2, 2, 1, 0, 1] : Unknown/Complex
+[2, 2, 2, 0, 2, 2, 1, 1, 0] : Unknown/Complex
+[2, 2, 2, 0, 2, 2, 1, 2, 0] : Unknown/Complex
+[2, 2, 2, 0, 2, 2, 2, 0, 1] : Unknown/Complex
+[2, 2, 2, 1, 0, 0, 0, 0, 1] : ((p ⊕ (p ∧ q)) → (p ⊗ (q ⊗ 1)))
+[2, 2, 2, 1, 0, 0, 0, 1, 1] : ((p ⊕ (p ∧ q)) → (p ⊗ (q ∧ 1)))
+[2, 2, 2, 1, 0, 0, 0, 2, 1] : Unknown/Complex
+[2, 2, 2, 1, 0, 0, 1, 0, 1] : (((p ⊕ p) ⊗ (q ⊕ 1)) → (p ⊗ (q ⊗ 1)))
+[2, 2, 2, 1, 0, 0, 1, 1, 0] : ((1 ∨ (p → q)) → (¬p ⊗ ¬p))
+[2, 2, 2, 1, 0, 0, 1, 1, 1] : ((p ⊕ (p ∧ q)) → (p ⊗ 1))
+[2, 2, 2, 1, 0, 0, 1, 2, 0] : Unknown/Complex
+[2, 2, 2, 1, 0, 0, 1, 2, 1] : Unknown/Complex
+[2, 2, 2, 1, 0, 0, 2, 0, 1] : Unknown/Complex
+[2, 2, 2, 1, 0, 0, 2, 1, 1] : ((p → (q ∧ 1)) → (¬p ⊗ ¬p))
+[2, 2, 2, 1, 0, 0, 2, 2, 1] : ((p ⊕ p) → ((p → q) → (p ⊗ 1)))
+[2, 2, 2, 1, 0, 1, 0, 0, 1] : ((p ⊕ (p ∧ q)) → (q ⊗ 1))
+[2, 2, 2, 1, 0, 1, 0, 1, 1] : ((p ⊕ (p ∧ q)) → (1 ∧ (p ⊗ q)))
+[2, 2, 2, 1, 0, 1, 0, 2, 1] : Unknown/Complex
+[2, 2, 2, 1, 0, 1, 1, 0, 0] : ((q ⊕ (p ∧ 1)) → (q ⊗ ¬p))
+[2, 2, 2, 1, 0, 1, 1, 0, 1] : ((p ⊕ p) → ((q ⊕ 1) → (q ⊗ 1)))
+[2, 2, 2, 1, 0, 1, 1, 1, 0] : ((¬p ∨ ¬q) ⊗ ((p ∧ 1) → (p ⊗ q)))
+[2, 2, 2, 1, 0, 1, 1, 1, 1] : ((p ⊕ q) → ((q → p) → (p ⊗ 1)))
+[2, 2, 2, 1, 0, 1, 1, 2, 0] : Unknown/Complex
+[2, 2, 2, 1, 0, 1, 1, 2, 1] : (((p ∧ q) → (p ⊗ 1)) ⊗ ((p ∧ 1) → (p ⊗ q)))
+[2, 2, 2, 1, 0, 1, 2, 0, 1] : ((p → (q ⊕ q)) → ((p ⊕ p) → (q ⊗ 1)))
+[2, 2, 2, 1, 0, 1, 2, 1, 1] : ((p ⊕ p) → ((p → q) → (q ⊗ 1)))
+[2, 2, 2, 1, 0, 1, 2, 2, 1] : (((p ⊕ p) ⊗ (p → q)) → (1 ∧ (p ⊗ q)))
+[2, 2, 2, 1, 0, 2, 0, 0, 1] : ((p ⊕ q) → ((q → p) → (q ⊗ 1)))
+[2, 2, 2, 1, 0, 2, 0, 1, 1] : (((p ⊕ q) ⊗ (q → p)) → (1 ∧ (p ⊗ q)))
+[2, 2, 2, 1, 0, 2, 0, 2, 1] : Unknown/Complex
+[2, 2, 2, 1, 0, 2, 1, 0, 0] : (((q → p) ⊗ (q ⊕ 1)) → (¬p ⊗ (q ∨ 1)))
+[2, 2, 2, 1, 0, 2, 1, 0, 1] : ((q ⊕ (p ∧ 1)) → ((q → p) → (q ⊗ 1)))
+[2, 2, 2, 1, 0, 2, 1, 1, 0] : Unknown/Complex
+[2, 2, 2, 1, 0, 2, 1, 1, 1] : (((p ⊕ q) ⊗ (q → p)) → (1 ⊗ (p ∨ q)))
+[2, 2, 2, 1, 0, 2, 1, 2, 0] : Unknown/Complex
+[2, 2, 2, 1, 0, 2, 1, 2, 1] : Unknown/Complex
+[2, 2, 2, 1, 0, 2, 2, 0, 1] : Unknown/Complex
+[2, 2, 2, 1, 0, 2, 2, 1, 1] : ((¬p ∨ (p ∨ q)) ⊗ ((p ∧ q) → (q ⊗ 1)))
+[2, 2, 2, 1, 0, 2, 2, 2, 1] : Unknown/Complex
+[2, 2, 2, 1, 2, 0, 0, 0, 1] : Unknown/Complex
+[2, 2, 2, 1, 2, 0, 0, 1, 1] : ((p ⊕ (p ⊗ q)) → ((p ∧ q) ⊗ (q → 1)))
+[2, 2, 2, 1, 2, 0, 0, 2, 1] : Unknown/Complex
+[2, 2, 2, 1, 2, 0, 1, 0, 0] : Unknown/Complex
+[2, 2, 2, 1, 2, 0, 1, 0, 1] : Unknown/Complex
+[2, 2, 2, 1, 2, 0, 1, 1, 0] : (((p ⊗ q) ⊕ (p ∧ 1)) → (q ∧ ¬q))
+[2, 2, 2, 1, 2, 0, 1, 1, 1] : (((p ⊗ q) ⊕ (p ∧ 1)) → ((p ∧ q) ⊗ (q → 1)))
+[2, 2, 2, 1, 2, 0, 1, 2, 0] : (((p ⊕ p) ⊗ (q ∨ 1)) → (q ∧ ¬q))
+[2, 2, 2, 1, 2, 0, 1, 2, 1] : (((p ⊕ p) ⊗ (q ∨ 1)) → ((p ∧ q) ⊗ (q → 1)))
+[2, 2, 2, 1, 2, 0, 2, 0, 1] : Unknown/Complex
+[2, 2, 2, 1, 2, 0, 2, 1, 1] : Unknown/Complex
+[2, 2, 2, 1, 2, 0, 2, 2, 1] : (((p ⊕ q) → (q ⊗ q)) → ((p ⊕ p) → (p ⊗ 1)))
+[2, 2, 2, 1, 2, 1, 0, 0, 1] : ((p ⊕ (p ⊗ q)) → (1 ⊗ (p → q)))
+[2, 2, 2, 1, 2, 1, 1, 0, 0] : ((p → ¬q) ⊗ (1 ∨ (p → q)))
+[2, 2, 2, 1, 2, 1, 1, 0, 1] : ((1 → (p ⊗ q)) → (1 ⊗ (p → q)))
+[2, 2, 2, 1, 2, 1, 1, 1, 0] : ((q ∨ 1) → (¬p ⊗ (p → q)))
+[2, 2, 2, 1, 2, 1, 1, 2, 0] : ((p ∧ (q ∨ 1)) → (q ∧ ¬q))
+[2, 2, 2, 1, 2, 1, 2, 0, 1] : Unknown/Complex
+[2, 2, 2, 1, 2, 2, 0, 0, 1] : ((p → q) ⊗ (p → 1))
+[2, 2, 2, 1, 2, 2, 1, 0, 0] : ((p ∧ (q ⊕ 1)) → (q ∧ ¬p))
+[2, 2, 2, 1, 2, 2, 1, 0, 1] : ((p ∧ (q ⊕ 1)) → (q ⊗ (p → 1)))
+[2, 2, 2, 1, 2, 2, 1, 1, 0] : ((p ∧ (q ∨ 1)) → (q ∧ ¬p))
+[2, 2, 2, 1, 2, 2, 1, 2, 0] : Unknown/Complex
+[2, 2, 2, 1, 2, 2, 2, 0, 1] : (((p ⊗ p) → (q ⊕ q)) → ((p → q) ⊗ (p → 1)))
+[2, 2, 2, 2, 0, 0, 0, 0, 1] : Unknown/Complex
+[2, 2, 2, 2, 0, 0, 0, 1, 1] : Unknown/Complex
+[2, 2, 2, 2, 0, 0, 0, 2, 1] : Unknown/Complex
+[2, 2, 2, 2, 0, 0, 1, 0, 1] : Unknown/Complex
+[2, 2, 2, 2, 0, 0, 1, 1, 0] : Unknown/Complex
+[2, 2, 2, 2, 0, 0, 1, 1, 1] : ((p ⊕ (p ∧ q)) → ((p ⊕ q) → (p ⊗ 1)))
+[2, 2, 2, 2, 0, 0, 1, 2, 0] : Unknown/Complex
+[2, 2, 2, 2, 0, 0, 1, 2, 1] : Unknown/Complex
+[2, 2, 2, 2, 0, 0, 2, 0, 1] : (((p ⊕ p) ⊗ (q ⊕ q)) → (p ⊗ (q ⊗ 1)))
+[2, 2, 2, 2, 0, 0, 2, 1, 1] : ((p ⊕ p) → ((q ⊕ q) → (p ⊗ 1)))
+[2, 2, 2, 2, 0, 0, 2, 2, 1] : ((p ⊕ (p ∧ q)) → ((p → q) → (p ⊗ 1)))
+[2, 2, 2, 2, 0, 1, 0, 0, 1] : ((p ⊕ (p ∧ q)) → ((p ⊕ q) → (q ⊗ 1)))
+[2, 2, 2, 2, 0, 1, 0, 1, 1] : Unknown/Complex
+[2, 2, 2, 2, 0, 1, 0, 2, 1] : Unknown/Complex
+[2, 2, 2, 2, 0, 1, 1, 0, 0] : (((p ⊕ q) ⊗ (q → p)) → (1 ⊗ ¬q))
+[2, 2, 2, 2, 0, 1, 1, 0, 1] : ((p ⊕ (p ∧ q)) → ((q ⊕ 1) → (q ⊗ 1)))
+[2, 2, 2, 2, 0, 1, 1, 1, 0] : Unknown/Complex
+[2, 2, 2, 2, 0, 1, 1, 1, 1] : (((p ⊕ q) ⊗ (p ⊕ q)) → ((q → p) → (p ⊗ 1)))
+[2, 2, 2, 2, 0, 1, 1, 2, 0] : Unknown/Complex
+[2, 2, 2, 2, 0, 1, 1, 2, 1] : Unknown/Complex
+[2, 2, 2, 2, 0, 1, 2, 0, 1] : ((p ⊕ p) → ((q ⊕ q) → (q ⊗ 1)))
+[2, 2, 2, 2, 0, 1, 2, 1, 1] : ((p ⊕ (p ∧ q)) → ((p → q) → (q ⊗ 1)))
+[2, 2, 2, 2, 0, 1, 2, 2, 1] : (((p ⊕ p) ⊗ (p → q)) → ((p → q) → (q ⊗ 1)))
+[2, 2, 2, 2, 0, 2, 0, 0, 1] : (((p ⊕ q) ⊗ (p ⊕ q)) → ((p → 1) ⊗ (q ⊗ q)))
+[2, 2, 2, 2, 0, 2, 0, 1, 1] : Unknown/Complex
+[2, 2, 2, 2, 0, 2, 0, 2, 1] : Unknown/Complex
+[2, 2, 2, 2, 0, 2, 1, 0, 0] : Unknown/Complex
+[2, 2, 2, 2, 0, 2, 1, 0, 1] : (((p ⊕ q) ⊗ (q → p)) → ((q ⊕ 1) → (q ⊗ 1)))
+[2, 2, 2, 2, 0, 2, 1, 1, 0] : Unknown/Complex
+[2, 2, 2, 2, 0, 2, 1, 1, 1] : Unknown/Complex
+[2, 2, 2, 2, 0, 2, 1, 2, 0] : Unknown/Complex
+[2, 2, 2, 2, 0, 2, 1, 2, 1] : Unknown/Complex
+[2, 2, 2, 2, 0, 2, 2, 0, 1] : ((q ⊕ (p ∧ q)) → ((q → p) → (q ⊗ 1)))
+[2, 2, 2, 2, 0, 2, 2, 1, 1] : (((p → q) ⊗ (p ⊕ q)) → ((q → p) → (q ⊗ 1)))
+[2, 2, 2, 2, 0, 2, 2, 2, 1] : Unknown/Complex
+[2, 2, 2, 2, 2, 0, 0, 0, 1] : Unknown/Complex
+[2, 2, 2, 2, 2, 0, 0, 1, 1] : Unknown/Complex
+[2, 2, 2, 2, 2, 0, 0, 2, 1] : Unknown/Complex
+[2, 2, 2, 2, 2, 0, 1, 0, 0] : ((p → ¬q) ⊗ ((q ∨ 1) → ¬p))
+[2, 2, 2, 2, 2, 0, 1, 0, 1] : Unknown/Complex
+[2, 2, 2, 2, 2, 0, 1, 1, 0] : ((p ⊕ (p ⊗ q)) → (1 ∧ ¬q))
+[2, 2, 2, 2, 2, 0, 1, 1, 1] : ((p ⊕ (p ⊗ q)) → (1 ⊗ (q → p)))
+[2, 2, 2, 2, 2, 0, 1, 2, 0] : (((p ⊕ p) ⊗ (q ∨ 1)) → (¬q ∧ (p → q)))
+[2, 2, 2, 2, 2, 0, 1, 2, 1] : Unknown/Complex
+[2, 2, 2, 2, 2, 0, 2, 0, 1] : (((p ⊗ q) ⊕ (p ⊗ q)) → (p ⊗ (q ⊗ 1)))
+[2, 2, 2, 2, 2, 0, 2, 1, 1] : (((p ⊗ q) ⊕ (p ⊗ q)) → (p ⊗ 1))
+[2, 2, 2, 2, 2, 0, 2, 2, 1] : ((p ⊕ p) → ((q → p) ⊗ (q → 1)))
+[2, 2, 2, 2, 2, 1, 0, 0, 1] : ((p ∨ q) → (¬p ∨ (q ⊗ 1)))
+[2, 2, 2, 2, 2, 1, 1, 0, 0] : (p → (¬q ⊗ (p → 1)))
+[2, 2, 2, 2, 2, 1, 1, 0, 1] : ((p ∧ (q → 1)) → (¬q ⊗ (p → 1)))
+[2, 2, 2, 2, 2, 1, 1, 1, 0] : ((q ∨ 1) → ¬p)
+[2, 2, 2, 2, 2, 1, 1, 2, 0] : ((p ⊗ (q ∨ 1)) → (q ∧ ¬q))
+[2, 2, 2, 2, 2, 1, 2, 0, 1] : (((p ⊗ q) ⊕ (p ⊗ q)) → (q ⊗ 1))
+[2, 2, 2, 2, 2, 2, 1, 2, 0] : (((p ⊗ p) ⊗ (q ∨ 1)) → (q ∧ ¬q))
+[2, 2, 2, 2, 2, 2, 2, 0, 1] : ((p ⊗ p) → ((q ⊕ q) → (q ⊗ 1)))

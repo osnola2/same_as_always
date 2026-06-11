@@ -1,0 +1,253 @@
+\documentclass[runningheads]{llncs}
+%
+\usepackage{graphicx}
+% Used for displaying a sample figure. If possible, figure files should
+% be included in EPS format.
+%
+% If you use the hyperref package, please uncomment the following line
+% to display URLs in blue roman font according to Springer's eBook style:
+% \renewcommand\UrlFont{\color{blue}\rmfamily}
+
+%%%%%%% graphs package @ Pedro
+\usepackage{tikz} 
+%%%%
+\usepackage{amsmath}
+\usepackage{amssymb}
+%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
+
+\begin{document}
+%
+\title{New Representations of Modal Functions}
+%
+%\titlerunning{Abbreviated paper title}
+% If the paper title is too long for the running head, you can set
+% an abbreviated paper title here
+%
+\author{Pedro Falcão} %\orcidID{}
+%
+\authorrunning{Falcão P.}
+% First names are abbreviated in the running head.
+% If there are more than two authors, 'et al.' is used.
+%
+\institute{ 
+\email{pedroalonsofalcao@gmail.com}\\
+\url{} }
+%
+\maketitle              % typeset the header of the contribution
+%
+\begin{abstract}
+In this paper we show how to represent any modal function (i.e. a function expressed by a formula of the propositional modal logic S5) as a tuple of truth-functions, and we provide a nice graphical representation of the modal functions in terms of colorations of edges of certain complete bipartite graphs.
+
+
+\keywords{Modal Logic \and Clone Theory \and Graph Theory .}
+\end{abstract}
+%
+%
+%
+
+\section{Introduction}
+
+For the sake of clarity, in the first part of this paper we will deal with diagrams representing some simple operations on simple structures;  in the second part we will deal with diagrams representing less simple operations on the same simple structures; and in the third part we will deal with different kinds of operations on  some less simple structures. Some rather technical definitions will be necessary at some points, but we will try to avoid heavy formalism. The objective of this paper is to point to the train of thought that leads to the more complex diagrams at the end of section 4, hoping that you will find them as nice as we do. 
+
+\section{Boolean operations}
+\subsection{Unary Boolean operations}
+
+The \textit{unary Boolean operations} are: identity (id), negation ($\neg$), {\it verum} ($\top$), and {\it falsum} ($\bot$). We start by considering the action of these operations on the structures A1 and A2, shown in the fig. \ref{a1_and_a2}. 
+
+\begin{figure}[!htb]
+\begin{center}
+\include{fig0}
+\caption{Structures A1 and A2} 
+\label{a1_and_a2}
+\end{center}
+\end{figure}
+
+(A1 and A2 are part of the family of n-dimensional cubes. A1 can be interpreted as the set of subsets of a set with one element, and A2 as the set of subsets of a set with two elements.  Modal logicians might interpret the elements of these structures as intensional propositions, i.e. sets of possible worlds, on a model with n possible worlds.)
+
+A nice and simple way to represent the unary Boolean operations on A1 is shown in fig. \ref{naive_diagrams_a1}, where the operations are represented by directed graphs denoting their actions over the structures.
+
+\begin{figure}[!htb]
+\begin{center}
+\include{fig1}
+\caption{Graph diagrams representing the unary Boolean operations on A1.} 
+\label{naive_diagrams_a1}
+\end{center}
+\end{figure}
+
+We can use the same idea to represent the unary Boolean operations on A2, as  presented in figure \ref{naive_diagrams_a2}.
+
+\begin{figure}[!htb]
+\begin{center}
+\include{fig2}
+\caption{Graph diagrams representing the unary Boolean operations on A2}
+\label{naive_diagrams_a2}
+\end{center}
+\end{figure}
+
+Nice and simple as they are, these representations have serious limitations: they are only fit for dealing with unary operations. A method to represent binary operations using graphs is provided in the next section.
+
+
+\subsection{Binary Boolean operations}
+
+The following definition can be easily generalized for (not only Boolean) operations of arbitrary arities.
+
+The \textit{graph representation of a binary operation on a finite set A} is a function \textit{from} the edges of the complete bipartite graph whose parts are copies of A \textit{to} the elements of A. An example considering a binary operation on A1 is given in fig. \ref{Example of graph}.
+
+\begin{figure}[!htb]
+    \centering
+    %\includegraphics[scale=0.2]{./graph.png}\\
+    \include{fig4}
+    \caption{Example of a graph representation of a binary operation (conjunction) on A1}
+    
+    \label{Example of graph}
+
+\end{figure}
+
+A way to make this representation more compact is to give colors to the nodes and to the edges of the graph. If we use white for 1 and black for 0, the (first half of the) binary Boolean operations on A1 will look like the ones in fig. \ref{Boolean_a1}.
+
+\begin{figure}[!htb]
+    \centering
+    \begin{tabular}{c c c c}
+    \includegraphics[scale=0.4]{./truth_functions_a1/verum_a1_big.png}&
+    \includegraphics[scale=0.33]{./truth_functions_a1/disj_a1_big.png}&
+    \includegraphics[scale=0.4]{./truth_functions_a1/cimp_a1_big.png}&
+    \includegraphics[scale=0.4]{./truth_functions_a1/pr1_a1_big.png}\\
+    $\top^2(p, q)$ & $p \lor q$ & $q \to p$ & $ \pi^2_1(p, q)$\\
+    \includegraphics[scale=0.4]{./truth_functions_a1/imp_a1_big.png}&
+    \includegraphics[scale=0.4]{./truth_functions_a1/pr2_a1_big.png}&
+    \includegraphics[scale=0.4]{./truth_functions_a1/eq_a1_big.png}&
+    \includegraphics[scale=0.4]{./truth_functions_a1/conj_a1_big.png}\\
+    $p \to q$ & $\pi^2_2(p, q)$ & $p \leftrightarrow q$ & p $\land$ q\\
+    \end{tabular}
+    \caption{Some binary Boolean operations on A1}
+    \label{Boolean_a1}
+\end{figure}
+
+In each of the diagrams in fig. 5, the nodes on the left represent the range of values of the variable p, while the nodes on the right represent the range of values of the variable q. This means that we can associate the edges connecting these nodes with the rows of a truth-table. Colouring these edges is in a way equivalent to filling a truth-table with truth-values. This approach to the Boolean operations on A1 is in the spirit of Alharbi \cite{10.1007/978-3-030-54249-8_36}, where Boolean operations of higher arities are also considered.
+
+We will consider the graphs representing binary (including \textit{modal}) operations on A2 (and on A3), but we will first return to the unary operations.
+
+\section{Modal operations}
+\subsection{Unary modal functions}
+
+A nice way to represent the modal functions in general, and particularly the unary modal functions, is to use the method of subtables, developed in Massey \cite{massey1966} by restricting the semantics presented in Kripke \cite{kripke1959} to the propositional case. In this context, a \textit{model for the propositional modal logic S5} is  defined as a pair $\langle W, a \rangle$, where W is a non-empty subset of the set of \textit{all} models for \textit{classical} propositional logic and a $\in$ W. 
+
+When we restrict ourselves to the case of a single variable, the set of all models of classical propositional logic is simply the usual truth-table for a single variable, and  therefore the set of its non-empty subsets can be represented in the \textit{unary modal table} in fig. \ref{unary functions modal table}. This modal table consists of three \textit{subtables}. In its leftmost side, the first subtable contains both the values T and F, the second subtable contains only the value T, and the third subtable contains only the value F. The first subtable represents the cases where p is contingent (a  proposition is \textit{contingent} if it is both possibly true and possibly false), while the second and third subtables represent the cases where p is \textit{rigid}, i.e. not contingent. 
+
+It is not widely known that there are  only 16 classes of non-equivalent formulas with a single variable in propositional S5. This simple fact can be seen by appreciating that every \textit{unary modal function} corresponds to a distribution of T's and F's in the unary modal table (cf. fig. \ref{unary functions modal table}):
+
+\begin{figure}[!htb]
+    \centering
+    \includegraphics[scale=0.553]{./modal_tables/unary modal table_neg.png}
+    \caption{Unary modal functions}
+   \label{unary functions modal table}
+\end{figure}
+
+Since many of these functions are fairly exotic for many readers, we will  try to clarify their meanings by showing how we read them. $\top p$ reads `a tautology with p'; $\Diamond p$ reads `it is possible that p'; $\neg \square p$ reads `it is not necessary that p'; $\nabla p$ reads `it is contingent that p'; $\neg \nabla ^- p$  is read `it is not contingently false that p'; id(p) is read p; $\neg \Diamond \lor \nabla ^+ p$ is read `it is either impossible or contingently true that p'; $\nabla ^+ p$ is read `it is contingently true that p'; $\neg \nabla ^+ p $ is read `it is not contingently true that p'; $\square \lor \nabla ^- p$ is read `it is either necessary or contingently false that p'; $\neg$p is read `not p'; $\nabla ^- p$ is read `it is contingently false that p'; $\Delta p$ is read `it is rigid that p', $\square p$ is read `it is necessary that p'; $\neg \Diamond p$ is read `it is impossible that p' and, finally, $\bot p$ is read `a contradiction with p'. The notation used here for the more exotic unary modal functions was devised by Roderick Batchelor. See \cite{Batchelor2020}.
+
+\subsection{Unary modal operations on A2}
+
+We now consider the unary modal functions as operations on A2. A way to simplify the  representation of unary Boolean operations on A2 (cf. fig. 3) is to use colors to denote the nodes, and  coloured circles to denote their images. This would give us something like what is shown in a diagonal of fig. \ref{unary_modal}. Notice that there are $4^4 =256$ unary operations on A2, and while we represent here only the 16 that happen to be modal operations, the diagrams could represent the other 240 as well.
+When we think of the unary modal functions as operations on A2 (fig.\ref{unary_modal}), we associate the gray colors (white and black) with the rigid values (necessary and impossible) and the colorful colors (green and yellow) with the contingent values (contingently true and contingently false). The operations are presented here in the order in which they appear in fig. \ref{unary functions modal table}; we label the operations using the \textit{moody truth-functions}, presented in the next subsection.
+
+\begin{figure}[!htb]
+    \centering
+    \begin{tabular}{c c c c}
+    \includegraphics[scale=0.2]{./unary_modal/verum_a2_big}&
+    \includegraphics[scale=0.2]{./unary_modal/diam_a2_big}&
+    \includegraphics[scale=0.2]{./unary_modal/neg_box_a2_big}&
+     \includegraphics[scale=0.2]{./unary_modal/contingent_a2_big}\\
+     $\langle \top, \top \rangle$ & $\langle \top, id \rangle$ & $\langle \top, \neg \rangle$ & $\langle \top, \bot \rangle$\\
+    
+    \includegraphics[scale=0.2]{./unary_modal/not_cont_false_big}&
+    \includegraphics[scale=0.2]{./unary_modal/id_a2_big}&
+    \includegraphics[scale=0.2]{./unary_modal/imposs_or_cont_true_big}&
+     \includegraphics[scale=0.2]{./unary_modal/cont_true_a2_big}\\
+     $\langle id, \top \rangle$ &  $\langle id, id \rangle$ &  $\langle id, \neg \rangle$  & $\langle id, \bot \rangle$\\ 
+     \includegraphics[scale=0.2]{./unary_modal/not_cont_true_big}&
+    \includegraphics[scale=0.2]{./unary_modal/nec_or_cont_false_big}&
+    \includegraphics[scale=0.2]{./unary_modal/neg_a2_big}&
+     \includegraphics[scale=0.2]{./unary_modal/cont_false_a2_big}\\
+     $\langle \neg, \top \rangle$ & $\langle \neg, id \rangle$ & $\langle \neg, \neg \rangle$ & $\langle \neg, \bot \rangle$\\
+     \includegraphics[scale=0.2]{./unary_modal/rigid_a2_big}&
+    \includegraphics[scale=0.2]{./unary_modal/box_big}&
+    \includegraphics[scale=0.2]{./unary_modal/imposs_a2_big}&
+     \includegraphics[scale=0.2]{./unary_modal/falsum_a2_big}\\
+     $\langle \bot, \top \rangle$ & $\langle \bot, id \rangle$  & $\langle \bot, \neg \rangle$ & $\langle \bot, \bot \rangle$\\
+     
+    \end{tabular}
+    \caption{Unary modal operations on A2 -- labeled as moody truth-functions}
+    
+    \label{unary_modal}
+
+\end{figure}
+
+\subsection{Modal functions as moody truth-functions}
+
+There is yet another way to think about the unary modal functions (or indeed the modal functions in general): we can think of them as \textit{moody truth-functions} (cf. Falcão \cite {falcao2012}). Notice that in fig. \ref{unary functions modal table} we have juxtaposed the complementary subtables, forming, as it were, a second (unary) truth-table. So we can think of a unary modal function as a pair $\langle f_1, f_2 \rangle$ where $f_i (i \in \{ 1, 2 \})$  is a unary Boolean function and the rule for $\langle f_1, f_2 \rangle(p)$ is: if p is contingent, apply $f_1$; if p is not contingent, apply $f_2$. For instance, $\Diamond p$ can be represented as $\langle \top, id \rangle(p)$, and $\square p$ can be represented as $\langle \bot, id \rangle(p)$. When we think about a moody truth-function $\langle f_1, f_2 \rangle$ as an operation on A2, the rule is: if p is colorful, apply $f_1$; if p is gray, apply $f_2$.
+
+
+\section{Binary Modal Functions}
+Just as every unary modal function corresponds to a distribution of T's and F's in the unary modal table (cf. fig. \ref{unary functions modal table}), the binary modal functions correspond to distributions of T's and F's in the binary modal table, shown in fig. \ref{Binary modal table}. Notice that we have again juxtaposed complementary subtables, forming, as it were, a sequence of 8 classical (2-ary) truth-tables, and so we can represent a binary modal function as an octuple of binary truth-functions. This method can be easily generalized to modal functions of higher arities. The set of all binary modal functions will be called $\mu^2$, and the set of all binary truth-functions will be called $\tau^2$.
+
+It is well known that a formula of propositional S5 with n variables is valid iff it is valid in models with $2^n$ possible worlds. This is what allowed us to treat the unary modal functions as certain operations on A2, since A2 can be thought of as a model with two possible worlds. And that will also allow us to consider the binary modal functions as certain operations on A4. But in fact, it is also fruitful to consider them as operations on a chain of substructures of A4, viz. A1, A2 and A3. 
+
+In the diagrams for A3 (cf. fig. \ref{Binary operations on A3}) the warm colors stand for the sets with two elements, and the cold colors for sets with one element. The complementary sets are ‘mirrored’ in this representation, so the complementary pairs are: $\langle white, black \rangle$, $\langle red, purple \rangle$, $\langle orange, blue \rangle$, $\langle yellow, green \rangle$. 
+
+When we use the moody truth-functions to think about the binary modal operations on (e.g.) A3, in order to determine which $g_i(i \in \{ 1, ... , 8 \}) \in \tau^2 $  ``acts" for a given pair of elements of A3, we check for the \textit{modal profile} of that pair, i.e. we consider the sequence $\langle \Diamond(\pm p_1 \land \pm p_2) \rangle$ where $\pm p_i$ is either $p_i$ or $\neg p_i$. This provides a map from $A3^2$ to the subtables in fig. \ref{Binary modal table}. For instance, the pair $\langle red, orange \rangle$ has modal profile $\langle 1, 1, 1, 0 \rangle$, meaning that $\Diamond(\neg red \land \neg orange)$ is false but all other combinations are true (the mere fact that these are sets with two possible worlds is enough to conclude that). So the line F F is (the only line) absent from its corresponding subtable, and so $f(red, orange) = g_2(red, orange)$. $g_2$ will also ``act" for the pair $\langle black, black \rangle$, as it has the modal profile $\langle 0, 0, 0, 1 \rangle$.  It is interesting that no pair of elements of A3 has the modal profile $\langle 1, 1, 1, 1 \rangle$, i.e. in order to find a pair of \textit{independent propositions} (represented in the first subtable in fig. \ref{Binary modal table}), and so use $g_1$, we need to resort to A4.
+
+
+The representations of the binary operations presented on figs. \ref{Binary operations on A2} and \ref{Binary operations on A3} might perhaps look a bit clumsy, but we will argue that they are pretty readable. Take, for instance, the representation of $\pi_1^2$. $\pi_1^2$ is read `the projection of the first argument', and its representations on figs. \ref{Binary operations on A2} and \ref{Binary operations on A3} do look like projections. Considering the representations of $p \to q$ we notice some interesting facts about the implication: it is not symmetric, it is always true when the antecedent is impossible, it is always true when the consequent is necessary, it is always true when the antecedent is equal to the consequent, and it is at least as big as its consequent.
+The representation of $p \leftrightarrow q$ is also very nice, as the black lines show exactly the relation of complementarity between the elements of A2 and A3.
+
+So far, we have not considered any binary modal operation on A2 and A3. Perhaps
+the most famous binary modal function is the \textit{strict implication} $\square(p \to q)$. Its representation can be obtained by painting black each non-white edge in the graph for $p \to q$. 
+
+\begin{figure}[!htb]
+       \begin{tabular}{c c c c}
+       \centering
+  \includegraphics[scale=0.44]{./modal_tables/binary_modal_table.png}
+   \end{tabular}
+    \caption{Binary modal table}
+    
+    \label{Binary modal table}
+
+\end{figure}
+
+\begin{figure}[!htb]
+    \centering
+    \begin{tabular}{c c c c}
+    \includegraphics[scale=0.448]{./binary_a2_a3/pr1_a2_big}&
+    \includegraphics[scale=0.45]{./binary_a2_a3/imp_a2_big}&
+    \includegraphics[scale=0.45]{./binary_a2_a3/eq_a2_big}\\
+     $\pi_1^2$ & $p \to q$ & $p \leftrightarrow q$
+    \end{tabular}
+    \caption{Binary operations on A2}
+    \label{Binary operations on A2}
+\end{figure}
+
+\begin{figure}[!htb]
+    \centering
+    \begin{tabular}{c c c c}
+    \includegraphics[scale=0.33]{./binary_a2_a3/a3_colors}&
+    \includegraphics[scale=0.419]{./binary_a2_a3/pr1_a3_big}&
+    \includegraphics[scale=0.43]{./binary_a2_a3/imp_a3_big}&
+    \includegraphics[scale=0.43]{./binary_a2_a3/eq_a3_big}\\
+     A3 & $\pi_1^2(p, q)$ & $p \to q$ & $p \leftrightarrow q$
+    \end{tabular}
+    \caption{Binary operations on A3}
+    \label{Binary operations on A3}
+\end{figure}
+
+\section{Conclusion}
+We've built a computer program that takes as input a list of binary modal functions (expressed either as a formula of propositional S5 or as an octuple of truth-functions) and returns a graphical representation of their actions over the structures A1, A2 and A3. Its full version is not available yet, but a sample with a given list can be seen at:
+https://editor.p5js.org/osnola2/present/XAlP8ohWv.
+To change the displayed function, the user should press the keys a or z. The functions are labeled in the moody truth-functions notation. All the diagrams in figs. \ref{Boolean_a1}, \ref{unary_modal}, \ref{Binary operations on A2} and \ref{Binary operations on A3} were generated by this program. 
+
+\let\thefootnote\relax\footnotetext{I express my gratitude to Rodrigo Ramos for the fruitful discussions that we had on the topics presented here, and for the great help he provided while turning this material  into  the  LaTeX  format.  I  would  also  like  to  thank  Roderick  Batchelor, Melina Bertholdo, Luiza Ramos, Tomás Troster, and the reviewers for their comments on the preliminary versions of this paper, and Levi Magalhães for the enthusiasm we shared when considering the prototypes of these diagrams.}
+
+\bibliographystyle{splncs04}
+\bibliography{bib}
+
+\end{document}
+

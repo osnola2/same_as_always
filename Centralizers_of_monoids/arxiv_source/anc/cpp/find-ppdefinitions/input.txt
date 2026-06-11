@@ -1,0 +1,150 @@
+# 1 Programme written by Mike Behrisch, https://orcid.org/0000-0003-0050-8085, (2020),
+# 2 - use at your own risk, report errors to behrisch@logic.at.
+# 3 - compile with ./compile.sh
+# 4 - run with ./getppformula
+# 5 This program solves the following problem:
+# 6
+# 7 Given relations R1,...,Rp and S on {0,...,k-1} for which it is
+# 8 known that S belongs to InvPol{R1,...,Rp}, but no pp-formula is
+# 9 known, the program attempts to compute a pp-formula for S in terms
+#10 of R1,...,Rp.
+#11
+#12 An important side constraint is that the goal relation S is not
+#13 allowed to contain duplicate coordinates. That is, if one writes
+#14 the tuples of S as columns of a matrix, then this matrix is not
+#15 allowed to contain duplicate rows. If S has duplicate coordinates,
+#16 these can easily be deleted and the final resulting pp-formula can
+#17 be modified manually, to match the original relation S.
+#18
+#19 Here comes a warning:
+#20 Depending on the input this program may not terminate before you die.
+#21 It may even not terminate before the life span of our solar system
+#22 ends. But sometimes it is worth a try.
+#23 
+#24 Format instructions:
+#25 --------------------
+#26 The first 51 lines of this file are ignored.
+#27 Line 52 should contain the cardinality k of the carrier set (an integer number).
+#28 Line 53 is ignored.
+#29 Line 54 should contain the number p of atomic relations R1,...,Rp to be used in the pp-formula (an integer).
+#30 Then for each relation R1,...,Rp the format is as follows:
+#31   The initial two lines are ignored
+#32   The next line contains the arity m of the relation (an integer number)
+#33   The subsequent line is ignored
+#34   The next line contains the cardinality s of the relation (an integer number)
+#35   The subsequent line is ignored
+#36   On the next line (or lines) the tuples in the relation should follow:
+#37     m*s integers x satisfying 0 <= x < k, separated by a single space, tab or linebreak
+#38     These integers represent the tuples of the relation column-wise,
+#39     i.e. the first tuple from its first to last entry, then the second one, etc.
+#40     After the last of the m*s integers (the last entry in the final tuple), a linebreak should follow (with NO SPACE in between).
+#41 Subsequently, the goal relation (without duplicate coordinates = duplicate rows)
+#42 to be produced from the relations R1,...,Rp should be specified in the same format as above.
+#43 It starts again with two lines that are ignored, the arity, a line, the cardinality, a line, and the tuples.
+#44 Instead of the full goal relation a generating system with respect to a suitable power of the algebra <{0,1,...,k-1}; Pol{R1,...,Rp}> may be used,
+#45 and then the cardinality parameter has to specify the number of tuples in this generating system.
+#46 Warning: if a proper generating system is used, the resulting file "checkppoutput.z3" will have to be modified manually
+#47          by including all tuples of the goal relation in its definition, otherwise, it will not work correctly.
+#48 After the goal relation has been specified there should be a final line, which is ignored.
+#49 
+#50 The content of the file begins after this line.
+#51 CARDINALITY OF THE CARRIER SET
+3
+#53 NUMBER OF RELATIONS
+1
+#   RELATION 1
+#   ARITY OF RELATION 1
+5
+#   CARDINALITY OF RELATION 1
+81
+#   THE TUPLES OF RELATION 1 (row-wise, integers separated by a single <space>, <tab>, or <newline>, new line after the last integer)
+0 0 0 0 0
+0 0 0 1 0
+0 0 0 2 0
+0 0 1 0 0
+0 0 1 1 0
+0 0 1 2 0
+0 0 2 0 0
+0 0 2 1 0
+0 0 2 2 0
+0 1 0 0 0
+0 1 0 1 0
+0 1 0 2 0
+0 1 1 0 0
+0 1 1 1 0
+0 1 1 2 0
+0 1 2 0 0
+0 1 2 1 0
+0 1 2 2 0
+0 2 0 0 0
+0 2 0 1 0
+0 2 0 2 0
+0 2 1 0 0
+0 2 1 1 0
+0 2 1 2 0
+0 2 2 0 0
+0 2 2 1 0
+0 2 2 2 0
+1 0 0 0 0
+1 0 0 1 0
+1 0 0 2 0
+1 0 1 0 0
+1 0 1 1 0
+1 0 1 2 0
+1 0 2 0 0
+1 0 2 1 0
+1 0 2 2 0
+1 1 0 0 0
+1 1 0 1 0
+1 1 0 2 0
+1 1 1 0 0
+1 1 1 1 0
+1 1 1 2 0
+1 1 2 0 0
+1 1 2 1 0
+1 1 2 2 1
+1 2 0 0 0
+1 2 0 1 0
+1 2 0 2 0
+1 2 1 0 0
+1 2 1 1 0
+1 2 1 2 1
+1 2 2 0 0
+1 2 2 1 0
+1 2 2 2 0
+2 0 0 0 0
+2 0 0 1 0
+2 0 0 2 0
+2 0 1 0 0
+2 0 1 1 0
+2 0 1 2 0
+2 0 2 0 0
+2 0 2 1 0
+2 0 2 2 0
+2 1 0 0 0
+2 1 0 1 0
+2 1 0 2 0
+2 1 1 0 0
+2 1 1 1 0
+2 1 1 2 0
+2 1 2 0 0
+2 1 2 1 0
+2 1 2 2 0
+2 2 0 0 0
+2 2 0 1 0
+2 2 0 2 0
+2 2 1 0 0
+2 2 1 1 0
+2 2 1 2 0
+2 2 2 0 0
+2 2 2 1 0
+2 2 2 2 0
+#   GOAL RELATION (or a generating system)
+#   ARITY OF THE GOAL RELATION
+3
+#   CARDINALITY OF THE GOAL RELATION (or a generating system)
+2
+#   THE TUPLES OF GOAL RELATION (row-wise, integers separated by a single <space>, <tab>, or <newline>, new line after the last integer)
+1 2 1
+2 1 1
+#   ULTIMA LINEA EST.

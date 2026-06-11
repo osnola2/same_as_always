@@ -1,0 +1,275 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>L3 Lukasiewicz Logic Interactive Solver & Visualizer</title>
+  
+  <!-- p5.js library from CDN -->
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/p5.js/1.6.0/p5.js"></script>
+  
+  <!-- Premium Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Fira+Code:wght@400;500;700&family=Plus+Jakarta+Sans:wght@300;400;600;700;800&display=swap" rel="stylesheet">
+  
+  <style>
+    :root {
+      --bg-dark: #0f111a;
+      --panel-bg: rgba(22, 28, 45, 0.45);
+      --border-color: rgba(255, 255, 255, 0.08);
+      --text-main: #f3f4f6;
+      --text-muted: #9ca3af;
+      --accent-0: #ff4d4d;
+      --accent-1: #ffcc00;
+      --accent-2: #00f0ff;
+      --primary: #818cf8;
+      --glow-shadow: 0 0 20px rgba(129, 140, 248, 0.25);
+    }
+
+    * {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+    }
+
+    body {
+      font-family: 'Plus Jakarta Sans', sans-serif;
+      background-color: var(--bg-dark);
+      background-image: 
+        radial-gradient(at 10% 20%, rgba(30, 41, 59, 0.5) 0px, transparent 50%),
+        radial-gradient(at 90% 80%, rgba(17, 24, 39, 0.5) 0px, transparent 50%);
+      color: var(--text-main);
+      min-height: 100vh;
+      overflow-x: hidden;
+      display: flex;
+      flex-direction: column;
+    }
+
+    header {
+      background: rgba(15, 17, 26, 0.8);
+      backdrop-filter: blur(12px);
+      border-bottom: 1px solid var(--border-color);
+      padding: 1.25rem 2rem;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      position: sticky;
+      top: 0;
+      z-index: 100;
+    }
+
+    .logo-container {
+      display: flex;
+      align-items: center;
+      gap: 0.75rem;
+    }
+
+    .logo-badge {
+      background: linear-gradient(135deg, #6366f1, #a855f7);
+      color: #fff;
+      font-weight: 800;
+      font-size: 0.9rem;
+      padding: 0.25rem 0.6rem;
+      border-radius: 6px;
+      box-shadow: var(--glow-shadow);
+    }
+
+    h1 {
+      font-size: 1.35rem;
+      font-weight: 700;
+      background: linear-gradient(to right, #ffffff, #cbd5e1);
+      -webkit-background-clip: text;
+      -webkit-text-fill-color: transparent;
+      letter-spacing: -0.025em;
+    }
+
+    .main-container {
+      display: flex;
+      flex: 1;
+      height: calc(100vh - 75px);
+      position: relative;
+    }
+
+    /* Left Sidebar */
+    .sidebar {
+      width: 420px;
+      background: rgba(15, 17, 26, 0.65);
+      border-right: 1px solid var(--border-color);
+      backdrop-filter: blur(16px);
+      padding: 2rem;
+      overflow-y: auto;
+      display: flex;
+      flex-direction: column;
+      gap: 1.75rem;
+    }
+
+    .sidebar-section {
+      background: var(--panel-bg);
+      border: 1px solid var(--border-color);
+      border-radius: 12px;
+      padding: 1.25rem;
+    }
+
+    .section-title {
+      font-size: 0.95rem;
+      font-weight: 700;
+      color: var(--primary);
+      text-transform: uppercase;
+      letter-spacing: 0.05em;
+      margin-bottom: 0.75rem;
+      display: flex;
+      align-items: center;
+      gap: 0.5rem;
+    }
+
+    .info-text {
+      font-size: 0.85rem;
+      line-height: 1.5;
+      color: var(--text-muted);
+      margin-bottom: 0.5rem;
+    }
+
+    .instructions-list {
+      list-style-type: none;
+      display: flex;
+      flex-direction: column;
+      gap: 0.6rem;
+      font-size: 0.85rem;
+      color: var(--text-muted);
+    }
+
+    .instructions-list li {
+      position: relative;
+      padding-left: 1.25rem;
+    }
+
+    .instructions-list li::before {
+      content: "•";
+      color: var(--primary);
+      font-weight: bold;
+      position: absolute;
+      left: 0;
+    }
+
+    .badge-row {
+      display: flex;
+      gap: 0.5rem;
+      margin-top: 0.5rem;
+    }
+
+    .color-badge {
+      font-size: 0.75rem;
+      font-weight: 600;
+      padding: 0.2rem 0.5rem;
+      border-radius: 4px;
+      display: flex;
+      align-items: center;
+      gap: 0.35rem;
+      color: #fff;
+    }
+
+    .badge-0 { background-color: rgba(255, 77, 77, 0.2); border: 1px solid var(--accent-0); text-shadow: 0 0 5px var(--accent-0); }
+    .badge-1 { background-color: rgba(255, 204, 0, 0.2); border: 1px solid var(--accent-1); text-shadow: 0 0 5px var(--accent-1); color: var(--accent-1); }
+    .badge-2 { background-color: rgba(0, 240, 255, 0.2); border: 1px solid var(--accent-2); text-shadow: 0 0 5px var(--accent-2); }
+
+    /* Canvas Area */
+    .canvas-container {
+      flex: 1;
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      background: radial-gradient(circle at center, rgba(17, 24, 39, 0.15) 0%, rgba(15, 17, 26, 0.9) 100%);
+      overflow: auto;
+      padding: 1.5rem;
+      position: relative;
+    }
+
+    #canvas-holder {
+      border-radius: 16px;
+      overflow: hidden;
+      box-shadow: 0 25px 50px -12px rgba(0, 0, 0, 0.6);
+      border: 1px solid var(--border-color);
+      background-color: #12141c;
+    }
+
+    /* Scrollbar Styling */
+    ::-webkit-scrollbar {
+      width: 6px;
+      height: 6px;
+    }
+    ::-webkit-scrollbar-track {
+      background: transparent;
+    }
+    ::-webkit-scrollbar-thumb {
+      background: rgba(255, 255, 255, 0.1);
+      border-radius: 3px;
+    }
+    ::-webkit-scrollbar-thumb:hover {
+      background: rgba(255, 255, 255, 0.2);
+    }
+  </style>
+</head>
+<body>
+  <header>
+    <div class="logo-container">
+      <div class="logo-badge">Ł₃</div>
+      <h1>Łukasiewicz Logic (L3) Solver & Visualizer</h1>
+    </div>
+  </header>
+
+  <div class="main-container">
+    <!-- Interactive Sidebar -->
+    <div class="sidebar">
+      <div class="sidebar-section">
+        <div class="section-title">
+          <svg style="width:16px;height:16px" viewBox="0 0 24 24"><path fill="currentColor" d="M12,2A10,10 0 0,0 2,12A10,10 0 0,0 12,22A10,10 0 0,0 22,12A10,10 0 0,0 12,2M12,4A8,8 0 0,1 20,12A8,8 0 0,1 12,20A8,8 0 0,1 4,12A8,8 0 0,1 12,4M12,6A6,6 0 0,0 6,12A6,6 0 0,0 12,18A6,6 0 0,0 18,12A6,6 0 0,0 12,6M12,8A4,4 0 0,1 16,12A4,4 0 0,1 12,16A4,4 0 0,1 8,12A4,4 0 0,1 12,8Z"/></svg>
+          Logic Overview
+        </div>
+        <div class="info-text">
+          L3 operates over 3 truth values: <strong>0</strong> (false), <strong>1</strong> (half-truth), and <strong>2</strong> (true).
+        </div>
+        <div class="badge-row">
+          <div class="color-badge badge-0">0 (False)</div>
+          <div class="color-badge badge-1">1 (1/2)</div>
+          <div class="color-badge badge-2">2 (True)</div>
+        </div>
+      </div>
+
+      <div class="sidebar-section">
+        <div class="section-title">
+          <svg style="width:16px;height:16px" viewBox="0 0 24 24"><path fill="currentColor" d="M16,12A2,2 0 0,1 18,10A2,2 0 0,1 20,12A2,2 0 0,1 18,14A2,2 0 0,1 16,12M10,12A2,2 0 0,1 12,10A2,2 0 0,1 14,12A2,2 0 0,1 12,14A2,2 0 0,1 10,12M4,12A2,2 0 0,1 6,10A2,2 0 0,1 8,12A2,2 0 0,1 6,14A2,2 0 0,1 4,12Z"/></svg>
+          How to Interact
+        </div>
+        <ul class="instructions-list">
+          <li><strong>Select a Preset</strong> from the dropdown in the visualizer to load known functions (e.g. Negation, Implication, or Sheffer Primitives).</li>
+          <li><strong>Click any Bipartite Edge</strong> in the left graph to dynamically cycle its evaluation output: <strong>0 → 1 → 2 → 0</strong>.</li>
+          <li><strong>Hover over edges</strong> to highlight evaluations and view their mapping relations on the right.</li>
+          <li><strong>Hover over matrices</strong> on the right to understand the 17 maximal clones of Rosenberg's Theorem.</li>
+        </ul>
+      </div>
+
+      <div class="sidebar-section">
+        <div class="section-title">
+          <svg style="width:16px;height:16px" viewBox="0 0 24 24"><path fill="currentColor" d="M12,2A10,10 0 0,0 2,12A10,10 0 0,0 12,22A10,10 0 0,0 22,12A10,10 0 0,0 12,2M12,4A8,8 0 0,1 20,12A8,8 0 0,1 12,20A8,8 0 0,1 4,12A8,8 0 0,1 12,4M12,6A6,6 0 0,0 6,12A6,6 0 0,0 12,18A6,6 0 0,0 18,12A6,6 0 0,0 12,6M12,8A4,4 0 0,1 16,12A4,4 0 0,1 12,16A4,4 0 0,1 8,12A4,4 0 0,1 12,8Z"/></svg>
+          Sheffer Functional Completeness
+        </div>
+        <div class="info-text">
+          A function $f(x, y)$ is Sheffer if it can generate all other functions. This occurs if and only if it violates <strong>all 17 maximal clones</strong> (locks) simultaneously!
+        </div>
+        <div class="info-text" style="margin-top: 0.5rem; font-style: italic;">
+          Our solver discovered exactly <strong>3,774 Sheffer functions</strong> out of 19,683 possible binary operations.
+        </div>
+      </div>
+    </div>
+
+    <!-- Canvas Container -->
+    <div class="canvas-container">
+      <div id="canvas-holder"></div>
+    </div>
+  </div>
+
+  <!-- Load sketch logic -->
+  <script src="sketch_luk3.js"></script>
+</body>
+</html>

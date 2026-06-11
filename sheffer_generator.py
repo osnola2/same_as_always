@@ -70,14 +70,14 @@ if __name__ == "__main__":
     print(f"Total candidates per coordinate: {num_candidates}")
 
     # Search through all 4 coordinates (0 to 3) representing the coordinate parameter
-    for coordinate in range(0, 4):
+    for coordinate in range(0, 16):
         print(f"{coordinate = }")
         t1 = time.time()
         sheffer: List[List[int]] = []
         
         # Memory-efficient generator for all combinations of basic functions
         candidates: Iterator[Tuple[int, ...]] = itertools.product(
-            range(16), range(16), range(5), range(5), range(5), range(6)
+            range(16), range(16), range(16), range(16), range(16), range(16)
         )
         
         for candidate in candidates:

@@ -1,0 +1,28 @@
+\begin{thebibliography}{1}
+\providecommand{\url}[1]{\texttt{#1}}
+\providecommand{\urlprefix}{URL }
+\providecommand{\doi}[1]{https://doi.org/#1}
+
+\bibitem{10.1007/978-3-030-54249-8_36}
+Alharbi, E.: Truth graph: A novel method for minimizing boolean algebra
+  expressions by using graphs. In: Pietarinen, A.V., et~al. (eds.) Diagrammatic
+  Representation and Inference. pp. 461--469. Springer International Publishing
+  (2020)
+
+\bibitem{Batchelor2020}
+Batchelor, R.: Clone theory: Modal functions. Unpublished manuscript  (2020)
+
+\bibitem{falcao2012}
+Falcão, P.: Aspectos da teoria de funções modais. Master's thesis,
+  University of São Paulo  (2012). \doi{10.11606/D.8.2012.tde-11042013-104549}
+
+\bibitem{kripke1959}
+Kripke, S.A.: A completeness theorem in modal logic. Journal of Symbolic Logic
+  \textbf{24}(1),  1--14 (1959). \doi{10.2307/2964568}
+
+\bibitem{massey1966}
+Massey, G.J.: The theory of truth tabular connectives, both truth functional
+  and modal. Journal of Symbolic Logic  \textbf{31}(4),  593–608 (1966).
+  \doi{10.2307/2269695}
+
+\end{thebibliography}

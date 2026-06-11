@@ -1,0 +1,56 @@
+This is BibTeX, Version 0.99e
+Capacity: max_strings=200000, hash_size=200000, hash_prime=170003
+The top-level auxiliary file: main.aux
+Reallocating 'name_of_file' (item size: 1) to 9 items.
+A level-1 auxiliary file: fig0.aux
+Reallocating 'name_of_file' (item size: 1) to 9 items.
+A level-1 auxiliary file: fig1.aux
+Reallocating 'name_of_file' (item size: 1) to 9 items.
+A level-1 auxiliary file: fig2.aux
+Reallocating 'name_of_file' (item size: 1) to 9 items.
+A level-1 auxiliary file: fig4.aux
+Reallocating 'name_of_file' (item size: 1) to 9 items.
+The style file: splncs04.bst
+Reallocating 'name_of_file' (item size: 1) to 4 items.
+Database file #1: bib.bib
+You've used 5 entries,
+            2850 wiz_defined-function locations,
+            635 strings with 5306 characters,
+and the built_in function-call counts, 2543 in all, are:
+= -- 217
+> -- 42
+< -- 5
++ -- 19
+- -- 12
+* -- 144
+:= -- 326
+add.period$ -- 10
+call.type$ -- 5
+change.case$ -- 22
+chr.to.int$ -- 0
+cite$ -- 5
+duplicate$ -- 243
+empty$ -- 247
+format.name$ -- 13
+if$ -- 566
+int.to.chr$ -- 0
+int.to.str$ -- 5
+missing$ -- 43
+newline$ -- 21
+num.names$ -- 12
+pop$ -- 73
+preamble$ -- 1
+purify$ -- 15
+quote$ -- 0
+skip$ -- 86
+stack$ -- 0
+substring$ -- 163
+swap$ -- 133
+text.length$ -- 5
+text.prefix$ -- 0
+top$ -- 0
+type$ -- 20
+warning$ -- 0
+while$ -- 24
+width$ -- 6
+write$ -- 60

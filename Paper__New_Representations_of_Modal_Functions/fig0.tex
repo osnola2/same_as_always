@@ -1,0 +1,38 @@
+\begin{tabular}{c c}
+
+\begin{tikzpicture}
+\begin{scope}[scale=0.7,transform shape]
+    \node [shape=circle,draw=gray,fill=gray,label={[xshift=-0.5cm, yshift=-0.5cm]:0}] (A) at (0,0) {};
+    \node [shape=circle,draw=gray,fill=gray,label={[xshift=-0.5cm, yshift=-0.5cm]:1}] (C) at (0,1) {};
+\end{scope}
+
+\begin{scope}[>={latex},
+              every node/.style={},draw=gray,line width = 2pt]
+    \path [-] (A) edge node {} (C);
+\end{scope}
+\end{tikzpicture}
+
+&
+\begin{tikzpicture}
+\begin{scope}[scale=0.7,transform shape]
+    \node [shape=circle,draw=gray,fill=gray,label={[xshift=-0.4cm, yshift=-0.5cm]:$\sigma$}] (sig1) at (-0.75,0) {};
+    \node [shape=circle,draw=gray,fill=gray,label={[xshift=0.0cm, yshift=0.0cm]:0}] (01) at (0,-0.75) {};
+    \node [shape=circle,draw=gray,fill=gray,label={[xshift=0.0cm, yshift=0.0cm]:1}] (11) at (0,0.75) {};
+    \node [shape=circle,draw=gray,fill=gray,label={[xshift=0.4cm, yshift=-0.5cm]:$\rho$}] (rho1) at (0.75,0) {};
+\end{scope}
+
+%%% square left
+\begin{scope}[>={latex},
+              every node/.style={},,draw=gray,very thick]
+    \path [-] (sig1) edge node {} (11);
+              every node/.style={},,draw=gray,very thick]
+    \path [-] (11) edge node {} (rho1);
+              every node/.style={},,draw=gray,very thick]
+    \path [-] (rho1) edge node {} (01);
+    \path [-] (01) edge node {} (sig1);
+\end{scope}
+
+\end{tikzpicture}
+\\
+A1 & A2
+\end{tabular}
