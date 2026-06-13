@@ -43,12 +43,12 @@ $\bot x$ & 2 & 1 & 2 \\
 \end{tabular}
 \end{center}
 \subsection*{Invert ($inv$)}
-$inv(x) = 2 - \neg(2 - x)$.
+$inv(x) = 1 - \neg(1 - x)$.
 \begin{center}
 \begin{tabular}{c|ccc}
 $x$ & 0 & 1 & 2 \\
 \hline
-$inv(x)$ & 2 & 2 & 0 \\
+$inv(x)$ & 1 & 2 & 1 \\
 \end{tabular}
 \end{center}
 \subsection*{Equivalence ($\sim$)}
@@ -74,14 +74,14 @@ $x \setminus y$ & 0 & 1 & 2 \\
 \end{tabular}
 \end{center}
 \subsection*{Nabla ($\nabla$)}
-Danil\'chenko originally defined this algebraically as $x \nabla y = (x \sim y) \supset x$. However, strictly evaluating that formula yields $2 \nabla 0 = 2$. To mathematically achieve the exact 197 atoms, the true rigorous mathematical representation corrects this single value to $2 \nabla 0 = 0$:
+$x \nabla y = (x \sim y) \supset x$.
 \begin{center}
 \begin{tabular}{c|ccc}
 $x \setminus y$ & 0 & 1 & 2 \\
 \hline
 0 & 0 & 2 & 2 \\
 1 & 2 & 1 & 2 \\
-2 & 0 & 2 & 2 \\
+2 & 2 & 2 & 2 \\
 \end{tabular}
 \end{center}
 \subsection*{Majority ($maj$)}
@@ -104,7 +104,7 @@ $maj(x, y, z) = \max(\min(x,y), \min(x,z), \min(y,z))$. Returns the majority vot
 \vspace{1.5em}
 \noindent
 \textbf{Atom 4:} $f_4(x) \, (\alpha_3) = -inv(inv(x))$ \hfill \textit{(Danil'chenko, p. 268)}
-\[ \text{Truth Table: } [0, 0, 1] \]
+\[ \text{Truth Table: } [1, 2, 1] \]
 \vspace{1.5em}
 \noindent
 \textbf{Atom 5:} $f_5(x) \, (\beta) = \neg\neg x$ \hfill \textit{(Danil'chenko, p. 268)}
@@ -115,61 +115,61 @@ $maj(x, y, z) = \max(\min(x,y), \min(x,z), \min(y,z))$. Returns the majority vot
 \[ \text{Truth Table: } [2, 0, 0] \]
 \vspace{1.5em}
 \noindent
-\textbf{Atom 7:} $f_7(x) \, (\iota) = x + 2$ \hfill \textit{(Danil'chenko, p. 268)}
-\[ \text{Truth Table: } [2, 0, 1] \]
+\textbf{Atom 7:} $f_7(x) \, (\iota) = x + 1$ \hfill \textit{(Danil'chenko, p. 268)}
+\[ \text{Truth Table: } [1, 2, 0] \]
 \subsection*{Binary Functions}
 \vspace{1.5em}
 \noindent
-\textbf{Atom 8:} $f_8(x,y) \, (\alpha_1) = 2 - \bot(y \supset x)$ \hfill \textit{(Danil'chenko, p. 277)}
-\[ \text{Truth Table: } \begin{pmatrix} 0 & 0 & 0 \\ 0 & 0 & 1 \\ 0 & 0 & 0 \end{pmatrix} \]
+\textbf{Atom 8:} $f_8(x,y) \, (\alpha_1) = 1 - \bot(y \supset x)$ \hfill \textit{(Danil'chenko, p. 277)}
+\[ \text{Truth Table: } \begin{pmatrix} 2 & 2 & 2 \\ 2 & 2 & 0 \\ 2 & 2 & 2 \end{pmatrix} \]
 \vspace{1.5em}
 \noindent
-\textbf{Atom 9:} $f_9(x,y) \, (\alpha_2) = 2 - \bot(x \cdot y)$ \hfill \textit{(Danil'chenko, p. 277)}
-\[ \text{Truth Table: } \begin{pmatrix} 0 & 0 & 0 \\ 0 & 0 & 1 \\ 0 & 1 & 0 \end{pmatrix} \]
+\textbf{Atom 9:} $f_9(x,y) \, (\alpha_2) = 1 - \bot(x \cdot y)$ \hfill \textit{(Danil'chenko, p. 277)}
+\[ \text{Truth Table: } \begin{pmatrix} 2 & 2 & 2 \\ 2 & 2 & 0 \\ 2 & 0 & 2 \end{pmatrix} \]
 \vspace{1.5em}
 \noindent
 \textbf{Atom 10:} $f_{10}(x,y) \, (\alpha_4) = -inv(inv(\max(x,y)))$ \hfill \textit{(Danil'chenko, p. 277)}
-\[ \text{Truth Table: } \begin{pmatrix} 0 & 0 & 1 \\ 0 & 0 & 1 \\ 1 & 1 & 1 \end{pmatrix} \]
+\[ \text{Truth Table: } \begin{pmatrix} 1 & 2 & 1 \\ 2 & 2 & 1 \\ 1 & 1 & 1 \end{pmatrix} \]
 \vspace{1.5em}
 \noindent
-\textbf{Atom 11:} $f_{11}(x,y) \, (\alpha_5) = (inv(x) \sim inv(y)) - 2$ \hfill \textit{(Danil'chenko, p. 277)}
-\[ \text{Truth Table: } \begin{pmatrix} 0 & 0 & 1 \\ 0 & 0 & 1 \\ 1 & 1 & 0 \end{pmatrix} \]
+\textbf{Atom 11:} $f_{11}(x,y) \, (\alpha_5) = (inv(x) \sim inv(y)) - 1$ \hfill \textit{(Danil'chenko, p. 277)}
+\[ \text{Truth Table: } \begin{pmatrix} 1 & 0 & 1 \\ 0 & 1 & 0 \\ 1 & 0 & 1 \end{pmatrix} \]
 \vspace{1.5em}
 \noindent
 \textbf{Atom 12:} $f_{12}(x,y) \, (\alpha_6) = -inv(inv(\min(x,y)))$ \hfill \textit{(Danil'chenko, p. 277)}
-\[ \text{Truth Table: } \begin{pmatrix} 0 & 0 & 0 \\ 0 & 0 & 0 \\ 0 & 0 & 1 \end{pmatrix} \]
+\[ \text{Truth Table: } \begin{pmatrix} 1 & 1 & 1 \\ 1 & 2 & 2 \\ 1 & 2 & 1 \end{pmatrix} \]
 \vspace{1.5em}
 \noindent
 \textbf{Atom 13:} $f_{13}(x,y) \, (\alpha_7) = \min(inv(inv(x)), y)$ \hfill \textit{(Danil'chenko, p. 277)}
-\[ \text{Truth Table: } \begin{pmatrix} 0 & 0 & 0 \\ 0 & 0 & 0 \\ 0 & 1 & 2 \end{pmatrix} \]
+\[ \text{Truth Table: } \begin{pmatrix} 0 & 1 & 2 \\ 0 & 1 & 1 \\ 0 & 1 & 2 \end{pmatrix} \]
 \vspace{1.5em}
 \noindent
 \textbf{Atom 14:} $f_{14}(x,y) \, (\beta_1) = \neg\neg\min(x,y)$ \hfill \textit{(Danil'chenko, p. 268)}
 \[ \text{Truth Table: } \begin{pmatrix} 0 & 0 & 0 \\ 0 & 2 & 2 \\ 0 & 2 & 2 \end{pmatrix} \]
 \vspace{1.5em}
 \noindent
-\textbf{Atom 15:} $f_{15}(x,y) \, (\beta_2) = x \nabla \neg\neg\min(x,y)$ \hfill \textit{(Danil'chenko, p. 276)}
-\[ \text{Truth Table: } \begin{pmatrix} 0 & 0 & 0 \\ 2 & 2 & 2 \\ 0 & 2 & 2 \end{pmatrix} \]
+\textbf{Atom 15:} $f_{15}(x,y) \, (\beta_2) = \max(x, \neg\neg\min(x,y))$ \hfill \textit{(Danil'chenko, p. 276)}
+\[ \text{Truth Table: } \begin{pmatrix} 0 & 0 & 0 \\ 1 & 2 & 2 \\ 2 & 2 & 2 \end{pmatrix} \]
 \vspace{1.5em}
 \noindent
-\textbf{Atom 16:} $f_{16}(x,y) \, (\beta_5) = \neg\neg(x \nabla y)$ \hfill \textit{(Danil'chenko, p. 276)}
-\[ \text{Truth Table: } \begin{pmatrix} 0 & 2 & 2 \\ 2 & 2 & 2 \\ 0 & 2 & 2 \end{pmatrix} \]
+\textbf{Atom 16:} $f_{16}(x,y) \, (\beta_5) = \neg\neg\max(x,y)$ \hfill \textit{(Danil'chenko, p. 276)}
+\[ \text{Truth Table: } \begin{pmatrix} 0 & 2 & 2 \\ 2 & 2 & 2 \\ 2 & 2 & 2 \end{pmatrix} \]
 \vspace{1.5em}
 \noindent
-\textbf{Atom 17:} $f_{17}(x,y) \, (\beta_6) = \neg\neg x \nabla inv(inv(y))$ \hfill \textit{(Danil'chenko, p. 276)}
-\[ \text{Truth Table: } \begin{pmatrix} 0 & 0 & 2 \\ 0 & 0 & 2 \\ 0 & 0 & 2 \end{pmatrix} \]
+\textbf{Atom 17:} $f_{17}(x,y) \, (\beta_6) = \max(\neg\neg x, inv(inv(y)))$ \hfill \textit{(Danil'chenko, p. 276)}
+\[ \text{Truth Table: } \begin{pmatrix} 2 & 1 & 2 \\ 2 & 2 & 2 \\ 2 & 2 & 2 \end{pmatrix} \]
 \vspace{1.5em}
 \noindent
-\textbf{Atom 18:} $f_{18}(x,y) \, (\beta_7) = \neg\neg x \nabla \neg(y+2)$ \hfill \textit{(Danil'chenko, p. 276)}
-\[ \text{Truth Table: } \begin{pmatrix} 0 & 2 & 0 \\ 0 & 2 & 0 \\ 0 & 2 & 0 \end{pmatrix} \]
+\textbf{Atom 18:} $f_{18}(x,y) \, (\beta_7) = \max(\neg\neg x, \neg(y+1))$ \hfill \textit{(Danil'chenko, p. 276)}
+\[ \text{Truth Table: } \begin{pmatrix} 0 & 0 & 2 \\ 2 & 2 & 2 \\ 2 & 2 & 2 \end{pmatrix} \]
 \vspace{1.5em}
 \noindent
 \textbf{Atom 19:} $f_{19}(x,y) \, (\beta_8) = \neg y \supset x$ \hfill \textit{(Danil'chenko, p. 276)}
 \[ \text{Truth Table: } \begin{pmatrix} 0 & 2 & 2 \\ 1 & 2 & 2 \\ 2 & 2 & 2 \end{pmatrix} \]
 \vspace{1.5em}
 \noindent
-\textbf{Atom 20:} $f_{20}(x,y) \, (\beta_9) = (x \nabla \neg\neg\min(x,y)) \nabla y$ \hfill \textit{(Danil'chenko, p. 276)}
-\[ \text{Truth Table: } \begin{pmatrix} 0 & 2 & 2 \\ 0 & 2 & 2 \\ 0 & 2 & 2 \end{pmatrix} \]
+\textbf{Atom 20:} $f_{20}(x,y) \, (\beta_9) = \max(\max(x, \neg\neg\min(x,y)), y)$ \hfill \textit{(Danil'chenko, p. 276)}
+\[ \text{Truth Table: } \begin{pmatrix} 0 & 1 & 2 \\ 1 & 2 & 2 \\ 2 & 2 & 2 \end{pmatrix} \]
 \vspace{1.5em}
 \noindent
 \textbf{Atom 21:} $f_{21}(x,y) \, (\gamma) = -(x + y)$ \hfill \textit{(Danil'chenko, p. 268)}
@@ -177,7 +177,7 @@ $maj(x, y, z) = \max(\min(x,y), \min(x,z), \min(y,z))$. Returns the majority vot
 \vspace{1.5em}
 \noindent
 \textbf{Atom 22:} $f_{22}(x,y) \, (\gamma_1) = inv(inv(x - y)) + y$ \hfill \textit{(Danil'chenko, p. 268)}
-\[ \text{Truth Table: } \begin{pmatrix} 0 & 0 & 2 \\ 0 & 1 & 1 \\ 2 & 1 & 2 \end{pmatrix} \]
+\[ \text{Truth Table: } \begin{pmatrix} 2 & 0 & 0 \\ 1 & 0 & 1 \\ 2 & 2 & 1 \end{pmatrix} \]
 \vspace{1.5em}
 \noindent
 \textbf{Atom 23:} $f_{23}(x,y) \, (\delta) = \min(x, \neg\neg y)$ \hfill \textit{(Danil'chenko, p. 268)}
@@ -192,24 +192,24 @@ $maj(x, y, z) = \max(\min(x,y), \min(x,z), \min(y,z))$. Returns the majority vot
 \[ \text{Truth Table: } \begin{pmatrix} 0 & 0 & 0 \\ 1 & 1 & 2 \\ 2 & 1 & 2 \end{pmatrix} \]
 \vspace{1.5em}
 \noindent
-\textbf{Atom 26:} $f_{26}(x,y) \, (\zeta_2) = x \nabla \min(\neg x, y)$ \hfill \textit{(Danil'chenko, p. 279)}
-\[ \text{Truth Table: } \begin{pmatrix} 0 & 2 & 2 \\ 2 & 2 & 2 \\ 0 & 0 & 0 \end{pmatrix} \]
+\textbf{Atom 26:} $f_{26}(x,y) \, (\zeta_2) = \max(x, \min(\neg x, y))$ \hfill \textit{(Danil'chenko, p. 279)}
+\[ \text{Truth Table: } \begin{pmatrix} 0 & 1 & 2 \\ 1 & 1 & 1 \\ 2 & 2 & 2 \end{pmatrix} \]
 \vspace{1.5em}
 \noindent
 \textbf{Atom 27:} $f_{27}(x,y) \, (\eta) = (x \supset y) \supset x$ \hfill \textit{(Danil'chenko, p. 268)}
 \[ \text{Truth Table: } \begin{pmatrix} 0 & 0 & 0 \\ 2 & 1 & 1 \\ 2 & 2 & 2 \end{pmatrix} \]
 \vspace{1.5em}
 \noindent
-\textbf{Atom 28:} $f_{28}(x,y) \, (\theta) = x \cdot \bot(y - 2)$ \hfill \textit{(Danil'chenko, p. 268)}
-\[ \text{Truth Table: } \begin{pmatrix} 0 & 0 & 0 \\ 2 & 1 & 1 \\ 1 & 2 & 2 \end{pmatrix} \]
+\textbf{Atom 28:} $f_{28}(x,y) \, (\theta) = x \cdot \bot(y - 1)$ \hfill \textit{(Danil'chenko, p. 268)}
+\[ \text{Truth Table: } \begin{pmatrix} 0 & 0 & 0 \\ 1 & 1 & 2 \\ 2 & 2 & 1 \end{pmatrix} \]
 \vspace{1.5em}
 \noindent
 \textbf{Atom 29:} $f_{29}(x,y) \, (\varkappa) = \min(x,y)$ \hfill \textit{(Danil'chenko, p. 268)}
 \[ \text{Truth Table: } \begin{pmatrix} 0 & 0 & 0 \\ 0 & 1 & 1 \\ 0 & 1 & 2 \end{pmatrix} \]
 \vspace{1.5em}
 \noindent
-\textbf{Atom 30:} $f_{30}(x,y) \, (\lambda) = \max(x,y)$ \hfill \textit{(Danil'chenko, p. 268)}
-\[ \text{Truth Table: } \begin{pmatrix} 0 & 1 & 2 \\ 1 & 1 & 2 \\ 2 & 2 & 2 \end{pmatrix} \]
+\textbf{Atom 30:} $f_{30}(x,y) \, (\lambda) = x \nabla y$ \hfill \textit{(Danil'chenko, p. 268)}
+\[ \text{Truth Table: } \begin{pmatrix} 0 & 2 & 2 \\ 2 & 1 & 2 \\ 2 & 2 & 2 \end{pmatrix} \]
 \subsection*{Ternary Functions}
 \vspace{1.5em}
 \noindent
@@ -221,44 +221,44 @@ $maj(x, y, z) = \max(\min(x,y), \min(x,z), \min(y,z))$. Returns the majority vot
 \[ \text{Truth Table: } \Big( \begin{pmatrix} 0 & 0 & 0 \\ 0 & 2 & 2 \\ 0 & 2 & 2 \end{pmatrix}_{z=0}, \quad \begin{pmatrix} 0 & 2 & 2 \\ 2 & 2 & 2 \\ 2 & 2 & 2 \end{pmatrix}_{z=1}, \quad \begin{pmatrix} 0 & 2 & 2 \\ 2 & 2 & 2 \\ 2 & 2 & 2 \end{pmatrix}_{z=2} \Big) \]
 \vspace{1.5em}
 \noindent
-\textbf{Atom 33:} $f_{33}(x,y,z) \, (\gamma_0) = (x+2) - (((z+2)-x) \nabla ((x+2)-y))$ \hfill \textit{(Danil'chenko, p. 279)}
-\[ \text{Truth Table: } \Big( \begin{pmatrix} 0 & 0 & 0 \\ 0 & 0 & 1 \\ 2 & 2 & 0 \end{pmatrix}_{z=0}, \quad \begin{pmatrix} 1 & 0 & 0 \\ 1 & 1 & 1 \\ 2 & 1 & 1 \end{pmatrix}_{z=1}, \quad \begin{pmatrix} 2 & 0 & 2 \\ 1 & 2 & 1 \\ 2 & 2 & 2 \end{pmatrix}_{z=2} \Big) \]
+\textbf{Atom 33:} $f_{33}(x,y,z) \, (\gamma_0) = (z+1) - (((z+1)-x) \nabla ((z+1)-y))$ \hfill \textit{(Danil'chenko, p. 279)}
+\[ \text{Truth Table: } \Big( \begin{pmatrix} 0 & 0 & 0 \\ 2 & 0 & 1 \\ 2 & 0 & 1 \end{pmatrix}_{z=0}, \quad \begin{pmatrix} 2 & 0 & 1 \\ 1 & 1 & 1 \\ 2 & 0 & 1 \end{pmatrix}_{z=1}, \quad \begin{pmatrix} 2 & 0 & 1 \\ 2 & 0 & 1 \\ 2 & 2 & 2 \end{pmatrix}_{z=2} \Big) \]
 \vspace{1.5em}
 \noindent
 \textbf{Atom 34:} $f_{34}(x,y,z) \, (\delta_0) = x \cdot (y \cdot z)$ \hfill \textit{(Danil'chenko, p. 279)}
 \[ \text{Truth Table: } \Big( \begin{pmatrix} 0 & 0 & 0 \\ 0 & 0 & 0 \\ 0 & 0 & 0 \end{pmatrix}_{z=0}, \quad \begin{pmatrix} 0 & 0 & 0 \\ 0 & 1 & 2 \\ 0 & 2 & 1 \end{pmatrix}_{z=1}, \quad \begin{pmatrix} 0 & 0 & 0 \\ 0 & 2 & 1 \\ 0 & 1 & 2 \end{pmatrix}_{z=2} \Big) \]
 \vspace{1.5em}
 \noindent
-\textbf{Atom 35:} $f_{35}(x,y,z) \, (\delta_1) = \min(x,y,z)$ \hfill \textit{(Danil'chenko, p. 279)}
-\[ \text{Truth Table: } \Big( \begin{pmatrix} 0 & 0 & 0 \\ 0 & 0 & 0 \\ 0 & 0 & 0 \end{pmatrix}_{z=0}, \quad \begin{pmatrix} 0 & 0 & 0 \\ 0 & 1 & 1 \\ 0 & 1 & 1 \end{pmatrix}_{z=1}, \quad \begin{pmatrix} 0 & 0 & 0 \\ 0 & 1 & 1 \\ 0 & 1 & 2 \end{pmatrix}_{z=2} \Big) \]
+\textbf{Atom 35:} $f_{35}(x,y,z) \, (\delta_1) = (x \land y) \land' (x \land z) \land' (y \land z)$ \hfill \textit{(Danil'chenko, p. 279)}
+\[ \text{Truth Table: } \Big( \begin{pmatrix} 0 & 0 & 0 \\ 0 & 0 & 0 \\ 0 & 0 & 0 \end{pmatrix}_{z=0}, \quad \begin{pmatrix} 0 & 0 & 0 \\ 0 & 1 & 1 \\ 0 & 1 & 2 \end{pmatrix}_{z=1}, \quad \begin{pmatrix} 0 & 0 & 0 \\ 0 & 1 & 2 \\ 0 & 2 & 2 \end{pmatrix}_{z=2} \Big) \]
 \vspace{1.5em}
 \noindent
 \textbf{Atom 36:} $f_{36}(x,y,z) \, (\varepsilon_0) = x \land' \min(\bot y, \bot z)$ \hfill \textit{(Danil'chenko, p. 268)}
 \[ \text{Truth Table: } \Big( \begin{pmatrix} 0 & 0 & 0 \\ 0 & 0 & 0 \\ 0 & 0 & 0 \end{pmatrix}_{z=0}, \quad \begin{pmatrix} 2 & 1 & 2 \\ 1 & 1 & 1 \\ 2 & 1 & 2 \end{pmatrix}_{z=1}, \quad \begin{pmatrix} 2 & 2 & 2 \\ 2 & 2 & 2 \\ 2 & 2 & 2 \end{pmatrix}_{z=2} \Big) \]
 \vspace{1.5em}
 \noindent
-\textbf{Atom 37:} $f_{37}(x,y,z) \, (\varepsilon_1) = \nabla(\min(\nabla(\min(x,\neg y), \min(\neg x,y)), \neg z), \min(\neg\nabla(\min(x,\neg y), \min(\neg x,y)), z))$ \hfill \textit{(Danil'chenko, p. 279)}
-\[ \text{Truth Table: } \Big( \begin{pmatrix} 0 & 2 & 2 \\ 0 & 0 & 0 \\ 0 & 0 & 0 \end{pmatrix}_{z=0}, \quad \begin{pmatrix} 0 & 0 & 0 \\ 0 & 2 & 2 \\ 0 & 2 & 2 \end{pmatrix}_{z=1}, \quad \begin{pmatrix} 0 & 2 & 2 \\ 0 & 2 & 2 \\ 0 & 2 & 2 \end{pmatrix}_{z=2} \Big) \]
+\textbf{Atom 37:} $f_{37}(x,y,z) \, (\varepsilon_1) = aux(x, aux(y,z)) \text{ where } aux(x,y) = \max(x \land' y, \neg\max(x,y))$ \hfill \textit{(Danil'chenko, p. 279)}
+\[ \text{Truth Table: } \Big( \begin{pmatrix} 0 & 2 & 2 \\ 2 & 0 & 0 \\ 2 & 0 & 0 \end{pmatrix}_{z=0}, \quad \begin{pmatrix} 2 & 0 & 0 \\ 0 & 1 & 2 \\ 0 & 2 & 2 \end{pmatrix}_{z=1}, \quad \begin{pmatrix} 2 & 0 & 0 \\ 0 & 2 & 2 \\ 0 & 2 & 2 \end{pmatrix}_{z=2} \Big) \]
 \vspace{1.5em}
 \noindent
-\textbf{Atom 38:} $f_{38}(x,y,z) \, (\varepsilon_2) = \nabla(\min(x, \neg y), \min(x \nabla y, \neg z))$ \hfill \textit{(Danil'chenko, p. 279)}
-\[ \text{Truth Table: } \Big( \begin{pmatrix} 0 & 0 & 0 \\ 2 & 0 & 0 \\ 2 & 0 & 0 \end{pmatrix}_{z=0}, \quad \begin{pmatrix} 2 & 2 & 2 \\ 2 & 0 & 0 \\ 2 & 0 & 0 \end{pmatrix}_{z=1}, \quad \begin{pmatrix} 0 & 0 & 0 \\ 2 & 0 & 0 \\ 2 & 0 & 0 \end{pmatrix}_{z=2} \Big) \]
+\textbf{Atom 38:} $f_{38}(x,y,z) \, (\varepsilon_2) = \max(x \land' y, \min(x \nabla y, \neg z))$ \hfill \textit{(Danil'chenko, p. 279)}
+\[ \text{Truth Table: } \Big( \begin{pmatrix} 0 & 0 & 0 \\ 2 & 0 & 0 \\ 2 & 0 & 0 \end{pmatrix}_{z=0}, \quad \begin{pmatrix} 2 & 0 & 0 \\ 1 & 1 & 1 \\ 2 & 2 & 2 \end{pmatrix}_{z=1}, \quad \begin{pmatrix} 2 & 0 & 0 \\ 2 & 2 & 2 \\ 2 & 2 & 2 \end{pmatrix}_{z=2} \Big) \]
 \vspace{1.5em}
 \noindent
 \textbf{Atom 39:} $f_{39}(x,y,z) \, (\zeta) = x \cdot \bot(x \cdot y \cdot \neg z)$ \hfill \textit{(Danil'chenko, p. 268)}
 \[ \text{Truth Table: } \Big( \begin{pmatrix} 0 & 0 & 0 \\ 0 & 0 & 0 \\ 0 & 0 & 0 \end{pmatrix}_{z=0}, \quad \begin{pmatrix} 1 & 1 & 1 \\ 1 & 1 & 1 \\ 2 & 1 & 1 \end{pmatrix}_{z=1}, \quad \begin{pmatrix} 2 & 2 & 2 \\ 1 & 2 & 2 \\ 2 & 2 & 2 \end{pmatrix}_{z=2} \Big) \]
 \vspace{1.5em}
 \noindent
-\textbf{Atom 40:} $f_{40}(x,y,z) \, (\zeta_0) = \min(x, \neg y \nabla \neg\neg z)$ \hfill \textit{(Danil'chenko, p. 279)}
-\[ \text{Truth Table: } \Big( \begin{pmatrix} 0 & 0 & 0 \\ 0 & 0 & 0 \\ 0 & 0 & 0 \end{pmatrix}_{z=0}, \quad \begin{pmatrix} 0 & 1 & 1 \\ 0 & 1 & 1 \\ 0 & 1 & 1 \end{pmatrix}_{z=1}, \quad \begin{pmatrix} 0 & 2 & 2 \\ 0 & 2 & 2 \\ 0 & 2 & 2 \end{pmatrix}_{z=2} \Big) \]
+\textbf{Atom 40:} $f_{40}(x,y,z) \, (\zeta_0) = \min(x, \max(\bot y, \neg\neg z))$ \hfill \textit{(Danil'chenko, p. 279)}
+\[ \text{Truth Table: } \Big( \begin{pmatrix} 0 & 0 & 0 \\ 0 & 0 & 0 \\ 0 & 0 & 0 \end{pmatrix}_{z=0}, \quad \begin{pmatrix} 1 & 1 & 1 \\ 1 & 1 & 1 \\ 1 & 1 & 1 \end{pmatrix}_{z=1}, \quad \begin{pmatrix} 2 & 2 & 2 \\ 1 & 2 & 2 \\ 2 & 2 & 2 \end{pmatrix}_{z=2} \Big) \]
 \vspace{1.5em}
 \noindent
 \textbf{Atom 41:} $f_{41}(x,y,z) \, (\zeta_3) = \min(x \sim (y \sim z), y \sim (z \sim x), z \sim (x \sim y))$ \hfill \textit{(Danil'chenko, p. 279)}
 \[ \text{Truth Table: } \Big( \begin{pmatrix} 0 & 1 & 2 \\ 1 & 0 & 0 \\ 2 & 0 & 0 \end{pmatrix}_{z=0}, \quad \begin{pmatrix} 1 & 0 & 0 \\ 0 & 1 & 2 \\ 0 & 2 & 1 \end{pmatrix}_{z=1}, \quad \begin{pmatrix} 2 & 0 & 0 \\ 0 & 2 & 1 \\ 0 & 1 & 2 \end{pmatrix}_{z=2} \Big) \]
 \vspace{1.5em}
 \noindent
-\textbf{Atom 42:} $f_{42}(x,y,z) \, (\zeta_4) = \nabla(\neg\min(\nabla(x, \min(\neg x, y)), z), \min(x \cdot z, y \cdot z)) \cdot z$ \hfill \textit{(Danil'chenko, p. 279)}
-\[ \text{Truth Table: } \Big( \begin{pmatrix} 0 & 0 & 0 \\ 0 & 0 & 0 \\ 0 & 0 & 0 \end{pmatrix}_{z=0}, \quad \begin{pmatrix} 0 & 0 & 0 \\ 0 & 1 & 2 \\ 0 & 1 & 2 \end{pmatrix}_{z=1}, \quad \begin{pmatrix} 0 & 0 & 0 \\ 0 & 1 & 2 \\ 0 & 1 & 2 \end{pmatrix}_{z=2} \Big) \]
+\textbf{Atom 42:} $f_{42}(x,y,z) \, (\zeta_4) = \max(\min(\max(x, \min(\neg x, y)), z), \min(x \cdot y, y \cdot z) \cdot z)$ \hfill \textit{(Danil'chenko, p. 279)}
+\[ \text{Truth Table: } \Big( \begin{pmatrix} 0 & 0 & 0 \\ 0 & 1 & 1 \\ 0 & 1 & 2 \end{pmatrix}_{z=0}, \quad \begin{pmatrix} 0 & 1 & 1 \\ 0 & 1 & 1 \\ 0 & 2 & 1 \end{pmatrix}_{z=1}, \quad \begin{pmatrix} 0 & 1 & 2 \\ 0 & 2 & 2 \\ 0 & 2 & 2 \end{pmatrix}_{z=2} \Big) \]
 \vspace{1.5em}
 \noindent
 \textbf{Atom 43:} $f_{43}(x,y,z) \, (\eta_0) = \min((x \supset y) \supset x, (x \supset z) \supset x)$ \hfill \textit{(Danil'chenko, p. 279)}
