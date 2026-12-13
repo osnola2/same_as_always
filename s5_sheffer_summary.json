@@ -1,0 +1,295 @@
+{
+  "mode": "all26",
+  "relations_checked": 26,
+  "stage1_a1": {
+    "total_cores": 16,
+    "surviving_cores": 2,
+    "cores": [
+      [
+        1,
+        0,
+        0,
+        0
+      ],
+      [
+        1,
+        1,
+        1,
+        0
+      ]
+    ],
+    "seconds": 0.0002
+  },
+  "stage2_a2": {
+    "total_configs": 8192,
+    "surviving_configs": 1902,
+    "by_core": [
+      951,
+      951
+    ],
+    "seconds": 0.7691
+  },
+  "stage3_a3": {
+    "total_7tuples_space": 268435456,
+    "evaluated_7tuples": 7790592,
+    "surviving_7tuples": 5262596,
+    "by_core_7tuples": [
+      2631298,
+      2631298
+    ],
+    "by_f0_7tuples": {
+      "0:falsum": 0,
+      "1:peir": 557332,
+      "2:ncimp": 0,
+      "3:neg1": 558630,
+      "4:nimp": 0,
+      "5:neg2": 558630,
+      "6:xor": 0,
+      "7:shef": 956706,
+      "8:conj": 0,
+      "9:eq": 955590,
+      "10:pr2": 0,
+      "11:imp": 559188,
+      "12:pr1": 0,
+      "13:cimp": 559188,
+      "14:disj": 0,
+      "15:verum": 557332
+    },
+    "a3_preserved_counts": {
+      "R_20": 2464992,
+      "R_21": 13790,
+      "R_22": 15216,
+      "R_23": 121728
+    },
+    "a3_exclusive_7tuple_counts": {
+      "R_20": 2393548,
+      "R_21": 5944,
+      "R_22": 3804,
+      "R_23": 51770
+    },
+    "legacy_box_counts": [
+      0,
+      11482,
+      0,
+      11658
+    ],
+    "seconds": 19.5575
+  },
+  "stage4_a4": {
+    "valid_f7_indices": [
+      1,
+      2,
+      4,
+      7,
+      8,
+      11,
+      13,
+      14
+    ],
+    "valid_f7_names": [
+      "peir",
+      "ncimp",
+      "nimp",
+      "shef",
+      "conj",
+      "imp",
+      "cimp",
+      "disj"
+    ],
+    "total_octuples_space": 4294967296,
+    "total_s5_sheffer_octuples": 42100768,
+    "sheffer_percentage": 0.980235,
+    "by_core_octuples": [
+      21050384,
+      21050384
+    ],
+    "seconds": 0.000532
+  },
+  "verified_samples": [
+    {
+      "indices": [
+        1,
+        0,
+        0,
+        1,
+        1,
+        1,
+        2,
+        1
+      ],
+      "names": [
+        "peir",
+        "falsum",
+        "falsum",
+        "peir",
+        "peir",
+        "peir",
+        "ncimp",
+        "peir"
+      ],
+      "verified_all26": true
+    },
+    {
+      "indices": [
+        1,
+        0,
+        0,
+        1,
+        1,
+        1,
+        4,
+        1
+      ],
+      "names": [
+        "peir",
+        "falsum",
+        "falsum",
+        "peir",
+        "peir",
+        "peir",
+        "nimp",
+        "peir"
+      ],
+      "verified_all26": true
+    },
+    {
+      "indices": [
+        1,
+        0,
+        0,
+        1,
+        1,
+        1,
+        6,
+        1
+      ],
+      "names": [
+        "peir",
+        "falsum",
+        "falsum",
+        "peir",
+        "peir",
+        "peir",
+        "xor",
+        "peir"
+      ],
+      "verified_all26": true
+    },
+    {
+      "indices": [
+        1,
+        0,
+        0,
+        1,
+        1,
+        1,
+        7,
+        1
+      ],
+      "names": [
+        "peir",
+        "falsum",
+        "falsum",
+        "peir",
+        "peir",
+        "peir",
+        "shef",
+        "peir"
+      ],
+      "verified_all26": true
+    },
+    {
+      "indices": [
+        1,
+        0,
+        0,
+        1,
+        1,
+        1,
+        9,
+        1
+      ],
+      "names": [
+        "peir",
+        "falsum",
+        "falsum",
+        "peir",
+        "peir",
+        "peir",
+        "eq",
+        "peir"
+      ],
+      "verified_all26": true
+    },
+    {
+      "indices": [
+        1,
+        0,
+        0,
+        1,
+        1,
+        1,
+        11,
+        1
+      ],
+      "names": [
+        "peir",
+        "falsum",
+        "falsum",
+        "peir",
+        "peir",
+        "peir",
+        "imp",
+        "peir"
+      ],
+      "verified_all26": true
+    },
+    {
+      "indices": [
+        1,
+        0,
+        0,
+        1,
+        1,
+        1,
+        13,
+        1
+      ],
+      "names": [
+        "peir",
+        "falsum",
+        "falsum",
+        "peir",
+        "peir",
+        "peir",
+        "cimp",
+        "peir"
+      ],
+      "verified_all26": true
+    },
+    {
+      "indices": [
+        1,
+        0,
+        0,
+        1,
+        1,
+        2,
+        1,
+        1
+      ],
+      "names": [
+        "peir",
+        "falsum",
+        "falsum",
+        "peir",
+        "peir",
+        "ncimp",
+        "peir",
+        "peir"
+      ],
+      "verified_all26": true
+    }
+  ],
+  "total_seconds": 20.3331
+}

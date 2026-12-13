@@ -145,3 +145,19 @@ def modpro_3(num1: int, num2: int, verbose: bool = False) -> List[int]:
         ),
         min(1, ((7 ^ num1) & (7 ^ num2))),
     ]
+
+
+@cache
+def modpro_4(num1: int, num2: int, verbose: bool = False) -> List[int]:
+    """
+    Computes the modal profile of two propositions in the Hypercube (A_4) domain.
+
+    The Hypercube domain represents a 4-bit boolean space (propositions 0 to 15),
+    which is the minimal S5 algebra realizing the independent profile [1, 1, 1, 1].
+    """
+    return [
+        min(1, num1 & num2),
+        min(1, (num1 & (15 ^ num2))),
+        min(1, ((15 ^ num1) & num2)),
+        min(1, ((15 ^ num1) & (15 ^ num2))),
+    ]

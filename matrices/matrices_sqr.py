@@ -1,4 +1,5 @@
 M_1 = [[1]]
+M_5 = M_1  # Alias matching Ratsa's numbering (R_5 = contingently false)
 
 M_6 = [[0], [2], [3]]
 

@@ -92,5 +92,6 @@ tau2 = [
     verum_2,
 ]
 
-for i, j in enumerate(tau2):
-    print(i, j.__name__)
+if __name__ == "__main__":
+    for i, j in enumerate(tau2):
+        print(i, j.__name__)
