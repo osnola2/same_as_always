@@ -5,18 +5,6 @@
 
 ---
 
-## 0. The Path That Led Here
-
-This note captures a natural chain of questions that unfolded right after completing Paper 1 (`paper_s5_sheffer/`), Paper 2 (`paper_rosenberg_stirling_p3/`), and the Paper 3 roadmap (`PAPER_3_ROADMAP.md`):
-
-1. **Finite S5 Hypercubes & Embeddings (Paper 1):** Drawing the Boolean hypercubes $A_1, A_2, A_3, A_4$ and mapping their S5-algebra embeddings $A_m \hookrightarrow A_n$ revealed that $A_2 \hookrightarrow A_4$ splits into $4$ unbalanced $(1{+}3)$ and $3$ balanced $(2{+}2)$ world partitions—the exact building blocks of Ratsa's $M_{24}^*$ and $M_{25}$.
-2. **Stirling-Partition Duality (Paper 2):** Comparing Ratsa's S5 theorem with Rosenberg's completeness theorem for $P_k$ exposed Stirling numbers of the second kind $S(n, m)$ acting on opposite sides of Stone duality: equivalence clones $\mathcal{E}_k$ on truth values $E_k$ ($B_k - 2$) versus world-coalescing embeddings $A_m \hookrightarrow A_n$ on possible worlds $W_n$.
-3. **Deeper Dive into $S(n, k)$:** Exploring Stirling numbers of the second kind brought up their recurrence, falling-factorial change of basis, matrix inverse with first-kind cycle counts, and an unexpected genuine bosonic appearance in normal-ordering quantum oscillators: $(a^\dagger a)^n = \sum_{k=0}^n S(n,k)(a^\dagger)^k a^k$.
-4. **Pushing $S(n, 2)$ to Infinity ("All $\omega$'s"):** Asking what happens to $S(n, 2) = 2^{n-1} - 1$ at $n = \omega$ and across *all* infinite cardinals $\kappa = \omega_\alpha$ turned $S(\kappa, 2)$ into the Continuum Function $2^\kappa$ (and flattened the entire row $S(\kappa, \lambda) = 2^\kappa$, including $S(\kappa, \kappa) = 2^\kappa$), opening three lenses: infinite Kripke frames $A_\kappa$, generalized Cantor cubes $2^\kappa$, and balanced-only quotients $\mathcal{P}(\kappa)/[\kappa]^{<\kappa}$.
-5. **Symmetries & Bicardinality:** Modding $S(\gamma, 2)$ out by $\mathrm{Sym}(\gamma)$ recalled the notion of **bicardinality** $(|X|, |M \setminus X|)$—the exact $\mathrm{Sym}(M)$-orbit invariant of neo-logicist abstraction principles (Fine, Cook, Walsh) and the $1$-variable Moody profile on $A_\kappa$—collapsing the wild, ZFC-independent $2^{\aleph_\alpha}$ partitions down to a completely ZFC-absolute chain of order type $\omega + \alpha + 1$ (cardinality $\aleph_0 + |\alpha|$).
-
----
-
 ## 1. $S(\kappa, 2)$ for All Infinite Cardinals $\kappa = \omega_\alpha$
 
 Recall that for any finite $n \ge 2$, the number of $2$-block partitions of an $n$-element set is
@@ -123,45 +111,11 @@ If we keep the well-ordering on an infinite ordinal $\alpha$ (e.g. $\omega, \ome
 
 ---
 
-## 5. Bicardinality and $\mathrm{Sym}(\gamma)$-Orbits of $S(\gamma, 2)$
+## 5. Summary Map: Finite $A_4$ vs. Infinite $A_\kappa$
 
-In mathematical logic and the theory of abstraction principles (Kit Fine, Roy Cook, Sean Walsh, Sean Ebels-Duggan), the **bicardinality** of a subset $X \subseteq M$ is the ordered pair of cardinals
-$$\mathrm{bicard}_M(X) \;=\; \bigl(|X|,\; |M \setminus X|\bigr).$$
-Two subsets $X, Y \subseteq M$ are **bicardinally equivalent** ($|X| = |Y|$ and $|M \setminus X| = |M \setminus Y|$) if and only if there is a permutation $\pi \in \mathrm{Sym}(M)$ with $\pi(X) = Y$. Thus bicardinality is the **finest permutation-invariant equivalence relation** on $\mathcal{P}(M)$ (and literally the $1$-variable infinite Moody profile on the S5 hypercube $A_\kappa = \mathcal{P}(\kappa)$).
-
-### Exact Count of $\mathrm{Sym}(\gamma)$-Orbits of $S(\gamma, 2)$ for Arbitrary Ordinals $\gamma$
-Modding out $2$-block partitions $\{A, \gamma \setminus A\} \in S(\gamma, 2)$ by $\mathrm{Sym}(\gamma)$ classifies them precisely by **unordered bicardinality** $\{\mu, |\gamma|\}$ ($1 \le \mu \le |\gamma|$):
-
-1. **Finite ordinal $\gamma = n \ge 2$:**
-   $$\bigl|S(n, 2) / \mathrm{Sym}(n)\bigr| \;=\; \left\lfloor \frac{n}{2} \right\rfloor$$
-   *(e.g., $n = 4$ gives $\lfloor 4/2 \rfloor = 2$ orbits: $\{1, 3\}$ and the balanced $\{2, 2\}$).*
-
-2. **Infinite ordinal $\gamma$ with $|\gamma| = \aleph_\alpha$ ($\alpha \ge 0$ an arbitrary ordinal):**
-   The orbits are uniquely indexed by the smaller block size
-   $$\mu \;\in\; \{1, 2, 3, \dots\} \cup \{\aleph_\beta : \beta \le \alpha\}.$$
-   - **Exact order type** (ordered by $\mu$):
-     $$\omega + \alpha + 1$$
-     *(finite sizes $1, 2, 3, \dots$, then $\aleph_0, \aleph_1, \dots, \aleph_\alpha$, culminating in the single balanced orbit $\{\aleph_\alpha, \aleph_\alpha\}$).*
-   - **Exact cardinality:**
-     $$\bigl|S(\gamma, 2) / \mathrm{Sym}(\gamma)\bigr| \;=\; \aleph_0 + |\alpha| \;=\; \max(\aleph_0, |\alpha|).$$
-   - *(For **ordered** subsets $\mathcal{P}(\gamma)/\mathrm{Sym}(\gamma)$, i.e. full ordered bicardinality $(|X|, |\gamma \setminus X|)$, finite $n$ gives $n+1$ orbits, while infinite $|\gamma| = \aleph_\alpha$ gives two symmetric wings $(\mu, \aleph_\alpha)$ and $(\aleph_\alpha, \mu)$ flanking the single balanced midpoint $(\aleph_\alpha, \aleph_\alpha)$, still of cardinality $\aleph_0 + |\alpha|$.)*
-
-### Striking Contrast: Non-Absolute Raw Count vs. Absolute Symmetry Orbits
-| Quantity on $|\gamma| = \aleph_\alpha$ | Value | ZFC Behavior |
-| :--- | :--- | :--- |
-| Raw $2$-partitions $S(\aleph_\alpha, 2)$ | $2^{\aleph_\alpha}$ | **Independent of ZFC** (Easton's theorem / GCH) |
-| $\mathrm{Sym}$-orbits (unordered bicardinalities) | Order type $\omega + \alpha + 1$, size $\aleph_0 + |\alpha|$ | **100% absolute in ZFC** |
-
-For example, even at the singular cardinal $\aleph_\omega$, there are $2^{\aleph_\omega}$ partitions in $S(\aleph_\omega, 2)$, yet **only countably many** ($\omega \cdot 2 + 1$) $\mathrm{Sym}$-orbits—almost all $2^{\aleph_\omega}$ partitions collapse into the single balanced bicardinality $\{\aleph_\omega, \aleph_\omega\}$.
-
----
-
-## 6. Summary Map: Finite $A_4$ vs. Infinite $A_\kappa$
-
-| Concept | Finite Hypercube $A_4$ ($n = 4$) | Infinite Hypercube $A_\kappa$ ($\kappa = \aleph_\alpha$) |
+| Concept | Finite Hypercube $A_4$ ($n = 4$) | Infinite Hypercube $A_\kappa$ ($\kappa = \omega_\alpha$) |
 | :--- | :--- | :--- |
 | Total $2$-partitions $S(n, 2)$ | $2^3 - 1 = 7$ | $2^\kappa$ (the Continuum Function) |
-| $\mathrm{Sym}$-orbits (unordered bicardinalities) | $\lfloor 4/2 \rfloor = 2$ | Order type $\omega + \alpha + 1$, size $\aleph_0 + |\alpha|$ (ZFC-absolute) |
 | Topological space | Discrete $7$-point set | Generalized Cantor cube $2^\kappa \setminus \{\mathbf{1}\}$ |
 | Unbalanced splits | $4$ splits of shape $(1{+}3)$ | $\kappa^{<\kappa}$ splits of shape $(\mu + \kappa)$, $\mu < \kappa$ |
 | Balanced splits | $3$ splits of shape $(2{+}2)$ (Ratsa's $M_{24}^*, M_{25}$) | $2^\kappa$ splits of shape $(\kappa + \kappa)$ |
