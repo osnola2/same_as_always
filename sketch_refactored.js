@@ -43343,7 +43343,7 @@ const RELATION_METADATA = {
   13: { name: "R13", desc: "Dual strict implication (XOR/Contingent)", formula: "□(¬p ↔ □q) ∨ □(p ↔ ♢q)", domain: 2 },
   14: { name: "R14", desc: "Contingently True equivalence", formula: "□(▽⁺p ↔ ▽⁺q)", domain: 2 },
   15: { name: "R15", desc: "Rigid-to-Rigid equivalence", formula: "△p ↔ △q", domain: 2 },
-  16: { name: "R16", desc: "Contingency equivalence", formula: "(p ↔ q) ∨ (▽p ↔ ▽q)", domain: 2 },
+  16: { name: "R16", desc: "Contingency equivalence", formula: "□(p ↔ q) ∨ (▽p ∧ ▽q)", domain: 2 },
   17: { name: "R17", desc: "At least one Rigid element", formula: "△p ∨ △q", domain: 2 },
   18: { name: "R18", desc: "Rigid-bounded intersection", formula: "△p ∧ △r ∧ ((p ↔ r) ∨ △q)", domain: 2 },
   19: { name: "R19", desc: "Rigid-bounded contingency", formula: "△p ∧ △r ∧ ((p ↔ r) ∨ ▽q)", domain: 2 },
@@ -44154,12 +44154,12 @@ const RELATION_DEFS = {
   13: "Dual strict implication (XOR/Contingent relation).",
   14: "Contingently True equivalence: □(▽⁺p ↔ ▽⁺q).",
   15: "Rigid-to-Rigid equivalence: △p ↔ △q.",
-  16: "Contingency equivalence: (p ↔ q) ∨ (▽p ↔ ▽q).",
+  16: "Contingency equivalence: □(p ↔ q) ∨ (▽p ∧ ▽q).",
   17: "At least one Rigid element: △p ∨ △q.",
   18: "Rigid-bounded intersection constraint.",
   19: "Rigid-bounded contingency constraint.",
   20: "Contains all non-rigid elements on A3: {0, ρ, μ, ν, σ, 1}.",
-  21: "R21 requires satisfying pairs (columns) from: {⟨0,0⟩, ⟨ρ,σ⟩, ⟨μ,σ⟩, ⟨ε,ρ⟩, ⟨ω,ρ⟩, ⟨ν,ρ⟩, ⟨σ,1⟩, ⟨1,1⟩}.",
+  21: "R21 requires satisfying pairs (columns) from: {⟨0,0⟩, ⟨ρ,σ⟩, ⟨μ,σ⟩, ⟨ε,σ⟩, ⟨ω,ρ⟩, ⟨ν,ρ⟩, ⟨σ,ρ⟩, ⟨1,1⟩}.",
   22: "R22 requires complementary pairs (columns) from: {⟨0,0⟩, ⟨ρ,ρ⟩, ⟨μ,ν⟩, ⟨ε,ω⟩, ⟨ω,ε⟩, ⟨ν,μ⟩, ⟨σ,σ⟩, ⟨1,1⟩}.",
   23: "R23 requires dual complementary pairs (columns) from: {⟨0,0⟩, ⟨ρ,σ⟩, ⟨μ,ω⟩, ⟨ε,ν⟩, ⟨ω,μ⟩, ⟨ν,ε⟩, ⟨σ,ρ⟩, ⟨1,1⟩}."
 };

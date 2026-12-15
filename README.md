@@ -1,86 +1,55 @@
-# Modal Functions & Sheffer Generator
+# S5 Modal Functions, Stratified Sheffer Solver & Interactive Visualizer
 
-## Project Overview
-This project is a high-performance computational solver designed to search for **Sheffer functions** (functionally complete primitives) for specific modal or many-valued logics. A Sheffer function is a single logical connective (analogous to NAND or NOR in classical boolean logic) that can generate all other functions in the logic through functional composition.
+## Overview
+This repository hosts the algebraic solvers, research notes, interactive p5.js polymorphism visualizer, and arXiv manuscript (`paper_s5_sheffer/`) for **binary Sheffer functions in propositional modal logic S5** via **Moody truth-function octuples**.
 
-The solver operates across three structural domains—**Line (ln)**, **Square (sqr)**, and **Cube**—and tests candidate functions against maximal pre-complete classes (clones) using Post's and Rosenberg's functional completeness criteria.
-
----
-
-## 3-Phase Optimization Plan Implementation
-
-We have successfully completed all three phases of our codebase modernization and organization plan. The refactored codebase is **100% mathematically identical** in output to the legacy code, while running **44.4% faster** and adhering to modern software design patterns.
-
-### Phase 1: Code Cleanup & Performance (Completed)
-- **Nested Conditional Flattening**: Replaced 15-level deeply nested `if not` conditional branches in `sheffer_generator.py` with clean generator expressions using `not any(check_pol(modfun, k) for k in K_i)`.
-- **Memory Optimization**: Replaced the massive in-memory candidate arrays with a lazy, memory-efficient generator using `itertools.product`.
-- **Dynamic Routing Consolidation**: Consolidated repetitive conditional chains in `modal_functions.py` into a single higher-order function `create_rmodfun`. It resolves modal profiles using a fast hash map (`PROFILE_MAP`) in $O(1)$ constant time.
-- **Script Guarding**: Wrapped all entry point solver loops under `if __name__ == "__main__":` blocks to avoid automatic execution when imported.
-
-### Phase 2: Documentation & Type Hinting (Completed)
-- **PEP 257 Docstrings**: Added clear docstrings to all functions (e.g. `check_pol`, `modpro_x`, `create_rmodfun`), documenting their mathematical and logic roles.
-- **Inline Explanations**: Included inline comments detailing the bitwise masks, overlap operators, and universal algebra principles (polymorphisms and counter-polymorphisms).
-- **Strict Typing**: Integrated comprehensive type hinting (`Callable`, `List`, `Tuple`, `Iterator`, etc.) to enhance editor autocomplete, documentation, and static type check validation.
-
-### Phase 3: Project Reorganization (Completed)
-- **Package Encapsulation**: Restructured coordinate-specific logic into clean sub-packages:
-  - `/matrices`: Holds relation matrices representing maximal clones (`matrices_ln.py`, `matrices_sqr.py`, `matrices_cube.py`).
-  - `/basic_functions`: Houses core boolean building blocks (`basic_functions_ln.py`, `basic_functions_sqr.py`, `basic_functions_cube.py`).
-- **Rename Tracking**: Used `git mv` to transition files into sub-packages, ensuring that file rename histories are fully preserved in Git logs.
+Using profile-weight stratification across the finite S5 algebra chain $A_1 \subset A_2 \subset A_3 \subset A_4$, [sheffer_generator.py](sheffer_generator.py) exhaustively enumerates all **$2^{32} = 4{,}294{,}967{,}296$** binary S5 operations against Ratsa's 26 maximal clones ($R_0$–$R_{25}$) in **~20 seconds** on standard hardware.
 
 ---
 
-## Verified Directory Structure
+## Headline Verified Results
 
-The restructured, clean workspace layout is organized as follows:
+| Stratification Stage | Search Space | Surviving Configurations | Runtime |
+| :--- | ---: | ---: | ---: |
+| **Stage 1 ($A_1$, Line)** — Post's 5 clones ($R_0$–$R_4$) | $16$ Boolean cores | **$2$** ($\downarrow$ NOR, $\uparrow$ NAND) | `< 0.001 s` |
+| **Stage 2 ($A_2$, Square)** — Ratsa's 15 clones ($R_5$–$R_{19}$) | $8{,}192$ configs | **$1{,}902$** ($951$ each) | `0.77 s` |
+| **Stage 3 ($A_3$, Cube)** — Ratsa's 4 clones ($R_{20}$–$R_{23}$) | $268{,}435{,}456$ 7-tuples | **$5{,}262{,}596$** ($2{,}631{,}298$ each) | `19.56 s` |
+| **Stage 4 ($A_4$, 4-Cube)** — Ratsa's 2 clones ($R_{24}^*, R_{25}$) | $4{,}294{,}967{,}296$ octuples | **$42{,}100{,}768$** ($0.980235\%$) | `< 0.001 s` |
 
+- **Exact Global Binary S5 Sheffer Count:** **$42{,}100{,}768$** out of $2^{32}$ ($21{,}050{,}384$ NOR-core + $21{,}050{,}384$ NAND-core).
+- **Two-Step Arity Refinement of Theorem 8:** For *binary* ($k = 2$) S5 functions, Ratsa's 26 clones (and Theorem 8's 19-class all-arity Sheffer criterion) collapse strictly to **15 irredundant relations** (dropping $\Pi_7, \Pi_8, \Pi_9, \Pi_{24}^*$); all 4 break free at arity **$k = 3$**, where Theorem 8 stabilizes completely (see [HYPOTHESIS_2_ARITY_HIERARCHY.md](HYPOTHESIS_2_ARITY_HIERARCHY.md)).
+- **Legacy Cross-Check:** Reproduces the original partial-box counts (`[0, 11482, 0, 11658]` for `f0 in 0..3`) with 100% exact fidelity.
+
+---
+
+## Quick Start
+
+```powershell
+# Run the full 4-stage 26-relation global sweep (all 2^32 binary S5 functions, ~20s):
+python sheffer_generator.py
+
+# Verify 100% equivalence between all 26 clones and the 15-relation minimal binary core:
+python sheffer_generator.py --compare-core15 --save-json s5_sheffer_summary.json
 ```
+
+To launch the interactive bipartite-graph & polymorphism visualizer, open `p5_function_representations/index.html` in a browser (via a local static server).
+
+---
+
+## Key Repository Components
+
+```text
 Modal_Functions/
-│   modal_atoms.py           # Atomic bitmask representation and vertex formatting
-│   modal_functions.py       # Higher-order modal function generators and PROFILE_MAP
-│   modal_profiles_v_2.py    # Caching modal profile computation functions
-│   pol_check.py             # Algebra polymorphism verification engines
-│   sheffer_generator.py     # Main high-performance computational solver entry point
-│   README.md                # Project documentation
-│
-├───basic_functions/         # Package for basic logical connective builders
-│   │   basic_functions_cube.py
-│   │   basic_functions_ln.py
-│   │   basic_functions_sqr.py
-│   │   __init__.py
-│
-├───matrices/                # Package for maximal clone relation matrices
-│   │   matrices_cube.py
-│   │   matrices_sqr.py
-│   │   matrices_ln.py
-│   │   __init__.py
-│
-└───legacy_past/             # Timestamped original legacy file backup archive
-        modal_functions_2026-06-01.py
-        sheffer_generator_2026-06-01.py
+├── sheffer_generator.py              # 4-stage profile-weight stratified solver (all 26 clones)
+├── modal_functions.py                # Moody octuple generators (rmodfun_1..rmodfun_4)
+├── modal_profiles_v_2.py             # Cached modal profile evaluators (modpro_1..modpro_4)
+├── pol_check.py                      # Universal-algebra polymorphism verifier
+├── s5_sheffer_summary.json           # Verified global enumeration summary
+├── S5_SHEFFER_HYPOTHESES.md          # Research hypotheses & verified resolutions
+├── HYPOTHESIS_2_ARITY_HIERARCHY.md   # Exact arity hierarchy (k=2: 15 -> k>=3: 19)
+├── basic_functions/                  # Bitwise Boolean connectives on A_1..A_4 (tau1..tau4)
+├── matrices/                         # Ratsa's 26 relation matrices on A_1..A_4 (K_1..K_4)
+├── p5_function_representations/      # Interactive p5.js + Web Audio polymorphism explorer
+├── paper_s5_sheffer/                 # arXiv LaTeX manuscript, bibliography, and vector figures
+└── legacy_past/                      # Archived pre-refactoring solver scripts
 ```
-
----
-
-## Verification & Benchmarks
-
-Verification tests were run at each phase using a comprehensive side-by-side verification script. The final modularized layout was verified on all four coordinates with the following results:
-
-### Correctness Verification
-* All Sheffer function outputs generated by both the legacy and the refactored solvers are **100% identical** character-for-character.
-* **Coordinate 0**: 0 functions found.
-* **Coordinate 1**: 11,482 functions found.
-* **Coordinate 2**: 0 functions found.
-* **Coordinate 3**: 11,658 functions found.
-
-### Performance Benchmark
-* **OLD (Legacy) Code Execution Time**: **61.09 seconds**
-* **NEW (Refactored) Code Execution Time**: **33.98 seconds**
-* **Speedup**: The refactored version runs **44.4% faster** than the original code.
-
----
-
-## Version Control
-This repository is managed with Git. Every phase of our refactoring process has been committed to the repository history, leaving the repository completely clean:
-- **`master` branch**: Reflects the fully optimized, documented, and modularized project.
-- **`legacy_past` folder**: Contains read-only backup files for absolute reference.
