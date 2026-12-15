@@ -1,7 +1,7 @@
 # S5 Modal Functions, Stratified Sheffer Solver & Interactive Visualizer
 
 ## Overview
-This repository hosts the algebraic solvers, research notes, interactive p5.js polymorphism visualizer, and arXiv manuscript (`paper_s5_sheffer/`) for **binary Sheffer functions in propositional modal logic S5** via **Moody truth-function octuples**.
+This repository hosts the algebraic solvers, research notes, interactive p5.js polymorphism visualizers, and two companion arXiv manuscripts (`paper_s5_sheffer/` and `paper_rosenberg_stirling_p3/`) investigating **binary Sheffer functions and arity-stratified completeness criteria** in **modal logic S5** and **three-valued logic $P_3$**.
 
 Using profile-weight stratification across the finite S5 algebra chain $A_1 \subset A_2 \subset A_3 \subset A_4$, [sheffer_generator.py](sheffer_generator.py) exhaustively enumerates all **$2^{32} = 4{,}294{,}967{,}296$** binary S5 operations against Ratsa's 26 maximal clones ($R_0$–$R_{25}$) in **~20 seconds** on standard hardware.
 
@@ -19,6 +19,7 @@ Using profile-weight stratification across the finite S5 algebra chain $A_1 \sub
 - **Exact Global Binary S5 Sheffer Count:** **$42{,}100{,}768$** out of $2^{32}$ ($21{,}050{,}384$ NOR-core + $21{,}050{,}384$ NAND-core).
 - **Two-Step Arity Refinement of Theorem 8:** For *binary* ($k = 2$) S5 functions, Ratsa's 26 clones (and Theorem 8's 19-class all-arity Sheffer criterion) collapse strictly to **15 irredundant relations** (dropping $\Pi_7, \Pi_8, \Pi_9, \Pi_{24}^*$); all 4 break free at arity **$k = 3$**, where Theorem 8 stabilizes completely (see [HYPOTHESIS_2_ARITY_HIERARCHY.md](HYPOTHESIS_2_ARITY_HIERARCHY.md)).
 - **Legacy Cross-Check:** Reproduces the original partial-box counts (`[0, 11482, 0, 11658]` for `f0 in 0..3`) with 100% exact fidelity.
+- **Companion $P_3$ / Rosenberg Census (`paper_rosenberg_stirling_p3/`):** Exhaustively auditing all $3^9 = 19{,}683$ binary operations on $E_3$ against all **18** Rosenberg–Jablonskii maximal clones yields exactly **$3{,}774$** binary Sheffer functions ($19.1739\%$, including **$90$** of $729$ commutative ones) and confirms **zero binary arity gap** ($|I_2| = |I_\infty| = 10$ across Rousseau's core), in sharp contrast to S5's $19 \to 15$ binary collapse.
 
 ---
 
@@ -49,7 +50,9 @@ Modal_Functions/
 ├── HYPOTHESIS_2_ARITY_HIERARCHY.md   # Exact arity hierarchy (k=2: 15 -> k>=3: 19)
 ├── basic_functions/                  # Bitwise Boolean connectives on A_1..A_4 (tau1..tau4)
 ├── matrices/                         # Ratsa's 26 relation matrices on A_1..A_4 (K_1..K_4)
-├── p5_function_representations/      # Interactive p5.js + Web Audio polymorphism explorer
-├── paper_s5_sheffer/                 # arXiv LaTeX manuscript, bibliography, and vector figures
+├── p5_function_representations/      # Interactive S5 p5.js + Web Audio polymorphism explorer
+├── luk3_visualization/               # Interactive P_3 / L_3 K_{3,3} bipartite-graph explorer
+├── paper_s5_sheffer/                 # Paper 1: S5 Sheffer enumeration & arity collapse (14 pp.)
+├── paper_rosenberg_stirling_p3/      # Paper 2: Stirling duality, Rosenberg/P_3 vs. S5 (8 pp.)
 └── legacy_past/                      # Archived pre-refactoring solver scripts
 ```

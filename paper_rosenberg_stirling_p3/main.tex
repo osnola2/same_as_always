@@ -1,0 +1,323 @@
+\documentclass[11pt,a4paper]{article}
+
+\usepackage[utf8]{inputenc}
+\usepackage[T1]{fontenc}
+\usepackage{lmodern}
+\usepackage[margin=1in]{geometry}
+\usepackage{amsmath,amssymb,amsthm}
+\usepackage{booktabs}
+\usepackage{array}
+\usepackage{graphicx}
+\usepackage{xcolor}
+\usepackage{tikz}
+\usetikzlibrary{arrows.meta,positioning,shapes.geometric}
+\usepackage[colorlinks=true,linkcolor=blue!60!black,citecolor=teal!70!black,urlcolor=blue!70!black]{hyperref}
+
+\theoremstyle{plain}
+\newtheorem{theorem}{Theorem}[section]
+\newtheorem{proposition}[theorem]{Proposition}
+\newtheorem{lemma}[theorem]{Lemma}
+\newtheorem{corollary}[theorem]{Corollary}
+
+\theoremstyle{definition}
+\newtheorem{definition}[theorem]{Definition}
+
+\theoremstyle{remark}
+\newtheorem{remark}[theorem]{Remark}
+
+\newcommand{\Pol}{\mathrm{Pol}}
+\newcommand{\Shef}{\mathrm{Sheffer}}
+\newcommand{\Stirl}[2]{\left\{\genfrac{}{}{0pt}{}{#1}{#2}\right\}}
+
+\title{\textbf{Stirling Partitions, Rosenberg's Maximal Clones, and Why Binary Sheffer Criteria Collapse in S5 but Not in \texorpdfstring{$P_3$}{P3}}}
+
+\author{Pedro Falc\~{a}o\thanks{Email: \texttt{pedroalonsofalcao@gmail.com}. Companion codebase and visualizers: \url{https://github.com/osnola2/same_as_always}.}}
+
+\date{\today}
+
+\begin{document}
+
+\maketitle
+
+\begin{abstract}
+We investigate the combinatorial and algebraic relationship between Rosenberg's functional completeness theorem for finite $k$-valued logics $P_k$ and Ratsa's completeness criterion for propositional modal logic S5, focusing on single-function Sheffer criteria by arity.
+First, we highlight a \emph{Stirling-partition duality}: Stirling numbers of the second kind $S(n, m)$ simultaneously count the equivalence-relation maximal clones $\mathcal{E}_k$ in Rosenberg's theorem ($|\mathcal{E}_k| = \sum_{m=2}^{k-1} S(k, m) = B_k - 2$) on the truth-value set $E_k$ and, via finite Stone duality, the injective S5-algebra embeddings $A_m \hookrightarrow A_n$ (world-coalescing partitions) on the possible-worlds set $W_n$.
+Second, we present an exhaustive computational census of all $3^9 = 19{,}683$ binary operations on $E_3$ against all \textbf{18} Rosenberg--Jablonskii maximal clones (explicitly including the ternary S\l{}upecki relation $B_3$): exactly $3{,}774$ binary operations ($19.1739\%$) are Sheffer ($90$ of $729$ commutative ones, including Webb's function), and all \textbf{10} classes of Rousseau's single-function Sheffer criterion already admit exclusive binary polymorphisms ($1{,}339$ per singleton, $438$ per doubleton, $32$ per equivalence, and $12$ for the $3$-cycle), proving that $P_3$ has \emph{no} binary-to-ternary Sheffer arity gap ($|I_2| = |I_\infty| = 10$).
+We contrast this sharply with propositional S5, where our companion study established a genuine binary collapse ($|I_2| = 15 < 19 = |I_\infty|$), and explain the mechanism: whereas binary operations in $P_3$ are unconstrained across $E_3^2$, S5 operations must commute with every Stirling-counted world-coalescing embedding $A_m \hookrightarrow A_n$, coupling input pairs into shared modal profiles until arity $k=3$.
+Finally, we clarify the distinction between pure \L{}ukasiewicz logic \L{}$_3$ (trapped inside $M_5 = \{0, 2\}$) and S\l{}upecki-complete \L{}$_3 + \{1\}$, and extend our colored bipartite-graph and polymorphism explorer from S5 to $P_3$.
+\end{abstract}
+
+\noindent\textbf{Keywords:} Clone theory $\cdot$ Rosenberg's theorem $\cdot$ Rousseau's theorem $\cdot$ Stirling numbers $\cdot$ Three-valued logic $P_3$ $\cdot$ Modal logic S5 $\cdot$ Sheffer functions.
+
+% ============================================================================
+\section{Introduction}
+\label{sec:intro}
+% ============================================================================
+
+Functional completeness in finite-valued and modal logics is governed by maximal pre-complete clones, characterized classically as polymorphism algebras $\Pol(R)$ of finite relations~\cite{lau2006}.
+Three landmark theorems anchor this landscape:
+\begin{enumerate}
+  \item \textbf{Post (1941)~\cite{post1941}} for classical two-valued logic $P_2$: $5$ maximal clones, collapsing to $3$ for single Sheffer functions.
+  \item \textbf{Jablonskii (1958)~\cite{jablonskii1958} and Rosenberg (1965, 1970)~\cite{rosenberg1965,rosenberg1970}} for arbitrary $k$-valued logics $P_k$ ($k \ge 2$): $6$ structural families of maximal clones ($18$ clones for $P_3$), which \textbf{Rousseau (1967)~\cite{rousseau1967}} collapsed to just $3$ families ($10$ clones for $P_3$) for single Sheffer functions.
+  \item \textbf{Ratsa (1983)~\cite{ratsa1983}} for propositional modal logic S5: $26$ maximal clones across the finite Boolean hypercubes $A_1, A_2, A_3, A_4$, collapsing to $19$ classes for arbitrary-arity Sheffer functions (Theorem~8).
+\end{enumerate}
+
+In our companion paper~\cite{falcao2026s5}, we showed via Moody octuple stratification that Ratsa's $19$-class Sheffer criterion collapses \emph{further} when restricted to binary operations ($k=2$): only \textbf{15} of the $19$ classes are necessary at $k=2$ (dropping $\Pi_7, \Pi_8, \Pi_9$, and the complement-closed $\Pi_{24}^*$), while all $4$ break free simultaneously at ternary arity $k=3$.
+
+This observation immediately raises a comparative structural question:
+\begin{quote}
+\emph{Does a similar binary-to-ternary Sheffer collapse occur in three-valued logic $P_3$ under Rosenberg's and Rousseau's theorems, and what combinatorial mechanism accounts for the difference between $P_3$ and S5?}
+\end{quote}
+
+In this paper, we answer both halves of this question.
+First, we isolate the role of \textbf{Stirling numbers of the second kind} $S(n, m)$ across both theories: on the truth-value side ($P_k$), $S(k, m)$ enumerates Rosenberg's equivalence clones $\mathcal{E}_k$; on the possible-worlds side (S5), $S(n, m)$ enumerates injective S5-algebra embeddings $A_m \hookrightarrow A_n$ via finite Stone duality (Section~\ref{sec:stirling}).
+Second, we carry out an exact census of all $3^9 = 19{,}683$ binary operations in $P_3$ against all $18$ Rosenberg--Jablonskii clones (Section~\ref{sec:p3_census}), proving that \textbf{all $10$ classes of Rousseau's criterion already possess exclusive binary witnesses}---so $P_3$ has zero binary arity gap ($|I_2| = |I_\infty| = 10$).
+Third, we explain structurally why S5 exhibits a four-class binary collapse ($15 \to 19$) whereas $P_3$ does not (Section~\ref{sec:why_collapse}), and finally connect our analysis to three-valued \L{}ukasiewicz logic \L{}$_3$ and our interactive $3 \times 3$ bipartite-graph explorer (Section~\ref{sec:luk3_vis}).
+
+% ============================================================================
+\section{Stirling Numbers and Stone Duality Between \texorpdfstring{$P_k$}{Pk} and S5}
+\label{sec:stirling}
+% ============================================================================
+
+Recall that the \emph{Stirling number of the second kind} $S(n, m) = \Stirl{n}{m}$ counts the number of ways to partition an $n$-element set into $m$ non-empty unlabeled blocks---equivalently, the number of equivalence relations with exactly $m$ equivalence classes on an $n$-element set.
+Their row sum $B_n = \sum_{m=1}^n S(n, m)$ is the $n$-th \emph{Bell number}.
+For small $n$:
+\[
+  S(2,1) = 1,\quad S(3,2) = 3,\quad S(4,2) = 7,\quad S(4,3) = 6,
+  \qquad B_2 = 2,\; B_3 = 5,\; B_4 = 15.
+\]
+
+\subsection{Rosenberg's Six Families on \texorpdfstring{$E_k$}{Ek}}
+
+Let $E_k = \{0, 1, \dots, k-1\}$ ($k \ge 2$). Rosenberg's theorem~\cite{rosenberg1965,rosenberg1970} proves that a set $F \subseteq P_k$ is functionally complete if and only if $F \not\subseteq \Pol(R)$ for every relation $R$ belonging to six families:
+\begin{enumerate}
+  \item \textbf{Bounded partial orders ($\mathcal{M}$):} partial orders on $E_k$ having a least and a greatest element.
+  \item \textbf{Prime-order permutations ($\mathcal{S}$):} graphs of permutations $\pi \in S_k$ decomposing into disjoint cycles of the same prime length $p$.
+  \item \textbf{Affine relations ($\mathcal{L}$):} when $k = p^m$ is a prime power, the quaternary relation $x - y + z = w$ of an elementary abelian $p$-group $(E_k, +)$.
+  \item \textbf{Non-trivial equivalence relations ($\mathcal{E}$):} partitions of $E_k$ into $m$ blocks with $2 \le m \le k-1$.
+  \item \textbf{Central relations ($\mathcal{C}$):} totally reflexive, totally symmetric $h$-ary relations ($1 \le h < k$) with a non-empty proper center $C \subsetneq E_k$; at $h = 1$, these are the $2^k - 2$ proper non-empty subsets of $E_k$ ($\mathcal{C}_1$).
+  \item \textbf{$h$-regular relations ($\mathcal{B}$):} S\l{}upecki-type relations determined by families of $h$-block equivalence relations ($3 \le h \le k$).
+\end{enumerate}
+
+For a \emph{single} $r$-ary operation $f \in P_k$ ($r \ge 2$), Rousseau's theorem~\cite{rousseau1967} eliminates three full families ($\mathcal{M}, \mathcal{L}, \mathcal{B}$) and all higher-arity central relations ($\mathcal{C}_{h \ge 2}$): $f$ is Sheffer iff $f$ preserves no relation in $\mathcal{C}_1 \cup \mathcal{E} \cup \mathcal{S}$ (no proper subalgebra, no non-trivial congruence, and no prime-order automorphism).
+
+\subsection{Stirling-Partition Duality}
+
+\begin{proposition}[Stirling-Partition Duality Between $P_k$ and S5]
+\label{prop:stirling_duality}
+Stirling numbers of the second kind govern partition structures on opposite sides of Stone duality in $P_k$ and propositional S5:
+\begin{enumerate}
+  \item \textbf{Truth-value side ($P_k$, Rosenberg's $\mathcal{E}_k$):} The number of equivalence-relation maximal clones in $P_k$ is exactly
+  \[
+    |\mathcal{E}_k| \;=\; \sum_{m=2}^{k-1} S(k, m) \;=\; B_k - 2
+  \]
+  ($0$ for $P_2$, $3$ for $P_3$, $13$ for $P_4$, $50$ for $P_5$).
+  \item \textbf{Possible-worlds side (S5, finite Stone duality):} Let $A_n = (\mathcal{P}(W_n), \land, \neg, \square)$ be the $n$-world S5 algebra. For every $1 \le m \le n$, injective S5-algebra homomorphisms (subalgebra embeddings) $A_m \hookrightarrow A_n$ (up to automorphism of $A_m$) correspond bijectively to equivalence relations on $W_n$ with $m$ blocks, and are therefore counted by $S(n, m)$:
+  \begin{align*}
+    \#(A_1 \hookrightarrow A_2) &= S(2,1) = 1, & \#(A_2 \hookrightarrow A_3) &= S(3,2) = 3,\\
+    \#(A_3 \hookrightarrow A_4) &= S(4,3) = 6, & \#(A_2 \hookrightarrow A_4) &= S(4,2) = 7.
+  \end{align*}
+\end{enumerate}
+\end{proposition}
+
+\begin{proof}
+(1) Every equivalence relation on $E_k$ is uniquely determined by its partition into $m$ non-empty blocks ($1 \le m \le k$); excluding the trivial $1$-block full relation ($S(k,1)=1$) and the $k$-block equality relation ($S(k,k)=1$) leaves $\sum_{m=2}^{k-1} S(k,m) = B_k - 2$ maximal clones of type $\mathcal{E}$.
+
+(2) Under finite Stone duality between finite sets and finite Boolean algebras, injective Boolean homomorphisms $\phi : \mathcal{P}(W_m) \hookrightarrow \mathcal{P}(W_n)$ correspond bijectively to surjections $\pi : W_n \twoheadrightarrow W_m$ via $\phi(S) = \pi^{-1}(S)$.
+Because $\pi$ is surjective, $\pi^{-1}(W_m) = W_n$ and $\pi^{-1}(S) = W_n \iff S = W_m$, so $\phi$ automatically preserves $\square$ as well.
+Identifying two embeddings with the same image subalgebra $\phi(A_m) \subseteq A_n$ identifies surjections that induce the same kernel partition on $W_n$ into $m$ non-empty blocks, whose count is precisely $S(n, m)$.
+\end{proof}
+
+\begin{figure}[htb]
+\centering
+\resizebox{\textwidth}{!}{%
+\begin{tikzpicture}[
+  box/.style={rectangle, rounded corners=4pt, draw=blue!55!black, fill=blue!6, thick, text width=5.6cm, minimum height=2.2cm, align=left, font=\footnotesize, inner sep=7pt},
+  rbox/.style={rectangle, rounded corners=4pt, draw=teal!65!black, fill=teal!6, thick, text width=5.6cm, minimum height=2.2cm, align=left, font=\footnotesize, inner sep=7pt},
+  mid/.style={ellipse, draw=orange!80!black, fill=orange!14, thick, minimum width=2.8cm, minimum height=1.35cm, align=center, font=\footnotesize\bfseries},
+  arr/.style={{Stealth[length=2.3mm]}-{Stealth[length=2.3mm]}, thick, draw=black!75}
+]
+  \node[box] (left) {
+    \textbf{Many-Valued Side ($P_k$, Rosenberg)}\\[3pt]
+    $\bullet$ Domain: truth values $E_k$\\
+    $\bullet$ $m$-block partition $\theta$ on $E_k$\\
+    $\quad\Longrightarrow$ maximal clone $\Pol(\theta) \in \mathcal{E}_k$\\
+    $\bullet$ Count: $|\mathcal{E}_k| = \sum_{m=2}^{k-1} S(k,m) = B_k - 2$\\
+    $\bullet$ $P_3$: $S(3,2)=3$ clones ($M_7, M_8, M_9$)
+  };
+  \node[mid, right=0.55cm of left] (center) {Stirling\\Partitions\\$S(n, m)$};
+  \node[rbox, right=0.55cm of center] (right) {
+    \textbf{Modal Side (S5, Ratsa / Stone Duality)}\\[3pt]
+    $\bullet$ Domain: possible worlds $W_n$\\
+    $\bullet$ $m$-block partition $\pi$ on $W_n$\\
+    $\quad\Longrightarrow$ embedding $A_m \hookrightarrow A_n$\\
+    $\bullet$ Count: $\#(A_m \hookrightarrow A_n) = S(n,m)$\\
+    $\bullet$ $A_4$: $S(4,3)=6$, $S(4,2)=4{+}3$ ($M_{24}^*$)
+  };
+  \draw[arr] (left) -- (center);
+  \draw[arr] (center) -- (right);
+\end{tikzpicture}}
+\caption{Stirling-partition duality: the same partition counts $S(n,m)$ govern equivalence maximal clones on truth values in $P_k$ (Rosenberg) and world-coalescing S5-algebra embeddings on possible worlds in S5 (Stone duality).}
+\label{fig:stirling_duality}
+\end{figure}
+
+\begin{remark}[Balanced $(2{+}2)$ Partitions and Ratsa's $M_{24}^*$]
+The $S(4, 2) = 7$ embeddings $A_2 \hookrightarrow A_4$ split into $4$ unbalanced $(1{+}3)$ partitions and $3$ \emph{balanced $(2{+}2)$ partitions} of $W_4 = \{w, u, v, z\}$, corresponding to the three complementary rank-$2$ pairs $\{\rho, \sigma\} = \{wu, vz\}$, $\{\tau, \theta\} = \{wv, uz\}$, and $\{\delta, \gamma\} = \{uv, wz\}$.
+Ratsa's complement-closed $A_4$-relation $M_{24}^* = \{0, \tau, \theta, \delta, \gamma, 1\}$ consists of $\{0, 1\}$ together with exactly \emph{two} of these three balanced $(2{+}2)$ partitions (omitting $\{wu, vz\}$), whereas $M_{25}$ comprises all three.
+\end{remark}
+
+% ============================================================================
+\section{Exhaustive Census of Binary Operations in \texorpdfstring{$P_3$}{P3} Against All 18 Rosenberg Clones}
+\label{sec:p3_census}
+% ============================================================================
+
+For $k = 3$ ($E_3 = \{0, 1, 2\}$), Rosenberg's six families specialize to Jablonskii's \textbf{18} maximal clones~\cite{jablonskii1958,lau2006}:
+\begin{itemize}
+  \item $6$ unary central clones ($\mathcal{C}_1$): singletons $M_1=\{0\}, M_2=\{1\}, M_3=\{2\}$ and doubletons $M_4=\{0,1\}, M_5=\{0,2\}, M_6=\{1,2\}$;
+  \item $3$ equivalence clones ($\mathcal{E}$, counted by $S(3,2)=3$): $M_7$ ($\{\{0,1\},\{2\}\}$), $M_8$ ($\{\{0,2\},\{1\}\}$), $M_9$ ($\{\{1,2\},\{0\}\}$);
+  \item $3$ binary central clones ($\mathcal{C}_2$): $M_{10}, M_{11}, M_{12}$ with centers $0, 1, 2$;
+  \item $3$ bounded linear orders ($\mathcal{M}$): $M_{13}$ ($0{<}1{<}2$), $M_{14}$ ($1{<}0{<}2$), $M_{15}$ ($0{<}2{<}1$);
+  \item $1$ prime-cycle permutation ($\mathcal{S}$): $M_{16} = \{(0,1),(1,2),(2,0)\}$;
+  \item $1$ quaternary affine clone ($\mathcal{L}$): $M_{17} = \{(x,y,z,w) : x - y + z \equiv w \pmod 3\}$;
+  \item $1$ ternary S\l{}upecki ($3$-regular) clone ($\mathcal{B}_3$): $M_{18} = \{(x,y,z) \in E_3^3 : |\{x,y,z\}| \le 2\}$ (of size $27 - 6 = 21$, consisting of all non-surjective or essentially unary operations).
+\end{itemize}
+
+\begin{remark}[Completeness of the 18-Clone Catalog]
+Earlier drafts of our \L{}$_3$ codebase (file \path{matrices/matrices_luk3.py}) implemented clones $M_1$--$M_{17}$ while omitting the ternary S\l{}upecki clone $M_{18}$.
+As verified directly below (and guaranteed theoretically by Rousseau's theorem~\cite{rousseau1967}), $M_{18}$ is redundant for single Sheffer functions, so omitting $M_{18}$ does not alter the Sheffer census---though all $18$ clones are mandatory when testing arbitrary \emph{sets} of operations in $P_3$.
+\end{remark}
+
+Vectorizing polymorphism checks across all $3^9 = 19{,}683$ binary operations $f : E_3^2 \to E_3$ (encoded as 9-tuples $[f(0,0), f(0,1), f(0,2), f(1,0), \dots, f(2,2)]$) against all $18$ clones yields the exact census summarized in Theorem~\ref{thm:p3_census} and Table~\ref{tab:p3_18}.
+
+\begin{theorem}[Exact Binary Census and Zero Arity Gap in $P_3$]
+\label{thm:p3_census}
+Across all $3^9 = 19{,}683$ binary operations on $E_3 = \{0, 1, 2\}$:
+\begin{enumerate}
+  \item Testing all $18$ Rosenberg--Jablonskii clones ($M_1$--$M_{18}$), the $17$ clones $M_1$--$M_{17}$, or Rousseau's $10$-clone core ($M_1$--$M_9$ and $M_{16}$) yields the exact same set of $\mathbf{3{,}774}$ binary Sheffer operations ($19.1739\%$ of $19{,}683$).
+  \item Among the $3^6 = 729$ commutative (symmetric) binary operations, exactly $\mathbf{90}$ ($12.35\%$) are Sheffer---including Webb's classic operation $W(x, y) = (\max(x, y) + 1) \bmod 3$~\cite{webb1935} (truth table $[1,2,0;\, 2,2,0;\, 0,0,0]$).
+  \item \textbf{(Zero Binary Arity Gap):} Every single one of Rousseau's $10$ clones admits strictly positive \emph{exclusive binary polymorphisms} across all $18$ clones (Table~\ref{tab:p3_18}), whereas the remaining $8$ clones have $0$ exclusive binary polymorphisms. Hence $I_2(P_3) = I_\infty(P_3)$ ($|I_2| = |I_\infty| = 10$): Rousseau's criterion stabilizes immediately at arity $k = 2$.
+\end{enumerate}
+\end{theorem}
+
+\begin{table}[htb]
+\centering
+\caption{Exact binary polymorphism census of all 18 Rosenberg--Jablonskii maximal clones on $E_3$ ($3^9 = 19{,}683$ binary operations), showing total $|\Pol_2(M_i)|$, exclusive binary count across all 18 clones, and either an explicit exclusive witness or a minimal covering subset from Rousseau's 10-clone core.}
+\label{tab:p3_18}
+\scriptsize
+\renewcommand{\arraystretch}{1.12}
+\begin{tabular}{@{}clcrrl@{}}
+\toprule
+Clone & Rosenberg Type & Arity & $|\Pol_2|$ & Excl.\ & Explicit Exclusive Witness / Minimal Rousseau Cover \\
+\midrule
+$M_1$ & $\mathcal{C}_1$: $\{0\}$ & 1 & $6{,}561$ & $1{,}339$ & $[0,0,0,0,2,0,1,2,0]$ \\
+$M_2$ & $\mathcal{C}_1$: $\{1\}$ & 1 & $6{,}561$ & $1{,}339$ & $[1,0,0,2,1,0,0,0,0]$ \\
+$M_3$ & $\mathcal{C}_1$: $\{2\}$ & 1 & $6{,}561$ & $1{,}339$ & $[1,0,0,0,2,0,0,0,2]$ \\
+$M_4$ & $\mathcal{C}_1$: $\{0,1\}$ & 1 & $3{,}888$ & $438$ & $[1,0,0,0,0,0,0,2,0]$ \\
+$M_5$ & $\mathcal{C}_1$: $\{0,2\}$ & 1 & $3{,}888$ & $438$ & $[2,0,0,0,0,0,0,1,0]$ \\
+$M_6$ & $\mathcal{C}_1$: $\{1,2\}$ & 1 & $3{,}888$ & $438$ & $[1,0,0,0,2,1,1,1,1]$ \\
+\midrule
+$M_7$ & $\mathcal{E}$: $\{\{0,1\},\{2\}\}$ & 2 & $1{,}275$ & $32$ & $[2,2,0,2,2,0,0,0,1]$ \\
+$M_8$ & $\mathcal{E}$: $\{\{0,2\},\{1\}\}$ & 2 & $1{,}275$ & $32$ & $[1,0,1,0,2,0,1,0,1]$ \\
+$M_9$ & $\mathcal{E}$: $\{\{1,2\},\{0\}\}$ & 2 & $1{,}275$ & $32$ & $[1,0,0,2,0,0,1,0,0]$ \\
+\midrule
+$M_{16}$ & $\mathcal{S}$: 3-cycle $(0\,1\,2)$ & 2 & $27$ & $\mathbf{12}$ & $[1,0,0,1,2,1,2,2,0]$ \; ($0.061\%$ of $P_3^2$) \\
+\midrule
+$M_{10}$ & $\mathcal{C}_2$: central (center $0$) & 2 & $1{,}361$ & $0$ & Covered by $\{M_1, M_4, M_5\}$ \\
+$M_{11}$ & $\mathcal{C}_2$: central (center $1$) & 2 & $1{,}361$ & $0$ & Covered by $\{M_2, M_4, M_6\}$ \\
+$M_{12}$ & $\mathcal{C}_2$: central (center $2$) & 2 & $1{,}361$ & $0$ & Covered by $\{M_3, M_5, M_6\}$ \\
+$M_{13}$ & $\mathcal{M}$: order $0{<}1{<}2$ & 2 & $175$ & $0$ & Covered by $\{M_1, M_6\}$ (or $\{M_3, M_4\}$) \\
+$M_{14}$ & $\mathcal{M}$: order $1{<}0{<}2$ & 2 & $175$ & $0$ & Covered by $\{M_2, M_5\}$ (or $\{M_3, M_4\}$) \\
+$M_{15}$ & $\mathcal{M}$: order $0{<}2{<}1$ & 2 & $175$ & $0$ & Covered by $\{M_1, M_6\}$ (or $\{M_2, M_5\}$) \\
+$M_{17}$ & $\mathcal{L}$: affine mod $3$ & 4 & $27$ & $0$ & Covered by $\{M_1, M_2, M_3, M_{16}\}$ \\
+$M_{18}$ & $\mathcal{B}_3$: S\l{}upecki ($|\{x,y,z\}|\le 2$) & 3 & $1{,}545$ & $0$ & Covered by $\{M_4, M_5, M_6, M_{16}\}$ \\
+\bottomrule
+\end{tabular}
+\end{table}
+
+\begin{figure}[htb]
+\centering
+\includegraphics[width=\textwidth]{figures/fig_p3_vs_s5_collapse.pdf}
+\caption{(a)~Comparison of full completeness clones, all-arity Sheffer criteria ($I_\infty$), and binary Sheffer cores ($I_2$) across $P_2$, $P_3$, and S5: only S5 exhibits a genuine binary arity gap ($19 \to 15$). (b)~Exact exclusive binary polymorphism counts for Rousseau's 10 irredundant clones in $P_3$ (out of $19{,}683$, log scale); the 3-cycle $M_{16}$ is the rarest with only $12$ exclusive binary witnesses ($0.061\%$).}
+\label{fig:p3_vs_s5}
+\end{figure}
+
+% ============================================================================
+\section{Why Binary Sheffer Criteria Collapse in S5 but Not in \texorpdfstring{$P_3$}{P3}}
+\label{sec:why_collapse}
+% ============================================================================
+
+Comparing Table~\ref{tab:p3_18} with the S5 results of~\cite{falcao2026s5} yields the central structural contrast of this paper (Table~\ref{tab:three_systems} and Figure~\ref{fig:p3_vs_s5}(a)):
+
+\begin{table}[htb]
+\centering
+\caption{Three-way comparison of completeness clones, all-arity Sheffer criteria ($I_\infty$), binary Sheffer cores ($I_2$), and binary Sheffer densities across $P_2$, $P_3$, and propositional S5.}
+\label{tab:three_systems}
+\footnotesize
+\begin{tabular}{@{}lccccc@{}}
+\toprule
+Logical System & Max.\ Clones & $I_\infty$ (All Arities) & $I_2$ ($k=2$) & Arity Gap & Binary Sheffer Density \\
+\midrule
+Classical $P_2$~\cite{post1941} & $5$ & $3$ & $3$ & $0^\dagger$ & $2 / 16$ ($12.50\%$) \\
+3-Valued $P_3$~\cite{rosenberg1970,rousseau1967} & $18$ & $10$ & $10$ & $0$ & $3{,}774 / 19{,}683$ ($19.17\%$) \\
+Modal S5~\cite{ratsa1983,falcao2026s5} & $26$ & $19$ & $\mathbf{15}$ & $\mathbf{4}$ & $42{,}100{,}768 / 2^{32}$ ($0.980\%$) \\
+\bottomrule
+\end{tabular}
+
+\smallskip
+\raggedright\scriptsize $^\dagger$In $P_2$, $|I_2| = |I_\infty| = 3$, though $R_2$ and $R_4$ are tied at $k=2$ and separate at $k=3$.
+\end{table}
+
+\paragraph{Mechanism of the Contrast.}
+Why does S5 drop four additional classes at binary arity ($\Pi_7, \Pi_8, \Pi_9$ on $A_2$ and $\Pi_{24}^*$ on $A_4$), whereas $P_3$ retains all $10$ of Rousseau's classes at $k=2$?
+The reason lies in \textbf{freedom of evaluation versus world-coalescing invariance}:
+\begin{enumerate}
+  \item \textbf{Unconstrained tables in $P_3$:} A binary function in $P_3$ assigns any value in $\{0,1,2\}$ independently to each of the $9$ cells of $E_3^2$. There are no internal subalgebra homomorphisms forcing two distinct pairs $(p_1, q_1)$ and $(p_2, q_2)$ to behave alike. Consequently, $9$ independent ternary entries provide ample degrees of freedom to satisfy any single Rousseau constraint ($M_1$--$M_9$ or $M_{16}$) while breaking the other $9$.
+  \item \textbf{Embedding-coupled profiles in S5:} A binary S5 operation on $A_2$ ($4$ elements) is \emph{not} an arbitrary binary operation on a $4$-element set ($4^{16} \approx 4.29 \times 10^9$ functions): it must commute with all automorphisms and all Stirling-counted S5-algebra embeddings $A_1 \hookrightarrow A_2 \hookrightarrow A_3 \hookrightarrow A_4$. This collapses the $16$ input pairs on $A_2^2$ into only $10$ modal profiles (just $16$ independent bits total: $4$ weight-1 bits + $12$ weight-2 bits), and forces every pair of independent elements in $(M_{24}^*)^2$ and $M_{25}^2$ into the \emph{single} weight-4 profile $(1,1,1,1)$!
+  \begin{itemize}
+    \item On $A_2$, $(0, \rho)$ and $(0, \sigma)$ share the same binary profile, forcing $\Pol_2^{\mathrm{S1}}(R_i) \subseteq \Pol_2^{\mathrm{S1}}(R_{16})$ for each $i \in \{7, 8, 9\}$; at arity $k=3$, triples such as $(0,\rho,\rho)$ and $(0,\rho,\sigma)$ belong to \emph{distinct} ternary profiles, breaking the lock.
+    \item On $A_4$, $(M_{24}^*)^2$ and $M_{25}^2$ realize the exact same $11$ binary profiles, forcing $\Pol_2(M_{24}^*) \subsetneq \Pol_2(M_{25})$; at arity $k=3$, $M_{25}^3$ realizes $50$ profiles versus $48$ in $(M_{24}^*)^3$, unlocking the two separating profiles $P_1, P_2$ that yield an exclusive ternary witness for $\Pi_{24}^*$~\cite{falcao2026s5}.
+  \end{itemize}
+\end{enumerate}
+
+In short, the very Stone-dual world-coalescing constraints that make Moody stratification so efficient in S5 are also what compress S5's binary Sheffer criterion from $19$ relations down to $15$!
+
+% ============================================================================
+\section{Pure \L{}ukasiewicz Logic \texorpdfstring{\L{}$_3$}{L3}, S\l{}upecki Completeness, and Visualization}
+\label{sec:luk3_vis}
+% ============================================================================
+
+In three-valued \L{}ukasiewicz logic \L{}$_3$ over $E_3 = \{0, 1, 2\}$ (interpreting $0, 1, 2$ as $0, \frac{1}{2}, 1$), the standard primitives are negation $\neg p = 2 - p$ and implication $p \to q = \min(2, 2 - p + q)$, from which strong conjunction $p \otimes q = \max(0, p + q - 2)$, strong disjunction $p \oplus q = \min(2, p + q)$, and lattice operations $p \land q = \min(p, q)$, $p \lor q = \max(p, q)$ are definable.
+
+Checking our $18$-clone solver directly confirms the classical Wajsberg--S\l{}upecki obstruction~\cite{slupecki1939}:
+\[
+  \{\neg, \to\} \;\subseteq\; \Pol(M_5), \qquad M_5 = \{0, 2\}
+\]
+(specifically, $\to$ preserves $\{M_3, M_5, M_6\}$ and $\neg$ preserves $\{M_2, M_5, M_8, M_{11}, M_{17}, M_{18}\}$).
+Because both primitives preserve the classical Boolean subalgebra $\{0, 2\}$, \textbf{zero} of the $3{,}774$ $P_3$-Sheffer functions are definable in pure \L{}$_3$.
+Adjoining the single constant $1$ (representing $\frac{1}{2}$, which violates $M_5$) renders $\{\neg, \to, 1\}$ functionally complete for all of $P_3$, enabling automated formula synthesis for binary Sheffer functions (in \path{sheffer_generator_luk3.py}), e.g.\ $(1 \otimes (q \to p)) \oplus (\neg q \land (p \land q))$ with truth table $[1,0,0;\, 1,2,0;\, 1,2,1]$.
+
+\paragraph{Interactive $3 \times 3$ Bipartite-Graph Explorer.}
+To extend the diagrammatic polymorphism paradigm of~\cite{falcao2021,falcao2022,falcao2026s5} from S5 to $P_3$, we built an interactive p5.js web workbench (\path{luk3_visualization/index.html} and \path{sketch_luk3.js}) representing any binary operation on $E_3$ as a colored $K_{3,3}$ complete bipartite graph (red $= 0$, amber $= 1$, cyan $= 2$) coupled with live hover evaluation and real-time counter-polymorphism highlighting across the Rosenberg clone panel.
+Figure~\ref{fig:p3_bipartite} displays three representative operations alongside their exact 18-clone Rosenberg profiles: \L{}ukasiewicz implication (preserving $M_3, M_5, M_6$), Webb's commutative Sheffer function $W(p,q)$ (preserving $0/18$), and one of the $12$ rare exclusive binary witnesses of the 3-cycle $M_{16}$.
+
+\begin{figure}[htb]
+\centering
+\includegraphics[width=\textwidth]{figures/fig_p3_bipartite_comparison.pdf}
+\caption{Colored $K_{3,3}$ bipartite graphs on $E_3 = \{0,1,2\}$ (red $= 0$, amber $= 1$, cyan $= 2$) and exact 18-clone Rosenberg polymorphic profiles ($M_1$--$M_{18}$, green $=$ counter-polymorphism, red $=$ preserved): (a)~\L{}ukasiewicz implication $p \to q$ preserves $M_3, M_5, M_6$; (b)~Webb's commutative Sheffer function $W(p,q)$ violates all $18$ clones; (c)~exclusive binary witness $[1,0,0;\, 1,2,1;\, 2,2,0]$ preserves only the $3$-cycle $M_{16}$.}
+\label{fig:p3_bipartite}
+\end{figure}
+
+% ============================================================================
+\section{Conclusion and Future Work}
+\label{sec:conclusion}
+% ============================================================================
+
+By placing Rosenberg's $P_k$ completeness theorem and Ratsa's S5 completeness theorem side by side, we uncovered a crisp combinatorial bridge: Stirling numbers of the second kind $S(n, m)$ count equivalence clones $\mathcal{E}_k$ on truth values in $P_k$ and world-coalescing S5-algebra embeddings $A_m \hookrightarrow A_n$ on possible worlds in S5.
+Exhaustively auditing all $19{,}683$ binary operations of $P_3$ against all $18$ Rosenberg--Jablonskii clones confirmed that Rousseau's $10$-relation criterion has zero binary arity gap ($|I_2| = |I_\infty| = 10$, with $3{,}774$ binary Sheffer functions and $90$ commutative ones), whereas S5's world-coalescing invariance produces a genuine $4$-class binary collapse ($15 \to 19$).
+
+Natural next steps include extending our computational census and Stirling-duality comparison to $P_4$ ($|\mathcal{E}_4| = 13$ equivalence clones, $30$ Rousseau Sheffer classes, and $82$ maximal clones overall) and to finite-valued modal logics combining many-valued truth spaces $E_k$ with Kripke worlds $W_n$.
+
+\bibliographystyle{plain}
+\bibliography{bib}
+
+\end{document}
