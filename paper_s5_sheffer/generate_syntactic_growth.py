@@ -1,25 +1,29 @@
 """
-Generate publication-quality vector PDF figure (fig_syntactic_growth.pdf)
-showing exact cumulative binary S5 Sheffer coverage and the Commutative
-Threshold Ladder through connective depth c = 14 across all four modal bases:
-  - B_32 = mu^1 U tau^2 (all 16 Batchelor unary S5 + 16 binary Boolean ops)
-  - B_7  = {~, &, |, ->, <->, [], <>}
-  - B_3  = {~, ->, <>}
-  - B_3' = {~, &, <>}
-
-All counts are exact outputs verified by the OpenMP C bitset solver and
-independent Python/NumPy cross-checks.
+Generate publication-quality vector PDF figures from verified exact c <= 15
+2D (c, v) syntactic stratification data (cv_data_c15.json):
+  1. figures/fig_syntactic_growth.pdf — 1D cumulative Sheffer coverage and
+     Commutative Threshold Ladder (c = 1 .. 15) across all four bases.
+  2. figures/fig_cv_heatmap.pdf — Full 2D (c, v) log-scale Sheffer heatmaps
+     for B_32 vs B_7 (2 <= c <= 15, 2 <= v <= 15) showing the exact c = 3v - 2
+     saturation frontier, classical read-once dead zone, and peak ridges.
 """
 
+import json
 import os
 import matplotlib
 matplotlib.use("Agg")
 import matplotlib.pyplot as plt
+import matplotlib.patches as patches
 import matplotlib.ticker as mticker
+from matplotlib.colors import LogNorm
 import numpy as np
 
-OUT_DIR = os.path.join(os.path.dirname(os.path.abspath(__file__)), "figures")
+HERE = os.path.dirname(os.path.abspath(__file__))
+OUT_DIR = os.path.join(HERE, "figures")
 os.makedirs(OUT_DIR, exist_ok=True)
+
+with open(os.path.join(HERE, "cv_data_c15.json"), "r", encoding="utf-8") as fp:
+    DATA = json.load(fp)
 
 plt.rcParams.update({
     "font.family": "serif",
@@ -28,35 +32,21 @@ plt.rcParams.update({
     "axes.labelsize": 9.5,
     "xtick.labelsize": 8.5,
     "ytick.labelsize": 8.5,
-    "legend.fontsize": 8.0,
+    "legend.fontsize": 7.9,
     "pdf.fonttype": 42,
     "ps.fonttype": 42,
 })
 
-# Exact verified cumulative counts for c = 1 .. 14
-C = np.arange(1, 15)
-
-SHEF = {
-    "B32": np.array([0, 4, 28, 86, 728, 3218, 13238, 51576, 178174, 557592, 1587814, 4072252, 9204522, 17977364]),
-    "B7":  np.array([0, 0,  0,  8,  12,   40,   212,   614,   1534,   5446,   14408,   38812,  100154,   262264]),
-    "B3":  np.array([0, 0,  0,  2,   2,    4,    24,    31,     74,    115,     187,     329,     554,      978]),
-    "B3p": np.array([0, 0,  0,  0,   0,    4,     4,    10,     14,     24,      72,     121,     206,      316]),
-}
-
-COMM = {
-    "B32": np.array([0, 0, 0, 6, 32, 98, 218, 500, 1042, 1880, 3254, 5736, 9610, 14324]),
-    "B7":  np.array([0, 0, 0, 0,  4,  8,  12,  30,   74,   98,  204,  348,  650,  1092]),
-    "B3":  np.array([0, 0, 0, 0,  0,  0,   0,   1,    2,    3,    7,   11,   16,    20]),
-    "B3p": np.array([0, 0, 0, 0,  0,  0,   0,   0,    0,    0,    2,    3,    6,    12]),
-}
-
+C = np.arange(1, 16)
+SHEF = {b: np.array([DATA["cum"][b][str(c)][1] for c in C]) for b in ["B32", "B7", "B3", "B3p"]}
+COMM = {b: np.array([DATA["cum"][b][str(c)][2] for c in C]) for b in ["B32", "B7", "B3", "B3p"]}
 TOTAL_SHEFFER = 42_100_768
 
 STYLES = {
-    "B32": dict(color="#2E6B9E", marker="o", ms=5.0, lw=2.1, label=r"$\mathcal{B}_{32} = \mu^1 \cup \tau^2$ (Batchelor full)"),
-    "B7":  dict(color="#E67E22", marker="s", ms=4.8, lw=2.0, label=r"$\mathcal{B}_{7} = \{\neg,\wedge,\vee,\to,\leftrightarrow,$□,◇$\}$"),
-    "B3":  dict(color="#2F9E44", marker="^", ms=5.4, lw=1.9, label=r"$\mathcal{B}_{3} = \{\neg,\to,$◇$\}$"),
-    "B3p": dict(color="#C93B3B", marker="D", ms=4.6, lw=1.9, label=r"$\mathcal{B}_{3}' = \{\neg,\wedge,$◇$\}$"),
+    "B32": dict(color="#2E6B9E", marker="o", ms=4.8, lw=2.1, label=r"$\mathcal{B}_{32} = \mu^1 \cup \tau^2$ (Batchelor full)"),
+    "B7":  dict(color="#E67E22", marker="s", ms=4.6, lw=2.0, label=r"$\mathcal{B}_{7} = \{\neg,\wedge,\vee,\to,\leftrightarrow,$□,◇$\}$"),
+    "B3":  dict(color="#2F9E44", marker="^", ms=5.2, lw=1.9, label=r"$\mathcal{B}_{3} = \{\neg,\to,$◇$\}$"),
+    "B3p": dict(color="#C93B3B", marker="D", ms=4.4, lw=1.9, label=r"$\mathcal{B}_{3}' = \{\neg,\wedge,$◇$\}$"),
 }
 
 
@@ -65,116 +55,111 @@ def plot_positive(ax, c_arr, y_arr, style):
     ax.plot(c_arr[mask], y_arr[mask], **style)
 
 
-def make_fig_syntactic_growth():
-    fig, (ax1, ax2) = plt.subplots(1, 2, figsize=(11.9, 4.4))
+def fmt_compact(val: int) -> str:
+    if val >= 10_000_000:
+        return f"{val / 1e6:.1f}M"
+    if val >= 1_000_000:
+        return f"{val / 1e6:.2f}M"
+    if val >= 100_000:
+        return f"{val / 1e3:.0f}k"
+    if val >= 10_000:
+        return f"{val / 1e3:.1f}k"
+    if val >= 1_000:
+        return f"{val / 1e3:.1f}k"
+    return str(val)
 
-    # =========================================================================
-    # Panel (a): Cumulative Unique Binary S5 Sheffer Functions (c = 1 .. 14)
-    # =========================================================================
+
+def make_fig_syntactic_growth(save_preview: bool = False):
+    fig, (ax1, ax2) = plt.subplots(1, 2, figsize=(12.0, 4.4))
+
+    # --- Panel (a): Cumulative Binary S5 Sheffer Functions (c = 1 .. 15) ---
     for key in ["B32", "B7", "B3", "B3p"]:
         plot_positive(ax1, C, SHEF[key], STYLES[key])
 
-    # Global asymptote
     ax1.axhline(TOTAL_SHEFFER, color="#444444", linestyle="--", linewidth=1.25, alpha=0.85)
     ax1.text(
-        1.4, TOTAL_SHEFFER * 1.38,
+        1.45, TOTAL_SHEFFER * 1.42,
         r"Global total $|\mathrm{Sheffer}_2(\mathrm{S5})| = 42{,}100{,}768$ ($100\%$)",
         fontsize=7.8, color="#333333", fontweight="bold"
     )
 
-    # Endpoint & threshold annotations (carefully placed, zero overlap)
     ax1.annotate(
-        "17,977,364\n(42.70%)",
-        xy=(14, 17977364), xytext=(10.35, 1.35e7),
-        fontsize=7.7, fontweight="bold", color="#1E4B70", ha="center", va="center",
+        "29,551,030\n(70.19%)",
+        xy=(15, 29551030), xytext=(10.6, 1.45e7),
+        fontsize=7.6, fontweight="bold", color="#1E4B70", ha="center", va="center",
         arrowprops=dict(arrowstyle="->", color="#2E6B9E", lw=0.95, shrinkA=2, shrinkB=4)
     )
     ax1.annotate(
-        "262,264\n(0.623%)",
-        xy=(14, 262264), xytext=(12.25, 4.2e5),
-        fontsize=7.5, fontweight="bold", color="#A85506", ha="right", va="center",
+        "607,296\n(1.44%)",
+        xy=(15, 607296), xytext=(12.75, 9.0e5),
+        fontsize=7.4, fontweight="bold", color="#A85506", ha="right", va="center",
         arrowprops=dict(arrowstyle="->", color="#E67E22", lw=0.85, shrinkA=2, shrinkB=4)
     )
-    ax1.annotate(
-        "978",
-        xy=(14, 978), xytext=(14.25, 1150),
-        fontsize=7.6, fontweight="bold", color="#1E6B2E", ha="left", va="center"
-    )
-    ax1.annotate(
-        "316",
-        xy=(14, 316), xytext=(14.25, 290),
-        fontsize=7.6, fontweight="bold", color="#8F2222", ha="left", va="center"
-    )
+    ax1.annotate("1,625", xy=(15, 1625), xytext=(15.25, 1900), fontsize=7.5, fontweight="bold", color="#1E6B2E", ha="left", va="center")
+    ax1.annotate("481",   xy=(15, 481),  xytext=(15.25, 440),  fontsize=7.5, fontweight="bold", color="#8F2222", ha="left", va="center")
 
-    # Read-once breakthrough & minimal thresholds
     ax1.annotate(
         "Read-once\n$(2,2)$: 4",
         xy=(2, 4), xytext=(2.45, 75),
-        fontsize=7.3, color="#1E4B70", ha="left",
+        fontsize=7.2, color="#1E4B70", ha="left",
         arrowprops=dict(arrowstyle="->", color="#2E6B9E", lw=0.85, shrinkA=2, shrinkB=4)
     )
     ax1.annotate(
         "$(4,3)$: 8 / 2",
-        xy=(4, 8), xytext=(2.15, 1.05),
-        fontsize=7.2, color="#7A3E00", ha="left",
+        xy=(4, 8), xytext=(2.1, 1.05),
+        fontsize=7.1, color="#7A3E00", ha="left",
         arrowprops=dict(arrowstyle="->", color="#E67E22", lw=0.8, shrinkA=2, shrinkB=4)
     )
     ax1.annotate(
         "$(6,3)$: 4",
         xy=(6, 4), xytext=(7.2, 1.05),
-        fontsize=7.2, color="#8F2222", ha="left",
+        fontsize=7.1, color="#8F2222", ha="left",
         arrowprops=dict(arrowstyle="->", color="#C93B3B", lw=0.8, shrinkA=2, shrinkB=4)
     )
 
     ax1.set_yscale("log")
-    ax1.set_xlim(1.2, 15.25)
-    ax1.set_ylim(0.7, 2.5e8)
-    ax1.set_xticks(np.arange(2, 15))
+    ax1.set_xlim(1.2, 16.55)
+    ax1.set_ylim(0.7, 2.8e8)
+    ax1.set_xticks(np.arange(2, 16))
     ax1.set_xlabel("Maximum connective count $c$")
     ax1.set_ylabel("Cumulative distinct Sheffer functions (log scale)")
-    ax1.set_title("(a) Cumulative Binary S5 Sheffer Coverage ($c \\leq 14$)", fontweight="bold", pad=8)
+    ax1.set_title("(a) Cumulative Binary S5 Sheffer Coverage ($c \\leq 15$)", fontweight="bold", pad=8)
     ax1.grid(True, which="major", linestyle="--", alpha=0.35)
-    ax1.legend(loc="upper left", bbox_to_anchor=(0.01, 0.87), frameon=True, framealpha=0.93, borderpad=0.45)
+    ax1.legend(loc="upper left", bbox_to_anchor=(0.01, 0.87), frameon=True, framealpha=0.93, borderpad=0.42)
 
-    # =========================================================================
-    # Panel (b): Cumulative Commutative Sheffer Functions & Threshold Ladder
-    # =========================================================================
+    # --- Panel (b): Cumulative Commutative Sheffer Functions ---
     for key in ["B32", "B7", "B3", "B3p"]:
         plot_positive(ax2, C, COMM[key], STYLES[key])
 
-    # Highlight the 4 exact onset rungs with larger halo rings
     rungs = [
-        ("B32", 4, 6,  r"Rung 1: $\mathcal{B}_{32}$ at $(4,4)$ [6]",  (3.05, 340),  "left"),
+        ("B32", 4, 6,  r"Rung 1: $\mathcal{B}_{32}$ at $(4,4)$ [6]",  (3.05, 390),  "left"),
         ("B7",  5, 4,  r"Rung 2: $\mathcal{B}_{7}$ at $(5,4)$ [4]",   (3.05, 1.35), "left"),
-        ("B3",  8, 1,  r"Rung 3: $\mathcal{B}_{3}$ at $(8,6)$ [1!]",  (6.25, 0.43), "center"),
-        ("B3p", 11, 2, r"Rung 4: $\mathcal{B}_{3}'$ at $(11,6)$ [2]", (11.55, 0.43), "center"),
+        ("B3",  8, 1,  r"Rung 3: $\mathcal{B}_{3}$ at $(8,6)$ [1!]",  (6.45, 0.43), "center"),
+        ("B3p", 11, 2, r"Rung 4: $\mathcal{B}_{3}'$ at $(11,6)$ [2]", (12.15, 0.43), "center"),
     ]
-
     for key, cx, cy, txt, xytext, ha in rungs:
         col = STYLES[key]["color"]
-        ax2.scatter([cx], [cy], s=115, facecolors="none", edgecolors=col, linewidths=1.5, zorder=5)
+        ax2.scatter([cx], [cy], s=110, facecolors="none", edgecolors=col, linewidths=1.5, zorder=5)
         ax2.annotate(
             txt,
             xy=(cx, cy), xytext=xytext,
-            fontsize=7.4, fontweight="bold", color=col, ha=ha, va="center",
-            bbox=dict(boxstyle="round,pad=0.22", fc="white", ec=col, lw=0.75, alpha=0.92),
+            fontsize=7.3, fontweight="bold", color=col, ha=ha, va="center",
+            bbox=dict(boxstyle="round,pad=0.21", fc="white", ec=col, lw=0.75, alpha=0.92),
             arrowprops=dict(arrowstyle="->", color=col, lw=0.95, shrinkA=2, shrinkB=6)
         )
 
-    # Endpoint labels at c=14
-    ax2.annotate("14,324", xy=(14, 14324), xytext=(14.22, 14324), fontsize=7.6, fontweight="bold", color="#1E4B70", ha="left", va="center")
-    ax2.annotate("1,092",  xy=(14, 1092),  xytext=(14.22, 1092),  fontsize=7.6, fontweight="bold", color="#A85506", ha="left", va="center")
-    ax2.annotate("20",     xy=(14, 20),    xytext=(14.22, 23),    fontsize=7.6, fontweight="bold", color="#1E6B2E", ha="left", va="center")
-    ax2.annotate("12",     xy=(14, 12),    xytext=(14.22, 10.5),  fontsize=7.6, fontweight="bold", color="#8F2222", ha="left", va="center")
+    ax2.annotate("18,638", xy=(15, 18638), xytext=(15.22, 18638), fontsize=7.5, fontweight="bold", color="#1E4B70", ha="left", va="center")
+    ax2.annotate("1,516",  xy=(15, 1516),  xytext=(15.22, 1516),  fontsize=7.5, fontweight="bold", color="#A85506", ha="left", va="center")
+    ax2.annotate("25",     xy=(15, 25),    xytext=(15.22, 29),    fontsize=7.5, fontweight="bold", color="#1E6B2E", ha="left", va="center")
+    ax2.annotate("15",     xy=(15, 15),    xytext=(15.22, 12.8),  fontsize=7.5, fontweight="bold", color="#8F2222", ha="left", va="center")
 
-    # Subtle shaded vertical band showing the v = 4 -> 6 gap between primitive <-> and 3-symbol bases
     ax2.axvspan(5.3, 7.7, color="#888888", alpha=0.07)
-    ax2.text(6.5, 11500, "No primitive $\\leftrightarrow$/$\\oplus$:\n$v$ jumps $4 \\to 6$", fontsize=7.2, color="#555555", ha="center", va="top", style="italic")
+    ax2.text(6.5, 16500, "No primitive $\\leftrightarrow$/$\\oplus$:\n$v$ jumps $4 \\to 6$", fontsize=7.1, color="#555555", ha="center", va="top", style="italic")
 
     ax2.set_yscale("log")
-    ax2.set_xlim(2.7, 15.65)
-    ax2.set_ylim(0.28, 3.8e4)
-    ax2.set_xticks(np.arange(3, 15))
+    ax2.set_xlim(2.7, 16.9)
+    ax2.set_ylim(0.28, 5.2e4)
+    ax2.set_xticks(np.arange(3, 16))
     ax2.yaxis.set_major_formatter(mticker.FuncFormatter(lambda y, _: f"{int(y):,}" if y >= 1 else ""))
     ax2.set_xlabel("Maximum connective count $c$")
     ax2.set_ylabel("Cumulative commutative Sheffer functions (log scale)")
@@ -184,9 +169,136 @@ def make_fig_syntactic_growth():
     plt.tight_layout(w_pad=2.0)
     out_pdf = os.path.join(OUT_DIR, "fig_syntactic_growth.pdf")
     fig.savefig(out_pdf, bbox_inches="tight")
+    if save_preview:
+        fig.savefig(os.path.join(OUT_DIR, "fig_syntactic_growth_preview.png"), dpi=200, bbox_inches="tight")
+    plt.close(fig)
+    print(f"Saved: {out_pdf}")
+
+
+def make_fig_cv_heatmap(save_preview: bool = False):
+    cs = list(range(2, 16))  # 14 rows: c = 2 .. 15
+    vs = list(range(2, 16))  # 14 cols: v = 2 .. 15
+
+    mats = {}
+    for b in ["B32", "B7"]:
+        M = np.full((len(cs), len(vs)), np.nan)
+        for i, c in enumerate(cs):
+            for j, v in enumerate(vs):
+                if v > c:
+                    continue  # v = c+1 has 0 Sheffer ops everywhere; v > c+1 is empty
+                key = f"{c},{v}"
+                if key in DATA["cells"][b]:
+                    s = DATA["cells"][b][key][1]
+                elif v == 2 and b == "B32" and c >= 4:
+                    s = 8  # exact v=2 saturation in B_32
+                else:
+                    s = 0
+                if s > 0:
+                    M[i, j] = s
+        mats[b] = M
+
+    fig, (ax1, ax2) = plt.subplots(1, 2, figsize=(12.6, 5.45), sharey=True)
+    cmap = plt.cm.YlGnBu.copy()
+    cmap.set_bad(color="#F5F6F8")
+    norm = LogNorm(vmin=1.0, vmax=3.0e7)
+
+    titles = [
+        r"(a) Full Basis $\mathcal{B}_{32} = \mu^1 \cup \tau^2$ — Exact Sheffer Count by $(c, v)$",
+        r"(b) Standard Basis $\mathcal{B}_{7}$ — Exact Sheffer Count by $(c, v)$",
+    ]
+
+    for ax, b, title in zip([ax1, ax2], ["B32", "B7"], titles):
+        M = mats[b]
+        im = ax.imshow(M, cmap=cmap, norm=norm, aspect="equal", origin="upper")
+
+        # Gridlines separating cells
+        ax.set_xticks(np.arange(len(vs)))
+        ax.set_xticklabels(vs, fontsize=8.0)
+        ax.set_yticks(np.arange(len(cs)))
+        ax.set_yticklabels(cs, fontsize=8.0)
+        ax.set_xticks(np.arange(-0.5, len(vs), 1), minor=True)
+        ax.set_yticks(np.arange(-0.5, len(cs), 1), minor=True)
+        ax.grid(which="minor", color="#D8DCE3", linestyle="-", linewidth=0.5)
+        ax.tick_params(which="minor", bottom=False, left=False)
+
+        # Annotate every non-zero cell and highlight peak per row
+        for i, c in enumerate(cs):
+            row_vals = M[i, :]
+            valid = ~np.isnan(row_vals)
+            peak_j = int(np.nanargmax(row_vals)) if np.any(valid) else -1
+            for j, v in enumerate(vs):
+                val = M[i, j]
+                if np.isnan(val):
+                    continue
+                ival = int(round(val))
+                txt = fmt_compact(ival)
+                txt_col = "white" if val >= 6_000 else "#1B263B"
+                weight = "bold" if j == peak_j else "normal"
+                ax.text(j, i, txt, ha="center", va="center", fontsize=5.8, color=txt_col, fontweight=weight)
+            if peak_j >= 0 and c >= 4:
+                rect = patches.Rectangle(
+                    (peak_j - 0.48, i - 0.48), 0.96, 0.96,
+                    linewidth=1.15, edgecolor="#E65100", facecolor="none", zorder=4
+                )
+                ax.add_patch(rect)
+
+        ax.set_xlabel("Variable occurrences $v$ (tree leaves)")
+        ax.set_title(title, fontweight="bold", pad=8, fontsize=9.8)
+
+    ax1.set_ylabel("Connective count $c$")
+
+    # Panel (a): Mark exact c = 3v - 2 saturation staircase in B_32
+    # Bottom edges of saturation rows (c = 4, 7, 10, 13 -> indices i = 2, 5, 8, 11 -> y = 2.5, 5.5, 8.5, 11.5)
+    sat_x = [-0.5, 0.5, 0.5, 1.5, 1.5, 2.5, 2.5, 3.5, 3.5]
+    sat_y = [2.5,  2.5, 5.5, 5.5, 8.5, 8.5, 11.5, 11.5, 13.5]
+    ax1.plot(sat_x, sat_y, color="#C62828", linestyle="--", linewidth=1.6, zorder=5)
+    ax1.text(
+        10.2, 1.8, "Impossible / $0$ Sheffer\n($v > c$)",
+        fontsize=7.3, color="#666666", ha="center", va="center", style="italic"
+    )
+    ax1.text(
+        10.2, 4.1, "Orange box = row peak $v^*(c)$\nMax: $(15,10) = 26.8\\mathrm{M}$",
+        fontsize=6.8, color="#B84200", ha="center", va="center", fontweight="bold",
+        bbox=dict(boxstyle="round,pad=0.25", fc="#FFF8F0", ec="#E65100", lw=0.8)
+    )
+    ax1.text(
+        10.2, 6.4, "Red dashed = exact saturation\n$c = 3v - 2$ (frozen below)",
+        fontsize=6.7, fontweight="bold", color="#9E1B1B", ha="center", va="center",
+        bbox=dict(boxstyle="round,pad=0.25", fc="#FFF5F5", ec="#C62828", lw=0.8),
+        zorder=6
+    )
+
+    # Panel (b): Highlight classical read-once dead zone (v = 2) and peak badge
+    dead_rect = patches.Rectangle((-0.5, -0.5), 1.0, len(cs), facecolor="#FDECEC", edgecolor="#C93B3B", linewidth=0.9, linestyle=":", zorder=2)
+    ax2.add_patch(dead_rect)
+    ax2.text(
+        0.0, 6.5, "Read-once dead zone\n($v = 2$: $0$ Sheffer)",
+        fontsize=5.9, color="#9E1B1B", fontweight="bold", ha="center", va="center", rotation=90, zorder=3
+    )
+    ax2.text(
+        10.2, 1.8, "Impossible / $0$ Sheffer\n($v > c$)",
+        fontsize=7.3, color="#666666", ha="center", va="center", style="italic"
+    )
+    ax2.text(
+        10.2, 4.1, "Peak ridge: $(12,8)\\!\\to\\!(15,11)$\nMax: $(15,11) = 445\\mathrm{k}$",
+        fontsize=6.8, color="#B84200", ha="center", va="center", fontweight="bold",
+        bbox=dict(boxstyle="round,pad=0.25", fc="#FFF8F0", ec="#E65100", lw=0.8)
+    )
+
+    # Shared colorbar on the right
+    fig.subplots_adjust(right=0.91, wspace=0.08)
+    cbar_ax = fig.add_axes([0.925, 0.14, 0.016, 0.72])
+    cbar = fig.colorbar(im, cax=cbar_ax)
+    cbar.set_label("Distinct binary S5 Sheffer functions in cell $(c, v)$ (log scale)", fontsize=8.4)
+
+    out_pdf = os.path.join(OUT_DIR, "fig_cv_heatmap.pdf")
+    fig.savefig(out_pdf, bbox_inches="tight")
+    if save_preview:
+        fig.savefig(os.path.join(OUT_DIR, "fig_cv_heatmap_preview.png"), dpi=200, bbox_inches="tight")
     plt.close(fig)
     print(f"Saved: {out_pdf}")
 
 
 if __name__ == "__main__":
-    make_fig_syntactic_growth()
+    make_fig_syntactic_growth(save_preview=False)
+    make_fig_cv_heatmap(save_preview=False)

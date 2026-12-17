@@ -57,7 +57,7 @@ This collapses brute-force search over $4.29 \times 10^9$ candidates to a four-s
 binary S5 operations are Sheffer, split with exact duality into $21{,}050{,}384$ NOR-core and $21{,}050{,}384$ NAND-core operations.
 On $A_4$, we prove an exact Hamming-weight parity law characterizing Ratsa's $M_{25}$ ($\wt(f_7) \in \{0,2,4\}$) and show why complement-closure is algebraically forced in Ratsa's $M_{24} = \{0, \rho, \gamma, \delta, \sigma, 1\}$: replacing $\rho$ by $\tau$ (a transcription slip on p.~64 of~\cite{falcao2017}) breaks maximality across all arities via a balanced S5-embedding $A_2 \hookrightarrow A_4$.
 Furthermore, we prove a \emph{two-step arity refinement} of Ratsa's 19-class Sheffer criterion (Theorem~8): for binary operations ($k=2$), 4 additional classes ($\Pi_7, \Pi_8, \Pi_9, \Pi_{24}$) become redundant, collapsing the criterion to an irredundant \textbf{15-relation binary core}, whereas all 4 break free simultaneously at arity $k = 3$ (verified via explicit ternary witnesses), stabilizing Theorem~8 completely at $k = 3$.
-We complement these structural results with an exact two-dimensional syntactic stratification of binary S5 Sheffer formulas by connective count $c$ and variable occurrences $v$ through depth $c = 14$ across four modal bases---proving a \emph{read-once impossibility theorem} ($v=2$ yields $0$ Sheffer functions for classical modalities via $R_{10} \cup M_{24}$), exact $v=3$ rigidity ($8$ operations across unbounded $c$, all attained at $(4,3)$ led by $(p \to q) \to \neg\Diamond p$), exact $v$-column saturation at $c = 3v - 2$ in Batchelor's full 16-unary basis $\mathcal{B}_{32} = \mu^1 \cup \tau^2$ (verified through $v = 5$), the complete four-rung \emph{Commutative Threshold Ladder} $(4,4) \to (5,4) \to (8,6) \to (11,6)$ across $\mathcal{B}_{32}, \mathcal{B}_7, \mathcal{B}_3, \mathcal{B}_3'$, and four exact algebraic reductions ($\Delta \times \Delta$ frontiers, $256\text{ MB}$ outer-negation half-bitsets, and $p \leftrightarrow q$ involution symmetry) that dissolve an apparent combinatorial wall at $c = 8$ and capture $17{,}977{,}364$ binary S5 Sheffer functions ($42.70\%$ of the global total) by $c = 14$---together with an interactive p5.js and Web Audio workbench.
+We complement these structural results with an exact two-dimensional syntactic stratification of binary S5 Sheffer formulas by connective count $c$ and variable occurrences $v$ through depth $c = 15$ across four modal bases---proving a \emph{read-once impossibility theorem} ($v=2$ yields $0$ Sheffer functions for classical modalities via $R_{10} \cup M_{24}$), exact $v=3$ rigidity ($8$ operations across unbounded $c$, all attained at $(4,3)$ led by $(p \to q) \to \neg\Diamond p$), exact $v$-column saturation at $c = 3v - 2$ in Batchelor's full 16-unary basis $\mathcal{B}_{32} = \mu^1 \cup \tau^2$ (verified through $v = 5$), the complete four-rung \emph{Commutative Threshold Ladder} $(4,4) \to (5,4) \to (8,6) \to (11,6)$ across $\mathcal{B}_{32}, \mathcal{B}_7, \mathcal{B}_3, \mathcal{B}_3'$, and four exact algebraic reductions ($\Delta \times \Delta$ frontiers, $256\text{ MB}$ outer-negation half-bitsets, and $p \leftrightarrow q$ involution symmetry) that dissolve an apparent combinatorial wall at $c = 8$ and capture $29{,}551{,}030$ binary S5 Sheffer functions ($70.19\%$ of the global total; $3.03\text{B}$ operations, or $70.49\%$ of $2^{32}$) by $c = 15$, revealing a Sheffer enrichment crossover below the global density---together with an interactive p5.js and Web Audio workbench.
 \end{abstract}
 
 \noindent\textbf{Keywords:} Modal logic S5 $\cdot$ Clone theory $\cdot$ Sheffer functions $\cdot$ Functional completeness $\cdot$ Moody truth-functions $\cdot$ Diagrammatic reasoning.
@@ -88,7 +88,7 @@ In the present paper, we demonstrate that the Moody representation is not merely
   \item \textbf{Exact Global Enumeration (Theorem~\ref{thm:enumeration}):} Using a 4-stage vectorized solver completing in $\approx 20\text{ s}$, we prove that exactly $\mathbf{42{,}100{,}768}$ of the $2^{32}$ binary S5 operations ($0.980235\%$) are Sheffer ($5{,}262{,}596$ $A_3$-complete 7-tuples $\times\, 8$ odd-weight choices of $f_7$), with exact NOR/NAND duality and a structural explanation for the $+71\%$ yield surge at $f_0 \in \{\uparrow, \leftrightarrow\}$ (Proposition~\ref{prop:symmetries}).
   \item \textbf{Closed-Form $A_4$ Analysis and Complement-Closure of $M_{24}$ (Theorem~\ref{thm:a4}):} We characterize $\Pol_2(M_{25})$ in closed form via Hamming-weight parity ($\wt(f_7) \in \{0,2,4\}$), prove that replacing $\rho$ by $\tau$ in $M_{24}$ (as printed in~\cite[p.~64]{falcao2017}) yields a non-complement-closed set $M_{24}'$ forcing $\Pol_k(M_{24}') \subseteq \Pol_k(M_6)$ for all $k \ge 1$, and establish the exact behavior of Ratsa's maximal relation $M_{24} = \{0, \rho, \gamma, \delta, \sigma, 1\}$.
   \item \textbf{Two-Step Arity Refinement of Theorem~8 (Theorem~\ref{thm:arity}):} We prove that the irredundant single-function Sheffer core $I_k$ is monotonically non-decreasing in arity $k$, collapses strictly to \textbf{15 classes} at $k = 2$ (dropping $\Pi_7, \Pi_8, \Pi_9, \Pi_{24}$ from Theorem~8's 19), and stabilizes completely to all \textbf{19 classes} of Theorem~8 at $k = 3$ via explicit ternary witnesses. We also quantify the extreme scarcity of exclusive binary polymorphisms of $R_{21}$ ($0.00111\%$) and $R_{22}$ ($0.00071\%$), contextualizing Ratsa's 1983 error on $f_{21}$.
-  \item \textbf{Syntactic $(c, v)$ Stratification through $c = 14$ \& Interactive Tool (Sections~\ref{sec:formulas}--\ref{sec:visualizer}):} We prove a read-once impossibility theorem for classical modalities ($v=2$ yields $0$ Sheffer functions via $\Pol_2(R_{10}) \cup \Pol_2(M_{24})$), classify all $8$ classical operations at $v=3$ (all realized at $(4,3)$, led by $(p \to q) \to \neg\Diamond p$), show that Batchelor's full basis $\mathcal{B}_{32} = \mu^1 \cup \tau^2$ breaks the read-once barrier at $(2,2)$ and saturates each $v$-column at $c = 3v - 2$ (verified through $v = 5$), resolve the complete four-rung Commutative Threshold Ladder $(4,4) \to (5,4) \to (8,6) \to (11,6)$ across $\mathcal{B}_{32}, \mathcal{B}_7, \mathcal{B}_3, \mathcal{B}_3'$, introduce exact frontier, half-bitset, and variable-swap symmetries achieving a $17.1\times$ speedup to reach $17{,}977{,}364$ binary S5 Sheffer functions ($42.70\%$ of the $42.1\text{M}$ total) at $c = 14$, and describe our interactive p5.js/Web Audio workbench.
+  \item \textbf{Syntactic $(c, v)$ Stratification through $c = 15$ \& Interactive Tool (Sections~\ref{sec:formulas}--\ref{sec:visualizer}, Appendix~\ref{app:cv_tables}):} We prove a read-once impossibility theorem for classical modalities ($v=2$ yields $0$ Sheffer functions via $\Pol_2(R_{10}) \cup \Pol_2(M_{24})$), classify all $8$ classical operations at $v=3$ (all realized at $(4,3)$, led by $(p \to q) \to \neg\Diamond p$), show that Batchelor's full basis $\mathcal{B}_{32} = \mu^1 \cup \tau^2$ breaks the read-once barrier at $(2,2)$ and saturates each $v$-column at $c = 3v - 2$ (verified through $v = 5$), resolve the complete four-rung Commutative Threshold Ladder $(4,4) \to (5,4) \to (8,6) \to (11,6)$ across $\mathcal{B}_{32}, \mathcal{B}_7, \mathcal{B}_3, \mathcal{B}_3'$, introduce exact frontier, half-bitset, and variable-swap symmetries achieving a $17.1\times$ speedup to reach $29{,}551{,}030$ binary S5 Sheffer functions ($70.19\%$ of the $42.1\text{M}$ total) at $c = 15$ with full 2D $(c, v)$ heatmaps and exact tables, and describe our interactive p5.js/Web Audio workbench.
 \end{itemize}
 
 % ============================================================================
@@ -590,14 +590,14 @@ Consider binary S5 formulas stratified by connective count $c$ and variable occu
   \item \textbf{Exact Rigidity at $v = 3$ (unbounded $c$):} Under the $6$ classical unary S5 modalities and all $16$ binary Boolean connectives, \emph{exactly $8$} distinct binary S5 Sheffer operations exist at $v = 3$ (four $p \leftrightarrow q$ swap pairs, $0$ commutative), and all $8$ are already attained at $(c = 4, v = 3)$ in $\mathcal{B}_7 = \{\neg, \land, \lor, \to, \leftrightarrow, \square, \Diamond\}$.
   \item \textbf{Standard and Minimal Modal Bases:} Over $\mathcal{B}_7$, no Sheffer formula exists for $c \le 3$, and the minimal commutative threshold is $(c = 5, v = 4)$ ($4$ commutative operations). Restricting to $\mathcal{B}_3 = \{\neg, \to, \Diamond\}$ preserves $(c = 4, v = 3)$, yielding \emph{uniquely} $(p \to q) \to \neg\Diamond p$ and $(q \to p) \to \neg\Diamond q$; by contrast, $\mathcal{B}_3' = \{\neg, \land, \Diamond\}$ admits $0$ Sheffer formulas for $c \le 5$ and first reaches Sheffer completeness at $(c = 6, v = 3)$ ($4$ operations).
   \item \textbf{Full 32-Connective Basis $\mathcal{B}_{32} = \mu^1 \cup \tau^2$ (Batchelor's $16$ Unary Modalities):} Expanding the unary primitives to all $16$ unary S5 modal functions $\mu^1$ (in Batchelor's notation~\cite{batchelor2020,falcao2021}, including $\cont, \rigid, \cont^+, \cont^-$, and the two contingent-preserving modalities $(\square \lor \cont^-) = \langle \neg, \mathrm{id} \rangle$ and $(\neg\Diamond \lor \cont^+) = \langle \mathrm{id}, \neg \rangle$) \emph{shatters the read-once barrier} down to $(c = 2, v = 2)$: exactly \textbf{4} read-once Sheffer operations appear at $(2, 2)$---namely $(\square \lor \cont^-)p \downarrow q$, $(\square \lor \cont^-)p \uparrow q$, and their swaps---expanding to \textbf{8} at $(3, 2)$ (exhausting all $v = 2$ in $\mathcal{B}_{32}$). Remarkably, \emph{commutativity still requires $v \ge 4$} even in $\mathcal{B}_{32}$: unbounded $c$ yields $0$ commutative Sheffer operations at $v = 2$ (out of $8$) and $0$ at $v = 3$ (out of $168$), with the first \textbf{6} commutative operations emerging at $(c = 4, v = 4)$ via the uniform template $(p \downarrow q) \star U(p \oplus q)$.
-  \item \textbf{Exact Column/Diagonal Saturation and Complete Commutative Threshold Ladder ($c \le 14$):} Because $\mu^1$ is closed under unary composition, every $v$-column in $\mathcal{B}_{32}$ reaches its exact unbounded-$c$ saturation at $c = 3v - 2$: specifically, $(1,1)$ saturates at $30$ ops ($0$ Sheffer), $(4,2)$ at $1{,}170 / 8 / 0$, $(7,3)$ at $26{,}960 / 168 / 0$, $(10,4)$ at $658{,}732 / 7{,}580 / 236$, and $(13,5)$ at $10{,}345{,}476 / 124{,}972 / 756$ (each empirically confirmed with zero new operations at $c = 3v - 1$). Along constant modal-budget diagonals in $\mathcal{B}_{32}$, the $1$-modality diagonal $(k, k)$ saturates for all $k \ge 4$ at $1{,}696 / 42 / 6$, and the $2$-modality diagonal $(k, k-1)$ saturates for all $k \ge 11$ at $312{,}192 / 5{,}250 / 138$. In the classical bases, $v = 7$ in $\mathcal{B}_7$ saturates at $(12,7)$ ($1{,}031{,}770 / 7{,}476 / 116$), while $v = 4$ converges to the identical limit $3{,}012 / 16 / 0$ in both $\mathcal{B}_3$ (at $c = 12$) and $\mathcal{B}_3'$ (at $c = 13$). Extending exact $(c, v)$ enumeration through $c = 14$ across all four bases resolves the complete \textbf{Commutative Threshold Ladder}:
+  \item \textbf{Exact Column/Diagonal Saturation and Complete Commutative Threshold Ladder ($c \le 15$):} Because $\mu^1$ is closed under unary composition, every $v$-column in $\mathcal{B}_{32}$ reaches its exact unbounded-$c$ saturation at $c = 3v - 2$: specifically, $(1,1)$ saturates at $30$ ops ($0$ Sheffer), $(4,2)$ at $1{,}170 / 8 / 0$, $(7,3)$ at $26{,}960 / 168 / 0$, $(10,4)$ at $658{,}732 / 7{,}580 / 236$, and $(13,5)$ at $10{,}345{,}476 / 124{,}972 / 756$ (each empirically confirmed with zero new operations at $c \ge 3v - 1$). Along constant modal-budget diagonals in $\mathcal{B}_{32}$, the $1$-modality diagonal $(k, k)$ saturates for all $k \ge 4$ at $1{,}696 / 42 / 6$, and the $2$-modality diagonal $(k, k-1)$ saturates for all $k \ge 11$ at $312{,}192 / 5{,}250 / 138$. In the classical bases, $\mathcal{B}_7$ reaches exact column saturation at $v = 7$ ($(12,7)$: $1{,}031{,}770 / 7{,}476 / 116$) and $v = 8$ ($(14,8)$: $4{,}312{,}104 / 33{,}260 / 324$), while $v = 4$ converges to the identical limit $3{,}012 / 16 / 0$ in both $\mathcal{B}_3$ (at $c = 12$) and $\mathcal{B}_3'$ (at $c = 13$). Extending exact $(c, v)$ enumeration through $c = 15$ across all four bases resolves the complete \textbf{Commutative Threshold Ladder}:
   \[
     \mathcal{B}_{32}: (4,4)\;[6] \;\longrightarrow\;
     \mathcal{B}_{7}: (5,4)\;[4] \;\longrightarrow\;
     \mathcal{B}_{3}: (8,6)\;[1] \;\longrightarrow\;
     \mathcal{B}_{3}': (11,6)\;[2],
   \]
-  where removing primitive $\leftrightarrow/\oplus$ forces $v$ to jump from $4$ to $6$ (leaving $v = 5$ at $0$ commutative Sheffer operations through $c = 14$ in both $\mathcal{B}_3$ and $\mathcal{B}_3'$), while replacing $\to$ by $\land$ adds $+3$ connectives at fixed $v = 6$.
+  where removing primitive $\leftrightarrow/\oplus$ forces $v$ to jump from $4$ to $6$ (leaving $v = 5$ at $0$ commutative Sheffer operations through $c = 15$ in both $\mathcal{B}_3$ and $\mathcal{B}_3'$), while replacing $\to$ by $\land$ adds $+3$ connectives at fixed $v = 6$.
 \end{enumerate}
 \end{theorem}
 
@@ -611,12 +611,12 @@ On every independent weight-$4$ pair $(x, y) \in M_{24}^2$, any classical modal 
 Exhaustive enumeration over all $v = 2$ and $v = 3$ tree topologies (under both the $6$ classical modalities and all $16$ functions in $\mu^1$, paired with all $16$ binary Boolean connectives $\tau^2$) yields $0$ ($v=2$) and $8$ ($v=3$) Sheffer operations classically, versus $8$ ($v=2$) and $168$ ($v=3$) in $\mathcal{B}_{32}$, with $0$ commutative operations in every case.
 
 (5)~Any binary formula tree with $v$ leaves has exactly $v - 1$ binary internal nodes and $2v - 1$ total vertices. Because $\mu^1$ is closed under unary composition, consecutive unary connectives in $\mathcal{B}_{32}$ always collapse into a single unary operator in $\mu^1$, so at most one unary connective is ever needed at each of the $2v - 1$ vertices; hence every $v$-leaf $\mathcal{B}_{32}$-formula reduces to an equivalent $v$-leaf formula with $c \le (v - 1) + (2v - 1) = 3v - 2$ connectives.
-Exact two-dimensional breadth-first search indexed by $(c, v)$ over canonical 32-bit Moody octuples (cross-verified through $c = 8$ by an independent NumPy solver and extended through $c = 14$ via the symmetry-reduced OpenMP C bitset engine described in Section~\ref{subsec:wall}) yields the exact cell counts in Table~\ref{tab:cv_grid}, cumulative depth-$14$ totals in Table~\ref{tab:cv_cum}, growth curves in Figure~\ref{fig:syntactic_growth}, and minimal formula witnesses in Table~\ref{tab:formulas}.
+Exact two-dimensional breadth-first search indexed by $(c, v)$ over canonical 32-bit Moody octuples (cross-verified through $c = 8$ by an independent NumPy solver and extended through $c = 15$ via the symmetry-reduced OpenMP C bitset engine described in Section~\ref{subsec:wall}) yields the exact low-depth grid in Table~\ref{tab:cv_grid}, complete depth-$8$--$15$ two-dimensional grids in Appendix~\ref{app:cv_tables} (Tables~\ref{tab:cv_grid_8_11}--\ref{tab:cv_grid_12_15}), cumulative depth-$15$ totals in Table~\ref{tab:cv_cum}, growth curves and 2D heatmaps in Figures~\ref{fig:syntactic_growth}--\ref{fig:cv_heatmap}, and minimal formula witnesses in Table~\ref{tab:formulas}.
 \end{proof}
 
 \begin{table}[htb]
 \centering
-\caption{Exact two-dimensional syntactic stratification of binary S5 formulas by connective count $c$ and variable occurrences $v$ across all four modal bases through depth $c = 7$: Batchelor's full 32-connective basis $\mathcal{B}_{32} = \mu^1 \cup \tau^2$ (all $16$ unary S5 and $16$ binary Boolean ops), standard $\mathcal{B}_7$, implicational $\mathcal{B}_3 = \{\neg,\to,\Diamond\}$, and conjunctive $\mathcal{B}_3' = \{\neg,\land,\Diamond\}$.}
+\caption{Exact two-dimensional syntactic stratification of binary S5 formulas by connective count $c$ and variable occurrences $v$ across all four modal bases through depth $c = 7$ (continued for $8 \le c \le 15$ in Appendix~\ref{app:cv_tables}, Tables~\ref{tab:cv_grid_8_11}--\ref{tab:cv_grid_12_15}, and visualized in Figure~\ref{fig:cv_heatmap}): Batchelor's full 32-connective basis $\mathcal{B}_{32} = \mu^1 \cup \tau^2$ (all $16$ unary S5 and $16$ binary Boolean ops), standard $\mathcal{B}_7$, implicational $\mathcal{B}_3 = \{\neg,\to,\Diamond\}$, and conjunctive $\mathcal{B}_3' = \{\neg,\land,\Diamond\}$.}
 \label{tab:cv_grid}
 \scriptsize
 \renewcommand{\arraystretch}{1.12}
@@ -659,14 +659,14 @@ $(7,7)$ & $1{,}696$ & $\mathbf{42}$ & $\mathbf{6}$ & $416$ & $0$ & $0$ & $52$ & 
 
 \begin{table}[t!]
 \centering
-\caption{Exact cumulative distinct operations, binary S5 Sheffer functions, and commutative Sheffer functions across all four modal bases through connective count $c = 14$ (computed via our symmetry-reduced 8-core OpenMP C bitset solver over $2^{32}$ Moody octuples).}
+\caption{Exact cumulative distinct operations, binary S5 Sheffer functions, and commutative Sheffer functions across all four modal bases through connective count $c = 15$ (computed via our symmetry-reduced 8-core OpenMP C bitset solver over $2^{32}$ Moody octuples; per-cell 2D $(c,v)$ breakdowns for $8 \le c \le 15$ appear in Appendix~\ref{app:cv_tables}).}
 \label{tab:cv_cum}
-\scriptsize
+\resizebox{\textwidth}{!}{%
 \renewcommand{\arraystretch}{1.11}
-\setlength{\tabcolsep}{1.4pt}
+\setlength{\tabcolsep}{2.4pt}
 \begin{tabular}{@{}r|rrr|rrr|rrr|rrr@{}}
 \toprule
- & \multicolumn{3}{c|}{Full $\mathcal{B}_{32}$} & \multicolumn{3}{c|}{Standard $\mathcal{B}_7$} & \multicolumn{3}{c|}{$\mathcal{B}_3 = \{\neg,\to,\Diamond\}$} & \multicolumn{3}{c}{$\mathcal{B}_3' = \{\neg,\land,\Diamond\}$} \\
+ & \multicolumn{3}{c|}{Full $\mathcal{B}_{32} = \mu^1 \cup \tau^2$} & \multicolumn{3}{c|}{Standard $\mathcal{B}_7$} & \multicolumn{3}{c|}{$\mathcal{B}_3 = \{\neg,\to,\Diamond\}$} & \multicolumn{3}{c}{$\mathcal{B}_3' = \{\neg,\land,\Diamond\}$} \\
 $c$ & Ops & Shef. & Comm. & Ops & Shef. & Comm. & Ops & Shef. & Comm. & Ops & Shef. & Comm. \\
 \midrule
 $1$  & $40$ & $0$ & $0$ & $14$ & $0$ & $0$ & $9$ & $0$ & $0$ & $7$ & $0$ & $0$ \\
@@ -682,21 +682,29 @@ $10$ & $48{,}611{,}450$ & $557{,}592$ & $1{,}880$ & $983{,}620$ & $5{,}446$ & $9
 $11$ & $144{,}899{,}250$ & $1{,}587{,}814$ & $3{,}254$ & $2{,}750{,}403$ & $14{,}408$ & $204$ & $18{,}913$ & $187$ & $7$ & $8{,}040$ & $72$ & $\mathbf{2}$ \\
 $12$ & $386{,}865{,}054$ & $4{,}072{,}252$ & $5{,}736$ & $7{,}367{,}180$ & $38{,}812$ & $348$ & $34{,}866$ & $329$ & $11$ & $14{,}153$ & $121$ & $3$ \\
 $13$ & $901{,}955{,}474$ & $9{,}204{,}522$ & $9{,}610$ & $18{,}784{,}964$ & $100{,}154$ & $650$ & $62{,}822$ & $554$ & $16$ & $24{,}472$ & $206$ & $6$ \\
-$14$ & $\mathbf{1{,}810{,}159{,}608}$ & $\mathbf{17{,}977{,}364}$ & $\mathbf{14{,}324}$ & $\mathbf{45{,}830{,}438}$ & $\mathbf{262{,}264}$ & $\mathbf{1{,}092}$ & $\mathbf{111{,}962}$ & $\mathbf{978}$ & $\mathbf{20}$ & $\mathbf{41{,}675}$ & $\mathbf{316}$ & $\mathbf{12}$ \\
+$14$ & $1{,}810{,}159{,}608$ & $17{,}977{,}364$ & $14{,}324$ & $45{,}830{,}438$ & $262{,}264$ & $1{,}092$ & $111{,}962$ & $978$ & $20$ & $41{,}675$ & $316$ & $12$ \\
+$15$ & $\mathbf{3{,}027{,}452{,}948}$ & $\mathbf{29{,}551{,}030}$ & $\mathbf{18{,}638}$ & $\mathbf{107{,}016{,}554}$ & $\mathbf{607{,}296}$ & $\mathbf{1{,}516}$ & $\mathbf{195{,}062}$ & $\mathbf{1{,}625}$ & $\mathbf{25}$ & $\mathbf{70{,}287}$ & $\mathbf{481}$ & $\mathbf{15}$ \\
 \midrule
-\% & $42.15\%$ & $42.70\%$ & --- & $1.067\%$ & $0.623\%$ & --- & $0.0026\%$ & $0.0023\%$ & --- & $0.0010\%$ & $0.0008\%$ & --- \\
+\% & $70.49\%$ & $70.19\%$ & --- & $2.492\%$ & $1.443\%$ & --- & $0.0045\%$ & $0.0039\%$ & --- & $0.0016\%$ & $0.0011\%$ & --- \\
 \bottomrule
-\end{tabular}
+\end{tabular}}
 
 \smallskip
-\raggedright\scriptsize Bold entries mark the first appearance of Sheffer and commutative Sheffer functions in each basis (the four-rung Commutative Threshold Ladder: $(4,4)$, $(5,4)$, $(8,6)$, $(11,6)$) and the cumulative totals at $c = 14$. Bottom row gives global coverage percentages relative to $2^{32} = 4{,}294{,}967{,}296$ (Ops) and $|\Shef_2(\mathrm{S5})| = 42{,}100{,}768$ (Shef.).
+\raggedright\scriptsize Bold entries mark the first appearance of Sheffer and commutative Sheffer functions in each basis (the four-rung Commutative Threshold Ladder: $(4,4)$, $(5,4)$, $(8,6)$, $(11,6)$) and the cumulative totals at $c = 15$. Bottom row gives global coverage percentages relative to $2^{32} = 4{,}294{,}967{,}296$ (Ops) and $|\Shef_2(\mathrm{S5})| = 42{,}100{,}768$ (Shef.).
 \end{table}
 
 \begin{figure}[b!]
 \centering
 \includegraphics[width=\textwidth]{figures/fig_syntactic_growth.pdf}
-\caption{Exact cumulative syntactic growth through connective depth $c = 14$ across all four modal bases: (a)~cumulative binary S5 Sheffer functions compared against the global total $|\Shef_2(\mathrm{S5})| = 42{,}100{,}768$ ($\mathcal{B}_{32}$ visibly bends into the finite-space asymptote, reaching $17{,}977{,}364$, or $42.70\%$, at $c = 14$); (b)~cumulative commutative binary S5 Sheffer functions highlighting the four-rung \emph{Commutative Threshold Ladder}: $(4,4)$ in $\mathcal{B}_{32}$ ($6$ ops), $(5,4)$ in $\mathcal{B}_7$ ($4$ ops), $(8,6)$ in $\mathcal{B}_3$ ($1$ unique op), and $(11,6)$ in $\mathcal{B}_3'$ ($2$ ops).}
+\caption{Exact cumulative syntactic growth through connective depth $c = 15$ across all four modal bases: (a)~cumulative binary S5 Sheffer functions compared against the global total $|\Shef_2(\mathrm{S5})| = 42{,}100{,}768$ ($\mathcal{B}_{32}$ visibly bends into the finite-space asymptote, reaching $29{,}551{,}030$, or $70.19\%$, at $c = 15$); (b)~cumulative commutative binary S5 Sheffer functions highlighting the four-rung \emph{Commutative Threshold Ladder}: $(4,4)$ in $\mathcal{B}_{32}$ ($6$ ops), $(5,4)$ in $\mathcal{B}_7$ ($4$ ops), $(8,6)$ in $\mathcal{B}_3$ ($1$ unique op), and $(11,6)$ in $\mathcal{B}_3'$ ($2$ ops).}
 \label{fig:syntactic_growth}
+\end{figure}
+
+\begin{figure}[t!]
+\centering
+\includegraphics[width=\textwidth]{figures/fig_cv_heatmap.pdf}
+\caption{Full two-dimensional $(c, v)$ binary S5 Sheffer landscape ($2 \le c \le 15,\; 2 \le v \le 15$) on a shared log color scale: (a)~Batchelor's full basis $\mathcal{B}_{32} = \mu^1 \cup \tau^2$, displaying the exact $c = 3v - 2$ column-saturation staircase (red dashed line, frozen columns below) and the shifting row-peak ridge (orange boxes) culminating at $(15, 10) = 26.8\text{M}$ Sheffer operations ($63.8\%$ of $2^{32}$ in a single cell); (b)~standard modal basis $\mathcal{B}_7$, highlighting the classical read-once dead zone ($v = 2$: $0$ Sheffer, Theorem~\ref{thm:syntactic}(1)) and its diagonal peak ridge culminating at $(15, 11) = 445\text{k}$. Complete exact cell tables for $8 \le c \le 15$ across all four bases appear in Appendix~\ref{app:cv_tables}.}
+\label{fig:cv_heatmap}
 \end{figure}
 
 \subsection{Breaking the Combinatorial ``Wall Illusion'': Exact Algebraic Acceleration}
@@ -712,15 +720,16 @@ Combining four \textbf{100\% exact} algebraic and representational reductions di
   \item \textbf{Variable-swap involution symmetry $\sigma : p \leftrightarrow q$ (additional $2\times$ exact speedup):} Swapping $p \leftrightarrow q$ induces an involution $\sigma$ on 32-bit Moody octuples (exchanging slots $f_1 \leftrightarrow f_2$ and $f_4 \leftrightarrow f_5$ while swapping the two asymmetric truth-table bits inside every nibble) that fixes bit $31$ and commutes with both $\mu^1$ and $\tau^2$. Restricting outer loops to $\sigma$-canonical elements $a \le \sigma(a)$ (and enforcing $\sigma(b) \ge a$ on same-layer pairs) followed by a single linear mirror pass closing the $256\text{ MB}$ bitset under $\sigma$ halves pair evaluations once more.
 \end{enumerate}
 
-On standard 8-core desktop hardware (verified 100\% digit-for-digit identical across all $(c, v)$ cells through $c = 12$), these three algebraic layers cut layer $c = 12$ of $\mathcal{B}_{32}$ from $338.3\text{ s}$ (baseline $512\text{ MB}$ OpenMP C bitset) to $43.8\text{ s}$ (adding $\Delta \times \Delta$ and half-bitsets, $7.7\times$ faster) and finally to $\mathbf{19.8\text{ s}}$ (adding $\sigma$-symmetry, a combined $\mathbf{17.1\times}$ exact speedup, with peak cell $(12, 8)$ dropping from $151.1\text{ s}$ to $8.8\text{ s}$).
-This pushed exact 2D $(c, v)$ enumeration cleanly through $c = 13$ ($119.9\text{ s}$) and $c = 14$ ($472.0\text{ s}$, full four-basis sweep in $11\text{ min } 53\text{ s}$).
+On standard 8-core desktop hardware (verified 100\% digit-for-digit identical across all $(c, v)$ cells through $c = 12$), these three algebraic layers cut layer $c = 12$ of $\mathcal{B}_{32}$ from $338.3\text{ s}$ (baseline $512\text{ MB}$ OpenMP C bitset) to $43.8\text{ s}$ (adding $\Delta \times \Delta$ and half-bitsets, $7.7\times$ faster) and finally to $\mathbf{19.8\text{ s}}$ (adding $\sigma$-symmetry, a combined $\mathbf{17.1\times}$ exact speedup, with peak cell $(12, 8)$ dropping from $151.1\text{ s}$ to $8.8\text{ s}$; adding software prefetching trimmed $c = 12$ further to $18.4\text{ s}$).
+This pushed exact 2D $(c, v)$ enumeration cleanly through $c = 13$ ($119.9\text{ s}$), $c = 14$ ($472.0\text{ s}$), and $c = 15$ ($1{,}909.2\text{ s}$, full four-basis sweep in $46\text{ min } 40\text{ s}$, peak RAM $\approx 10.6\text{ GB}$).
 
-\begin{remark}[Logistic Inflection and Asymptotic Coverage through $c = 14$]
-Cumulatively through $c = 14$, Batchelor's full basis $\mathcal{B}_{32}$ captures $\mathbf{1{,}810{,}159{,}608}$ distinct binary S5 operations ($\mathbf{42.15\%}$ of $2^{32}$) and $\mathbf{17{,}977{,}364}$ binary S5 Sheffer functions ($\mathbf{42.70\%}$ of $42{,}100{,}768$), with $14{,}324$ commutative Sheffer operations and a single-cell peak at $(14, 9)$ of $1{,}581{,}506{,}854$ operations ($15{,}704{,}790$ Sheffer, $12{,}306$ commutative); meanwhile standard $\mathcal{B}_7$ crosses $1\%$ of $2^{32}$ ($45{,}830{,}438$ operations, $262{,}264$ Sheffer, $1{,}092$ commutative).
-Between $c = 8$ and $c = 14$, $\mathcal{B}_{32}$ displays two textbook finite-space saturation signatures:
-(i)~the step-over-step cumulative Sheffer multiplier decelerates smoothly past the $2\times$ logistic inflection point as dense cells collide inside $2^{32}$ ($3.90\times$ at $c=8 \to 3.45\times \to 3.13\times \to 2.85\times \to 2.56\times \to 2.26\times \to \mathbf{1.95\times}$ at $c=14$); and
-(ii)~the short-formula Sheffer enrichment relaxes steadily onto the exact global density of $0.980235\%$ (Theorem~\ref{thm:enumeration}), converging from $1.147\%$ ($c \le 10$) to $1.096\%$ ($c \le 11$), $1.053\%$ ($c \le 12$), $1.021\%$ ($c \le 13$), and $\mathbf{0.9931\%}$ ($c \le 14$)---within $0.013$ percentage points of the global limit.
-Every binary S5 operation $F = \langle f_0, \dots, f_7 \rangle$ admits an explicit finite upper bound via its $8$-slot Moody-profile normal form $\bigvee_{P} (\chi_P(p,q) \land f_{\text{slot}(P)}(p,q))$, and the observed logistic deceleration suggests that a $1\text{D}$ connective-depth pass (omitting the $v$-split beyond $c = 14$) may soon determine the exact syntactic diameter of $\mathcal{B}_{32}$ over all $2^{32}$ binary S5 operations.
+\begin{remark}[Logistic Saturation, Enrichment Crossover, and Diameter ($c \le 15$)]
+Cumulatively through $c = 15$, Batchelor's full basis $\mathcal{B}_{32}$ captures $\mathbf{3{,}027{,}452{,}948}$ distinct binary S5 operations ($\mathbf{70.49\%}$ of $2^{32}$) and $\mathbf{29{,}551{,}030}$ binary S5 Sheffer functions ($\mathbf{70.19\%}$ of $42{,}100{,}768$), with $18{,}638$ commutative Sheffer operations and a single-cell peak at $(15, 10)$ of $2{,}740{,}916{,}080$ operations ($63.8\%$ of $2^{32}$ inside one $(c, v)$ cell: $26{,}815{,}614$ Sheffer, $17{,}514$ commutative); meanwhile standard $\mathcal{B}_7$ reaches $107{,}016{,}554$ operations ($2.49\%$ of $2^{32}$, $607{,}296$ Sheffer, $1{,}516$ commutative).
+Between $c = 8$ and $c = 15$, $\mathcal{B}_{32}$ exhibits two striking finite-space signatures:
+(i)~the step-over-step cumulative Sheffer multiplier bends smoothly through the logistic inflection point ($3.90\times$ at $c=8 \to 3.45\times \to 3.13\times \to 2.85\times \to 2.56\times \to 2.26\times \to 1.95\times \to \mathbf{1.64\times}$ at $c=15$), leaving $29.51\%$ of $2^{32}$ uncovered; and
+(ii)~the cumulative Sheffer density exhibits a genuine \textbf{enrichment crossover} below the exact global density of $0.980235\%$ (Theorem~\ref{thm:enumeration}), dropping from $1.147\%$ ($c \le 10$) to $1.096\%$ ($c \le 11$), $1.053\%$ ($c \le 12$), $1.021\%$ ($c \le 13$), $0.9931\%$ ($c \le 14$), and $\mathbf{0.9761\%}$ ($c \le 15$).
+Because layer $c = 15$'s newly added $1.217\text{B}$ operations carry a marginal Sheffer density of only $0.9508\%$, the remaining hardest $29.51\%$ tail ($c \ge 16$) is actually slightly enriched in Sheffer operations ($12{,}549{,}738 / 1{,}267{,}514{,}348 = 0.9901\%$).
+The decay of the uncovered fraction ($90.99\% \to 79.00\% \to 57.85\% \to 29.51\%$) suggests that $c = 16$ approaches $90\%$--$95\%$ coverage and places the exact syntactic diameter of $\mathcal{B}_{32}$ near $17$--$18$, well within reach of a dedicated $1\text{D}$ connective-depth pass omitting the $v$-split beyond $c = 15$.
 \end{remark}
 
 \begin{table}[t!]
@@ -792,10 +801,10 @@ Figure~\ref{fig:bipartite} compares three landmark connectives rendered directly
 \label{sec:conclusion}
 % ============================================================================
 
-By leveraging the Moody octuple representation as a stratified algebraic coordinate system across $A_1 \subset A_2 \subset A_3 \subset A_4$, we have delivered the exact global count of binary Sheffer functions in propositional S5 ($42{,}100{,}768$ out of $2^{32}$, or $0.980235\%$), established an exact Hamming-weight parity theorem for $R_{25}$ while correcting a subtle printing typo in $M_{24}$, refined Ratsa's 19-class Theorem~8 into an exact two-step arity hierarchy ($15$ irredundant classes for binary operations expanding to all $19$ classes at ternary arity $k \ge 3$), and mapped the exact $(c,v)$ syntactic stratification through connective depth $c = 14$ across four modal bases (dissolving an apparent $c = 8$ combinatorial wall via exact frontier, half-bitset, and swap-symmetry reductions to reach $42.70\%$ global Sheffer coverage in $\mathcal{B}_{32}$ and completing the four-rung Commutative Threshold Ladder $(4,4) \to (5,4) \to (8,6) \to (11,6)$).
+By leveraging the Moody octuple representation as a stratified algebraic coordinate system across $A_1 \subset A_2 \subset A_3 \subset A_4$, we have delivered the exact global count of binary Sheffer functions in propositional S5 ($42{,}100{,}768$ out of $2^{32}$, or $0.980235\%$), established an exact Hamming-weight parity theorem for $R_{25}$ while correcting a subtle printing typo in $M_{24}$, refined Ratsa's 19-class Theorem~8 into an exact two-step arity hierarchy ($15$ irredundant classes for binary operations expanding to all $19$ classes at ternary arity $k \ge 3$), and mapped the exact 2D $(c,v)$ syntactic stratification through connective depth $c = 15$ across four modal bases (dissolving an apparent $c = 8$ combinatorial wall via exact frontier, half-bitset, and swap-symmetry reductions to reach $70.19\%$ global Sheffer coverage in $\mathcal{B}_{32}$, uncovering a Sheffer enrichment crossover at $c = 15$, and completing the four-rung Commutative Threshold Ladder $(4,4) \to (5,4) \to (8,6) \to (11,6)$).
 
 \paragraph{Reproducibility.}
-The Python solver (\path{sheffer_generator.py}, supporting \texttt{--compare-core15} and JSON export), the $A_1$--$A_4$ relation matrices, the JSON verification summary (\path{s5_sheffer_summary.json}), and the interactive p5.js explorer are publicly available at
+The Python solver (\path{sheffer_generator.py}, supporting \texttt{--compare-core15} and JSON export), the symmetry-reduced OpenMP C solver (\path{bfs_s5_c14.c} and \path{generate_s5_tables.py} in \path{syntactic_stratification/}), the $A_1$--$A_4$ relation matrices, the JSON datasets (\path{s5_sheffer_summary.json} and \path{cv_data_c15.json}), and the interactive p5.js explorer are publicly available at
 \begin{center}
 \url{https://github.com/osnola2/same_as_always}.
 \end{center}
@@ -807,6 +816,130 @@ Three natural extensions follow immediately from this framework:
   \item \textbf{Live browser-solver integration:} Compiling the Moody evaluation engine into the p5.js frontend so users can input arbitrary octuples $\langle f_0, \dots, f_6;\, f_7 \rangle$ and inspect live polymorphism witnesses across all $26$ clones.
   \item \textbf{Many-valued logics:} Extending the same bipartite-graph and polymorphism visualization architecture to finite-valued \L{}ukasiewicz logics (such as \L{}$_3$ against Rosenberg's $17$ maximal clones on $E_3$; see~\cite{lau2006}).
 \end{enumerate}
+
+
+\clearpage
+\appendix
+\section{Complete Exact Two-Dimensional \texorpdfstring{$(c, v)$}{(c, v)} Stratification (\texorpdfstring{$8 \le c \le 15$}{8 <= c <= 15})}
+\label{app:cv_tables}
+
+Tables~\ref{tab:cv_grid_8_11} and~\ref{tab:cv_grid_12_15} continue Table~\ref{tab:cv_grid} through connective depth $c = 15$ across all four modal bases ($\mathcal{B}_{32}, \mathcal{B}_7, \mathcal{B}_3, \mathcal{B}_3'$), providing the exact per-cell data underlying Figure~\ref{fig:cv_heatmap} and the cumulative totals in Table~\ref{tab:cv_cum}. All entries are generated programmatically from the verified OpenMP C bitset solver dataset archived in \path{paper_s5_sheffer/cv_data_c15.json}.
+
+\begin{table}[htb]
+\centering
+\caption{Complete exact two-dimensional $(c, v)$ syntactic stratification for $8 \le c \le 11$ ($3 \le v \le c$) across all four modal bases, continuing Table~\ref{tab:cv_grid}. Bold Sheffer counts mark the per-depth peak $v^*(c)$ in $\mathcal{B}_{32}$ and $\mathcal{B}_7$; bold commutative entries at $(8,6)$ in $\mathcal{B}_3$ and $(11,6)$ in $\mathcal{B}_3'$ mark Rungs~3 and~4 of the Commutative Threshold Ladder. Cells with $v \le 2$ are already saturated ($v=2$ frozen at $1{,}170 / 8 / 0$ in $\mathcal{B}_{32}$ and $0$ Sheffer classically), and $v = c + 1$ has $0$ Sheffer ops everywhere.}
+\label{tab:cv_grid_8_11}
+\resizebox{\textwidth}{!}{%
+\renewcommand{\arraystretch}{1.04}
+\setlength{\tabcolsep}{2.8pt}
+\begin{tabular}{@{}c|rrr|rrr|rrr|rrr@{}}
+\toprule
+ & \multicolumn{3}{c|}{Full $\mathcal{B}_{32} = \mu^1 \cup \tau^2$} & \multicolumn{3}{c|}{Standard $\mathcal{B}_7$} & \multicolumn{3}{c|}{$\mathcal{B}_3 = \{\neg,\to,\Diamond\}$} & \multicolumn{3}{c}{$\mathcal{B}_3' = \{\neg,\land,\Diamond\}$} \\
+$(c, v)$ & Ops & Shef. & Comm. & Ops & Shef. & Comm. & Ops & Shef. & Comm. & Ops & Shef. & Comm. \\
+\midrule
+$(8,3)$ & $26{,}960$ & $168$ & $0$ & $1{,}088$ & $8$ & $0$ & $590$ & $4$ & $0$ & $568$ & $4$ & $0$ \\
+$(8,4)$ & $543{,}560$ & $6{,}712$ & $192$ & $7{,}448$ & $40$ & $8$ & $1{,}829$ & $16$ & $0$ & $1{,}164$ & $10$ & $0$ \\
+$(8,5)$ & $2{,}542{,}390$ & $33{,}892$ & $276$ & $41{,}474$ & $320$ & $12$ & $2{,}101$ & $28$ & $0$ & $640$ & $4$ & $0$ \\
+$\mathbf{(8,6)}$ & $2{,}531{,}752$ & $\mathbf{33{,}924}$ & $372$ & $96{,}766$ & $\mathbf{506}$ & $30$ & $1{,}049$ & $19$ & $\mathbf{1}$ & $213$ & $0$ & $0$ \\
+$(8,7)$ & $257{,}248$ & $4{,}304$ & $112$ & $20{,}344$ & $12$ & $4$ & $267$ & $2$ & $0$ & $65$ & $0$ & $0$ \\
+$(8,8)$ & $1{,}696$ & $42$ & $6$ & $416$ & $0$ & $0$ & $52$ & $0$ & $0$ & $16$ & $0$ & $0$ \\
+\midrule
+$(9,3)$ & $26{,}960$ & $168$ & $0$ & $1{,}088$ & $8$ & $0$ & $598$ & $4$ & $0$ & $594$ & $4$ & $0$ \\
+$(9,4)$ & $637{,}712$ & $7{,}512$ & $236$ & $7{,}448$ & $40$ & $8$ & $2{,}503$ & $16$ & $0$ & $1{,}940$ & $14$ & $0$ \\
+$(9,5)$ & $5{,}267{,}886$ & $68{,}480$ & $476$ & $43{,}300$ & $320$ & $12$ & $4{,}336$ & $60$ & $0$ & $1{,}696$ & $10$ & $0$ \\
+$\mathbf{(9,6)}$ & $11{,}593{,}496$ & $\mathbf{142{,}632}$ & $924$ & $194{,}201$ & $\mathbf{1{,}330}$ & $62$ & $3{,}309$ & $54$ & $2$ & $657$ & $4$ & $0$ \\
+$(9,7)$ & $5{,}901{,}976$ & $75{,}204$ & $468$ & $251{,}003$ & $722$ & $42$ & $1{,}187$ & $22$ & $2$ & $213$ & $0$ & $0$ \\
+$(9,8)$ & $298{,}924$ & $4{,}990$ & $130$ & $22{,}556$ & $12$ & $4$ & $269$ & $2$ & $0$ & $65$ & $0$ & $0$ \\
+$(9,9)$ & $1{,}696$ & $42$ & $6$ & $416$ & $0$ & $0$ & $52$ & $0$ & $0$ & $16$ & $0$ & $0$ \\
+\midrule
+$(10,3)$ & $26{,}960$ & $168$ & $0$ & $1{,}088$ & $8$ & $0$ & $598$ & $4$ & $0$ & $598$ & $4$ & $0$ \\
+$(10,4)$ & $658{,}732$ & $7{,}580$ & $236$ & $7{,}448$ & $40$ & $8$ & $2{,}892$ & $16$ & $0$ & $2{,}567$ & $14$ & $0$ \\
+$(10,5)$ & $7{,}964{,}846$ & $100{,}654$ & $630$ & $43{,}300$ & $320$ & $12$ & $7{,}199$ & $74$ & $0$ & $3{,}759$ & $22$ & $0$ \\
+$(10,6)$ & $30{,}181{,}988$ & $349{,}672$ & $1{,}596$ & $223{,}970$ & $1{,}538$ & $66$ & $8{,}168$ & $107$ & $3$ & $1{,}871$ & $12$ & $0$ \\
+$\mathbf{(10,7)}$ & $37{,}000{,}416$ & $\mathbf{427{,}480}$ & $1{,}308$ & $728{,}646$ & $\mathbf{5{,}166}$ & $90$ & $4{,}295$ & $61$ & $3$ & $657$ & $4$ & $0$ \\
+$(10,8)$ & $10{,}565{,}828$ & $131{,}290$ & $674$ & $495{,}865$ & $860$ & $48$ & $1{,}241$ & $22$ & $2$ & $213$ & $0$ & $0$ \\
+$(10,9)$ & $311{,}364$ & $5{,}238$ & $134$ & $22{,}808$ & $12$ & $4$ & $269$ & $2$ & $0$ & $65$ & $0$ & $0$ \\
+$(10,10)$ & $1{,}696$ & $42$ & $6$ & $416$ & $0$ & $0$ & $52$ & $0$ & $0$ & $16$ & $0$ & $0$ \\
+\midrule
+$(11,3)$ & $26{,}960$ & $168$ & $0$ & $1{,}088$ & $8$ & $0$ & $598$ & $4$ & $0$ & $598$ & $4$ & $0$ \\
+$(11,4)$ & $658{,}732$ & $7{,}580$ & $236$ & $7{,}448$ & $40$ & $8$ & $3{,}002$ & $16$ & $0$ & $2{,}891$ & $16$ & $0$ \\
+$(11,5)$ & $9{,}641{,}090$ & $118{,}638$ & $726$ & $43{,}300$ & $320$ & $12$ & $9{,}956$ & $86$ & $0$ & $6{,}695$ & $62$ & $0$ \\
+$(11,6)$ & $54{,}855{,}316$ & $611{,}658$ & $2{,}202$ & $224{,}110$ & $1{,}538$ & $66$ & $15{,}972$ & $163$ & $5$ & $4{,}910$ & $32$ & $\mathbf{2}$ \\
+$\mathbf{(11,7)}$ & $114{,}147{,}804$ & $\mathbf{1{,}259{,}010}$ & $2{,}534$ & $1{,}013{,}464$ & $7{,}408$ & $116$ & $12{,}459$ & $158$ & $4$ & $1{,}883$ & $12$ & $0$ \\
+$(11,8)$ & $89{,}245{,}106$ & $990{,}112$ & $2{,}392$ & $2{,}242{,}705$ & $\mathbf{12{,}446}$ & $178$ & $4{,}937$ & $74$ & $4$ & $657$ & $4$ & $0$ \\
+$(11,9)$ & $15{,}589{,}788$ & $190{,}218$ & $794$ & $787{,}112$ & $874$ & $50$ & $1{,}249$ & $22$ & $2$ & $213$ & $0$ & $0$ \\
+$(11,10)$ & $312{,}192$ & $5{,}250$ & $138$ & $22{,}808$ & $12$ & $4$ & $269$ & $2$ & $0$ & $65$ & $0$ & $0$ \\
+$(11,11)$ & $1{,}696$ & $42$ & $6$ & $416$ & $0$ & $0$ & $52$ & $0$ & $0$ & $16$ & $0$ & $0$ \\
+\bottomrule
+\end{tabular}}
+\end{table}
+
+\begin{table}[p]
+\centering
+\caption{Complete exact two-dimensional $(c, v)$ syntactic stratification for $12 \le c \le 15$ ($3 \le v \le c$) across all four modal bases. Observe exact column saturation in $\mathcal{B}_{32}$ at $c = 3v - 2$ ($v = 3, 4, 5$ frozen identically at $26{,}960 / 168 / 0$, $658{,}732 / 7{,}580 / 236$, and $10{,}345{,}476 / 124{,}972 / 756$), diagonal saturation along $(k, k)$ and $(k, k-1)$, classical column saturation at $v = 7$ and $v = 8$ in $\mathcal{B}_7$, and the single-cell peak $(15, 10)$ holding $2.74\text{B}$ operations ($63.8\%$ of $2^{32}$) and $26.82\text{M}$ Sheffer functions.}
+\label{tab:cv_grid_12_15}
+\resizebox{\textwidth}{!}{%
+\renewcommand{\arraystretch}{1.04}
+\setlength{\tabcolsep}{2.8pt}
+\begin{tabular}{@{}c|rrr|rrr|rrr|rrr@{}}
+\toprule
+ & \multicolumn{3}{c|}{Full $\mathcal{B}_{32} = \mu^1 \cup \tau^2$} & \multicolumn{3}{c|}{Standard $\mathcal{B}_7$} & \multicolumn{3}{c|}{$\mathcal{B}_3 = \{\neg,\to,\Diamond\}$} & \multicolumn{3}{c}{$\mathcal{B}_3' = \{\neg,\land,\Diamond\}$} \\
+$(c, v)$ & Ops & Shef. & Comm. & Ops & Shef. & Comm. & Ops & Shef. & Comm. & Ops & Shef. & Comm. \\
+\midrule
+$(12,3)$ & $26{,}960$ & $168$ & $0$ & $1{,}088$ & $8$ & $0$ & $598$ & $4$ & $0$ & $598$ & $4$ & $0$ \\
+$(12,4)$ & $658{,}732$ & $7{,}580$ & $236$ & $7{,}448$ & $40$ & $8$ & $3{,}012$ & $16$ & $0$ & $3{,}000$ & $16$ & $0$ \\
+$(12,5)$ & $10{,}246{,}226$ & $124{,}372$ & $744$ & $43{,}300$ & $320$ & $12$ & $11{,}798$ & $92$ & $0$ & $9{,}595$ & $74$ & $0$ \\
+$(12,6)$ & $77{,}673{,}580$ & $845{,}410$ & $2{,}682$ & $224{,}110$ & $1{,}538$ & $66$ & $26{,}137$ & $228$ & $6$ & $11{,}178$ & $109$ & $3$ \\
+$(12,7)$ & $233{,}965{,}816$ & $2{,}515{,}126$ & $3{,}822$ & $1{,}031{,}770$ & $7{,}476$ & $116$ & $28{,}518$ & $304$ & $10$ & $5{,}183$ & $32$ & $2$ \\
+$\mathbf{(12,8)}$ & $321{,}357{,}662$ & $\mathbf{3{,}391{,}266}$ & $5{,}054$ & $3{,}925{,}018$ & $\mathbf{31{,}140}$ & $296$ & $16{,}209$ & $216$ & $8$ & $1{,}883$ & $12$ & $0$ \\
+$(12,9)$ & $170{,}279{,}002$ & $1{,}841{,}714$ & $3{,}214$ & $5{,}617{,}062$ & $21{,}390$ & $238$ & $5{,}183$ & $75$ & $5$ & $657$ & $4$ & $0$ \\
+$(12,10)$ & $19{,}846{,}268$ & $240{,}620$ & $992$ & $1{,}049{,}040$ & $874$ & $50$ & $1{,}250$ & $22$ & $2$ & $213$ & $0$ & $0$ \\
+$(12,11)$ & $312{,}192$ & $5{,}250$ & $138$ & $22{,}808$ & $12$ & $4$ & $269$ & $2$ & $0$ & $65$ & $0$ & $0$ \\
+$(12,12)$ & $1{,}696$ & $42$ & $6$ & $416$ & $0$ & $0$ & $52$ & $0$ & $0$ & $16$ & $0$ & $0$ \\
+\midrule
+$(13,3)$ & $26{,}960$ & $168$ & $0$ & $1{,}088$ & $8$ & $0$ & $598$ & $4$ & $0$ & $598$ & $4$ & $0$ \\
+$(13,4)$ & $658{,}732$ & $7{,}580$ & $236$ & $7{,}448$ & $40$ & $8$ & $3{,}012$ & $16$ & $0$ & $3{,}012$ & $16$ & $0$ \\
+$(13,5)$ & $10{,}345{,}476$ & $124{,}972$ & $756$ & $43{,}300$ & $320$ & $12$ & $12{,}584$ & $92$ & $0$ & $11{,}550$ & $84$ & $0$ \\
+$(13,6)$ & $93{,}002{,}328$ & $996{,}760$ & $2{,}908$ & $224{,}110$ & $1{,}538$ & $66$ & $36{,}441$ & $273$ & $9$ & $20{,}839$ & $181$ & $5$ \\
+$(13,7)$ & $366{,}360{,}864$ & $3{,}888{,}356$ & $5{,}064$ & $1{,}031{,}770$ & $7{,}476$ & $116$ & $53{,}597$ & $462$ & $14$ & $13{,}427$ & $134$ & $4$ \\
+$\mathbf{(13,8)}$ & $706{,}688{,}072$ & $\mathbf{7{,}248{,}192}$ & $7{,}936$ & $4{,}312{,}082$ & $33{,}260$ & $324$ & $43{,}043$ & $454$ & $12$ & $5{,}208$ & $32$ & $2$ \\
+$(13,9)$ & $704{,}896{,}928$ & $7{,}209{,}106$ & $7{,}270$ & $12{,}850{,}422$ & $\mathbf{92{,}428}$ & $492$ & $18{,}729$ & $268$ & $10$ & $1{,}883$ & $12$ & $0$ \\
+$(13,10)$ & $270{,}459{,}362$ & $2{,}886{,}154$ & $5{,}138$ & $11{,}738{,}846$ & $29{,}476$ & $408$ & $5{,}253$ & $78$ & $6$ & $657$ & $4$ & $0$ \\
+$(13,11)$ & $22{,}650{,}552$ & $274{,}278$ & $1{,}010$ & $1{,}225{,}148$ & $874$ & $50$ & $1{,}250$ & $22$ & $2$ & $213$ & $0$ & $0$ \\
+$(13,12)$ & $312{,}192$ & $5{,}250$ & $138$ & $22{,}808$ & $12$ & $4$ & $269$ & $2$ & $0$ & $65$ & $0$ & $0$ \\
+$(13,13)$ & $1{,}696$ & $42$ & $6$ & $416$ & $0$ & $0$ & $52$ & $0$ & $0$ & $16$ & $0$ & $0$ \\
+\midrule
+$(14,3)$ & $26{,}960$ & $168$ & $0$ & $1{,}088$ & $8$ & $0$ & $598$ & $4$ & $0$ & $598$ & $4$ & $0$ \\
+$(14,4)$ & $658{,}732$ & $7{,}580$ & $236$ & $7{,}448$ & $40$ & $8$ & $3{,}012$ & $16$ & $0$ & $3{,}012$ & $16$ & $0$ \\
+$(14,5)$ & $10{,}345{,}476$ & $124{,}972$ & $756$ & $43{,}300$ & $320$ & $12$ & $12{,}776$ & $92$ & $0$ & $12{,}456$ & $90$ & $0$ \\
+$(14,6)$ & $100{,}260{,}312$ & $1{,}065{,}590$ & $3{,}070$ & $224{,}110$ & $1{,}538$ & $66$ & $43{,}811$ & $298$ & $10$ & $31{,}814$ & $238$ & $8$ \\
+$(14,7)$ & $478{,}306{,}096$ & $5{,}051{,}130$ & $5{,}974$ & $1{,}031{,}770$ & $7{,}476$ & $116$ & $86{,}070$ & $660$ & $16$ & $30{,}452$ & $262$ & $8$ \\
+$(14,8)$ & $1{,}142{,}088{,}224$ & $11{,}515{,}384$ & $10{,}720$ & $4{,}312{,}104$ & $33{,}260$ & $324$ & $93{,}270$ & $837$ & $19$ & $13{,}929$ & $137$ & $5$ \\
+$\mathbf{(14,9)}$ & $1{,}581{,}506{,}854$ & $\mathbf{15{,}704{,}790}$ & $12{,}306$ & $16{,}085{,}382$ & $130{,}768$ & $628$ & $56{,}579$ & $613$ & $17$ & $5{,}208$ & $32$ & $2$ \\
+$(14,10)$ & $1{,}246{,}583{,}524$ & $12{,}533{,}484$ & $11{,}396$ & $35{,}932{,}284$ & $\mathbf{230{,}158}$ & $954$ & $19{,}891$ & $282$ & $12$ & $1{,}883$ & $12$ & $0$ \\
+$(14,11)$ & $380{,}571{,}038$ & $4{,}028{,}396$ & $5{,}940$ & $20{,}703{,}016$ & $34{,}256$ & $432$ & $5{,}265$ & $78$ & $6$ & $657$ & $4$ & $0$ \\
+$(14,12)$ & $24{,}075{,}648$ & $290{,}844$ & $1{,}056$ & $1{,}304{,}900$ & $874$ & $50$ & $1{,}250$ & $22$ & $2$ & $213$ & $0$ & $0$ \\
+$(14,13)$ & $312{,}192$ & $5{,}250$ & $138$ & $22{,}808$ & $12$ & $4$ & $269$ & $2$ & $0$ & $65$ & $0$ & $0$ \\
+$(14,14)$ & $1{,}696$ & $42$ & $6$ & $416$ & $0$ & $0$ & $52$ & $0$ & $0$ & $16$ & $0$ & $0$ \\
+\midrule
+$(15,3)$ & $26{,}960$ & $168$ & $0$ & $1{,}088$ & $8$ & $0$ & $598$ & $4$ & $0$ & $598$ & $4$ & $0$ \\
+$(15,4)$ & $658{,}732$ & $7{,}580$ & $236$ & $7{,}448$ & $40$ & $8$ & $3{,}012$ & $16$ & $0$ & $3{,}012$ & $16$ & $0$ \\
+$(15,5)$ & $10{,}345{,}476$ & $124{,}972$ & $756$ & $43{,}300$ & $320$ & $12$ & $12{,}804$ & $92$ & $0$ & $12{,}744$ & $92$ & $0$ \\
+$(15,6)$ & $102{,}398{,}000$ & $1{,}084{,}570$ & $3{,}134$ & $224{,}110$ & $1{,}538$ & $66$ & $47{,}636$ & $310$ & $10$ & $40{,}982$ & $267$ & $9$ \\
+$(15,7)$ & $554{,}680{,}160$ & $5{,}841{,}920$ & $6{,}488$ & $1{,}031{,}770$ & $7{,}476$ & $116$ & $119{,}959$ & $817$ & $17$ & $58{,}851$ & $431$ & $13$ \\
+$(15,8)$ & $1{,}527{,}666{,}014$ & $15{,}209{,}800$ & $12{,}896$ & $4{,}312{,}104$ & $33{,}260$ & $324$ & $168{,}979$ & $1{,}297$ & $25$ & $34{,}616$ & $298$ & $10$ \\
+$(15,9)$ & $2{,}477{,}729{,}500$ & $24{,}072{,}774$ & $16{,}498$ & $16{,}174{,}620$ & $131{,}432$ & $628$ & $139{,}601$ & $1{,}351$ & $23$ & $13{,}949$ & $137$ & $5$ \\
+$\mathbf{(15,10)}$ & $2{,}740{,}916{,}080$ & $\mathbf{26{,}815{,}614}$ & $17{,}514$ & $52{,}902{,}574$ & $420{,}590$ & $1{,}318$ & $66{,}093$ & $733$ & $19$ & $5{,}208$ & $32$ & $2$ \\
+$(15,11)$ & $1{,}894{,}035{,}188$ & $18{,}898{,}742$ & $13{,}802$ & $85{,}484{,}620$ & $\mathbf{444{,}652}$ & $1{,}200$ & $20{,}286$ & $286$ & $12$ & $1{,}883$ & $12$ & $0$ \\
+$(15,12)$ & $492{,}370{,}426$ & $5{,}201{,}152$ & $8{,}032$ & $31{,}950{,}692$ & $36{,}524$ & $468$ & $5{,}265$ & $78$ & $6$ & $657$ & $4$ & $0$ \\
+$(15,13)$ & $24{,}638{,}384$ & $297{,}048$ & $1{,}080$ & $1{,}328{,}344$ & $874$ & $50$ & $1{,}250$ & $22$ & $2$ & $213$ & $0$ & $0$ \\
+$(15,14)$ & $312{,}192$ & $5{,}250$ & $138$ & $22{,}808$ & $12$ & $4$ & $269$ & $2$ & $0$ & $65$ & $0$ & $0$ \\
+$(15,15)$ & $1{,}696$ & $42$ & $6$ & $416$ & $0$ & $0$ & $52$ & $0$ & $0$ & $16$ & $0$ & $0$ \\
+\bottomrule
+\end{tabular}}
+\end{table}
+
+\clearpage
 
 \bibliographystyle{plain}
 \bibliography{bib}
