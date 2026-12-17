@@ -14,10 +14,10 @@ Using profile-weight stratification across the finite S5 algebra chain $A_1 \sub
 | **Stage 1 ($A_1$, Line)** — Post's 5 clones ($R_0$–$R_4$) | $16$ Boolean cores | **$2$** ($\downarrow$ NOR, $\uparrow$ NAND) | `< 0.001 s` |
 | **Stage 2 ($A_2$, Square)** — Ratsa's 15 clones ($R_5$–$R_{19}$) | $8{,}192$ configs | **$1{,}902$** ($951$ each) | `0.77 s` |
 | **Stage 3 ($A_3$, Cube)** — Ratsa's 4 clones ($R_{20}$–$R_{23}$) | $268{,}435{,}456$ 7-tuples | **$5{,}262{,}596$** ($2{,}631{,}298$ each) | `19.56 s` |
-| **Stage 4 ($A_4$, 4-Cube)** — Ratsa's 2 clones ($R_{24}^*, R_{25}$) | $4{,}294{,}967{,}296$ octuples | **$42{,}100{,}768$** ($0.980235\%$) | `< 0.001 s` |
+| **Stage 4 ($A_4$, 4-Cube)** — Ratsa's 2 clones ($R_{24}, R_{25}$) | $4{,}294{,}967{,}296$ octuples | **$42{,}100{,}768$** ($0.980235\%$) | `< 0.001 s` |
 
 - **Exact Global Binary S5 Sheffer Count:** **$42{,}100{,}768$** out of $2^{32}$ ($21{,}050{,}384$ NOR-core + $21{,}050{,}384$ NAND-core).
-- **Two-Step Arity Refinement of Theorem 8:** For *binary* ($k = 2$) S5 functions, Ratsa's 26 clones (and Theorem 8's 19-class all-arity Sheffer criterion) collapse strictly to **15 irredundant relations** (dropping $\Pi_7, \Pi_8, \Pi_9, \Pi_{24}^*$); all 4 break free at arity **$k = 3$**, where Theorem 8 stabilizes completely (see [HYPOTHESIS_2_ARITY_HIERARCHY.md](HYPOTHESIS_2_ARITY_HIERARCHY.md)).
+- **Two-Step Arity Refinement of Theorem 8:** For *binary* ($k = 2$) S5 functions, Ratsa's 26 clones (and Theorem 8's 19-class all-arity Sheffer criterion) collapse strictly to **15 irredundant relations** (dropping $\Pi_7, \Pi_8, \Pi_9, \Pi_{24}$); all 4 break free at arity **$k = 3$**, where Theorem 8 stabilizes completely (see [HYPOTHESIS_2_ARITY_HIERARCHY.md](HYPOTHESIS_2_ARITY_HIERARCHY.md)).
 - **Legacy Cross-Check:** Reproduces the original partial-box counts (`[0, 11482, 0, 11658]` for `f0 in 0..3`) with 100% exact fidelity.
 - **Companion $P_3$ / Rosenberg Census (`paper_rosenberg_stirling_p3/`):** Exhaustively auditing all $3^9 = 19{,}683$ binary operations on $E_3$ against all **18** Rosenberg–Jablonskii maximal clones yields exactly **$3{,}774$** binary Sheffer functions ($19.1739\%$, including **$90$** of $729$ commutative ones) and confirms **zero binary arity gap** ($|I_2| = |I_\infty| = 10$ across Rousseau's core), in sharp contrast to S5's $19 \to 15$ binary collapse.
 

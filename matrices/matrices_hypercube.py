@@ -1,43 +1,46 @@
 """
 Ratsa's two unary (arity-1) maximal-clone relations on the 4-world S5 algebra A_4.
 
-Worlds are encoded as bits of a 4-bit integer over W_4 = {w, u, v, z}:
-    w = 0b1000 (8)
-    u = 0b0100 (4)
-    v = 0b0010 (2)
-    z = 0b0001 (1)
+Atoms of A_4 = {0,1}^4 in Ratsa's Greek notation:
+    alpha  = 0b1000 (8)
+    varphi = 0b0100 (4)
+    mu     = 0b0010 (2)
+    eps    = 0b0001 (1)
+
+Rank-2 joins (three complementary pairs):
+    rho   = alpha | varphi = 0b1100 (12),  sigma = mu | eps     = 0b0011 (3)
+    tau   = alpha | mu     = 0b1010 (10),  theta = varphi | eps = 0b0101 (5)
+    gamma = alpha | eps    = 0b1001 (9),   delta = varphi | mu  = 0b0110 (6)
 
 Relations:
-    M_24 (complement-closed M_24^*): {0, wv, uz, wz, uv, 1}
-        Note: Corrects a single-letter printing typo ('vz' -> 'uz') in the
-        photographed text, where literal 'vz' would break complement-closure
-        and force Pol(M_24) <= Pol(M_6) via an S5-embedding A_2 -> A_4.
-    M_25: {0, wv, wu, wz, uv, uz, vz, 1}
-        All 8 even-cardinality subsets of W_4 (sizes 0, 2, 4).
+    M_24: {0, rho, gamma, delta, sigma, 1}
+        Ratsa's complement-closed 6-element relation (omitting {tau, theta}).
+    M_25: {0, rho, tau, delta, gamma, theta, sigma, 1}
+        All 8 even-weight 4-bit elements of A_4 (weights 0, 2, 4).
 """
 
-W, U, V, Z = 8, 4, 2, 1
+ALPHA, VARPHI, MU, EPS = 8, 4, 2, 1
 
-# M_24^* = {0, wv, uz, wz, uv, 1}
+# M_24 = {0, rho, gamma, delta, sigma, 1}
 M_24 = [
     [0],
-    [W | V],      # 0b1010 = 10 (wv)
-    [U | Z],      # 0b0101 = 5  (uz = ~wv)
-    [W | Z],      # 0b1001 = 9  (wz)
-    [U | V],      # 0b0110 = 6  (uv = ~wz)
-    [W | U | V | Z],  # 0b1111 = 15 (1)
+    [ALPHA | VARPHI],              # 0b1100 = 12 (rho)
+    [ALPHA | EPS],                 # 0b1001 = 9  (gamma)
+    [VARPHI | MU],                 # 0b0110 = 6  (delta = ~gamma)
+    [MU | EPS],                    # 0b0011 = 3  (sigma = ~rho)
+    [ALPHA | VARPHI | MU | EPS],   # 0b1111 = 15 (1)
 ]
 
-# M_25 = {0, wv, wu, wz, uv, uz, vz, 1} (all even-cardinality subsets of W_4)
+# M_25 = {0, rho, tau, delta, gamma, theta, sigma, 1} (even-weight elements of A_4)
 M_25 = [
     [0],
-    [W | V],      # 0b1010 = 10 (wv)
-    [W | U],      # 0b1100 = 12 (wu)
-    [W | Z],      # 0b1001 = 9  (wz)
-    [U | V],      # 0b0110 = 6  (uv)
-    [U | Z],      # 0b0101 = 5  (uz)
-    [V | Z],      # 0b0011 = 3  (vz)
-    [W | U | V | Z],  # 0b1111 = 15 (1)
+    [ALPHA | VARPHI],              # 0b1100 = 12 (rho)
+    [ALPHA | MU],                  # 0b1010 = 10 (tau)
+    [ALPHA | EPS],                 # 0b1001 = 9  (gamma)
+    [VARPHI | MU],                 # 0b0110 = 6  (delta)
+    [VARPHI | EPS],                # 0b0101 = 5  (theta)
+    [MU | EPS],                    # 0b0011 = 3  (sigma)
+    [ALPHA | VARPHI | MU | EPS],   # 0b1111 = 15 (1)
 ]
 
 K_4 = [M_24, M_25]

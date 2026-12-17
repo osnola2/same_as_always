@@ -7,7 +7,7 @@ Panels:
   (a) A_1 -> A_2:  {0, 1} inside A_2
   (b) A_2 -> A_3:  {0, rho, sigma, 1} inside A_3 (coalescing worlds 2 & 3 -> sigma)
   (c) A_3 -> A_4:  {0, rho, mu, eps, omega, nu, sigma, 1} inside A_4 (coalescing alpha & varphi -> rho)
-  (d) A_2 -> A_4:  Balanced (2+2) embedding {0, tau (wv), theta (uz), 1} used in Theorem 4.1
+  (d) A_2 -> A_4:  Balanced (2+2) embedding {0, rho, sigma, 1} used in Theorem 4.1
 
 Outputs:
   paper_s5_sheffer/figures/fig_hypercube_embeddings.pdf
@@ -215,9 +215,11 @@ def main():
     emb_34 = {0: 0, 1: 1, 2: 2, 3: 3, 4: 12, 5: 13, 6: 14, 7: 15}
     verify_s5_embedding(3, 4, emb_34)
 
-    # (d) Balanced (2+2) A_2 -> A_4 used in Theorem 4.1 (typo proof for M_24):
-    #     0->0, rho(2)->tau(10 = wv = 1010), sigma(1)->theta(5 = uz = 0101), 1(3)->1(15)
-    emb_24_bal = {0: 0, 2: 10, 1: 5, 3: 15}
+    # (d) Balanced (2+2) A_2 -> A_4 used in Theorem 4.1 (complement-closure proof for M_24):
+    #     0->0, rho(2)->sigma(3 = 0011), sigma(1)->rho(12 = 1100), 1(3)->1(15)
+    #     On M_24' = {0, tau, gamma, delta, sigma, 1}, phi^{-1}(M_24') = {0, rho, 1} = M_6!
+    #     And highlighting delta(6 = 0110) and gamma(9 = 1001) displays Ratsa's exact M_24 = {0, rho, delta, gamma, sigma, 1}!
+    emb_24_bal = {0: 0, 2: 3, 1: 12, 3: 15}
     verify_s5_embedding(2, 4, emb_24_bal)
     print("All 4 S5-algebra embeddings mathematically verified (0, 1, neg, and, box)!")
 
@@ -246,8 +248,8 @@ def main():
         axes[3], 4, b4, lbl4, off4, y_scale=4.0,
         n_src=2, emb_map=emb_24_bal, src_colors=col2, emb_edge_color="#C62828",
         title=r"(d) Balanced $A_2 \hookrightarrow A_4$",
-        subtitle=r"$\phi$: $\rho\!\mapsto\!\tau\,(wv),\,\sigma\!\mapsto\!\theta\,(uz)$" + "\n" + r"(Theorem 4.1: $\phi^{-1}(M_{24}^{\mathrm{lit}})=M_6$)",
-        highlight_extra={6, 9},  # delta (uv) and gamma (wz) completing M_24^*!
+        subtitle=r"$\phi$: $\rho\!\mapsto\!\sigma,\,\sigma\!\mapsto\!\rho$" + "\n" + r"(Theorem 4.1: $\phi^{-1}(M_{24}')=M_6$)",
+        highlight_extra={6, 9},  # delta (0110) and gamma (1001) completing M_24 = {0, rho, delta, gamma, sigma, 1}!
     )
 
     fig.tight_layout(w_pad=0.6)

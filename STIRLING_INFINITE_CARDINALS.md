@@ -81,7 +81,7 @@ Here $2^\kappa = \prod_{\alpha < \kappa} \{0, 1\}$ with the product topology is 
 ### Lens C — Block-Size Stratification & Quotient Algebras $\mathcal{P}(\kappa) / [\kappa]^{<\kappa}$
 In Paper 1 & Paper 2, the $S(4, 2) = 7$ partitions of $W_4$ split into:
 - **$4$ unbalanced $(1{+}3)$ partitions**, and
-- **$3$ balanced $(2{+}2)$ partitions**, which formed Ratsa's $A_4$-relations $M_{24}^*$ (2 of 3) and $M_{25}$ (all 3).
+- **$3$ balanced $(2{+}2)$ partitions**, which formed Ratsa's $A_4$-relations $M_{24}$ (2 of 3) and $M_{25}$ (all 3).
 
 For **any infinite cardinal $\kappa$**, the $2^\kappa$ partitions in $S(\kappa, 2)$ split along the exact same fault line:
 
@@ -118,6 +118,6 @@ If we keep the well-ordering on an infinite ordinal $\alpha$ (e.g. $\omega, \ome
 | Total $2$-partitions $S(n, 2)$ | $2^3 - 1 = 7$ | $2^\kappa$ (the Continuum Function) |
 | Topological space | Discrete $7$-point set | Generalized Cantor cube $2^\kappa \setminus \{\mathbf{1}\}$ |
 | Unbalanced splits | $4$ splits of shape $(1{+}3)$ | $\kappa^{<\kappa}$ splits of shape $(\mu + \kappa)$, $\mu < \kappa$ |
-| Balanced splits | $3$ splits of shape $(2{+}2)$ (Ratsa's $M_{24}^*, M_{25}$) | $2^\kappa$ splits of shape $(\kappa + \kappa)$ |
+| Balanced splits | $3$ splits of shape $(2{+}2)$ (Ratsa's $M_{24}, M_{25}$) | $2^\kappa$ splits of shape $(\kappa + \kappa)$ |
 | Quotient killing unbalanced splits | Balance-only core ($M_{25}$) | $\mathcal{P}(\kappa)/[\kappa]^{<\kappa}$ (clopen algebra of uniform ultrafilters $U(\kappa)$) |
 | Embedded S5 squares $A_2 \hookrightarrow A_n$ | $7$ embeddings | $2^\kappa$ embeddings (yet S5 completeness collapses to $n \le 4$!) |

@@ -15,7 +15,7 @@ Paper 3 grew directly out of following a single unifying thread—**how symmetri
 
 ### Step 1 — Paper 1: Moody Stratification & Binary Collapse in Modal Logic S5
 - Starting from Ratsa's (1983) classification of **26 maximal pre-complete clones** on the four finite Boolean hypercubes $A_1 \subset A_2 \subset A_3 \subset A_4$, we refactored the solver around **Moody truth-function octuples** and profile-weight stratification.
-- Sweeping all $2^{32} = 4{,}294{,}967{,}296$ binary S5 functions in ~19 seconds revealed the exact count of **$42{,}100{,}768$ binary Sheffer functions** ($0.980235\%$) and a surprising **binary arity collapse**: Ratsa's 19-class all-arity Sheffer criterion (Theorem 8) collapses strictly to **15 classes** at binary arity $k=2$, then jumps back to all **19 classes** at ternary arity $k=3$ (including the complement-closed $M_{24}^*$ on the 4D hypercube $A_4$).
+- Sweeping all $2^{32} = 4{,}294{,}967{,}296$ binary S5 functions in ~19 seconds revealed the exact count of **$42{,}100{,}768$ binary Sheffer functions** ($0.980235\%$) and a surprising **binary arity collapse**: Ratsa's 19-class all-arity Sheffer criterion (Theorem 8) collapses strictly to **15 classes** at binary arity $k=2$, then jumps back to all **19 classes** at ternary arity $k=3$ (including the complement-closed $M_{24}$ on the 4D hypercube $A_4$).
 - Visualizing the hypercubes $A_1$–$A_4$ and their S5-algebra embeddings $A_m \hookrightarrow A_n$ made clear *why* the search space compressed so dramatically: S5 operations must commute with every world permutation ($\mathrm{Aut}(A_n) \cong S_n$) and every world-coalescing embedding.
 
 ### Step 2 — Paper 2: Rosenberg's Theorem, $P_3$, and Stirling-Partition Duality

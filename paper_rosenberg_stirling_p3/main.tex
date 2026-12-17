@@ -62,7 +62,7 @@ Three landmark theorems anchor this landscape:
   \item \textbf{Ratsa (1983)~\cite{ratsa1983}} for propositional modal logic S5: $26$ maximal clones across the finite Boolean hypercubes $A_1, A_2, A_3, A_4$, collapsing to $19$ classes for arbitrary-arity Sheffer functions (Theorem~8).
 \end{enumerate}
 
-In our companion paper~\cite{falcao2026s5}, we showed via Moody octuple stratification that Ratsa's $19$-class Sheffer criterion collapses \emph{further} when restricted to binary operations ($k=2$): only \textbf{15} of the $19$ classes are necessary at $k=2$ (dropping $\Pi_7, \Pi_8, \Pi_9$, and the complement-closed $\Pi_{24}^*$), while all $4$ break free simultaneously at ternary arity $k=3$.
+In our companion paper~\cite{falcao2026s5}, we showed via Moody octuple stratification that Ratsa's $19$-class Sheffer criterion collapses \emph{further} when restricted to binary operations ($k=2$): only \textbf{15} of the $19$ classes are necessary at $k=2$ (dropping $\Pi_7, \Pi_8, \Pi_9$, and the complement-closed $\Pi_{24}$), while all $4$ break free simultaneously at ternary arity $k=3$.
 
 This observation immediately raises a comparative structural question:
 \begin{quote}
@@ -152,7 +152,7 @@ Identifying two embeddings with the same image subalgebra $\phi(A_m) \subseteq A
     $\bullet$ $m$-block partition $\pi$ on $W_n$\\
     $\quad\Longrightarrow$ embedding $A_m \hookrightarrow A_n$\\
     $\bullet$ Count: $\#(A_m \hookrightarrow A_n) = S(n,m)$\\
-    $\bullet$ $A_4$: $S(4,3)=6$, $S(4,2)=4{+}3$ ($M_{24}^*$)
+    $\bullet$ $A_4$: $S(4,3)=6$, $S(4,2)=4{+}3$ ($M_{24}$)
   };
   \draw[arr] (left) -- (center);
   \draw[arr] (center) -- (right);
@@ -161,9 +161,9 @@ Identifying two embeddings with the same image subalgebra $\phi(A_m) \subseteq A
 \label{fig:stirling_duality}
 \end{figure}
 
-\begin{remark}[Balanced $(2{+}2)$ Partitions and Ratsa's $M_{24}^*$]
-The $S(4, 2) = 7$ embeddings $A_2 \hookrightarrow A_4$ split into $4$ unbalanced $(1{+}3)$ partitions and $3$ \emph{balanced $(2{+}2)$ partitions} of $W_4 = \{w, u, v, z\}$, corresponding to the three complementary rank-$2$ pairs $\{\rho, \sigma\} = \{wu, vz\}$, $\{\tau, \theta\} = \{wv, uz\}$, and $\{\delta, \gamma\} = \{uv, wz\}$.
-Ratsa's complement-closed $A_4$-relation $M_{24}^* = \{0, \tau, \theta, \delta, \gamma, 1\}$ consists of $\{0, 1\}$ together with exactly \emph{two} of these three balanced $(2{+}2)$ partitions (omitting $\{wu, vz\}$), whereas $M_{25}$ comprises all three.
+\begin{remark}[Balanced $(2{+}2)$ Partitions and Ratsa's $M_{24}$]
+The $S(4, 2) = 7$ embeddings $A_2 \hookrightarrow A_4$ split into $4$ unbalanced $(1{+}3)$ partitions and $3$ \emph{balanced $(2{+}2)$ partitions} of the $4$-world frame $W_4$, corresponding to the three complementary rank-$2$ pairs $\{\rho, \sigma\}$, $\{\tau, \theta\}$, and $\{\delta, \gamma\}$ on $A_4$.
+Ratsa's complement-closed $A_4$-relation $M_{24} = \{0, \rho, \gamma, \delta, \sigma, 1\}$ consists of $\{0, 1\}$ together with exactly \emph{two} of these three balanced $(2{+}2)$ partitions (omitting $\{\tau, \theta\}$), whereas $M_{25}$ comprises all three.
 \end{remark}
 
 % ============================================================================
@@ -268,14 +268,14 @@ Modal S5~\cite{ratsa1983,falcao2026s5} & $26$ & $19$ & $\mathbf{15}$ & $\mathbf{
 \end{table}
 
 \paragraph{Mechanism of the Contrast.}
-Why does S5 drop four additional classes at binary arity ($\Pi_7, \Pi_8, \Pi_9$ on $A_2$ and $\Pi_{24}^*$ on $A_4$), whereas $P_3$ retains all $10$ of Rousseau's classes at $k=2$?
+Why does S5 drop four additional classes at binary arity ($\Pi_7, \Pi_8, \Pi_9$ on $A_2$ and $\Pi_{24}$ on $A_4$), whereas $P_3$ retains all $10$ of Rousseau's classes at $k=2$?
 The reason lies in \textbf{freedom of evaluation versus world-coalescing invariance}:
 \begin{enumerate}
   \item \textbf{Unconstrained tables in $P_3$:} A binary function in $P_3$ assigns any value in $\{0,1,2\}$ independently to each of the $9$ cells of $E_3^2$. There are no internal subalgebra homomorphisms forcing two distinct pairs $(p_1, q_1)$ and $(p_2, q_2)$ to behave alike. Consequently, $9$ independent ternary entries provide ample degrees of freedom to satisfy any single Rousseau constraint ($M_1$--$M_9$ or $M_{16}$) while breaking the other $9$.
-  \item \textbf{Embedding-coupled profiles in S5:} A binary S5 operation on $A_2$ ($4$ elements) is \emph{not} an arbitrary binary operation on a $4$-element set ($4^{16} \approx 4.29 \times 10^9$ functions): it must commute with all automorphisms and all Stirling-counted S5-algebra embeddings $A_1 \hookrightarrow A_2 \hookrightarrow A_3 \hookrightarrow A_4$. This collapses the $16$ input pairs on $A_2^2$ into only $10$ modal profiles (just $16$ independent bits total: $4$ weight-1 bits + $12$ weight-2 bits), and forces every pair of independent elements in $(M_{24}^*)^2$ and $M_{25}^2$ into the \emph{single} weight-4 profile $(1,1,1,1)$!
+  \item \textbf{Embedding-coupled profiles in S5:} A binary S5 operation on $A_2$ ($4$ elements) is \emph{not} an arbitrary binary operation on a $4$-element set ($4^{16} \approx 4.29 \times 10^9$ functions): it must commute with all automorphisms and all Stirling-counted S5-algebra embeddings $A_1 \hookrightarrow A_2 \hookrightarrow A_3 \hookrightarrow A_4$. This collapses the $16$ input pairs on $A_2^2$ into only $10$ modal profiles (just $16$ independent bits total: $4$ weight-1 bits + $12$ weight-2 bits), and forces every pair of independent elements in $M_{24}^2$ and $M_{25}^2$ into the \emph{single} weight-4 profile $(1,1,1,1)$!
   \begin{itemize}
     \item On $A_2$, $(0, \rho)$ and $(0, \sigma)$ share the same binary profile, forcing $\Pol_2^{\mathrm{S1}}(R_i) \subseteq \Pol_2^{\mathrm{S1}}(R_{16})$ for each $i \in \{7, 8, 9\}$; at arity $k=3$, triples such as $(0,\rho,\rho)$ and $(0,\rho,\sigma)$ belong to \emph{distinct} ternary profiles, breaking the lock.
-    \item On $A_4$, $(M_{24}^*)^2$ and $M_{25}^2$ realize the exact same $11$ binary profiles, forcing $\Pol_2(M_{24}^*) \subsetneq \Pol_2(M_{25})$; at arity $k=3$, $M_{25}^3$ realizes $50$ profiles versus $48$ in $(M_{24}^*)^3$, unlocking the two separating profiles $P_1, P_2$ that yield an exclusive ternary witness for $\Pi_{24}^*$~\cite{falcao2026s5}.
+    \item On $A_4$, $M_{24}^2$ and $M_{25}^2$ realize the exact same $11$ binary profiles, forcing $\Pol_2(M_{24}) \subsetneq \Pol_2(M_{25})$; at arity $k=3$, $M_{25}^3$ realizes $50$ profiles versus $48$ in $M_{24}^3$, unlocking the two separating profiles $P_1, P_2$ that yield an exclusive ternary witness for $\Pi_{24}$~\cite{falcao2026s5}.
   \end{itemize}
 \end{enumerate}
 
