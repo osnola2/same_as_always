@@ -41,6 +41,11 @@ C = np.arange(1, 16)
 SHEF = {b: np.array([DATA["cum"][b][str(c)][1] for c in C]) for b in ["B32", "B7", "B3", "B3p"]}
 COMM = {b: np.array([DATA["cum"][b][str(c)][2] for c in C]) for b in ["B32", "B7", "B3", "B3p"]}
 TOTAL_SHEFFER = 42_100_768
+TOTAL_COMM_SHEFFER = 21_168
+
+# Exact 1D B_32 extension at c=16 (exact) and c=17 (XOR-pull lower bound)
+B32_C16 = DATA["b32_1d_extension"]["16_exact"]
+B32_C17 = DATA["b32_1d_extension"]["17_xor_lower_bound"]
 
 STYLES = {
     "B32": dict(color="#2E6B9E", marker="o", ms=4.8, lw=2.1, label=r"$\mathcal{B}_{32} = \mu^1 \cup \tau^2$ (Batchelor full)"),
@@ -70,33 +75,38 @@ def fmt_compact(val: int) -> str:
 
 
 def make_fig_syntactic_growth(save_preview: bool = False):
-    fig, (ax1, ax2) = plt.subplots(1, 2, figsize=(12.0, 4.4))
+    fig, (ax1, ax2) = plt.subplots(1, 2, figsize=(12.2, 4.45))
 
-    # --- Panel (a): Cumulative Binary S5 Sheffer Functions (c = 1 .. 15) ---
-    for key in ["B32", "B7", "B3", "B3p"]:
+    # --- Panel (a): Cumulative Binary S5 Sheffer Functions (c = 1 .. 17) ---
+    # B_32 exact through c = 16, dashed extension to c = 17 lower bound
+    c_b32_exact = np.append(C, 16)
+    s_b32_exact = np.append(SHEF["B32"], B32_C16[1])
+    plot_positive(ax1, c_b32_exact, s_b32_exact, STYLES["B32"])
+    ax1.plot([16, 17], [B32_C16[1], B32_C17[1]], color="#2E6B9E", linestyle=":", lw=1.9, marker="o", ms=4.8, mfc="white", mew=1.5)
+    for key in ["B7", "B3", "B3p"]:
         plot_positive(ax1, C, SHEF[key], STYLES[key])
 
     ax1.axhline(TOTAL_SHEFFER, color="#444444", linestyle="--", linewidth=1.25, alpha=0.85)
     ax1.text(
-        1.45, TOTAL_SHEFFER * 1.42,
+        1.45, TOTAL_SHEFFER * 1.45,
         r"Global total $|\mathrm{Sheffer}_2(\mathrm{S5})| = 42{,}100{,}768$ ($100\%$)",
         fontsize=7.8, color="#333333", fontweight="bold"
     )
 
     ax1.annotate(
-        "29,551,030\n(70.19%)",
-        xy=(15, 29551030), xytext=(10.6, 1.45e7),
-        fontsize=7.6, fontweight="bold", color="#1E4B70", ha="center", va="center",
+        "c=16: 38.90M (92.4%)\nc=17: $\\geq$41.62M (98.9%)",
+        xy=(16.85, B32_C17[1]), xytext=(10.2, 1.35e7),
+        fontsize=7.2, fontweight="bold", color="#1E4B70", ha="center", va="center",
+        bbox=dict(boxstyle="round,pad=0.22", fc="#F4F8FC", ec="#2E6B9E", lw=0.75, alpha=0.93),
         arrowprops=dict(arrowstyle="->", color="#2E6B9E", lw=0.95, shrinkA=2, shrinkB=4)
     )
     ax1.annotate(
         "607,296\n(1.44%)",
-        xy=(15, 607296), xytext=(12.75, 9.0e5),
-        fontsize=7.4, fontweight="bold", color="#A85506", ha="right", va="center",
-        arrowprops=dict(arrowstyle="->", color="#E67E22", lw=0.85, shrinkA=2, shrinkB=4)
+        xy=(15, 607296), xytext=(15.3, 6.2e5),
+        fontsize=7.4, fontweight="bold", color="#A85506", ha="left", va="center"
     )
-    ax1.annotate("1,625", xy=(15, 1625), xytext=(15.25, 1900), fontsize=7.5, fontweight="bold", color="#1E6B2E", ha="left", va="center")
-    ax1.annotate("481",   xy=(15, 481),  xytext=(15.25, 440),  fontsize=7.5, fontweight="bold", color="#8F2222", ha="left", va="center")
+    ax1.annotate("1,625", xy=(15, 1625), xytext=(15.3, 1900), fontsize=7.5, fontweight="bold", color="#1E6B2E", ha="left", va="center")
+    ax1.annotate("481",   xy=(15, 481),  xytext=(15.3, 440),  fontsize=7.5, fontweight="bold", color="#8F2222", ha="left", va="center")
 
     ax1.annotate(
         "Read-once\n$(2,2)$: 4",
@@ -118,24 +128,35 @@ def make_fig_syntactic_growth(save_preview: bool = False):
     )
 
     ax1.set_yscale("log")
-    ax1.set_xlim(1.2, 16.55)
-    ax1.set_ylim(0.7, 2.8e8)
-    ax1.set_xticks(np.arange(2, 16))
+    ax1.set_xlim(1.2, 17.85)
+    ax1.set_ylim(0.7, 3.0e8)
+    ax1.set_xticks(np.arange(2, 18))
     ax1.set_xlabel("Maximum connective count $c$")
     ax1.set_ylabel("Cumulative distinct Sheffer functions (log scale)")
-    ax1.set_title("(a) Cumulative Binary S5 Sheffer Coverage ($c \\leq 15$)", fontweight="bold", pad=8)
+    ax1.set_title("(a) Cumulative Binary S5 Sheffer Coverage ($c \\leq 17$)", fontweight="bold", pad=8)
     ax1.grid(True, which="major", linestyle="--", alpha=0.35)
-    ax1.legend(loc="upper left", bbox_to_anchor=(0.01, 0.87), frameon=True, framealpha=0.93, borderpad=0.42)
+    ax1.legend(loc="upper left", bbox_to_anchor=(0.01, 0.87), frameon=True, framealpha=0.93, borderpad=0.40)
 
     # --- Panel (b): Cumulative Commutative Sheffer Functions ---
-    for key in ["B32", "B7", "B3", "B3p"]:
+    cm_b32_exact = np.append(COMM["B32"], B32_C16[2])
+    plot_positive(ax2, c_b32_exact, cm_b32_exact, STYLES["B32"])
+    ax2.plot([16, 17], [B32_C16[2], B32_C17[2]], color="#2E6B9E", linestyle=":", lw=1.9, marker="o", ms=4.8, mfc="white", mew=1.5)
+    for key in ["B7", "B3", "B3p"]:
         plot_positive(ax2, C, COMM[key], STYLES[key])
 
+    # Exact global commutative Sheffer asymptote = 21,168!
+    ax2.axhline(TOTAL_COMM_SHEFFER, color="#444444", linestyle="--", linewidth=1.25, alpha=0.85)
+    ax2.text(
+        3.0, TOTAL_COMM_SHEFFER * 1.38,
+        r"Global commutative total $|\mathrm{Sheffer}_2^{\mathrm{comm}}(\mathrm{S5})| = 21{,}168$ ($100\%$)",
+        fontsize=7.5, color="#333333", fontweight="bold"
+    )
+
     rungs = [
-        ("B32", 4, 6,  r"Rung 1: $\mathcal{B}_{32}$ at $(4,4)$ [6]",  (3.05, 390),  "left"),
+        ("B32", 4, 6,  r"Rung 1: $\mathcal{B}_{32}$ at $(4,4)$ [6]",  (3.05, 420),  "left"),
         ("B7",  5, 4,  r"Rung 2: $\mathcal{B}_{7}$ at $(5,4)$ [4]",   (3.05, 1.35), "left"),
-        ("B3",  8, 1,  r"Rung 3: $\mathcal{B}_{3}$ at $(8,6)$ [1!]",  (6.45, 0.43), "center"),
-        ("B3p", 11, 2, r"Rung 4: $\mathcal{B}_{3}'$ at $(11,6)$ [2]", (12.15, 0.43), "center"),
+        ("B3",  8, 1,  r"Rung 3: $\mathcal{B}_{3}$ at $(8,6)$ [1!]",  (6.55, 0.43), "center"),
+        ("B3p", 11, 2, r"Rung 4: $\mathcal{B}_{3}'$ at $(11,6)$ [2]", (12.45, 0.43), "center"),
     ]
     for key, cx, cy, txt, xytext, ha in rungs:
         col = STYLES[key]["color"]
@@ -148,18 +169,24 @@ def make_fig_syntactic_growth(save_preview: bool = False):
             arrowprops=dict(arrowstyle="->", color=col, lw=0.95, shrinkA=2, shrinkB=6)
         )
 
-    ax2.annotate("18,638", xy=(15, 18638), xytext=(15.22, 18638), fontsize=7.5, fontweight="bold", color="#1E4B70", ha="left", va="center")
-    ax2.annotate("1,516",  xy=(15, 1516),  xytext=(15.22, 1516),  fontsize=7.5, fontweight="bold", color="#A85506", ha="left", va="center")
-    ax2.annotate("25",     xy=(15, 25),    xytext=(15.22, 29),    fontsize=7.5, fontweight="bold", color="#1E6B2E", ha="left", va="center")
-    ax2.annotate("15",     xy=(15, 15),    xytext=(15.22, 12.8),  fontsize=7.5, fontweight="bold", color="#8F2222", ha="left", va="center")
+    ax2.annotate(
+        "c=16: 20,788 (98.2%)\nc=17: $\\geq$21,148 (99.9%)",
+        xy=(16.85, B32_C17[2]), xytext=(10.35, 9200),
+        fontsize=7.1, fontweight="bold", color="#1E4B70", ha="center", va="center",
+        bbox=dict(boxstyle="round,pad=0.22", fc="#F4F8FC", ec="#2E6B9E", lw=0.75, alpha=0.93),
+        arrowprops=dict(arrowstyle="->", color="#2E6B9E", lw=0.9, shrinkA=2, shrinkB=4)
+    )
+    ax2.annotate("1,516", xy=(15, 1516), xytext=(15.3, 1516), fontsize=7.5, fontweight="bold", color="#A85506", ha="left", va="center")
+    ax2.annotate("25",    xy=(15, 25),   xytext=(15.3, 29),   fontsize=7.5, fontweight="bold", color="#1E6B2E", ha="left", va="center")
+    ax2.annotate("15",    xy=(15, 15),   xytext=(15.3, 12.8), fontsize=7.5, fontweight="bold", color="#8F2222", ha="left", va="center")
 
     ax2.axvspan(5.3, 7.7, color="#888888", alpha=0.07)
-    ax2.text(6.5, 16500, "No primitive $\\leftrightarrow$/$\\oplus$:\n$v$ jumps $4 \\to 6$", fontsize=7.1, color="#555555", ha="center", va="top", style="italic")
+    ax2.text(6.5, 9000, "No primitive $\\leftrightarrow$/$\\oplus$:\n$v$ jumps $4 \\to 6$", fontsize=7.0, color="#555555", ha="center", va="top", style="italic")
 
     ax2.set_yscale("log")
-    ax2.set_xlim(2.7, 16.9)
-    ax2.set_ylim(0.28, 5.2e4)
-    ax2.set_xticks(np.arange(3, 16))
+    ax2.set_xlim(2.7, 17.95)
+    ax2.set_ylim(0.28, 8.0e4)
+    ax2.set_xticks(np.arange(3, 18))
     ax2.yaxis.set_major_formatter(mticker.FuncFormatter(lambda y, _: f"{int(y):,}" if y >= 1 else ""))
     ax2.set_xlabel("Maximum connective count $c$")
     ax2.set_ylabel("Cumulative commutative Sheffer functions (log scale)")

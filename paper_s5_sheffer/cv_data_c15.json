@@ -2718,5 +2718,25 @@
         15
       ]
     }
+  },
+  "global_totals": {
+    "all_ops": 4294967296,
+    "all_sheffer": 42100768,
+    "comm_ops": 1048576,
+    "comm_sheffer": 21168,
+    "comm_sheffer_nor": 10584,
+    "comm_sheffer_nand": 10584
+  },
+  "b32_1d_extension": {
+    "16_exact": [
+      3987791368,
+      38895456,
+      20788
+    ],
+    "17_xor_lower_bound": [
+      4254678920,
+      41618108,
+      21148
+    ]
   }
 }

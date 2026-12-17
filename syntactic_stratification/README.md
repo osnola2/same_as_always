@@ -24,7 +24,11 @@ python syntactic_stratification/generate_s5_tables.py
 Compile with GCC + OpenMP (Linux, macOS with Homebrew GCC, or Windows MinGW-w64):
 
 ```bash
+# 2D (c, v) solver (reproduces Tables 4, 5, 7, 8 and Figure 8)
 gcc -O3 -march=native -fopenmp syntactic_stratification/bfs_s5_c14.c -o bfs_s5_c14
+
+# 1D c-depth & diameter solver for B_32 (reproduces exact c=16 and c=17 XOR-pull bound)
+gcc -O3 -march=native -fopenmp syntactic_stratification/diameter_b32_1d.c -o diameter_b32_1d
 ```
 
 Run modes:
@@ -33,18 +37,20 @@ Run modes:
 # Quick exact verification through c = 12 in B_32 (~28s on 8 cores, ~1.5 GB RAM)
 ./bfs_s5_c14 12 verify
 
-# Full 4-basis sweep (B_3, B_3', B_7, B_32) through c = 13 (~3.5 min, ~2.7 GB RAM)
-./bfs_s5_c14 13 all
+# Full 4-basis 2D (c, v) sweep through c = 15 (~47 min, ~10.6 GB RAM)
+./bfs_s5_c14 15 all
 
-# Full 4-basis sweep through c = 14 (~12 min, ~6.4 GB RAM) — reproduces Table 5
-./bfs_s5_c14 14 all
+# Exact 1D B_32 sweep through c = 16 (92.85% of 2^32) + c = 17 XOR-pull (>= 99.06%)
+./diameter_b32_1d
 ```
 
-## Verified Cumulative Totals at `c = 14`
+## Verified Cumulative Totals
 
-| Basis | Cumulative Ops (`c <= 14`) | % of `2^32` | Cumulative Sheffer | % of `42.1M` | Comm. Shef. |
-| :--- | ---: | ---: | ---: | ---: | ---: |
-| `B_32 = mu^1 U tau^2` | `1,810,159,608` | `42.15%` | `17,977,364` | `42.70%` | `14,324` |
-| `B_7 = {~, &, |, ->, <->, [], <>}` | `45,830,438` | `1.067%` | `262,264` | `0.623%` | `1,092` |
-| `B_3 = {~, ->, <>}` | `111,962` | `0.0026%` | `978` | `0.0023%` | `20` |
-| `B_3' = {~, &, <>}` | `41,675` | `0.0010%` | `316` | `0.0008%` | `12` |
+| Basis | Depth | Cumulative Ops | % of `2^32` | Cumulative Sheffer | % of `42.1M` | Comm. Shef. (% of `21,168`) |
+| :--- | ---: | ---: | ---: | ---: | ---: | ---: |
+| `B_32 = mu^1 U tau^2` | `15` (2D) | `3,027,452,948` | `70.49%` | `29,551,030` | `70.19%` | `18,638` (`88.05%`) |
+| `B_32 = mu^1 U tau^2` | `16` (1D exact) | `3,987,791,368` | `92.85%` | `38,895,456` | `92.39%` | `20,788` (`98.20%`) |
+| `B_32 = mu^1 U tau^2` | `17` (XOR-pull LB) | `>= 4,254,678,920` | `>= 99.06%` | `>= 41,618,108` | `>= 98.85%` | `>= 21,148` (`>= 99.91%`) |
+| `B_7 = {~, &, |, ->, <->, [], <>}` | `15` (2D) | `107,016,554` | `2.492%` | `607,296` | `1.443%` | `1,516` (`7.16%`) |
+| `B_3 = {~, ->, <>}` | `15` (2D) | `195,062` | `0.0045%` | `1,625` | `0.0039%` | `25` (`0.12%`) |
+| `B_3' = {~, &, <>}` | `15` (2D) | `70,287` | `0.0016%` | `481` | `0.0011%` | `15` (`0.07%`) |
