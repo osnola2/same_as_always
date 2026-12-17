@@ -2734,9 +2734,33 @@
       20788
     ],
     "17_xor_lower_bound": [
-      4254678920,
-      41618108,
-      21148
-    ]
+      4277575012,
+      41881458,
+      21162
+    ],
+    "18_xor_lower_bound": [
+      4294919792,
+      42099712,
+      21168
+    ],
+    "19_exact_full": [
+      4294967296,
+      42100768,
+      21168
+    ],
+    "diameter_bounds": {
+      "all_ops_min": 17,
+      "all_ops_max": 19,
+      "comm_sheffer_min": 17,
+      "comm_sheffer_max": 18,
+      "comm_sheffer_c17_candidates_hex": [
+        "0x16428BD6",
+        "0x19247CA7",
+        "0x1E118BD6",
+        "0x76BD1AC1",
+        "0x7877942E",
+        "0x79DB942E"
+      ]
+    }
   }
 }
