@@ -1,0 +1,566 @@
+\documentclass[11pt,a4paper]{article}
+
+\usepackage[utf8]{inputenc}
+\usepackage[T1]{fontenc}
+\usepackage{lmodern}
+\usepackage[margin=1.1in]{geometry}
+\usepackage{amsmath,amssymb,amsthm}
+\usepackage{booktabs,array,multirow}
+\usepackage{graphicx}
+\usepackage{tikz}
+\usetikzlibrary{arrows.meta,positioning}
+\usepackage{xcolor}
+\usepackage[colorlinks=true,linkcolor=blue!60!black,citecolor=teal!60!black,urlcolor=blue!60!black]{hyperref}
+
+\newtheorem{theorem}{Theorem}[section]
+\newtheorem{proposition}[theorem]{Proposition}
+\newtheorem{lemma}[theorem]{Lemma}
+\newtheorem{corollary}[theorem]{Corollary}
+\theoremstyle{definition}
+\newtheorem{definition}[theorem]{Definition}
+\theoremstyle{remark}
+\newtheorem{remark}[theorem]{Remark}
+\newtheorem{example}[theorem]{Example}
+
+\DeclareMathOperator{\Pol}{Pol}
+\DeclareMathOperator{\Modpro}{Modpro}
+\DeclareMathOperator{\wt}{wt}
+\DeclareMathOperator{\Shef}{Sheffer}
+\newcommand{\nimp}{\not\rightarrow}
+\newcommand{\ncimp}{\not\leftarrow}
+\newcommand{\cont}{\nabla}
+\newcommand{\rigid}{\Delta}
+
+\title{\textbf{Some Remarks on Sheffer Functions for S5}}
+
+\author{Pedro Falc\~{a}o\thanks{Email: \texttt{pedroalonsofalcao@gmail.com}. Companion computational dataset and proofs: \url{https://github.com/osnola2/same_as_always}.}}
+
+\date{\today}
+
+\begin{document}
+
+\maketitle
+
+\begin{abstract}
+In classical propositional logic, functional completeness by a single binary connective is remarkably simple: exactly two of the sixteen binary Boolean connectives---the Sheffer stroke ($\uparrow$) and Peirce's arrow ($\downarrow$)---are Sheffer, and both are symmetric and repetition-free.
+When we pass to propositional modal logic S5, Massey (1966--1967) and Ratsa (1983) showed that single binary connectives still suffice for full modal expressibility, yet the conceptual landscape changes dramatically.
+Drawing on the Moody truth-function representation and the logical geometry of the finite S5 algebras $A_1 \subset A_2 \subset A_3 \subset A_4$, we resolve four open questions posed by Batchelor (2023) on symmetric, homogeneous, ternary, and pre-complete Sheffer functions, and analyze three structural phenomena that separate modal Shefferness from its classical counterpart:
+(1)~\emph{contingency and rigidity collapse}---strengthening Batchelor's repetitional theorem for $\mathcal{L}(\neg, \land, \square)$ across all $16$ binary Boolean connectives and all $14$ unary S5 operators outside $\{\square \lor \cont^-, \neg\Diamond \lor \cont^+\}$, we prove that no repetition-free (\emph{elementary}) formula built from these primitives can be S5-Sheffer, and uncover a sharp duality with Batchelor's ``no tautology without repetition'' theorem among the four utterly un-truth-functional unary S5 modalities;
+(2)~the \emph{syntactic cost of symmetry}---just as in classical logic ($25\%$ vs.\ $12.5\%$), commutative binary S5 operations remain roughly twice as rich in Sheffer functions semantically ($2.02\%$ vs.\ $0.98\%$), yet unlike classical logic commutativity vanishes from the lowest syntactic layers and imposes an unavoidable four-occurrence gate ($v \ge 4$) even when all sixteen unary S5 modalities are primitive, yielding provably homogeneous minimal Sheffer connectives across every standard modal basis as well as an explicit symmetric $n$-ary Sheffer family for every $n \ge 2$; and
+(3)~\emph{arity as an expressive boundary}---Ratsa's classical 19-class Sheffer criterion collapses strictly to an irredundant 15-class core at binary arity ($k = 2$) and stabilizes completely to all 19 classes at ternary arity ($k = 3$), retroactively explaining why Ratsa's own 1983 witness list jumped to three variables on precisely those classes and showing that five maximal clones admit no binary Sheffer generator.
+\end{abstract}
+
+\noindent\textbf{Keywords:} Modal logic S5 $\cdot$ Sheffer functions $\cdot$ Functional completeness $\cdot$ Contingency modalities $\cdot$ Logical symmetry $\cdot$ Logical geometry.
+
+% ============================================================================
+\section{Introduction: Beyond Truth-Functional Primitives}
+\label{sec:intro}
+% ============================================================================
+
+Ever since Sheffer~\cite{sheffer1913} demonstrated that all of Boolean algebra can be generated from a single binary operation---a discovery immediately adopted by Nicod~\cite{nicod1917} to reduce propositional logic to a single axiom, hailed by Whitehead and Russell~\cite[p.~xv]{whitehead1925} in the second edition of \emph{Principia Mathematica}, and placed at the foundation of Wittgenstein's general form of proposition in the \emph{Tractatus}~\cite[5.5--5.51]{wittgenstein1922}---the notion of a \emph{Sheffer function} (a single functionally complete connective) has held an enduring place in philosophical logic.
+Subsequent work extended this single-primitive program directly into modal and quantificational settings---from Halld\'{e}n's~\cite{hallden1949} ternary modal primitives and Massey's~\cite{massey1966,massey1967} truth-tabular S5 connectives to Hendry and Massey's~\cite{hendry1969} conceptual analysis of Sheffer functions, Brandom's~\cite{brandom1979} unification of sentential and quantificational operators via a single S5 stroke (refining Soboci\'{n}ski~\cite{sobocinski1970}), and Humberstone's~\cite{humberstone2011} comprehensive study of logical connectives.
+Across this literature, functional completeness by a single primitive is not merely a technical exercise in minimality: it probes which semantic distinctions a logical vocabulary must be able to register, and which symmetries or structural invariants obstruct expressibility.
+
+In classical propositional logic, Post's completeness theorem~\cite{post1941} reduces single-connective completeness to three simple obstructions among five maximal clones: a connective is Sheffer if and only if it preserves neither falsity ($\Pi_0$), nor truth ($\Pi_1$), nor self-duality ($\Pi_2$).
+At binary arity, this leaves exactly $2$ of the $16$ Boolean operations ($12.5\%$): joint denial $\downarrow$ (NOR) and alternative denial $\uparrow$ (NAND).
+Both classical binary Sheffer connectives happen to share two striking syntactic virtues:
+\begin{enumerate}
+  \item they are \emph{repetition-free} (each propositional variable occurs once, $v = 2$; called \emph{elementary} in Batchelor~\cite{batchelor2023} and \emph{read-once} in Boolean-function theory), and
+  \item they are \emph{symmetric} (commutative: $p \uparrow q \equiv q \uparrow p$ and $p \downarrow q \equiv q \downarrow p$).
+\end{enumerate}
+
+In propositional modal logic S5, the space of binary operations expands from $16$ to $2^{32} = 4{,}294{,}967{,}296$, and the clone-theoretic boundary grows correspondingly.
+Massey~\cite{massey1966,massey1967} showed that S5 nevertheless admits binary Sheffer connectives, and Ratsa~\cite{ratsa1983} solved the general functional completeness problem for S5 by identifying all \textbf{26} maximal pre-complete clones $\Pi_0, \dots, \Pi_{25}$ (characterized as polymorphisms of explicit relations $R_0, \dots, R_{25}$ on the finite S5 algebras $A_1, A_2, A_3, A_4$) and reducing single-connective Shefferness for arbitrary arity to \textbf{19} of them (Ratsa's Theorem~8).
+
+Yet even given Ratsa's criterion, the structural behavior of S5 Sheffer connectives---with respect to variable repetition, symmetry, and arity---departs sharply from the classical picture.
+In a companion computational study~\cite{falcao2026comp}, we published the full proof and reproducible verification of the exact global count of all $2^{32} = 4{,}294{,}967{,}296$ binary S5 modal functions---establishing that exactly $42{,}100{,}768$ ($0.980235\%$) are Sheffer (a figure previously cited from personal communication in~\cite[pp.~78, 160]{batchelor2023})---along with an exhaustive two-dimensional syntactic stratification and global syntactic diameter bounds.
+The purpose of the present paper is complementary and conceptual: setting aside algorithmic and bitset-engineering details, we isolate the \emph{philosophical and structural morals} of this landscape through short, self-contained proofs and conceptual analyses centered on three questions:
+
+\begin{enumerate}
+  \item \textbf{Repetition-Free Expressibility (Section~\ref{sec:contingency}):} Why can \emph{no} repetition-free binary formula built from $14$ of the $16$ unary S5 operators (including all classical modalities $\{\neg, \square, \Diamond\}$ as well as $\cont$ and $\rigid$) and any binary Boolean connective be Sheffer in S5, and what distinguishes the two non-classical involutions that break this barrier?
+  \item \textbf{Symmetry and Syntactic Cost (Section~\ref{sec:symmetry}):} Why does S5 preserve the classical roughly twofold semantic enrichment of symmetric Sheffer functions ($2.02\%$ vs.\ $0.98\%$, mirroring $25\%$ vs.\ $12.5\%$ in $P_2$), while completely excluding symmetric Sheffer connectives from the lowest syntactic layers ($v = 2, 3$) even when all $16$ unary S5 modalities are primitive?
+  \item \textbf{Arity as an Expressive Boundary (Section~\ref{sec:arity}):} Why do $4$ of Ratsa's $19$ Sheffer obstructions disappear completely for binary connectives---collapsing Theorem~8 to an exact $15$-class binary core---only to re-emerge simultaneously at ternary arity ($k = 3$) and stabilize forever thereafter?
+\end{enumerate}
+
+The unifying conceptual tool across all three questions is the \emph{Moody truth-function representation}~\cite{falcao2012,falcao2021}, which interprets every binary S5 connective as an octuple of classical truth-functions indexed by the modal profile of its arguments across the hypercube hierarchy $A_1 \subset A_2 \subset A_3 \subset A_4$.
+
+% ============================================================================
+\section{Logical Geometry of S5 and Moody Truth-Functions}
+\label{sec:geometry}
+% ============================================================================
+
+By Kripke's completeness theorem for S5~\cite{kripke1959} and Ratsa's algebraic reduction~\cite[Lemma~2 and Theorem~1]{ratsa1983}, a $k$-ary modal formula is valid in S5 if and only if it is valid on the finite universal frame $W_{2^k}$ of $2^k$ possible worlds.
+Algebraically, the propositions on $W_n$ form the finite S5 modal algebra $A_n = (\mathcal{P}(W_n); \neg, \land, \lor, \square, 0, 1)$, whose underlying Boolean lattice is the $n$-dimensional hypercube $\{0,1\}^n$ equipped with the simple interior operator
+\[
+  \square x \;=\;
+  \begin{cases}
+    1 & \text{if } x = 1, \\
+    0 & \text{otherwise,}
+  \end{cases}
+  \qquad\qquad
+  \Diamond x \;=\; \neg\square\neg x \;=\;
+  \begin{cases}
+    0 & \text{if } x = 0, \\
+    1 & \text{otherwise.}
+  \end{cases}
+\]
+We call $0$ and $1$ the \emph{rigid} (non-contingent) propositions and every intermediate element $x \in A_n \setminus \{0,1\}$ \emph{contingent}.
+In the bitstring semantics of logical geometry~\cite{demey2018}, each element $x \in A_n$ is represented as a length-$n$ bitstring encoding its truth-value across the $n$ worlds of $W_n$.
+Throughout, the \emph{Hamming weight} $\wt(b)$ of any binary string $b \in \{0,1\}^m$ denotes the number of $1$-bits occurring in $b$: for a proposition $x \in A_n$, $\wt(x)$ is the number of worlds at which $x$ holds (its rank in the hypercube); for a modal profile $u \in \{0,1\}^4$, $\wt(u)$ is the number of truth-value combinations realized; and for a classical binary truth-function $f \in \tau^2$ viewed as a $4$-bit truth-table column, $\wt(f)$ is its number of true rows.
+For binary S5 connectives ($k = 2$), the complete semantic horizon is the four-world hypercube $A_4 = \{0,1\}^4$ ($16$ elements), which contains $A_1 \subset A_2 \subset A_3 \subset A_4$ as nested S5 subalgebras (Figure~\ref{fig:hypercubes}).
+
+\begin{figure}[t!]
+\centering
+\includegraphics[width=\textwidth]{figures/fig_hypercubes_a1_a4.pdf}
+\caption{The finite S5 Boolean hypercubes $A_1 \subset A_2 \subset A_3 \subset A_4$ in Ratsa's Greek notation~\cite{ratsa1983}. On $A_4$, the four atoms $(\alpha, \varphi, \mu, \varepsilon)$ correspond to the $4$-bit unit vectors $(\texttt{1000}, \texttt{0100}, \texttt{0010}, \texttt{0001})$, the six middle-rank propositions together with $\{0,1\}$ form Ratsa's $M_{25}$, and $\{\rho, \delta, \gamma, \sigma\}$ together with $\{0,1\}$ form Ratsa's complement-closed $M_{24}$.}
+\label{fig:hypercubes}
+\end{figure}
+
+\subsection{Moody Octuples as Profile-Indexed Classical Connectives}
+
+Every $k$-ary S5 operation $F : A_n^k \to A_n$ commutes with all world permutations (automorphisms of $A_n$) and all S5 subalgebra embeddings $A_m \hookrightarrow A_n$.
+As a consequence, the behavior of a binary S5 connective $F(p, q)$ on a pair of propositions $(p, q)$ depends only on two pieces of information: the classical truth-values $(p_w, q_w)$ at each world $w$, and the \emph{modal profile} $\Modpro(p, q) \in \{0,1\}^4 \setminus \{\mathbf{0}\}$ recording which of the four Boolean combinations $(0,0), (0,1), (1,0), (1,1)$ occur across the worlds of the frame~\cite{falcao2012,falcao2021}.
+
+There are $2^4 - 1 = 15$ non-empty modal profiles, stratified naturally by their Hamming weight $w \in \{1, 2, 3, 4\}$ (the minimum number of possible worlds needed to realize the profile):
+\begin{itemize}
+  \item \textbf{Weight $1$} ($4$ profiles, realized on $A_1$): both $p$ and $q$ are rigid.
+  \item \textbf{Weight $2$} ($6$ profiles, first realized on $A_2$): $p$ and $q$ occupy two worlds, e.g.\ $p$ is contingent and $q$ is rigid, or $p = q$, or $p = \neg q$.
+  \item \textbf{Weight $3$} ($4$ profiles, first realized on $A_3$): exactly one of the four classical truth-table rows is absent across all worlds (e.g.\ $p$ entails $q$, so $(1,0)$ never occurs).
+  \item \textbf{Weight $4$} ($1$ profile, $(1,1,1,1)$, first realized on $A_4$): $p$ and $q$ are \emph{logically independent}---all four classical combinations $(0,0), (0,1), (1,0), (1,1)$ are simultaneously possible.
+\end{itemize}
+
+Because every profile $u \neq (1,1,1,1)$ partitions the four classical truth-table rows into a complementary pair $\{u, \bar{u}\}$, a single classical binary truth-function $f \in \tau^2$ (encoding $4$ bits) stores the action of $F$ on \emph{both} $u$ and $\bar{u}$ without conflict.
+This yields the \emph{Moody octuple representation}~\cite{falcao2021}: every binary S5 operation $F \in \mu^2$ corresponds bijectively to an unconstrained octuple
+\[
+  F \;=\; \langle f_0, f_1, f_2, f_3, f_4, f_5, f_6, f_7 \rangle \;\in\; (\tau^2)^8,
+\]
+where slots $f_0, \dots, f_3$ pair the four weight-$1$ profiles with their weight-$3$ complements, slots $f_4, f_5, f_6$ pair the six weight-$2$ profiles into three complementary pairs, and slot $f_7$ governs the unique weight-$4$ independent profile $(1,1,1,1)$.
+Thus there are exactly $|\mu^2| = 16^8 = 2^{32} = 4{,}294{,}967{,}296$ distinct binary S5 connectives.
+
+Philosophically, this representation demystifies modal connectives: \emph{a binary S5 connective is a context-sensitive classical connective} that switches its local truth-functional rule $f_i \in \tau^2$ according to the global modal relationship between $p$ and $q$.
+A purely classical connective simply uses the \emph{same} Boolean rule across all eight modal contexts ($\langle f, f, f, f, f, f, f, f \rangle$); genuinely modal connectives exploit differences between contexts---especially between rigid or dependent contexts ($f_0, \dots, f_6$) and logically independent contexts ($f_7$).
+
+\subsection{The Independent-Profile Parity Law on \texorpdfstring{$A_4$}{A4}}
+
+Ratsa~\cite[pp.~266--268]{ratsa1983} already observed via the automorphism group of $A_4$ that a binary S5 operation on $A_4$ is fixed by its restrictions to proper subalgebras ($A_3$) together with its value on a single ``middle pair'' of independent weight-$2$ elements, and Batchelor~\cite[pp.~144--145]{batchelor2023} gave a direct pre-completeness proof for $\Pi_{25}$ showing that every operation on $A_3$ preserves $M_{25}$.
+In Moody coordinates, these observations sharpen into a striking closed-form characterization of Ratsa's two $A_4$ maximal-clone relations:
+\[
+  M_{24} \;=\; \{0, \rho, \gamma, \delta, \sigma, 1\},
+  \qquad
+  M_{25} \;=\; \{0, \rho, \tau, \gamma, \delta, \theta, \sigma, 1\},
+\]
+where $M_{25}$ consists of all $8$ even-Hamming-weight propositions of $A_4 = \{0,1\}^4$ and $M_{24} \subset M_{25}$ omits the complementary pair $\{\tau, \theta\} = \{\texttt{1010}, \texttt{0101}\}$.
+
+\begin{theorem}[Independent-Profile Characterization of $M_{24}$ and $M_{25}$]
+\label{thm:a4}
+For every binary S5 operation $F = \langle f_0, \dots, f_7 \rangle \in \mu^2$, preservation of $M_{24}$ and $M_{25}$ depends solely on the independent-profile slot $f_7$:
+\begin{enumerate}
+  \item \textbf{Hamming-Weight Parity Law for $M_{25}$:}
+  \[
+    F \in \Pol_2(M_{25}) \;\iff\; \wt(f_7) \in \{0, 2, 4\}.
+  \]
+  Hence $F$ breaks Ratsa's clone $\Pi_{25}$ if and only if $f_7$ has \emph{odd} Hamming weight ($\wt(f_7) \in \{1, 3\}$), namely $f_7 \in \{\downarrow, \ncimp, \nimp, \uparrow, \land, \to, \leftarrow, \lor\}$.
+  \item \textbf{Essential-Unarity Law for $M_{24}$:}
+  \[
+    F \in \Pol_2(M_{24}) \;\iff\; f_7 \in \{\bot, \top, p, q, \neg p, \neg q\},
+  \]
+  i.e.\ $f_7$ is essentially at most unary. In particular, $\Pol_2(M_{24}) \subsetneq \Pol_2(M_{25})$ holds universally for binary S5 operations.
+\end{enumerate}
+\end{theorem}
+
+\begin{proof}
+Because both $M_{24}$ and $M_{25}$ contain $\{0,1\}$ and are closed under Boolean negation, any pair $(x, y) \in M_{25}^2$ (resp.\ $M_{24}^2$) that is rigid, equal, or complementary invokes a weight-$1$ or weight-$2$ profile and outputs an element of $\{0, 1, x, \neg x, y, \neg y\} \subseteq M_{25}$ (resp.\ $M_{24}$) regardless of $(f_0, \dots, f_6)$.
+The only remaining pairs consist of two distinct, non-complementary weight-$2$ elements (e.g.\ $x = \rho = \texttt{1100}$ and $y = \gamma = \texttt{1001}$), for which the four Boolean combinations $x \land y$, $x \land \neg y$, $\neg x \land y$, $\neg x \land \neg y$ are the four distinct atoms of $A_4$.
+Thus $\Modpro(x, y) = (1,1,1,1)$ (slot $f_7$), and the bitstring $F(x, y) = f_7(x, y)$ has Hamming weight exactly $\wt(f_7)$.
+Therefore $F(x, y) \in M_{25}$ iff $\wt(f_7)$ is even, proving~(1).
+For~(2), on $(\rho, \gamma) \in M_{24}^2$, odd-weight $f_7$ outputs odd weight ($\notin M_{24}$), while $\rho \oplus \gamma = \texttt{0101} = \theta \notin M_{24}$ and $\rho \leftrightarrow \gamma = \texttt{1010} = \tau \notin M_{24}$.
+Only the $6$ constant and unary Boolean functions $\{\bot, \top, p, q, \neg p, \neg q\}$ keep all independent pairs of $M_{24}^2$ inside $M_{24}$.
+\end{proof}
+
+Theorem~\ref{thm:a4} already carries a clear conceptual punchline: to be Sheffer in S5, a binary connective \emph{must} act asymmetrically in truth-value density (odd weight $1$ or $3$) whenever $p$ and $q$ are logically independent---a direct modal generalization of why classical $\oplus$ and $\leftrightarrow$ (weight $2$) can never generate odd-weight connectives like $\land$ or $\downarrow$.
+
+% ============================================================================
+\section{Repetition-Free Expressibility}
+\label{sec:contingency}
+% ============================================================================
+
+Classical propositional logic enjoys an extraordinary form of syntactic economy: both of its binary Sheffer connectives ($p \uparrow q$ and $p \downarrow q$) are \emph{repetition-free} (\emph{elementary}, in Batchelor's terminology~\cite{batchelor2023}), using each propositional variable exactly once ($v = 2$).
+Can a binary S5 Sheffer connective likewise be written without repetition of variables using classical modal primitives?
+
+To make the question maximally sharp, consider the entire family of $16$ unary S5 modal functions $\mu^1$.
+Every unary S5 operation is determined by two independent choices: what classical Boolean function it applies to \emph{rigid} inputs $\{0, 1\}$, and what Boolean function it applies to \emph{contingent} inputs $x \notin \{0, 1\}$.
+Using Batchelor's symbols for the $16$ unary S5 functions~\cite[p.~98]{batchelor2023} (see also~\cite{falcao2021}), where the $8$ always-rigid operators are termed \emph{purely modal}, we group them by their action on rigid versus contingent inputs into four semantic families (Table~\ref{tab:unary16}):
+\begin{enumerate}
+  \item \textbf{Rigid constants} ($\bot, \top$): collapse every proposition to $0$ or $1$.
+  \item \textbf{Classical truth-functional} ($\mathrm{id}, \neg$): ignore modality entirely.
+  \item \textbf{Contingency-collapsing modalities} ($\square$, $\Diamond$, $\neg\square$, $\neg\Diamond$, together with Montgomery--Routley's~\cite{montgomery1966} non-contingency $\rigid p := \square p \lor \square\neg p$ and contingency $\cont p := \Diamond p \land \Diamond\neg p$): map every contingent proposition into rigid $\{0, 1\}$.
+  \item \textbf{Contingency-preserving modal operators} ($6$ non-classical unary S5 functions): leave contingent propositions contingent (either identically or negated) while altering rigid truth-values, or invert contingency while fixing rigidity.
+\end{enumerate}
+
+\begin{table}[htb]
+\centering
+\caption{Semantic grouping of all $16$ unary S5 modal functions $\mu^1$ (in Batchelor's symbols~\cite[p.~98]{batchelor2023}) by their action on rigid $\{0,1\}$ vs.\ contingent $x \notin \{0,1\}$ propositions. The $8$ always-rigid functions in rows~1, 3, and~4 are Batchelor's \emph{purely modal} unary operators; only the final row is bijective on both rigid and contingent inputs.}
+\label{tab:unary16}
+\small
+\renewcommand{\arraystretch}{1.15}
+\resizebox{\textwidth}{!}{%
+\begin{tabular}{@{}lcll@{}}
+\toprule
+Semantic Family & Count & Action on $\{0,1\}$ / Contingent $x$ & Operators in $\mu^1$ \\
+\midrule
+Rigid constants & $2$ & $\{0,1\} \to \text{const}$, $x \to \text{const}$ & $\bot,\; \top$ \\
+Classical truth-functional & $2$ & $\{0,1\} \to p/\neg p$, $x \to x/\neg x$ & $\mathrm{id}\,(p),\; \neg p$ \\
+Classical unary modalities & $4$ & $\{0,1\} \to p/\neg p$, $x \to \{0,1\}$ & $\square,\; \Diamond,\; \neg\square,\; \neg\Diamond$ \\
+Contingency / non-contingency & $2$ & $\{0,1\} \to \text{const}$, $x \to \{0,1\}$ & $\cont\,(=\Diamond p \land \Diamond\neg p),\; \rigid\,(=\square p \lor \square\neg p)$ \\
+\midrule
+Contingent-preserving (rigid-collapsing) & $4$ & $\{0,1\} \to \text{const}$, $x \to x/\neg x$ & $\cont^+,\; \neg\cont^+,\; \cont^-,\; \neg\cont^-$ \\
+\textbf{Contingent-inverting / rigid-twisting} & $\mathbf{2}$ & \textbf{bijective on both $\{0,1\}$ and $A_n \setminus \{0,1\}$} & $\mathbf{(\square \lor \cont^-)},\; \mathbf{(\neg\Diamond \lor \cont^+)}$ \\
+\bottomrule
+\end{tabular}}
+\end{table}
+
+The two operators in the final row of Table~\ref{tab:unary16} are defined piecewise by
+\[
+  (\square \lor \cont^-)p \;=\;
+  \begin{cases}
+    p & \text{if } p \in \{0,1\}, \\
+    \neg p & \text{if } p \notin \{0,1\},
+  \end{cases}
+  \qquad
+  (\neg\Diamond \lor \cont^+)p \;=\;
+  \begin{cases}
+    \neg p & \text{if } p \in \{0,1\}, \\
+    p & \text{if } p \notin \{0,1\}.
+  \end{cases}
+\]
+Each acts as ``assertion ($\mathrm{id}$) half of the time and denial ($\neg$) the other half''~\cite[p.~99]{batchelor2023}: since applying either operator twice returns $\mathrm{id}(\mathrm{id}(p))$ or $\neg\neg p$, both satisfy $U(U(p)) = p$---they are \emph{involutions} (and hence automatically bijections on both $\{0,1\}$ and $A_n \setminus \{0,1\}$), whose composition with one another yields $\neg p$.
+By contrast, \emph{every} other unary S5 operator falls into one of three degenerate classes: purely truth-functional ($\mathrm{id}, \neg$), \emph{rigid-collapsing} (mapping $\{0,1\}$ to a constant: $\bot, \top, \cont, \rigid, \cont^+, \neg\cont^+, \cont^-, \neg\cont^-$), or \emph{contingency-collapsing} (mapping contingent propositions into $\{0,1\}$: $\square, \Diamond, \neg\square, \neg\Diamond$, as well as $\cont, \rigid$).
+This yields a complete classification of repetition-free binary Shefferness across all $16$ unary S5 modalities:
+
+\begin{theorem}[No Binary Sheffer Function Without Repetition across $14$ of the $16$ Unary S5 Modalities]
+\label{thm:readonce}
+Let $\mathcal{U}_{14} = \mu^1 \setminus \{\square \lor \cont^-,\, \neg\Diamond \lor \cont^+\}$ denote all $14$ unary S5 modal functions other than the two non-classical involutions, and let $\tau^2$ denote all $16$ binary Boolean connectives.
+Then \emph{no} repetition-free binary formula
+\[
+  F(p, q) \;=\; M_0\bigl(M_1(p) \star M_2(q)\bigr)
+  \qquad (M_0, M_1, M_2 \in \mathcal{U}_{14},\; \star \in \tau^2)
+\]
+is Sheffer in S5. Every such formula lies in $\Pi_0 \cup \Pi_1 \cup \Pi_4 \cup \Pi_{10} \cup \Pol_2(M_{24})$.
+\end{theorem}
+
+\begin{proof}
+Consider any $F(p, q) = M_0(M_1(p) \star M_2(q))$ with $M_0, M_1, M_2 \in \mathcal{U}_{14}$.
+\emph{Case 1:} At least one of $M_0, M_1, M_2$ is rigid-collapsing ($\in \{\bot, \top, \cont, \rigid, \cont^+, \neg\cont^+, \cont^-, \neg\cont^-\}$).
+Then on $A_1 = \{0, 1\}$, that operator outputs a fixed constant ($0$ or $1$), so the restriction $F|_{A_1}$ is either constant or depends on at most one variable; hence $F \in \Pi_0 \cup \Pi_1 \cup \Pi_4$ and fails classical Shefferness already on $A_1$.
+\emph{Case 2:} None of $M_0, M_1, M_2$ is rigid-collapsing, so $M_0, M_1, M_2 \in \{\mathrm{id}, \neg, \square, \Diamond, \neg\square, \neg\Diamond\}$.
+If none of them is modal ($\in \{\square, \Diamond, \neg\square, \neg\Diamond\}$), then $F$ is purely truth-functional and preserves Ratsa's classicality relation $R_{10}$ on $A_2$.
+Otherwise, at least one of $M_0, M_1, M_2$ is contingency-collapsing; evaluating $F$ on any logically independent pair $(x, y) \in M_{24}^2$ of contingent weight-$2$ propositions (such as $x = \rho, y = \gamma$) forces:
+\begin{itemize}
+  \item $f_7 \in \{\bot, \top\}$ if $M_0$ is contingency-collapsing;
+  \item $f_7 \in \{\bot, \top, q, \neg q\}$ if $M_1$ is contingency-collapsing (since $M_1(x)$ is rigid);
+  \item $f_7 \in \{\bot, \top, p, \neg p\}$ if $M_2$ is contingency-collapsing.
+\end{itemize}
+In every subcase, $f_7 \in \{\bot, \top, p, q, \neg p, \neg q\}$, so by Theorem~\ref{thm:a4}(2) we have $F \in \Pol_2(M_{24})$.
+\end{proof}
+
+Notice how transparent this proof is---and how strong its philosophical moral is!
+Even if we augment classical modal logic with \emph{all $16$ binary Boolean connectives} and \emph{fourteen of the sixteen unary S5 functions} (including $\cont, \rigid, \cont^+, \neg\cont^+, \cont^-, \neg\cont^-$), a repetition-free binary formula faces an inescapable trilemma:
+\begin{quote}
+\emph{Without a modal operator, it cannot escape classicality ($R_{10}$); with a rigid-collapsing operator anywhere in the tree, it fails classical Shefferness on $A_1$ ($\Pi_0 \cup \Pi_1 \cup \Pi_4$); and with a contingency-collapsing operator anywhere in the tree, it destroys logical independence on $A_4$ ($M_{24}$).}
+\end{quote}
+
+What happens if we admit the full $16$-operator unary basis $\mathcal{B}_{32} = \mu^1 \cup \tau^2$ of Batchelor~\cite{batchelor2023}?
+The barrier shatters immediately: on an independent pair $(x, y) \in M_{24}^2$, $(\square \lor \cont^-)x = \neg x$ remains contingent and independent of $y$ (while fixing $\{0,1\}$ on $A_1$), so pairing it with classical NOR or NAND yields genuine repetition-free S5 Sheffer connectives at just $c = 2$ connectives and $v = 2$ variable occurrences:
+\[
+  (\square \lor \cont^-)p \downarrow q, \qquad (\square \lor \cont^-)p \uparrow q,
+\]
+along with their $p \leftrightarrow q$ swaps (exhausting all $4$ minimal $(2,2)$ operations, and expanding to $8$ total repetition-free operations at $(3,2)$~\cite{falcao2026comp}).
+
+\subsection{Duality with Batchelor's ``No Tautology Without Repetition''}
+
+Theorem~\ref{thm:readonce} connects directly to two companion results in Batchelor's systematic study of modal clones~\cite{batchelor2023}.
+First, Batchelor proved~\cite[pp.~159--160]{batchelor2023} that every binary S5 Sheffer function is \emph{repetitional} (non-elementary) with respect to the classical language $\mathcal{L}(\neg, \land, \square)$, via an inductive argument showing that every formula built from an elementary $\mathcal{L}(\neg, \land, \square)$-operation contains at most one unmodalized variable and therefore cannot express $p \land q$.
+Theorem~\ref{thm:readonce} strictly strengthens Batchelor's result from $\mathcal{L}(\neg, \land, \square)$ to \emph{all $16$ binary Boolean connectives $\tau^2$} (including the repetitional biconditional $\leftrightarrow$ and exclusive disjunction $\oplus$) and \emph{all $14$ unary S5 operators outside $\{\square \lor \cont^-, \neg\Diamond \lor \cont^+\}$}, while exposing its exact algebraic root in $\Pi_0 \cup \Pi_1 \cup \Pi_4 \cup \Pi_{10} \cup \Pol_2(M_{24})$.
+
+Second, Batchelor~\cite[pp.~166--168]{batchelor2023} proved a modal strengthening of the classical motto \emph{``no tautology without repetition''}: every repetition-free (\emph{elementary}) formula of $\mathcal{L}(\neg, \land, \square)$ is \emph{super-inconstant}---it is necessary under some assignment and impossible under another, and hence neither tautological, contradictory, nor even quasi-constant.
+As Batchelor observes~\cite[p.~166]{batchelor2023}, adding $\rigid$ or $\cont$ as primitive immediately breaks this motto via the one-variable constant formulas $\rigid\rigid p \equiv \top$ and $\cont\cont p \equiv \bot$.
+Remarkably, the four \emph{utterly un-truth-functional} unary S5 modalities---precisely $\rigid, \cont, (\square \lor \cont^-)$, and $(\neg\Diamond \lor \cont^+)$~\cite[p.~169]{batchelor2023} (cf.~\cite{falcao2012})---split in exact opposition across the two repetition principles:
+
+\begin{proposition}[Opposition of Repetition Principles across Utterly Un-Truth-Functional Modalities]
+\label{prop:opposition}
+Let $U$ be any of the four utterly un-truth-functional unary S5 modalities $\rigid$, $\cont$, $(\square \lor \cont^-)$, or $(\neg\Diamond \lor \cont^+)$:
+\begin{enumerate}
+  \item \textbf{Contingency-collapsing ($\rigid, \cont$):} Adding $\rigid$ or $\cont$ to $\mathcal{L}(\neg, \land, \square)$ \emph{breaks} ``no tautology without repetition'' ($\rigid\rigid p \equiv \top$, $\cont\cont p \equiv \bot$), yet \emph{obeys} ``no binary Sheffer function without repetition'' (Theorem~\ref{thm:readonce}).
+  \item \textbf{Contingency-preserving ($(\square \lor \cont^-), (\neg\Diamond \lor \cont^+)$):} Adding $(\square \lor \cont^-)$ or $(\neg\Diamond \lor \cont^+)$ to $\mathcal{L}(\neg, \land, \square)$ \emph{obeys} ``no tautology without repetition'' (every repetition-free formula remains super-inconstant), yet \emph{breaks} ``no binary Sheffer function without repetition'' at $(c = 2, v = 2)$.
+\end{enumerate}
+\end{proposition}
+
+\begin{proof}
+Part~(1) combines Batchelor's observation~\cite[p.~166]{batchelor2023} with Theorem~\ref{thm:readonce}.
+For~(2), both $(\square \lor \cont^-)$ and $(\neg\Diamond \lor \cont^+)$ map $\{0, 1\}$ bijectively onto $\{0, 1\}$: if a formula $\beta$ is super-inconstant (taking value $1$ on some world-assignment and $0$ on another), then both $(\square \lor \cont^-)\beta$ and $(\neg\Diamond \lor \cont^+)\beta$ likewise take both rigid values $1$ and $0$ (fixing $0, 1$ or swapping $0 \leftrightarrow 1$), so Batchelor's structural induction for super-inconstancy~\cite[p.~168]{batchelor2023} extends verbatim.
+Yet $(\square \lor \cont^-)p \downarrow q$ and $(\neg\Diamond \lor \cont^+)p \nimp q$ are repetition-free S5 Sheffer connectives at $(c = 2, v = 2)$.
+\end{proof}
+
+Conversely, if we stay inside the classical modal basis $\mathcal{B}_7 = \{\neg, \land, \lor, \to, \leftrightarrow, \square, \Diamond\}$ (where Theorem~\ref{thm:readonce} forces $v \ge 3$), an unexpected \emph{rigidity phenomenon} occurs at $v = 3$~\cite{falcao2026comp}:
+across \emph{unbounded} connective depth $c$, there exist \textbf{exactly $8$} distinct binary S5 Sheffer operations expressible with $v = 3$ variable occurrences (four $p \leftrightarrow q$ swap pairs, zero commutative), and all $8$ are already attained at $c = 4$:
+\begin{align*}
+  (p \to q) \to \neg\Diamond p, \qquad
+  (p \to q) \land \neg\square q, \qquad
+  \Diamond p \leftrightarrow (q \land \neg p), \qquad
+  \square p \leftrightarrow (p \land \neg q),
+\end{align*}
+together with their $p \leftrightarrow q$ swaps.
+Remarkably, the first two formulas above are \emph{precisely} the classic binary Sheffer formulas exhibited by Ratsa~\cite[p.~229 and Example~5, p.~278]{ratsa1983} (the first also highlighted in~\cite[p.~158]{batchelor2023})---meaning that Ratsa's 1983 examples already sat on the exact classical $(c=4, v=3)$ complexity floor, and only six other binary operations can ever match their three-leaf syntactic economy under classical modalities.
+
+% ============================================================================
+\section{Symmetry: Semantic Density vs.\ Syntactic Cost}
+\label{sec:symmetry}
+% ============================================================================
+
+In classical propositional logic, symmetry and Shefferness align both semantically and syntactically: every binary classical Sheffer connective ($\uparrow$ and $\downarrow$) is commutative ($F(p,q) = F(q,p)$) and achieves repetition-free minimality ($v = 2$).
+In modal logic S5, by contrast, semantic density and syntactic accessibility diverge cleanly.
+
+\subsection{Semantic Density of Commutative S5 Sheffer Functions}
+
+In Moody octuple coordinates $\langle f_0, \dots, f_7 \rangle$, swapping $p \leftrightarrow q$ leaves the four symmetric profiles (slots $f_0, f_3, f_6, f_7$) invariant while exchanging $f_1 \leftrightarrow f_2$ and $f_4 \leftrightarrow f_5$ (with variable swap $f^{\mathrm{swap}}(p,q) := f(q,p)$).
+Thus a binary S5 connective is commutative if and only if $f_0, f_3, f_6, f_7$ belong to the $8$ symmetric Boolean operations ($\bot, \downarrow, \oplus, \uparrow, \land, \leftrightarrow, \lor, \top$) and $f_2 = f_1^{\mathrm{swap}}$, $f_5 = f_4^{\mathrm{swap}}$.
+There are therefore exactly $8^4 \times 16^2 = 2^{20} = 1{,}048{,}576$ commutative binary S5 operations.
+
+Comparing the exact global counts established in the companion study~\cite{falcao2026comp} against classical $P_2$ shows a striking quantitative parallel:
+\begin{center}
+\small
+\begin{tabular}{@{}lrrr@{}}
+\toprule
+Domain & Total Operations & Exact Sheffer Count & Sheffer Density \\
+\midrule
+All classical binary ($P_2$) & $16$ & $2$ & $12.5000\%$ \\
+Commutative classical binary & $8$ & $2$ & $25.0000\%$ \\
+\midrule
+All binary S5 ($\mu^2$) & $4{,}294{,}967{,}296$ & $42{,}100{,}768$ & $0.9802\%$ \\
+Commutative binary S5 & $1{,}048{,}576$ & $21{,}168$ & $\mathbf{2.0187\%}$ \\
+\bottomrule
+\end{tabular}
+\end{center}
+Just as commutativity exactly doubles Sheffer density in classical $P_2$ ($25\%$ vs.\ $12.5\%$, eliminating projections and asymmetric implications), imposing commutativity in S5 yields nearly the same twofold enrichment ($2.0187\%$ vs.\ $0.9802\%$, split evenly into $10{,}584$ NOR-core and $10{,}584$ NAND-core operations), automatically aligning the $A_1$-core bits ($f_1(0,1) = f_2(1,0)$) and reducing independent failure modes on asymmetric $A_2$ clones.
+
+\subsection{Syntactic Cost and the Commutative Threshold Ladder}
+
+Yet syntactically, the exact opposite occurs: \emph{commutativity is strictly gated behind $v \ge 4$ variable occurrences}, even in the full $32$-connective basis $\mathcal{B}_{32} = \mu^1 \cup \tau^2$~\cite{falcao2026comp}.
+Why?
+\begin{itemize}
+  \item At $v = 2$, the $8$ repetition-free Sheffer formulas of $\mathcal{B}_{32}$ necessarily apply a non-classical unary operator asymmetrically to one argument (as in $(\square \lor \cont^-)p \downarrow q$); applying the same unary operator symmetrically to both arguments collapses back into a clone or fails $A_2/A_3$ completeness.
+  \item At $v = 3$, any binary formula tree has two occurrences of one variable and one occurrence of the other (say two $p$'s and one $q$). Exhaustive analysis confirms that \emph{none} of the $168$ Sheffer operations attainable at $v = 3$ in $\mathcal{B}_{32}$ (nor any of the $8$ in $\mathcal{B}_7$) is semantically symmetric: the syntactic imbalance of $(2p, 1q)$ cannot be canceled out while preserving S5 Shefferness.
+\end{itemize}
+
+Consequently, symmetric S5 Sheffer connectives can only begin at $v = 4$ (two occurrences of $p$ and two of $q$).
+When we track the minimal $(c, v)$ pair at which commutative Sheffer functions first appear across four natural modal bases---the full basis $\mathcal{B}_{32} = \mu^1 \cup \tau^2$, standard $\mathcal{B}_7 = \{\neg, \land, \lor, \to, \leftrightarrow, \square, \Diamond\}$, implicational $\mathcal{B}_3 = \{\neg, \to, \Diamond\}$, and conjunctive $\mathcal{B}_3' = \{\neg, \land, \Diamond\}$---a clean four-rung \emph{Commutative Threshold Ladder} emerges (Table~\ref{tab:ladder}).
+
+\begin{table}[htb]
+\centering
+\caption{The four-rung \emph{Commutative Threshold Ladder} across modal bases~\cite{falcao2026comp}: minimal $(c, v)$ threshold, count of distinct commutative Sheffer operations at that threshold, and explicit minimal formula witness.}
+\label{tab:ladder}
+\small
+\renewcommand{\arraystretch}{1.18}
+\begin{tabular}{@{}lccl@{}}
+\toprule
+Modal Basis & Minimal $(c,v)$ & Count & Minimal Commutative Sheffer Formula \\
+\midrule
+$\mathcal{B}_{32} = \mu^1 \cup \tau^2$ & $(4, 4)$ & $6$ & $(p \downarrow q) \oplus \cont^+(p \oplus q)$ \\
+$\mathcal{B}_7 = \{\neg,\land,\lor,\to,\leftrightarrow,\square,\Diamond\}$ & $(5, 4)$ & $4$ & $\neg\bigl((p \lor q) \land \Diamond(p \leftrightarrow q)\bigr)$ \\
+$\mathcal{B}_3 = \{\neg,\to,\Diamond\}$ & $(8, 6)$ & $1$ & $\bigl(\Diamond(p \to q) \to q\bigr) \to \neg\bigl(\Diamond(q \to p) \to p\bigr)$ \\
+$\mathcal{B}_3' = \{\neg,\land,\Diamond\}$ & $(11, 6)$ & $2$ & $\neg(p \land q) \land \Diamond\bigl(\neg(p \land \neg q) \land \neg(q \land \neg p)\bigr)$ \\
+\bottomrule
+\end{tabular}
+\end{table}
+
+Three conceptual features stand out from Table~\ref{tab:ladder}:
+\begin{enumerate}
+  \item \textbf{The biconditional symmetry template at $v = 4$:} All $6$ minimal commutative formulas in $\mathcal{B}_{32}$ at $(4,4)$ share the uniform architectural template $(p \downarrow q) \star U(p \oplus q)$ (combining classical joint denial with a unary modal test on the symmetric difference $p \oplus q$), and four of these translate into $\mathcal{B}_7$ at $(5,4)$---most transparently as
+  \[
+    \psi_{\downarrow}(p, q) \;=\; \neg\bigl((p \lor q) \land \Diamond(p \leftrightarrow q)\bigr),
+  \]
+  which reads cleanly in modal prose as ``neither $p$ nor $q$, unless it is impossible for $p$ and $q$ to coincide.''
+  By comparison, Ratsa's third Example~5 formula~\cite[p.~278]{ratsa1983}, $((p \lor q) \to \square(p \leftrightarrow q)) \land \neg\square(p \land q)$, is also commutative in $\mathcal{B}_7$, but requires $(c = 8, v = 6)$ rather than $(5, 4)$.
+  \item \textbf{The cost of losing primitive biconditionals ($\leftrightarrow / \oplus$):} Once primitive $\leftrightarrow$ and $\oplus$ are removed (passing from $\mathcal{B}_7$ to $\mathcal{B}_3$ or $\mathcal{B}_3'$), the minimal leaf count jumps cleanly from $v = 4$ to $v = 6$ (leaving $v = 5$ empty of commutative Sheffer functions), because expressing symmetric modal agreement between $p$ and $q$ now requires pairing two asymmetric implications ($p \to q$ and $q \to p$) or two negated conjunctions.
+  \item \textbf{The cost of losing implication ($\to$):} Replacing $\to$ by $\land$ preserves $v = 6$ but adds exactly $+3$ negations ($c = 8 \to 11$), reflecting the classical interdefinability cost of material implication inside symmetric modal contexts.
+\end{enumerate}
+
+Thus S5 exhibits a sharp divergence between semantic density and syntactic economy: while commutative operations retain the classical twofold semantic enrichment in Sheffer functions, commutativity carries an unavoidable syntactic tax ($v \ge 4$ vs.\ $v = 2$ in $\mathcal{B}_{32}$ or $v = 3$ in $\mathcal{B}_7$).
+
+\begin{corollary}[Symmetric $n$-ary S5 Sheffer Connectives for Every $n \ge 2$]
+\label{cor:sym_nary}
+For every arity $n \ge 2$, the fully symmetric $n$-ary S5 connective
+\[
+  S_n(p_1, \dots, p_n) \;=\; \neg\!\left(\Bigl(\bigvee_{i=1}^n p_i\Bigr) \;\land\; \Diamond\!\Bigl(\bigwedge_{i=1}^n p_i \;\lor\; \bigwedge_{i=1}^n \neg p_i\Bigr)\right)
+\]
+(and its NAND-core twin $S_n^{\uparrow}(p_1, \dots, p_n) = \neg\bigl(\bigwedge_{i=1}^n p_i\bigr) \land \Diamond\bigl(\bigwedge_{i=1}^n p_i \lor \bigwedge_{i=1}^n \neg p_i\bigr)$) is Sheffer for S5.
+\end{corollary}
+
+\begin{proof}
+$S_n$ is manifestly invariant under all $n!$ permutations of $(p_1, \dots, p_n)$.
+Identifying $p_1 = \dots = p_{n-1} = p$ and $p_n = q$ collapses $\bigvee_{i=1}^n p_i$ to $p \lor q$ and $\bigwedge_{i=1}^n p_i \lor \bigwedge_{i=1}^n \neg p_i$ to $(p \land q) \lor (\neg p \land \neg q) \equiv (p \leftrightarrow q)$, yielding $S_n(p, \dots, p, q) \equiv \neg((p \lor q) \land \Diamond(p \leftrightarrow q)) = \psi_{\downarrow}(p, q)$.
+Since $\psi_{\downarrow}$ is Sheffer for S5, $S_n$ generates all of $\mu$. (The proof for $S_n^{\uparrow}$ reduces identically to $\neg(p \land q) \land \Diamond(p \leftrightarrow q)$.)
+\end{proof}
+
+\begin{remark}[Resolution of Batchelor's Open Questions on Symmetric and Homogeneous Sheffer Functions]
+In his May 2023 monograph, Batchelor posed three explicit open questions on symmetric and homogeneous S5 Sheffer functions:
+\emph{(a)~Is there a symmetric ternary Sheffer function for $\mu$?}~\cite[p.~156]{batchelor2023};
+\emph{(b)~Is there a symmetric binary Sheffer function for $\mu$?}~\cite[p.~160]{batchelor2023}; and
+\emph{(c)~Is there a homogeneous binary Sheffer function for $\mu$?}~\cite[p.~160]{batchelor2023} (where $f$ is \emph{homogeneous} w.r.t.\ $\mathcal{L}$~\cite[p.~24]{batchelor2019v1} if some shortest $\mathcal{L}$-formula for $f$, minimizing $\delta_{\mathcal{L}}(f) = c + v$, contains equal occurrences of every variable).
+Together with~\cite{falcao2026comp}, all three are now resolved affirmatively:
+(a)~Corollary~\ref{cor:sym_nary} constructs symmetric $n$-ary S5 Sheffer connectives for every $n \ge 2$ (and in particular $S_3(p, q, r)$ at $n = 3$);
+(b)~there are exactly $21{,}168$ symmetric binary S5 Sheffer functions (with Ratsa's third Example~5 formula~\cite[p.~278]{ratsa1983} already providing an early witness); and
+(c)~each minimal commutative witness in Table~\ref{tab:ladder} achieves the strict minimum of both $c$ and $v$ (hence minimum $\delta_{\mathcal{L}} = c + v$) among all commutative Sheffer functions in its basis while containing equal occurrences of $p$ and $q$ ($2p, 2q$ in $\mathcal{B}_{32}$ at $\delta = 8$ and $\mathcal{B}_7$ at $\delta = 9$; $3p, 3q$ in $\mathcal{B}_3$ at $\delta = 14$ and $\mathcal{B}_3'$ at $\delta = 17$), establishing the existence of homogeneous binary S5 Sheffer functions across all four modal bases.
+\end{remark}
+
+% ============================================================================
+\section{Arity as an Expressive Boundary: From 15 Binary Obstructions to Ratsa's 19 Classes}
+\label{sec:arity}
+% ============================================================================
+
+Our third conceptual axis concerns the \emph{arity} of a Sheffer connective.
+Ratsa's Theorem~8~\cite[p.~276]{ratsa1983} states that a single S5 formula of \emph{arbitrary} arity $k$ is Sheffer if and only if it falls outside $19$ of the $26$ maximal clones:
+\[
+  I_{\infty} \;=\; \{\Pi_0, \Pi_1, \Pi_2,\, \Pi_5, \Pi_6, \Pi_7, \Pi_8, \Pi_9, \Pi_{10}, \Pi_{14}, \Pi_{15}, \Pi_{16}, \Pi_{17},\, \Pi_{20}, \Pi_{21}, \Pi_{22}, \Pi_{23},\, \Pi_{24}, \Pi_{25}\},
+\]
+dropping seven classes ($\Pi_3, \Pi_4, \Pi_{11}, \Pi_{12}, \Pi_{13}, \Pi_{18}, \Pi_{19}$) that are covered by unions of the remaining $19$.
+
+For each fixed arity $k \ge 1$, let $I_k \subseteq I_\infty$ denote the irredundant set of maximal clones needed to test whether a \emph{$k$-ary} S5 operation is Sheffer---equivalently, those clones $\Pi_j$ that admit an \emph{exclusive $k$-ary polymorphism} (a $k$-ary operation preserving $\Pi_j$ and violating all other maximal clones).
+A two-line argument shows that the boundary of functional completeness can only grow with arity:
+
+\begin{lemma}[Arity Monotonicity of Irredundant Criteria]
+\label{lem:mono}
+For every $k \ge 1$, $I_k \subseteq I_{k+1} \subseteq I_\infty$.
+\end{lemma}
+
+\begin{proof}
+If $f(x_1, \dots, x_k)$ is an exclusive $k$-ary polymorphism of $\Pi_j$, then adding a dummy variable via $g(x_1, \dots, x_k, x_{k+1}) := f(x_1, \dots, x_k)$ preserves exact membership in every clone $\Pi_i$, yielding an exclusive $(k+1)$-ary polymorphism of $\Pi_j$.
+\end{proof}
+
+One might wonder whether binary connectives already witness all $19$ obstructions of Theorem~8, or whether the criterion expands gradually across higher arities $k = 2, 3, 4, \dots$.
+The answer is remarkably crisp: \emph{binary connectives collapse Ratsa's $19$ classes to an exact $15$-class core, and ternary connectives ($k = 3$) saturate all $19$ classes permanently.}
+
+\begin{theorem}[Two-Step Arity Stabilization of Ratsa's Theorem~8]
+\label{thm:arity}
+\leavevmode
+\begin{enumerate}
+  \item \textbf{Binary Collapse ($|I_2| = 15$):} A binary S5 connective $F \in \mu^2$ is Sheffer if and only if it violates the $15$ clones
+  \[
+    I_2 \;=\; \{\Pi_0, \Pi_1, \Pi_2,\, \Pi_5, \Pi_6, \Pi_{10}, \Pi_{14}, \Pi_{15}, \Pi_{16}, \Pi_{17},\, \Pi_{20}, \Pi_{21}, \Pi_{22}, \Pi_{23},\, \Pi_{25}\}
+  \]
+  (with $\Pi_2$ interchangeable with $\Pi_4$ at $k = 2$). Four of Ratsa's $19$ classes become strictly redundant at binary arity:
+  \[
+    \Pol_2^{\mathrm{S1}}(R_7),\, \Pol_2^{\mathrm{S1}}(R_8),\, \Pol_2^{\mathrm{S1}}(R_9) \;\subseteq\; \Pol_2^{\mathrm{S1}}(R_{16})
+    \qquad\text{and}\qquad
+    \Pol_2(M_{24}) \;\subsetneq\; \Pol_2(M_{25}),
+  \]
+  where $\Pol_2^{\mathrm{S1}}$ denotes $A_1$-Sheffer binary polymorphisms (Figure~\ref{fig:inclusions}).
+  \item \textbf{Ternary Saturation ($|I_k| = 19$ for all $k \ge 3$):} At arity $k = 3$, $\Pi_2$ separates from $\Pi_4$ (via negated majority $\neg\mathrm{maj}(x,y,z)$), $\Pi_7, \Pi_8, \Pi_9$ separate simultaneously from $\Pi_{16}$ on $A_2$, and $\Pi_{24}$ separates from $\Pi_{25}$ on $A_4$. Thus $I_k = I_\infty$ for every $k \ge 3$.
+\end{enumerate}
+\end{theorem}
+
+\begin{figure}[htb]
+\centering
+\resizebox{0.96\textwidth}{!}{%
+\begin{tikzpicture}[
+  core/.style={rectangle, rounded corners=3pt, draw=teal!70!black, fill=teal!10, thick, minimum width=1.15cm, minimum height=0.58cm, font=\footnotesize\bfseries},
+  k3/.style={rectangle, rounded corners=3pt, draw=orange!80!black, fill=orange!15, thick, minimum width=1.15cm, minimum height=0.58cm, font=\footnotesize\bfseries},
+  univ/.style={rectangle, rounded corners=3pt, draw=gray!70!black, fill=gray!12, dashed, minimum width=1.15cm, minimum height=0.58cm, font=\footnotesize},
+  arr/.style={-{Stealth[length=2mm]}, semithick, draw=black!70}
+]
+  \node[core] (R6)  at (0, 2.3) {$R_6$};
+  \node[core] (R14) at (2.1, 2.3) {$R_{14}$};
+  \node[core] (R15) at (4.2, 2.3) {$R_{15}$};
+  \node[core] (R16) at (7.0, 2.3) {$R_{16}$};
+  \node[core] (R17) at (10.0, 2.3) {$R_{17}$};
+  \node[core] (R5)  at (11.7, 2.3) {$R_5$};
+  \node[core] (R10) at (13.3, 2.3) {$R_{10}$};
+
+  \node[univ] (R12) at (0.8, 0.4) {$R_{12}$};
+  \node[univ] (R13) at (2.5, 0.4) {$R_{13}$};
+  \node[k3]   (R7)  at (4.5, 0.4) {$R_7$};
+  \node[k3]   (R8)  at (5.9, 0.4) {$R_8$};
+  \node[k3]   (R9)  at (7.3, 0.4) {$R_9$};
+  \node[univ] (R11) at (8.7, 0.4) {$R_{11}$};
+  \node[univ] (R19) at (10.3, 0.4) {$R_{19}$};
+  \node[univ] (R18) at (12.0, 0.4) {$R_{18}$};
+
+  \draw[arr] (R12) -- (R6);  \draw[arr] (R12) -- (R14); \draw[arr] (R12) -- (R15);
+  \draw[arr] (R13) -- (R6);  \draw[arr] (R13) -- (R14); \draw[arr] (R13) -- (R15);
+  \draw[arr] (R7)  -- (R16); \draw[arr] (R8)  -- (R16); \draw[arr] (R9)  -- (R16);
+  \draw[arr] (R11) -- (R16);
+  \draw[arr] (R19) -- (R15); \draw[arr] (R19) -- (R16);
+  \draw[arr] (R18) -- (R14); \draw[arr] (R18) -- (R17);
+
+  \node[core, minimum width=0.5cm, minimum height=0.32cm] at (1.0, -0.75) {};
+  \node[right, font=\scriptsize] at (1.35, -0.75) {Binary core $I_2$ ($A_2$ part)};
+  \node[k3, minimum width=0.5cm, minimum height=0.32cm] at (5.4, -0.75) {};
+  \node[right, font=\scriptsize] at (5.75, -0.75) {Redundant at $k=2$, irredundant at $k \ge 3$};
+  \node[univ, minimum width=0.5cm, minimum height=0.32cm] at (10.7, -0.75) {};
+  \node[right, font=\scriptsize] at (11.05, -0.75) {Redundant for all $k$};
+\end{tikzpicture}}
+\caption{Binary inclusion diagram on $A_2$ among $A_1$-Sheffer operations (an arrow $R_a \to R_b$ denotes $\Pol_2^{\mathrm{S1}}(R_a) \subseteq \Pol_2^{\mathrm{S1}}(R_b)$). Together with $\Pol_2(M_{24}) \subsetneq \Pol_2(M_{25})$ on $A_4$, exactly four Theorem~8 classes ($\Pi_7, \Pi_8, \Pi_9, \Pi_{24}$) disappear at binary arity and re-emerge simultaneously at $k = 3$.}
+\label{fig:inclusions}
+\end{figure}
+
+\noindent\emph{Conceptual proof of why $k = 3$ unlocks $\Pi_{24}$ (and $\Pi_7, \Pi_8, \Pi_9$).}
+For the binary collapse~(1), the inclusion $\Pol_2(M_{24}) \subsetneq \Pol_2(M_{25})$ was already proved in Theorem~\ref{thm:a4}, while the $A_2$ inclusions and constructive exclusive binary witnesses for all $15$ members of $I_2$ are verified over the finite $A_2$ and $A_3$ tables~\cite{falcao2026comp}.
+What is conceptually illuminating is \emph{why} arity $k = 3$ breaks both locks simultaneously:
+\begin{itemize}
+  \item \textbf{On $A_4$ ($\Pi_{24}$ vs.\ $\Pi_{25}$):} At binary arity, every pair of distinct non-complementary weight-$2$ elements in $M_{25}^2$ has the \emph{exact same} single weight-$4$ modal profile $(1,1,1,1)$ as pairs in $M_{24}^2$---so no binary S5 operation can tell $M_{25}^2$ apart from $M_{24}^2$ on independent inputs.
+  At \emph{ternary} arity, however, $M_{24}^3$ realizes only $48$ ternary modal profiles whereas $M_{25}^3$ realizes $50$, opening up exactly \emph{two} parity-balanced weight-$4$ profiles in $M_{25}^3 \setminus M_{24}^3$:
+  \begin{align*}
+    P_1 &\;=\; \{(0,0,0), (0,1,1), (1,0,1), (1,1,0)\}, \\
+    P_2 &\;=\; \{(0,0,1), (0,1,0), (1,0,0), (1,1,1)\}
+  \end{align*}
+  (realized, for instance, by the triples $(\tau, \rho, \delta)$ and $(\tau, \rho, \gamma)$ in $M_{25}^3$).
+  A ternary S5 operation $G(x,y,z)$ can therefore act as an $A_3$-Sheffer binary operation on profiles of weight $\le 3$ (violating $R_0$--$R_{23}$ while preserving $M_{24}$), act as projection $x$ on all $48$ profiles of $M_{24}^3$ (preserving $M_{24}$ everywhere), and output a single world atom on $P_1, P_2$ (violating $M_{25}$).
+  Thus $G$ is an exclusive ternary polymorphism of $\Pi_{24}$ across all $26$ clones.
+  \item \textbf{On $A_2$ ($\Pi_7, \Pi_8, \Pi_9$ vs.\ $\Pi_{16}$):} Similarly, $A_2$ has only two contingent elements ($\rho, \sigma$). A binary input $(x,y)$ can never combine rigid and contingent columns across three distinct patterns simultaneously, forcing any $A_1$-Sheffer binary polymorphism of $R_7, R_8$, or $R_9$ to preserve $R_{16}$ as well. A ternary input $(x,y,z)$ can mix columns $(0,0), (\rho,\rho), (\rho,\sigma) \in M_{16}$ into distinct ternary profiles $(0,\rho,\rho)$ and $(0,\rho,\sigma)$, separating $\Pi_7, \Pi_8, \Pi_9$ cleanly from $\Pi_{16}$.
+\end{itemize}
+
+\begin{corollary}[Non-Binary-Shefferizability of Five Maximal S5 Clones]
+\label{cor:nonshef}
+Addressing Batchelor's Shefferizability question for pre-complete S5 clones~\cite[p.~82]{batchelor2023}: whereas Batchelor proved that the seven universally redundant clones $\Pi_3, \Pi_4, \Pi_{11}, \Pi_{12}, \Pi_{13}, \Pi_{18}, \Pi_{19}$ admit no Sheffer generator of \emph{any} arity, Theorem~\ref{thm:arity}(1) implies immediately that none of the five clones $\Pi_2, \Pi_7, \Pi_8, \Pi_9, \Pi_{24}$ admits a \emph{binary} Sheffer generator. Any single generator for $\Pi_2, \Pi_7, \Pi_8, \Pi_9$, or $\Pi_{24}$ must have arity $k \ge 3$.
+\end{corollary}
+
+\begin{proof}
+If a $k$-ary operation $f$ generates a maximal clone $\Pi_j$, then $f$ cannot lie in any other maximal clone $\Pi_i \neq \Pi_j$ (otherwise $[f] \subseteq \Pi_i \cap \Pi_j \subsetneq \Pi_j$), so $f$ must be an exclusive (\emph{indigenous}, in Batchelor's terminology~\cite[pp.~78--79]{batchelor2023}) $k$-ary polymorphism of $\Pi_j$.
+By Theorem~\ref{thm:arity}(1), none of $\Pi_2, \Pi_7, \Pi_8, \Pi_9, \Pi_{24}$ possesses an exclusive binary polymorphism ($\Pi_2$ is tied to $\Pi_4$ on $A_1 \setminus (\Pi_0 \cup \Pi_1)$, $\Pi_7, \Pi_8, \Pi_9 \subseteq \Pi_{16}$ among $A_1$-Sheffer binary ops, and $\Pol_2(M_{24}) \subsetneq \Pol_2(M_{25})$).
+\end{proof}
+
+\begin{remark}[A Retroactive Illumination of Ratsa (1983)]
+This two-step arity stabilization casts a remarkable retrospective light on Ratsa's original 1983 paper~\cite[p.~278]{ratsa1983}.
+To prove that none of his $19$ classes in Theorem~8 could be omitted for arbitrary arity, Ratsa exhibited $19$ explicit witness formulas---one for each class.
+Inspecting the arities of Ratsa's $19$ formulas reveals a striking pattern: $14$ of his witnesses are binary ($p, q$), whereas \emph{precisely the five witnesses for $\Pi_2, \Pi_7, \Pi_8, \Pi_9, \Pi_{24}$ employ three variables ($p, q, r$)}!
+Ratsa never remarked on this arity split or asked whether binary witnesses existed for $\Pi_7, \Pi_8, \Pi_9, \Pi_{24}$.
+Theorem~\ref{thm:arity} shows that Ratsa's jump to three variables on those exact classes was no accident of hand construction: it is an algebraically forced threshold of S5 itself.
+\end{remark}
+
+% ============================================================================
+\section{Philosophical Morals and Open Problems}
+\label{sec:conclusion}
+% ============================================================================
+
+Stepping back from the individual theorems, the shift from classical $P_2$ to propositional S5 reveals a much richer philosophy of logical connectives than Post's two-element picture suggests:
+
+\begin{enumerate}
+  \item \textbf{Alethic collapse vs.\ contingency sensitivity:} Classical necessity $\square$ and possibility $\Diamond$ are semantically ``too coarse'' to support repetition-free Sheffer connectives (Theorem~\ref{thm:readonce}), because they project contingent propositions onto rigid truth-values.
+  Only contingency-preserving, truth-twisting operators such as Batchelor's $(\square \lor \cont^-)$ and $(\neg\Diamond \lor \cont^+)$ can reconcile modal expressibility with repetition-free minimality.
+  This reinforces Humberstone's~\cite{humberstone2011} and Demey--Smessaert's~\cite{demey2018} broader thesis that the standard $\{\square, \Diamond\}$ basis represents only one very specific, contingency-collapsing slice of the modal unary landscape.
+  \item \textbf{Semantic richness does not entail syntactic simplicity:} Commutative binary S5 connectives are more than twice as rich in Sheffer functions as general binary connectives ($2.02\%$ vs.\ $0.98\%$), yet commutativity carries an unavoidable syntactic floor ($v \ge 4$, jumping to $v \ge 6$ without primitive $\leftrightarrow/\oplus$).
+  Furthermore, the companion computational study~\cite{falcao2026comp} proves that expressing \emph{every} binary S5 operation in the full $32$-connective basis $\mathcal{B}_{32} = \mu^1 \cup \tau^2$ requires a global syntactic diameter between $17$ and $19$ connectives ($17 \le \mathrm{diam}(\mathcal{B}_{32}) \le 19$, and $17 \le \mathrm{diam}_{\mathrm{comm}}^{\mathrm{Shef}}(\mathcal{B}_{32}) \le 18$ over all $21{,}168$ commutative Sheffer functions), with the hardest tail ($c \ge 17$) actually \emph{enriched} in Sheffer functions ($+6.45\%$ above the global baseline).
+  \item \textbf{Arity $k = 3$ as the expressive saturation point of S5:} Just as classical logic requires ternary majority to separate self-duality from linearity, S5 requires ternary arity to separate $\Pi_7, \Pi_8, \Pi_9$ from $\Pi_{16}$ on $A_2$ and $\Pi_{24}$ from $\Pi_{25}$ on $A_4$---after which no higher arity ever introduces a new single-connective completeness obstruction.
+\end{enumerate}
+
+Three natural conceptual questions remain open for future inquiry:
+\begin{itemize}
+  \item \textbf{Beyond S5:} Does a ``no binary Sheffer function without repetition'' theorem analogously hold for contingency-collapsing modalities in non-universal modal logics such as S4, K45, or KD45, or does the failure of symmetry in accessibility allow shorter single-primitive encodings?
+  \item \textbf{Multi-agent epistemic logic ($\mathrm{S5}_m$):} When two or more S5 modalities ($\square_1, \square_2$) interact, how does the interplay between distinct contingency-collapsing operators affect repetition-free expressibility and the arity stabilization of functional completeness?
+  \item \textbf{Naturalness of non-classical modal primitives and remaining Batchelor problems:} Given that $(\square \lor \cont^-)$ and $(\neg\Diamond \lor \cont^+)$ uniquely unlock repetition-free modal completeness, do these involutive operators admit illuminating epistemic, deontic, or logical-geometric interpretations alongside contingency $\cont$ and non-contingency $\rigid$? On the clone-theoretic side, Batchelor's~\cite[pp.~82, 156, 210]{batchelor2023} questions on classifying all elementary ternary Sheffer functions, determining the Shefferizability of the remaining pre-complete clones, and mapping centralizers of monoids in S5 remain rich directions for future work.
+\end{itemize}
+
+\bibliographystyle{plain}
+\bibliography{bib}
+
+\end{document}

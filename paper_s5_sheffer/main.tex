@@ -49,15 +49,16 @@
 
 \begin{abstract}
 We solve the exact global enumeration problem for binary Sheffer functions (single functionally complete connectives) in propositional modal logic S5 and refine Ratsa's classical Sheffer criterion by arity.
-Representing every binary S5 modal operation canonically as a \emph{Moody octuple} $\langle f_0, \dots, f_7 \rangle \in (\tau^2)^8$ over the $2^{32} = 4{,}294{,}967{,}296$ binary S5 functions, we prove a \emph{profile-weight stratification theorem} that decouples evaluation across the finite S5 algebra chain $A_1 \subset A_2 \subset A_3 \subset A_4$.
+Representing every binary S5 modal operation canonically as a \emph{Moody octuple} $\langle f_0, \dots, f_6;\, f_7 \rangle \in (\tau^2)^8$ over the $2^{32} = 4{,}294{,}967{,}296$ binary S5 functions, we prove a \emph{profile-weight stratification theorem} that decouples evaluation across the finite S5 algebra chain $A_1 \subset A_2 \subset A_3 \subset A_4$.
 This collapses brute-force search over $4.29 \times 10^9$ candidates to a four-stage vectorized sweep completing in roughly $20$ seconds on standard hardware, establishing that exactly
 \[
   |\Shef_2(\mathrm{S5})| \;=\; 42{,}100{,}768 \quad \text{out of } 2^{32} = 4{,}294{,}967{,}296 \quad (0.980235\%)
 \]
 binary S5 operations are Sheffer, split with exact duality into $21{,}050{,}384$ NOR-core and $21{,}050{,}384$ NAND-core operations (including exactly $21{,}168$ commutative binary S5 Sheffer functions out of $2^{20} = 1{,}048{,}576$, or $2.0187\%$).
+On $A_4$, we prove an exact Hamming-weight parity law characterizing Ratsa's $M_{25}$ ($\wt(f_7) \in \{0,2,4\}$) and show why complement-closure is algebraically forced in Ratsa's $M_{24} = \{0, \rho, \gamma, \delta, \sigma, 1\}$: replacing $\rho$ by $\tau$ (a transcription slip on p.~64 of~\cite{falcao2017}) breaks maximality across all arities via a balanced S5-embedding $A_2 \hookrightarrow A_4$.
 On $A_4$, we prove closed-form characterizations of Ratsa's $M_{25}$ via Hamming-weight parity ($\wt(f_7) \in \{0,2,4\}$) and of $M_{24} = \{0, \rho, \gamma, \delta, \sigma, 1\}$ ($f_7 \in \{\bot, \top, p, q, \neg p, \neg q\}$), establishing $\Pol_2(M_{24}) \subsetneq \Pol_2(M_{25})$ universally.
 Furthermore, we prove a \emph{two-step arity refinement} of Ratsa's 19-class Sheffer criterion (Theorem~8): for binary operations ($k=2$), 4 additional classes ($\Pi_7, \Pi_8, \Pi_9, \Pi_{24}$) become redundant, collapsing the criterion to an irredundant \textbf{15-relation binary core}, whereas all 4 break free simultaneously at arity $k = 3$ (verified via explicit ternary witnesses), stabilizing Theorem~8 completely at $k = 3$.
-We complement these structural results with an exact two-dimensional syntactic stratification of binary S5 Sheffer formulas by connective count $c$ and variable occurrences $v$ through depth $c = 15$ across four modal bases---proving a \emph{read-once impossibility theorem} ($v=2$ yields $0$ Sheffer functions for classical modalities via $R_{10} \cup M_{24}$), exact $v=3$ rigidity ($8$ operations across unbounded $c$, all attained at $(4,3)$ led by $(p \to q) \to \neg\Diamond p$), exact $v$-column saturation at $c = 3v - 2$ in Batchelor's full 16-unary basis $\mathcal{B}_{32} = \mu^1 \cup \tau^2$ (verified through $v = 5$), the complete four-rung \emph{Commutative Threshold Ladder} $(4,4) \to (5,4) \to (8,6) \to (11,6)$ across $\mathcal{B}_{32}, \mathcal{B}_7, \mathcal{B}_3, \mathcal{B}_3'$, and four exact algebraic reductions ($\Delta \times \Delta$ frontiers, $256\text{ MB}$ outer-negation half-bitsets, and $p \leftrightarrow q$ involution symmetry) that dissolve an apparent combinatorial wall at $c = 8$: reaching $70.19\%$ Sheffer coverage in full 2D $(c, v)$ at $c = 15$, exact $92.85\%$ of $2^{32}$ ($92.39\%$ Sheffer; $+6.45\%$ Sheffer enrichment in the hardest $7.15\%$ tail) at $c = 16$, and deductively proving the global syntactic diameter bounds $17 \le \mathrm{diam}(\mathcal{B}_{32}) \le 19$ over all $4{,}294{,}967{,}296$ binary S5 functions ($99.9989\%$ proved $\le 18$) and $17 \le \mathrm{diam}_{\mathrm{comm}}^{\mathrm{Shef}}(\mathcal{B}_{32}) \le 18$ over all $21{,}168$ commutative Sheffer functions.
+We complement these structural results with an exact two-dimensional syntactic stratification of binary S5 Sheffer formulas by connective count $c$ and variable occurrences $v$ through depth $c = 15$ across four modal bases---proving a \emph{read-once impossibility theorem} ($v=2$ yields $0$ Sheffer functions for classical modalities via $R_{10} \cup M_{24}$), exact $v=3$ rigidity ($8$ operations across unbounded $c$, all attained at $(4,3)$ led by $(p \to q) \to \neg\Diamond p$), exact $v$-column saturation at $c = 3v - 2$ in the full $32$-connective basis $\mathcal{B}_{32} = \mu^1 \cup \tau^2$ (verified through $v = 5$), the complete four-rung \emph{Commutative Threshold Ladder} $(4,4) \to (5,4) \to (8,6) \to (11,6)$ across $\mathcal{B}_{32}, \mathcal{B}_7, \mathcal{B}_3, \mathcal{B}_3'$, and four exact algebraic reductions ($\Delta \times \Delta$ frontiers, $256\text{ MB}$ outer-negation half-bitsets, and $p \leftrightarrow q$ involution symmetry) that dissolve an apparent combinatorial wall at $c = 8$: reaching $70.19\%$ Sheffer coverage in full 2D $(c, v)$ at $c = 15$, exact $92.85\%$ of $2^{32}$ ($92.39\%$ Sheffer; $+6.45\%$ Sheffer enrichment in the hardest $7.15\%$ tail) at $c = 16$, and deductively proving the global syntactic diameter bounds $17 \le \mathrm{diam}(\mathcal{B}_{32}) \le 19$ over all $4{,}294{,}967{,}296$ binary S5 functions ($99.9989\%$ proved $\le 18$) and $17 \le \mathrm{diam}_{\mathrm{comm}}^{\mathrm{Shef}}(\mathcal{B}_{32}) \le 18$ over all $21{,}168$ commutative Sheffer functions.
 \end{abstract}
 
 \noindent\textbf{Keywords:} Modal logic S5 $\cdot$ Clone theory $\cdot$ Sheffer functions $\cdot$ Functional completeness $\cdot$ Moody truth-functions $\cdot$ Syntactic complexity.
@@ -84,11 +85,12 @@ In the present paper, we demonstrate that the Moody representation is not merely
 
 \paragraph{Main Contributions.}
 \begin{itemize}
-  \item \textbf{Profile-Weight Stratification (Theorem~\ref{thm:stratification}):} We prove that in Moody octuple coordinates $\langle f_0, \dots, f_7 \rangle$, evaluation on $A_1$ depends solely on $4$ single bits, evaluation on $A_2$ depends solely on those $4$ bits and $(f_4, f_5, f_6)$ (decoupled from the $12$ weight-3 bits in $f_0$--$f_3$), evaluation on $A_3$ involves $(f_0, \dots, f_6)$, and evaluation on $A_4$'s relations $M_{24}, M_{25}$ isolates $f_7$.
+  \item \textbf{Profile-Weight Stratification (Theorem~\ref{thm:stratification}):} We prove that in Moody octuple coordinates $\langle f_0, \dots, f_6;\, f_7 \rangle$, evaluation on $A_1$ depends solely on $4$ single bits, evaluation on $A_2$ depends solely on those $4$ bits and $(f_4, f_5, f_6)$ (decoupled from the $12$ weight-3 bits in $f_0$--$f_3$), evaluation on $A_3$ involves $(f_0, \dots, f_6)$, and evaluation on $A_4$'s relations $M_{24}, M_{25}$ isolates $f_7$.
   \item \textbf{Exact Global Enumeration (Theorem~\ref{thm:enumeration}):} Using a 4-stage vectorized solver completing in $\approx 20\text{ s}$, we prove that exactly $\mathbf{42{,}100{,}768}$ of the $2^{32}$ binary S5 operations ($0.980235\%$) are Sheffer ($5{,}262{,}596$ $A_3$-complete 7-tuples $\times\, 8$ odd-weight choices of $f_7$), including exactly $\mathbf{21{,}168}$ commutative binary S5 Sheffer functions out of $2^{20} = 1{,}048{,}576$ ($2.0187\%$), with exact NOR/NAND duality and a structural explanation for the $+71\%$ yield surge at $f_0 \in \{\uparrow, \leftrightarrow\}$ (Proposition~\ref{prop:symmetries}).
+  \item \textbf{Closed-Form $A_4$ Analysis and Complement-Closure of $M_{24}$ (Theorem~\ref{thm:a4}):} We characterize $\Pol_2(M_{25})$ in closed form via Hamming-weight parity ($\wt(f_7) \in \{0,2,4\}$), prove that replacing $\rho$ by $\tau$ in $M_{24}$ (as printed in~\cite[p.~64]{falcao2017}) yields a non-complement-closed set $M_{24}'$ forcing $\Pol_k(M_{24}') \subseteq \Pol_k(M_6)$ for all $k \ge 1$, and establish the exact behavior of Ratsa's maximal relation $M_{24} = \{0, \rho, \gamma, \delta, \sigma, 1\}$.
   \item \textbf{Closed-Form $A_4$ Characterization (Theorem~\ref{thm:a4}):} We characterize $\Pol_2(M_{25})$ in closed form via Hamming-weight parity ($\wt(f_7) \in \{0,2,4\}$) and Ratsa's $M_{24}$ via $f_7 \in \{\bot, \top, p, q, \neg p, \neg q\}$, proving $\Pol_2(M_{24}) \subsetneq \Pol_2(M_{25})$ identically at arity $k = 2$.
   \item \textbf{Two-Step Arity Refinement of Theorem~8 (Theorem~\ref{thm:arity}):} We prove that the irredundant single-function Sheffer core $I_k$ is monotonically non-decreasing in arity $k$, collapses strictly to \textbf{15 classes} at $k = 2$ (dropping $\Pi_7, \Pi_8, \Pi_9, \Pi_{24}$ from Theorem~8's 19), and stabilizes completely to all \textbf{19 classes} of Theorem~8 at $k = 3$ via explicit ternary witnesses. We also quantify the extreme scarcity of exclusive binary polymorphisms of $R_{21}$ ($0.00111\%$) and $R_{22}$ ($0.00071\%$), contextualizing Ratsa's 1983 error on $f_{21}$.
-  \item \textbf{Syntactic Stratification \& Global Diameter Theorem (Section~\ref{sec:formulas}, Appendix~\ref{app:cv_tables}):} We prove a read-once impossibility theorem for classical modalities ($v=2$ yields $0$ Sheffer functions via $\Pol_2(R_{10}) \cup \Pol_2(M_{24})$), classify all $8$ classical operations at $v=3$ (all realized at $(4,3)$, led by $(p \to q) \to \neg\Diamond p$), show that Batchelor's full basis $\mathcal{B}_{32} = \mu^1 \cup \tau^2$ breaks the read-once barrier at $(2,2)$ and saturates each $v$-column at $c = 3v - 2$ (verified through $v = 5$), resolve the complete four-rung Commutative Threshold Ladder $(4,4) \to (5,4) \to (8,6) \to (11,6)$ across $\mathcal{B}_{32}, \mathcal{B}_7, \mathcal{B}_3, \mathcal{B}_3'$, introduce exact frontier, half-bitset, and variable-swap symmetries achieving a $17.1\times$ speedup to map full 2D $(c, v)$ through $c = 15$ ($70.19\%$ Sheffer) and 1D exact $c = 16$ ($92.85\%$ of $2^{32}$), and prove the global syntactic diameter bounds $17 \le \mathrm{diam}(\mathcal{B}_{32}) \le 19$ ($99.9989\%$ proved $\le 18$) and $17 \le \mathrm{diam}_{\mathrm{comm}}^{\mathrm{Shef}}(\mathcal{B}_{32}) \le 18$ (Theorem~\ref{thm:diameter}).
+  \item \textbf{Syntactic Stratification \& Global Diameter Theorem (Section~\ref{sec:formulas}, Appendix~\ref{app:cv_tables}):} We prove a read-once impossibility theorem for classical modalities ($v=2$ yields $0$ Sheffer functions via $\Pol_2(R_{10}) \cup \Pol_2(M_{24})$), classify all $8$ classical operations at $v=3$ (all realized at $(4,3)$, led by $(p \to q) \to \neg\Diamond p$), show that the full basis $\mathcal{B}_{32} = \mu^1 \cup \tau^2$ breaks the read-once barrier at $(2,2)$ and saturates each $v$-column at $c = 3v - 2$ (verified through $v = 5$), resolve the complete four-rung Commutative Threshold Ladder $(4,4) \to (5,4) \to (8,6) \to (11,6)$ across $\mathcal{B}_{32}, \mathcal{B}_7, \mathcal{B}_3, \mathcal{B}_3'$, introduce exact frontier, half-bitset, and variable-swap symmetries achieving a $17.1\times$ speedup to map full 2D $(c, v)$ through $c = 15$ ($70.19\%$ Sheffer) and 1D exact $c = 16$ ($92.85\%$ of $2^{32}$), and prove the global syntactic diameter bounds $17 \le \mathrm{diam}(\mathcal{B}_{32}) \le 19$ ($99.9989\%$ proved $\le 18$) and $17 \le \mathrm{diam}_{\mathrm{comm}}^{\mathrm{Shef}}(\mathcal{B}_{32}) \le 18$ (Theorem~\ref{thm:diameter}).
 \end{itemize}
 
 % ============================================================================
@@ -116,6 +118,7 @@ Because a propositional S5 formula in $k$ variables is determined up to S5-equiv
 \begin{figure}[htb]
 \centering
 \includegraphics[width=\textwidth]{figures/fig_hypercube_embeddings.pdf}
+\caption{Canonical injective S5-algebra embeddings (preserving $0, 1, \neg, \land, \square$) inside $A_2, A_3, A_4$. Solid colored edges coincide with host cover edges (rank jump $1$); dashed colored edges correspond to coalesced world blocks (rank jump $\ge 2$). Panels~(a)--(c) trace the exact symbol-preserving chain $A_1 \hookrightarrow A_2 \hookrightarrow A_3 \hookrightarrow A_4$ (coalescing $\{\mu,\varepsilon\} \to \sigma$ in $A_3$ and $\{\alpha,\varphi\} \to \rho$ in $A_4$, mapping all $8$ symbols of $A_3$ identically into $A_4$); Panel~(d) depicts the balanced $(2+2)$ embedding $\phi : A_2 \hookrightarrow A_4$ ($\rho \mapsto \sigma$, $\sigma \mapsto \rho$) used in Theorem~\ref{thm:a4}(2), with $\delta, \gamma$ highlighted to display Ratsa's exact $M_{24} = \{0, \rho, \delta, \gamma, \sigma, 1\}$.}
 \caption{Canonical injective S5-algebra embeddings (preserving $0, 1, \neg, \land, \square$) inside $A_2, A_3, A_4$. Solid colored edges coincide with host cover edges (rank jump $1$); dashed colored edges correspond to coalesced world blocks (rank jump $\ge 2$). Panels~(a)--(c) trace the exact symbol-preserving chain $A_1 \hookrightarrow A_2 \hookrightarrow A_3 \hookrightarrow A_4$ (coalescing $\{\mu,\varepsilon\} \to \sigma$ in $A_3$ and $\{\alpha,\varphi\} \to \rho$ in $A_4$, mapping all $8$ symbols of $A_3$ identically into $A_4$); Panel~(d) depicts the balanced $(2+2)$ embedding $\phi : A_2 \hookrightarrow A_4$ ($\rho \mapsto \sigma$, $\sigma \mapsto \rho$), with $\delta, \gamma$ highlighted to display Ratsa's complement-closed $M_{24} = \{0, \rho, \delta, \gamma, \sigma, 1\}$.}
 \label{fig:embeddings}
 \end{figure}
@@ -135,6 +138,7 @@ $S(3,2) = 3$ (the three diamonds inside $A_3$, exemplified by coalescing $\{\mu,
 $S(4,3) = \binom{4}{2} = 6$ (Panel~(c) coalesces $\{\alpha,\varphi\} \to \rho$, embedding all $8$ symbols $\{0,\rho,\mu,\varepsilon,\omega,\nu,\sigma,1\}$ of $A_3$ verbatim into $A_4$);
 and $S(4,2) = 7$ (four unbalanced $(1{+}3)$ and three balanced $(2{+}2)$ embeddings of $A_2$ into $A_4$, Panel~(d)).
 In Figure~\ref{fig:embeddings}, solid colored edges correspond to adding a single-world block (coinciding with a host cover edge of rank jump $1$), whereas dashed colored edges add a coalesced multi-world block (jumping across $\ge 2$ ranks).
+Crucially, every $k$-ary S5 operation $F$ commutes with every embedding $\phi$ ($\phi(F(\vec{x})) = F(\phi(\vec{x}))$): this invariance both underlies our profile-weight stratification along $A_1 \hookrightarrow A_2 \hookrightarrow A_3 \hookrightarrow A_4$ (Theorem~\ref{thm:stratification}) and provides the direct homomorphism proof of Theorem~\ref{thm:a4}(2) in Panel~(d).
 Crucially, every $k$-ary S5 operation $F$ commutes with every embedding $\phi$ ($\phi(F(\vec{x})) = F(\phi(\vec{x}))$): this invariance underlies our profile-weight stratification along $A_1 \hookrightarrow A_2 \hookrightarrow A_3 \hookrightarrow A_4$ (Theorem~\ref{thm:stratification}) and highlights the complement-closed geometry of $M_{24}$ inside $A_4$ in Panel~(d).
 
 \begin{table}[htb]
@@ -156,7 +160,7 @@ $A_3$ (Cube) & $3$ & $0\,(\texttt{000})=0,\; 1\,(\texttt{001})=\varepsilon,\; 2\
 
 \begin{remark}[Designated-World Convention on $A_2$]
 \label{rem:designated}
-For non-modalized formulas defining $A_2$-relations (such as $R_5 = \cont^- p$ and $R_6 = \neg \cont^- p$, using Batchelor's notation~\cite{batchelor2020}: $\cont p = \Diamond p \land \Diamond \neg p$, $\rigid p = \neg \cont p$, $\cont^+ p = \cont p \land p$, $\cont^- p = \cont p \land \neg p$), an element satisfies $\phi$ iff $\phi$ holds at the designated actual world.
+For non-modalized formulas defining $A_2$-relations (such as $R_5 = \cont^- p$ and $R_6 = \neg \cont^- p$, using Batchelor's notation~\cite{batchelor2023}: $\cont p = \Diamond p \land \Diamond \neg p$, $\rigid p = \neg \cont p$, $\cont^+ p = \cont p \land p$, $\cont^- p = \cont p \land \neg p$), an element satisfies $\phi$ iff $\phi$ holds at the designated actual world.
 Throughout this paper and our solver codebase, we fix the most-significant bit (MSB) as the actual world on $A_2$, so $1 = \texttt{01}$ ($\sigma$) is contingently false ($\cont^-$) and $2 = \texttt{10}$ ($\rho$) is contingently true ($\cont^+$).
 Swapping MSB and LSB (as used in~\cite{falcao2022}) is an automorphism of $A_2$ and leaves all clones $\Pol(R_i)$ and counts strictly invariant.
 \end{remark}
@@ -188,7 +192,7 @@ $\bot$ & $\downarrow$ & $\ncimp$ & $\neg p$ & $\nimp$ & $\neg q$ & $\oplus$ & $\
 
 \begin{definition}[Moody Octuple Representation]
 \label{def:moody}
-Every binary S5 modal function $F \in \mu^2$ is uniquely specified by an octuple $\langle f_0, f_1, f_2, f_3, f_4, f_5, f_6, f_7 \rangle \in (\tau^2)^8$ via the dispatch rule
+Every binary S5 modal function $F \in \mu^2$ is uniquely specified by an octuple $\langle f_0, f_1, f_2, f_3, f_4, f_5, f_6;\, f_7 \rangle \in (\tau^2)^8$ via the dispatch rule
 \[
   F(p, q) \;=\; f_{\sigma(\Modpro(p, q))}(p, q),
 \]
@@ -222,6 +226,7 @@ Ratsa~\cite{ratsa1983} proved that $\Pi_0, \dots, \Pi_{25}$ are precisely the $2
 \begin{enumerate}
   \item $R_{16}$ is expressed by $\square(p \leftrightarrow q) \lor (\cont p \land \cont q)$ (correcting the misprint $(p \leftrightarrow q) \lor (\cont p \leftrightarrow \cont q)$ in~\cite{falcao2022});
   \item $M_{15}$ has $8$ columns (removing the duplicated column $\langle \sigma, \rho \rangle$ printed in~\cite{falcao2022});
+  \item $M_{24}$ is Ratsa's complement-closed 6-element relation $\{0, \rho, \gamma, \delta, \sigma, 1\}$ (whose complement-closure necessity against a $\rho \mapsto \tau$ transcription slip in~\cite[p.~64]{falcao2017} is analyzed in Theorem~\ref{thm:a4}).
   \item $M_{24} = \{0, \rho, \gamma, \delta, \sigma, 1\}$ is Ratsa's complement-closed 6-element relation on $A_4$ (characterized in closed form in Theorem~\ref{thm:a4}).
 \end{enumerate}
 
@@ -276,12 +281,11 @@ $R_{25}$ & $A_4$ & $M_{25} = \{0, \rho, \tau, \delta, \gamma, \theta, \sigma, 1\
 \label{sec:stratification}
 % ============================================================================
 
-Ratsa~\cite[pp.~255--256, 266--268]{ratsa1983} already exploited the automorphism groups of $A_3$ and $A_4$ (matrices~(44) and~(66)) to show that any binary S5 operation on $A_3$ is determined by a $15$-cell partial table~(45) and on $A_4$ by its proper-subalgebra tables together with its value on a single ``middle pair''~(67).
-The Moody octuple representation converts these constrained partial-table orbit reductions into a \emph{free, unconstrained} $32$-bit product bijection $\mu^2 \cong (\tau^2)^8$ that additionally isolates the $4$ weight-$1$ bits of $f_0$--$f_3$ from their $12$ weight-$3$ bits, decoupling all four algebras cleanly by profile weight:
+The central structural insight behind our exact solver is that the Moody octuple coordinates decouple the four finite S5 algebras cleanly by profile weight.
 
 \begin{theorem}[Profile-Weight Stratification]
 \label{thm:stratification}
-Let $F = \langle f_0, f_1, f_2, f_3, f_4, f_5, f_6, f_7 \rangle \in \mu^2$ be a binary S5 modal function. Then:
+Let $F = \langle f_0, f_1, f_2, f_3, f_4, f_5, f_6;\, f_7 \rangle \in \mu^2$ be a binary S5 modal function. Then:
 \begin{enumerate}
   \item \textbf{($A_1$-Decoupling):} The restriction $F|_{A_1}$ depends \emph{solely} on the $4$ single weight-1 bits
   \[
@@ -350,13 +354,14 @@ Cross-validating Stage~3 on the legacy partial box ($f_0 \in \{0,\dots,3\},\, f_
 \label{thm:a4}
 Represent $A_4 = \{0,1\}^4$ with atoms $\alpha = \texttt{1000}$, $\varphi = \texttt{0100}$, $\mu = \texttt{0010}$, $\varepsilon = \texttt{0001}$ and rank-$2$ elements $\rho = \texttt{1100}$, $\tau = \texttt{1010}$, $\gamma = \texttt{1001}$, $\delta = \texttt{0110}$, $\theta = \texttt{0101}$, $\sigma = \texttt{0011}$. Let $M_{25} = \{0, \rho, \tau, \delta, \gamma, \theta, \sigma, 1\}$ be the $8$ even-weight bitstrings of $A_4$.
 \begin{enumerate}
-  \item \textbf{Hamming-Weight Parity Law for $R_{25}$:} For every binary operation $F = \langle f_0, \dots, f_7 \rangle \in \mu^2$,
+  \item \textbf{Hamming-Weight Parity Law for $R_{25}$:} For every binary operation $F = \langle f_0, \dots, f_6;\, f_7 \rangle \in \mu^2$,
   \[
     F \in \Pol_2(M_{25}) \;\iff\; \wt(f_7) \in \{0, 2, 4\},
     \qquad
     F \notin \Pol_2(M_{25}) \;\iff\; \wt(f_7) \in \{1, 3\},
   \]
   independently of $(f_0, \dots, f_6)$. Thus exactly $8$ of the $16$ choices for $f_7$, namely $\{\downarrow, \ncimp, \nimp, \uparrow, \land, \to, \leftarrow, \lor\}$, break $R_{25}$.
+  \item \textbf{Necessity of Complement-Closure in $M_{24}$:} Replacing $\rho$ by $\tau$ in $M_{24}$ yields the non-complement-closed 6-element set $M_{24}' = \{0, \tau, \gamma, \delta, \sigma, 1\}$ (a transcription slip that appeared on p.~64 of~\cite{falcao2017}), which satisfies $\Pol_k(M_{24}') \subseteq \Pol_k(M_6)$ for \emph{every} arity $k \ge 1$ and therefore cannot define a maximal clone of S5.
   \item \textbf{Binary Characterization of Ratsa's $M_{24}$:} For Ratsa's complement-closed relation $M_{24} = \{0, \rho, \gamma, \delta, \sigma, 1\}$, every binary $F \in \mu^2$ preserves $M_{24}$ on slots $0$--$6$, while on slot $7$,
   \[
     F \in \Pol_2(M_{24}) \;\iff\; f_7 \in \{\bot, \top, p, q, \neg p, \neg q\}.
@@ -371,6 +376,12 @@ If either $x$ or $y$ is rigid ($0$ or $1$), or if $x = y$ or $x = \neg y$, then 
 Otherwise, $x$ and $y$ are distinct, non-complementary weight-$2$ bitstrings (e.g.\ $x = \rho = \texttt{1100}$, $y = \gamma = \texttt{1001}$), so the four Boolean atoms $x \land y$, $x \land \neg y$, $\neg x \land y$, $\neg x \land \neg y$ are the four distinct unit bitstrings ($\texttt{1000}, \texttt{0100}, \texttt{0001}, \texttt{0010}$), giving modal profile $(1,1,1,1)$ (slot $7$).
 Hence $\wt(F(x,y)) = \wt(f_7(x,y)) = \wt(f_7)$, which is even (hence in $M_{25}$) if and only if $\wt(f_7) \in \{0, 2, 4\}$.
 
+(2)~Define $\phi : A_2 \hookrightarrow A_4$ (Figure~\ref{fig:embeddings}(d)) by $\phi(0) = 0$, $\phi(1) = 1$, $\phi(\rho) = \sigma = \texttt{0011}$, and $\phi(\sigma) = \rho = \texttt{1100} = \neg\sigma$.
+Direct inspection shows $\phi$ is an injective S5-algebra homomorphism preserving $\neg, \land, \square$.
+Its preimage on $M_{24}'$ is $\phi^{-1}(M_{24}') = \{0, \rho, 1\} = M_6$ (since $\sigma \in M_{24}'$ while $\rho \notin M_{24}'$; symmetrically, $\phi'(\rho) = \tau$, $\phi'(\sigma) = \theta$ also gives $(\phi')^{-1}(M_{24}') = M_6$).
+Because every $k$-ary S5 operation $F$ commutes with $\phi$, if $F \in \Pol_k(M_{24}')$ and $x_1, \dots, x_k \in M_6$, then $\phi(F(x_1,\dots,x_k)) = F(\phi(x_1),\dots,\phi(x_k)) \in M_{24}' \cap \phi(A_2) = \phi(M_6)$, whence $F(x_1,\dots,x_k) \in M_6$ by injectivity. Thus $\Pol_k(M_{24}') \subseteq \Pol_k(M_6)$ for all $k \ge 1$.
+
+(3)~Because $M_{24} = \{0, \rho, \gamma, \delta, \sigma, 1\}$ is closed under complementation, every weight-1 or weight-2 pair in $M_{24}^2$ evaluates inside $\{0, 1, x, \neg x, y, \neg y\} \subseteq M_{24}$.
 (2)~Because $M_{24} = \{0, \rho, \gamma, \delta, \sigma, 1\}$ is closed under complementation, every weight-1 or weight-2 pair in $M_{24}^2$ evaluates inside $\{0, 1, x, \neg x, y, \neg y\} \subseteq M_{24}$.
 On the $8$ independent pairs in $M_{24}^2$ (e.g.\ $(\rho, \gamma) = (\texttt{1100}, \texttt{1001})$), odd-weight $f_7$ outputs weight $1$ or $3$ ($\notin M_{24}$), while $\rho \oplus \gamma = \texttt{0101} = \theta \notin M_{24}$ and $\rho \leftrightarrow \gamma = \texttt{1010} = \tau \notin M_{24}$.
 Only the $6$ trivial/unary functions $\{\bot, \top, p, q, \neg p, \neg q\}$ keep all $8$ independent pairs inside $M_{24}$. Since $\{\bot, \top, p, q, \neg p, \neg q\} \subsetneq \{\text{even-weight}\}$, we have $\Pol_2(M_{24}) \subsetneq \Pol_2(M_{25})$.
@@ -402,7 +413,7 @@ Among the $5{,}262{,}596$ $R_0$--$R_{23}$-Sheffer 7-tuples:
   \item \textbf{Exact NOR/NAND duality:} Boolean dualization $F^*(p,q) = \neg F(\neg p, \neg q)$ induces a bijection between NOR-core and NAND-core Sheffer functions, giving $2{,}631{,}298 = 2{,}631{,}298$ (and $21{,}050{,}384$ each on $A_4$).
   \item \textbf{Breakdown by $f_0$:} Every even $f_0$ yields $0$ Sheffer functions (preserving $R_0$). Among odd $f_0$, argument swap $(p,q) \mapsto (q,p)$ forces equal counts for $(\neg p, \neg q)$ ($558{,}630$ each) and $(\to, \leftarrow)$ ($559{,}188$ each), while $(\downarrow, \top)$ both yield $557{,}332$.
   \item \textbf{Unconditional $R_{20}$-shattering:} The slots $f_0 = \uparrow$ ($956{,}706$) and $f_0 = \leftrightarrow$ ($955{,}590$) yield $+71\%$ more Sheffer 7-tuples because $(\sigma, \nu) = (\texttt{011}, \texttt{101}) \in R_{20}^2$ has weight-3 profile $(1,1,1,0)$ (slot $0$), on which $\uparrow(\sigma,\nu) = \texttt{110} = \omega \notin R_{20}$ and $\leftrightarrow(\sigma,\nu) = \texttt{001} = \varepsilon \notin R_{20}$, whereas all other six odd slots map every slot-0 pair in $R_{20}^2$ back into $R_{20}$.
-  \item \textbf{Exact commutative subcensus:} An octuple $\langle f_0, \dots, f_7 \rangle$ is commutative ($F(p,q) = F(q,p)$) iff $f_0, f_3, f_6, f_7$ lie among the $8$ symmetric Boolean operations and $f_2 = f_1^{\mathrm{swap}}$, $f_5 = f_4^{\mathrm{swap}}$, giving $8^4 \times 16^2 = 2^{20} = 1{,}048{,}576$ commutative binary S5 operations. Exhaustive verification over all $2^{20}$ symmetric octuples yields exactly
+  \item \textbf{Exact commutative subcensus:} An octuple $\langle f_0, \dots, f_6;\, f_7 \rangle$ is commutative ($F(p,q) = F(q,p)$) iff $f_0, f_3, f_6, f_7$ lie among the $8$ symmetric Boolean operations and $f_2 = f_1^{\mathrm{swap}}$, $f_5 = f_4^{\mathrm{swap}}$, giving $8^4 \times 16^2 = 2^{20} = 1{,}048{,}576$ commutative binary S5 operations. Exhaustive verification over all $2^{20}$ symmetric octuples yields exactly
   \[
     |\Shef_2^{\mathrm{comm}}(\mathrm{S5})| \;=\; \mathbf{21{,}168} \quad (10{,}584\text{ NOR-core} + 10{,}584\text{ NAND-core},\; \mathbf{2.0187\%}),
   \]
@@ -460,8 +471,9 @@ Surprisingly, restricting to binary operations ($k=2$) strips away $4$ additiona
 \end{theorem}
 
 \begin{proof}
+(1)~The inclusions on $A_1$, $A_2$, and $A_4$ are verified exhaustively over all $16$ $A_1$-cores, all $8{,}192$ $A_1$-Sheffer $A_2$-configurations, and Theorem~\ref{thm:a4}; running \path{sheffer_generator.py} with \texttt{--compare-core15} independently confirms that testing $I_2$ ($15$ relations) and testing all $26$ relations produce identical counts ($42{,}100{,}768$) across all four stages.
 (1)~The inclusions on $A_1$, $A_2$, and $A_4$ are verified exhaustively over all $16$ $A_1$-cores, all $8{,}192$ $A_1$-Sheffer $A_2$-configurations, and Theorem~\ref{thm:a4}; running \path{sheffer_generator.py} with \texttt{-{}-compare-core15} independently confirms that testing $I_2$ ($15$ relations) and testing all $26$ relations produce identical counts ($42{,}100{,}768$) across all four stages.
-Irredundancy of every element of $I_2$ is established constructively by the verified exclusive binary witnesses in Table~\ref{tab:witnesses} (together with $\langle \downarrow, \ncimp, \bot, \downarrow, \downarrow, \downarrow, \downarrow, \downarrow \rangle$, which preserves \emph{only} $\{R_2, R_4\}$).
+Irredundancy of every element of $I_2$ is established constructively by the verified exclusive binary witnesses in Table~\ref{tab:witnesses} (together with $\langle \downarrow, \ncimp, \bot, \downarrow, \downarrow, \downarrow, \downarrow;\, \downarrow \rangle$, which preserves \emph{only} $\{R_2, R_4\}$).
 
 (2)~On $A_1$, $\neg\mathrm{maj}(x,y,z)$ is self-dual, non-linear, non-monotone, and violates $R_0, R_1$.
 On $A_2$, a ternary S5 operation has $8$ weight-1 bits and $28 \times 2 = 56$ weight-2 bits; mixing columns $(0,0), (\rho,\rho), (\rho,\sigma) \in M_{16}$ yields distinct ternary profiles $(0,\rho,\rho)$ and $(0,\rho,\sigma)$ (impossible at $k=2$), allowing $R_7$ (and likewise $R_8, R_9$) to split free from $R_{16}$, as confirmed by explicit ternary witnesses found via vectorized search over the 64-bit $A_2$ space.
@@ -473,11 +485,6 @@ On $A_4$, $M_{24}^3$ realizes $48$ ternary modal profiles whereas $M_{25}^3$ rea
 (realized by $(\tau, \rho, \delta)$ and $(\tau, \rho, \gamma)$ in $M_{25}^3$).
 Define $G : A_4^3 \to A_4$ by: (i)~on profiles of weight $\le 3$, evaluate any $A_3$-Sheffer 7-tuple (e.g.\ $\langle \downarrow,\bot,\bot,\downarrow,\downarrow,\downarrow,\ncimp \rangle$) on $(x,y)$---violating $R_0$--$R_{23}$ while preserving $M_{24}$ (weight-3 profiles never occur in $M_{24}^3$); (ii)~on the $48$ weight-4 profiles in $M_{24}^3$, return $x$---preserving $M_{24}$ across all $6^3 = 216$ triples; (iii)~on $P_1, P_2$, output the singleton world corresponding to the lexicographically smallest atom---yielding size $1 \notin M_{25}$ and violating $R_{25}$. Thus $G$ is an exclusive ternary polymorphism of $\Pi_{24}$ across all $26$ clones.
 \end{proof}
-
-\begin{remark}[Retroactive Explanation of Ratsa's 1983 Witness Arities]
-In Ratsa's original irredundancy proof for Theorem~8~\cite[p.~278]{ratsa1983}, $14$ of the $19$ witness formulas are binary whereas \emph{precisely} the five witnesses for $\Pi_2, \Pi_7, \Pi_8, \Pi_9, \Pi_{24}$ employ three variables ($p, q, r$).
-Ratsa did not ask whether binary witnesses existed for these classes; Theorem~\ref{thm:arity} shows retroactively that the jump to ternary arity on $\Pi_7, \Pi_8, \Pi_9, \Pi_{24}$ (and for separating $\Pi_2$ from $\Pi_4$) is algebraically unavoidable, while the remaining $14$ classes already separate at $k = 2$.
-\end{remark}
 
 \begin{figure}[htb]
 \centering
@@ -543,26 +550,26 @@ Ratsa did not ask whether binary witnesses existed for these classes; Theorem~\r
 \renewcommand{\arraystretch}{1.12}
 \begin{tabular}{@{}ccll@{}}
 \toprule
-Rel. & Alg. & Explicit Exclusive Binary Witness $\langle f_0,f_1,f_2,f_3,f_4,f_5,f_6, f_7 \rangle$ & Exact Global Exclusive Count (of $2^{32}$) \\
+Rel. & Alg. & Explicit Exclusive Binary Witness $\langle f_0,f_1,f_2,f_3,f_4,f_5,f_6;\, f_7 \rangle$ & Exact Global Exclusive Count (of $2^{32}$) \\
 \midrule
-$R_0$ & $A_1$ & $\langle \bot, \bot, \nimp, \downarrow, \downarrow, \downarrow, \downarrow, \downarrow \rangle$ & --- \\
-$R_1$ & $A_1$ & $\langle \downarrow, \bot, \nimp, \leftrightarrow, \downarrow, \downarrow, \downarrow, \downarrow \rangle$ & --- \\
-$R_2/R_4$ & $A_1$ & $\langle \downarrow, \ncimp, \bot, \downarrow, \downarrow, \downarrow, \downarrow, \downarrow \rangle$ \; (preserves only $\{R_2, R_4\}$) & --- \\
+$R_0$ & $A_1$ & $\langle \bot, \bot, \nimp, \downarrow, \downarrow, \downarrow, \downarrow;\, \downarrow \rangle$ & --- \\
+$R_1$ & $A_1$ & $\langle \downarrow, \bot, \nimp, \leftrightarrow, \downarrow, \downarrow, \downarrow;\, \downarrow \rangle$ & --- \\
+$R_2/R_4$ & $A_1$ & $\langle \downarrow, \ncimp, \bot, \downarrow, \downarrow, \downarrow, \downarrow;\, \downarrow \rangle$ \; (preserves only $\{R_2, R_4\}$) & --- \\
 \midrule
-$R_5$ & $A_2$ & $\langle \downarrow, \bot, \bot, \downarrow, \downarrow, \downarrow, \land, \downarrow \rangle$ & --- \\
-$R_6$ & $A_2$ & $\langle \downarrow, \bot, \bot, \downarrow, \ncimp, \nimp, \ncimp, \downarrow \rangle$ & --- \\
-$R_{10}$ & $A_2$ & $\langle \uparrow, \uparrow, \uparrow, \uparrow, \uparrow, \uparrow, \uparrow, \uparrow \rangle$ \; (classical Sheffer $\uparrow$, or $\downarrow$) & --- \\
-$R_{14}$ & $A_2$ & $\langle \downarrow, \bot, \bot, \downarrow, \neg q, \neg p, \downarrow, \downarrow \rangle$ & --- \\
-$R_{15}$ & $A_2$ & $\langle \downarrow, \bot, \bot, \downarrow, \neg q, \oplus, \oplus, \downarrow \rangle$ & --- \\
-$R_{16}$ & $A_2$ & $\langle \downarrow, \bot, \bot, \downarrow, \downarrow, \downarrow, \bot, \downarrow \rangle$ & --- \\
-$R_{17}$ & $A_2$ & $\langle \downarrow, \bot, \bot, \downarrow, \bot, \downarrow, \downarrow, \downarrow \rangle$ & --- \\
+$R_5$ & $A_2$ & $\langle \downarrow, \bot, \bot, \downarrow, \downarrow, \downarrow, \land;\, \downarrow \rangle$ & --- \\
+$R_6$ & $A_2$ & $\langle \downarrow, \bot, \bot, \downarrow, \ncimp, \nimp, \ncimp;\, \downarrow \rangle$ & --- \\
+$R_{10}$ & $A_2$ & $\langle \uparrow, \uparrow, \uparrow, \uparrow, \uparrow, \uparrow, \uparrow;\, \uparrow \rangle$ \; (classical Sheffer $\uparrow$, or $\downarrow$) & --- \\
+$R_{14}$ & $A_2$ & $\langle \downarrow, \bot, \bot, \downarrow, \neg q, \neg p, \downarrow;\, \downarrow \rangle$ & --- \\
+$R_{15}$ & $A_2$ & $\langle \downarrow, \bot, \bot, \downarrow, \neg q, \oplus, \oplus;\, \downarrow \rangle$ & --- \\
+$R_{16}$ & $A_2$ & $\langle \downarrow, \bot, \bot, \downarrow, \downarrow, \downarrow, \bot;\, \downarrow \rangle$ & --- \\
+$R_{17}$ & $A_2$ & $\langle \downarrow, \bot, \bot, \downarrow, \bot, \downarrow, \downarrow;\, \downarrow \rangle$ & --- \\
 \midrule
-$R_{20}$ & $A_3$ & $\langle \downarrow, \bot, \bot, \ncimp, \downarrow, \downarrow, \ncimp, \downarrow \rangle$ & $19{,}148{,}384$ \; ($0.44583\%$) \\
-$R_{21}$ & $A_3$ & $\langle \top, \land, \leftrightarrow, \uparrow, \land, \downarrow, \to, \downarrow \rangle$ \; (Falc\~{a}o~\cite{falcao2022}) & $\mathbf{47{,}552}$ \; ($\mathbf{0.00111\%}$) \\
-$R_{22}$ & $A_3$ & $\langle \uparrow, \nimp, \ncimp, \oplus, \downarrow, \downarrow, \ncimp, \downarrow \rangle$ & $\mathbf{30{,}432}$ \; ($\mathbf{0.00071\%}$) \\
-$R_{23}$ & $A_3$ & $\langle \downarrow, \nimp, \leftrightarrow, \bot, \oplus, \oplus, \uparrow, \downarrow \rangle$ & $414{,}160$ \; ($0.00964\%$) \\
+$R_{20}$ & $A_3$ & $\langle \downarrow, \bot, \bot, \ncimp, \downarrow, \downarrow, \ncimp;\, \downarrow \rangle$ & $19{,}148{,}384$ \; ($0.44583\%$) \\
+$R_{21}$ & $A_3$ & $\langle \top, \land, \leftrightarrow, \uparrow, \land, \downarrow, \to;\, \downarrow \rangle$ \; (Falc\~{a}o~\cite{falcao2022}) & $\mathbf{47{,}552}$ \; ($\mathbf{0.00111\%}$) \\
+$R_{22}$ & $A_3$ & $\langle \uparrow, \nimp, \ncimp, \oplus, \downarrow, \downarrow, \ncimp;\, \downarrow \rangle$ & $\mathbf{30{,}432}$ \; ($\mathbf{0.00071\%}$) \\
+$R_{23}$ & $A_3$ & $\langle \downarrow, \nimp, \leftrightarrow, \bot, \oplus, \oplus, \uparrow;\, \downarrow \rangle$ & $414{,}160$ \; ($0.00964\%$) \\
 \midrule
-$R_{25}$ & $A_4$ & $\langle \downarrow, \bot, \bot, \downarrow, \downarrow, \downarrow, \ncimp, \oplus \rangle$ \; ($f_7 \in \{\oplus, \leftrightarrow\}$) & $10{,}525{,}192$ \; ($0.24506\%$) \\
+$R_{25}$ & $A_4$ & $\langle \downarrow, \bot, \bot, \downarrow, \downarrow, \downarrow, \ncimp;\, \oplus \rangle$ \; ($f_7 \in \{\oplus, \leftrightarrow\}$) & $10{,}525{,}192$ \; ($0.24506\%$) \\
 \bottomrule
 \end{tabular}
 \end{table}
@@ -587,14 +594,14 @@ This extreme sparsity explains quantitatively why constructing an exclusive poly
 While Moody octuples are ideal for enumeration and algebraic proofs, logicians often seek compact syntactic S5 formulas.
 Stratifying binary S5 formulas jointly by two natural tree-complexity measures---total \textbf{connective occurrences} $c$ and total \textbf{variable occurrences} $v$ (leaf count, so $v = (\text{\# binary connectives}) + 1$)---reveals sharp algebraic thresholds that cleanly separate S5 from classical $P_2$.
 
-\begin{theorem}[Read-Once Impossibility, $(c, v)$ Rigidity, and Batchelor's Full Basis $\mathcal{B}_{32}$]
+\begin{theorem}[Read-Once Impossibility, $(c, v)$ Rigidity, and the Full Basis $\mathcal{B}_{32}$]
 \label{thm:syntactic}
 Consider binary S5 formulas stratified by connective count $c$ and variable occurrences $v$:
 \begin{enumerate}
   \item \textbf{Read-Once Impossibility for Classical Modalities ($v = 2$, unbounded $c$):} Allowing \emph{all $16$} binary Boolean connectives $\star \in \tau^2$ together with arbitrary stacks of the $6$ classical unary S5 modalities $M_0, M_1, M_2 \in \{\mathrm{id}, \neg, \square, \Diamond, \neg\square, \neg\Diamond\}$, \emph{zero} of the $6^3 \times 16 = 3{,}456$ read-once formulas $M_0(M_1(p) \star M_2(q))$ are S5 Sheffer: every such formula lies in $\Pol_2(R_{10}) \cup \Pol_2(M_{24}) \subseteq \Pol_2(R_{10}) \cup \Pol_2(R_{25})$. Hence $v \ge 3$ is an unconditional lower bound for classical modal bases (unlike classical $P_2$, where $v = 2$ suffices).
   \item \textbf{Exact Rigidity at $v = 3$ (unbounded $c$):} Under the $6$ classical unary S5 modalities and all $16$ binary Boolean connectives, \emph{exactly $8$} distinct binary S5 Sheffer operations exist at $v = 3$ (four $p \leftrightarrow q$ swap pairs, $0$ commutative), and all $8$ are already attained at $(c = 4, v = 3)$ in $\mathcal{B}_7 = \{\neg, \land, \lor, \to, \leftrightarrow, \square, \Diamond\}$.
   \item \textbf{Standard and Minimal Modal Bases:} Over $\mathcal{B}_7$, no Sheffer formula exists for $c \le 3$, and the minimal commutative threshold is $(c = 5, v = 4)$ ($4$ commutative operations). Restricting to $\mathcal{B}_3 = \{\neg, \to, \Diamond\}$ preserves $(c = 4, v = 3)$, yielding \emph{uniquely} $(p \to q) \to \neg\Diamond p$ and $(q \to p) \to \neg\Diamond q$; by contrast, $\mathcal{B}_3' = \{\neg, \land, \Diamond\}$ admits $0$ Sheffer formulas for $c \le 5$ and first reaches Sheffer completeness at $(c = 6, v = 3)$ ($4$ operations).
-  \item \textbf{Full 32-Connective Basis $\mathcal{B}_{32} = \mu^1 \cup \tau^2$ (Batchelor's $16$ Unary Modalities):} Expanding the unary primitives to all $16$ unary S5 modal functions $\mu^1$ (in Batchelor's notation~\cite{batchelor2020,falcao2021}, including $\cont, \rigid, \cont^+, \cont^-$, and the two contingent-preserving modalities $(\square \lor \cont^-) = \langle \neg, \mathrm{id} \rangle$ and $(\neg\Diamond \lor \cont^+) = \langle \mathrm{id}, \neg \rangle$) \emph{shatters the read-once barrier} down to $(c = 2, v = 2)$: exactly \textbf{4} read-once Sheffer operations appear at $(2, 2)$---namely $(\square \lor \cont^-)p \downarrow q$, $(\square \lor \cont^-)p \uparrow q$, and their swaps---expanding to \textbf{8} at $(3, 2)$ (exhausting all $v = 2$ in $\mathcal{B}_{32}$). Remarkably, \emph{commutativity still requires $v \ge 4$} even in $\mathcal{B}_{32}$: unbounded $c$ yields $0$ commutative Sheffer operations at $v = 2$ (out of $8$) and $0$ at $v = 3$ (out of $168$), with the first \textbf{6} commutative operations emerging at $(c = 4, v = 4)$ via the uniform template $(p \downarrow q) \star U(p \oplus q)$.
+  \item \textbf{Full 32-Connective Basis $\mathcal{B}_{32} = \mu^1 \cup \tau^2$ (Batchelor's $16$ Unary Modalities):} Expanding the unary primitives to all $16$ unary S5 modal functions $\mu^1$ (in Batchelor's notation~\cite{batchelor2023,falcao2021}, including $\cont, \rigid, \cont^+, \cont^-$, and the two contingent-preserving modalities $(\square \lor \cont^-) = \langle \neg, \mathrm{id} \rangle$ and $(\neg\Diamond \lor \cont^+) = \langle \mathrm{id}, \neg \rangle$) \emph{shatters the read-once barrier} down to $(c = 2, v = 2)$: exactly \textbf{4} read-once Sheffer operations appear at $(2, 2)$---namely $(\square \lor \cont^-)p \downarrow q$, $(\square \lor \cont^-)p \uparrow q$, and their swaps---expanding to \textbf{8} at $(3, 2)$ (exhausting all $v = 2$ in $\mathcal{B}_{32}$). Remarkably, \emph{commutativity still requires $v \ge 4$} even in $\mathcal{B}_{32}$: unbounded $c$ yields $0$ commutative Sheffer operations at $v = 2$ (out of $8$) and $0$ at $v = 3$ (out of $168$), with the first \textbf{6} commutative operations emerging at $(c = 4, v = 4)$ via the uniform template $(p \downarrow q) \star U(p \oplus q)$.
   \item \textbf{Exact Column/Diagonal Saturation and Complete Commutative Threshold Ladder ($c \le 15$):} Because $\mu^1$ is closed under unary composition, every $v$-column in $\mathcal{B}_{32}$ reaches its exact unbounded-$c$ saturation at $c = 3v - 2$: specifically, $(1,1)$ saturates at $30$ ops ($0$ Sheffer), $(4,2)$ at $1{,}170 / 8 / 0$, $(7,3)$ at $26{,}960 / 168 / 0$, $(10,4)$ at $658{,}732 / 7{,}580 / 236$, and $(13,5)$ at $10{,}345{,}476 / 124{,}972 / 756$ (each empirically confirmed with zero new operations at $c \ge 3v - 1$). Along constant modal-budget diagonals in $\mathcal{B}_{32}$, the $1$-modality diagonal $(k, k)$ saturates for all $k \ge 4$ at $1{,}696 / 42 / 6$, and the $2$-modality diagonal $(k, k-1)$ saturates for all $k \ge 11$ at $312{,}192 / 5{,}250 / 138$. In the classical bases, $\mathcal{B}_7$ reaches exact column saturation at $v = 7$ ($(12,7)$: $1{,}031{,}770 / 7{,}476 / 116$) and $v = 8$ ($(14,8)$: $4{,}312{,}104 / 33{,}260 / 324$), while $v = 4$ converges to the identical limit $3{,}012 / 16 / 0$ in both $\mathcal{B}_3$ (at $c = 12$) and $\mathcal{B}_3'$ (at $c = 13$). Extending exact $(c, v)$ enumeration through $c = 15$ across all four bases resolves the complete \textbf{Commutative Threshold Ladder}:
   \[
     \mathcal{B}_{32}: (4,4)\;[6] \;\longrightarrow\;
@@ -610,6 +617,7 @@ Consider binary S5 formulas stratified by connective count $c$ and variable occu
 (1)~Every read-once ($v = 2$) binary S5 formula built from the $6$ classical unary S5 modalities reduces to $F(p, q) = M_0(M_1(p) \star M_2(q))$.
 If none of $M_0, M_1, M_2$ is modal (only $\mathrm{id}$ or $\neg$), then $F$ is purely classical Boolean and preserves $R_{10}$ on $A_2$.
 Otherwise, at least one of $M_0, M_1, M_2$ is modal ($\square, \Diamond, \neg\square, \neg\Diamond$).
+On every independent weight-$4$ pair $(x, y) \in M_{24}^2$, any classical modal operator applied to $x$, $y$, or $M_1(x) \star M_2(y)$ collapses to rigid $\{0, 1\}$, forcing $f_7 \in \{\bot, \top, p, q, \neg p, \neg q\}$; by Theorem~\ref{thm:a4}(3), $F \in \Pol_2(M_{24}) \subsetneq \Pol_2(M_{25})$.
 On every independent weight-$4$ pair $(x, y) \in M_{24}^2$, any classical modal operator applied to $x$, $y$, or $M_1(x) \star M_2(y)$ collapses to rigid $\{0, 1\}$, forcing $f_7 \in \{\bot, \top, p, q, \neg p, \neg q\}$; by Theorem~\ref{thm:a4}(2), $F \in \Pol_2(M_{24}) \subsetneq \Pol_2(M_{25})$.
 
 (2)--(4)~By contrast, in $\mu^1$ the two non-classical unary S5 functions $(\square \lor \cont^-) = \langle \neg, \mathrm{id} \rangle$ (which negates contingent elements while fixing $\{0, 1\}$) and $(\neg\Diamond \lor \cont^+) = \langle \mathrm{id}, \neg \rangle$ (which swaps $0 \leftrightarrow 1$ while fixing contingent elements) keep contingent inputs contingent on $M_{24}^2$, so pairing either with an odd-weight Boolean connective ($\downarrow, \uparrow, \nimp, \leftarrow$) preserves odd $\wt(f_7)$ while breaking $R_{10}$ and all remaining $A_2, A_3$ clones at $(c = 2, v = 2)$.
@@ -617,12 +625,11 @@ Exhaustive enumeration over all $v = 2$ and $v = 3$ tree topologies (under both 
 
 (5)~Any binary formula tree with $v$ leaves has exactly $v - 1$ binary internal nodes and $2v - 1$ total vertices. Because $\mu^1$ is closed under unary composition, consecutive unary connectives in $\mathcal{B}_{32}$ always collapse into a single unary operator in $\mu^1$, so at most one unary connective is ever needed at each of the $2v - 1$ vertices; hence every $v$-leaf $\mathcal{B}_{32}$-formula reduces to an equivalent $v$-leaf formula with $c \le (v - 1) + (2v - 1) = 3v - 2$ connectives.
 Exact two-dimensional breadth-first search indexed by $(c, v)$ over canonical 32-bit Moody octuples (cross-verified through $c = 8$ by an independent NumPy solver and extended through $c = 15$ via the symmetry-reduced OpenMP C bitset engine described in Section~\ref{subsec:wall}) yields the exact low-depth grid in Table~\ref{tab:cv_grid}, complete depth-$8$--$15$ two-dimensional grids in Appendix~\ref{app:cv_tables} (Tables~\ref{tab:cv_grid_8_11}--\ref{tab:cv_grid_12_15}), cumulative depth-$15$ totals in Table~\ref{tab:cv_cum}, growth curves and 2D heatmaps in Figures~\ref{fig:syntactic_growth}--\ref{fig:cv_heatmap}, and minimal formula witnesses in Table~\ref{tab:formulas}.
-In particular, Ratsa's first Example~5 Sheffer formula $(p \to q) \land \neg\square q \equiv \neg((p \to q) \to \square q)$~\cite[p.~278]{ratsa1983} attains the exact classical $(4, 3)$ minimum (the $p \leftrightarrow q$ swap of the second $(4, 3)$ row in Table~\ref{tab:formulas}), while his third Example~5 formula $((p \lor q) \to \square(p \leftrightarrow q)) \land \neg\square(p \land q)$ is commutative at $(8, 6)$ in $\mathcal{B}_7$, tightened here to the exact $\mathcal{B}_7$ commutative minimum $(5, 4)$ by $\neg((p \lor q) \land \Diamond(p \leftrightarrow q))$.
 \end{proof}
 
 \begin{table}[htb]
 \centering
-\caption{Exact two-dimensional syntactic stratification of binary S5 formulas by connective count $c$ and variable occurrences $v$ across all four modal bases through depth $c = 7$ (continued for $8 \le c \le 15$ in Appendix~\ref{app:cv_tables}, Tables~\ref{tab:cv_grid_8_11}--\ref{tab:cv_grid_12_15}, and visualized in Figure~\ref{fig:cv_heatmap}): Batchelor's full 32-connective basis $\mathcal{B}_{32} = \mu^1 \cup \tau^2$ (all $16$ unary S5 and $16$ binary Boolean ops), standard $\mathcal{B}_7$, implicational $\mathcal{B}_3 = \{\neg,\to,\Diamond\}$, and conjunctive $\mathcal{B}_3' = \{\neg,\land,\Diamond\}$.}
+\caption{Exact two-dimensional syntactic stratification of binary S5 formulas by connective count $c$ and variable occurrences $v$ across all four modal bases through depth $c = 7$ (continued for $8 \le c \le 15$ in Appendix~\ref{app:cv_tables}, Tables~\ref{tab:cv_grid_8_11}--\ref{tab:cv_grid_12_15}, and visualized in Figure~\ref{fig:cv_heatmap}): the full 32-connective basis $\mathcal{B}_{32} = \mu^1 \cup \tau^2$ (all $16$ unary S5 and $16$ binary Boolean ops), standard $\mathcal{B}_7$, implicational $\mathcal{B}_3 = \{\neg,\to,\Diamond\}$, and conjunctive $\mathcal{B}_3' = \{\neg,\land,\Diamond\}$.}
 \label{tab:cv_grid}
 \scriptsize
 \renewcommand{\arraystretch}{1.12}
@@ -714,7 +721,7 @@ $19$ & $\mathbf{4{,}294{,}967{,}296}$ & $\mathbf{42{,}100{,}768}$ & $\mathbf{21{
 \begin{figure}[t!]
 \centering
 \includegraphics[width=\textwidth]{figures/fig_cv_heatmap.pdf}
-\caption{Full two-dimensional $(c, v)$ binary S5 Sheffer landscape ($2 \le c \le 15,\; 2 \le v \le 15$) on a shared log color scale: (a)~Batchelor's full basis $\mathcal{B}_{32} = \mu^1 \cup \tau^2$, displaying the exact $c = 3v - 2$ column-saturation staircase (red dashed line, frozen columns below) and the shifting row-peak ridge (orange boxes) culminating at $(15, 10) = 26.8\text{M}$ Sheffer operations ($63.8\%$ of $2^{32}$ in a single cell); (b)~standard modal basis $\mathcal{B}_7$, highlighting the classical read-once dead zone ($v = 2$: $0$ Sheffer, Theorem~\ref{thm:syntactic}(1)) and its diagonal peak ridge culminating at $(15, 11) = 445\text{k}$. Complete exact cell tables for $8 \le c \le 15$ across all four bases appear in Appendix~\ref{app:cv_tables}.}
+\caption{Full two-dimensional $(c, v)$ binary S5 Sheffer landscape ($2 \le c \le 15,\; 2 \le v \le 15$) on a shared log color scale: (a)~the full basis $\mathcal{B}_{32} = \mu^1 \cup \tau^2$, displaying the exact $c = 3v - 2$ column-saturation staircase (red dashed line, frozen columns below) and the shifting row-peak ridge (orange boxes) culminating at $(15, 10) = 26.8\text{M}$ Sheffer operations ($63.8\%$ of $2^{32}$ in a single cell); (b)~standard modal basis $\mathcal{B}_7$, highlighting the classical read-once dead zone ($v = 2$: $0$ Sheffer, Theorem~\ref{thm:syntactic}(1)) and its diagonal peak ridge culminating at $(15, 11) = 445\text{k}$. Complete exact cell tables for $8 \le c \le 15$ across all four bases appear in Appendix~\ref{app:cv_tables}.}
 \label{fig:cv_heatmap}
 \end{figure}
 
@@ -737,7 +744,7 @@ Finally, dropping the $v$-split to track pairwise-disjoint 1D connective-depth f
 
 \begin{theorem}[Global Syntactic Diameter of $\mathcal{B}_{32}$ over All $2^{32}$ Binary S5 Operations]
 \label{thm:diameter}
-Let $\mathrm{diam}(\mathcal{B}_{32})$ denote the minimum connective depth $c$ such that every binary S5 modal operation $F \in \mu^2$ ($| \mu^2 | = 2^{32}$) is expressible in Batchelor's full basis $\mathcal{B}_{32} = \mu^1 \cup \tau^2$ using at most $c$ connectives, and let $\mathrm{diam}_{\mathrm{comm}}^{\mathrm{Shef}}(\mathcal{B}_{32})$ denote the corresponding depth over all $21{,}168$ commutative binary S5 Sheffer functions. Then:
+Let $\mathrm{diam}(\mathcal{B}_{32})$ denote the minimum connective depth $c$ such that every binary S5 modal operation $F \in \mu^2$ ($| \mu^2 | = 2^{32}$) is expressible in the full basis $\mathcal{B}_{32} = \mu^1 \cup \tau^2$ using at most $c$ connectives, and let $\mathrm{diam}_{\mathrm{comm}}^{\mathrm{Shef}}(\mathcal{B}_{32})$ denote the corresponding depth over all $21{,}168$ commutative binary S5 Sheffer functions. Then:
 \[
   \mathbf{17 \;\le\; \mathrm{diam}\bigl(\mathcal{B}_{32}\bigr) \;\le\; 19}
   \qquad\text{and}\qquad
@@ -771,38 +778,38 @@ Inspecting the exact $c = 1 \dots 16$ curve alongside the $c = 17, 18$ survivors
 
 \begin{table}[t!]
 \centering
-\caption{Complete minimal syntactic binary S5 Sheffer catalog across $\mathcal{B}_{32} = \mu^1 \cup \tau^2$ (Batchelor's unary notation~\cite{batchelor2020}), $\mathcal{B}_7$, $\mathcal{B}_3$, and $\mathcal{B}_3'$, verified against all 26 clones $R_0$--$R_{25}$.}
+\caption{Complete minimal syntactic binary S5 Sheffer catalog across $\mathcal{B}_{32} = \mu^1 \cup \tau^2$ (Batchelor's unary notation~\cite{batchelor2023}), $\mathcal{B}_7$, $\mathcal{B}_3$, and $\mathcal{B}_3'$, verified against all 26 clones $R_0$--$R_{25}$.}
 \label{tab:formulas}
 \scriptsize
 \renewcommand{\arraystretch}{1.14}
 \setlength{\tabcolsep}{3.6pt}
 \begin{tabular}{@{}ccllc@{}}
 \toprule
-$(c,v)$ & Basis & Minimal Syntactic S5 Formula & Exact Moody Octuple $\langle f_0, \dots, f_7 \rangle$ & $A_1$ \\
+$(c,v)$ & Basis & Minimal Syntactic S5 Formula & Exact Moody Octuple $\langle f_0,\dots,f_6;\, f_7 \rangle$ & $A_1$ \\
 \midrule
 \multicolumn{5}{@{}l}{\emph{Minimal read-once ($v{=}2$) Sheffer operations in $\mathcal{B}_{32}$ (plus $p \leftrightarrow q$ swaps; $4$ ops at $(2,2)$, $8$ at $(3,2)$):}} \\
-$(2,2)$ & $\mathcal{B}_{32}$ & $(\square \lor \cont^-)p \downarrow q \;\equiv\; (\neg\Diamond \lor \cont^+)p \nimp q$ & $\langle \neg q, \nimp, \bot, \nimp, \downarrow, \nimp, \nimp, \nimp \rangle$ & NOR \\
-$(2,2)$ & $\mathcal{B}_{32}$ & $(\square \lor \cont^-)p \uparrow q \;\equiv\; q \to (\neg\Diamond \lor \cont^+)p$ & $\langle \leftarrow, \top, \leftarrow, \neg q, \uparrow, \leftarrow, \leftarrow, \leftarrow \rangle$ & NAND \\
+$(2,2)$ & $\mathcal{B}_{32}$ & $(\square \lor \cont^-)p \downarrow q \;\equiv\; (\neg\Diamond \lor \cont^+)p \nimp q$ & $\langle \neg q, \nimp, \bot, \nimp, \downarrow, \nimp, \nimp;\, \nimp \rangle$ & NOR \\
+$(2,2)$ & $\mathcal{B}_{32}$ & $(\square \lor \cont^-)p \uparrow q \;\equiv\; q \to (\neg\Diamond \lor \cont^+)p$ & $\langle \leftarrow, \top, \leftarrow, \neg q, \uparrow, \leftarrow, \leftarrow;\, \leftarrow \rangle$ & NAND \\
 \midrule
 \multicolumn{5}{@{}l}{\emph{All four classical-modality minimal $(4,3)$ swap-pairs (exhausting all $8$ classical ops at $v{=}3$ for any $c$):}} \\
-$(4,3)$ & $\mathcal{B}_3$ & $(p \to q) \to \neg\Diamond p \;\equiv\; \neg\bigl(\Diamond p \land (p \to q)\bigr)$ & $\langle \neg q, \oplus, \nimp, \nimp, \uparrow, \nimp, \nimp, \nimp \rangle$ & NAND \\
-$(4,3)$ & $\mathcal{B}_7$ & $\neg\bigl((q \to p) \to \square p\bigr) \;\equiv\; \neg\bigl(\square p \leftrightarrow (q \to p)\bigr)$ & $\langle \leftarrow, \leftarrow, \leftrightarrow, \neg q, \downarrow, \leftarrow, \leftarrow, \leftarrow \rangle$ & NOR \\
-$(4,3)$ & $\mathcal{B}_7$ & $\Diamond p \leftrightarrow (q \land \neg p)$ & $\langle \neg p, \bot, \ncimp, \ncimp, \downarrow, \ncimp, \ncimp, \ncimp \rangle$ & NOR \\
-$(4,3)$ & $\mathcal{B}_7$ & $\square p \leftrightarrow (p \land \neg q)$ & $\langle \to, \to, \top, \neg p, \uparrow, \to, \to, \to \rangle$ & NAND \\
-$(6,3)$ & $\mathcal{B}_3'$ & $\neg\bigl(\Diamond p \land \neg(p \land \neg q)\bigr)$ & $\langle \neg q, \oplus, \nimp, \nimp, \uparrow, \nimp, \nimp, \nimp \rangle$ & NAND \\
+$(4,3)$ & $\mathcal{B}_3$ & $(p \to q) \to \neg\Diamond p \;\equiv\; \neg\bigl(\Diamond p \land (p \to q)\bigr)$ & $\langle \neg q, \oplus, \nimp, \nimp, \uparrow, \nimp, \nimp;\, \nimp \rangle$ & NAND \\
+$(4,3)$ & $\mathcal{B}_7$ & $\neg\bigl((q \to p) \to \square p\bigr) \;\equiv\; \neg\bigl(\square p \leftrightarrow (q \to p)\bigr)$ & $\langle \leftarrow, \leftarrow, \leftrightarrow, \neg q, \downarrow, \leftarrow, \leftarrow;\, \leftarrow \rangle$ & NOR \\
+$(4,3)$ & $\mathcal{B}_7$ & $\Diamond p \leftrightarrow (q \land \neg p)$ & $\langle \neg p, \bot, \ncimp, \ncimp, \downarrow, \ncimp, \ncimp;\, \ncimp \rangle$ & NOR \\
+$(4,3)$ & $\mathcal{B}_7$ & $\square p \leftrightarrow (p \land \neg q)$ & $\langle \to, \to, \top, \neg p, \uparrow, \to, \to;\, \to \rangle$ & NAND \\
+$(6,3)$ & $\mathcal{B}_3'$ & $\neg\bigl(\Diamond p \land \neg(p \land \neg q)\bigr)$ & $\langle \neg q, \oplus, \nimp, \nimp, \uparrow, \nimp, \nimp;\, \nimp \rangle$ & NAND \\
 \midrule
 \multicolumn{5}{@{}l}{\emph{All six minimal commutative Sheffer operations at $(4,4)$ in $\mathcal{B}_{32}$ (first four also at $(5,4)$ in $\mathcal{B}_7$):}} \\
-$(4,4)$ & $\mathcal{B}_{32}/\mathcal{B}_7$ & $(p \downarrow q) \leftrightarrow \neg\square(p \oplus q) \;\equiv\; \neg\bigl((p \lor q) \land \Diamond(p \leftrightarrow q)\bigr)$ & $\langle \downarrow, \neg p, \neg q, \downarrow, \downarrow, \downarrow, \uparrow, \downarrow \rangle$ & NOR \\
-$(4,4)$ & $\mathcal{B}_{32}/\mathcal{B}_7$ & $(p \downarrow q) \oplus \cont^+(p \oplus q) \;\equiv\; \Diamond(p \leftrightarrow q) \land \neg(p \land q)$ & $\langle \uparrow, \neg q, \neg p, \uparrow, \uparrow, \uparrow, \downarrow, \uparrow \rangle$ & NAND \\
-$(4,4)$ & $\mathcal{B}_{32}/\mathcal{B}_7$ & $(p \downarrow q) \oplus \cont^-(p \oplus q) \;\equiv\; (p \land q) \leftrightarrow \Diamond(p \leftrightarrow \neg q)$ & $\langle \leftrightarrow, \land, \land, \bot, \land, \land, \downarrow, \land \rangle$ & NOR \\
-$(4,4)$ & $\mathcal{B}_{32}/\mathcal{B}_7$ & $(p \downarrow q) \leftrightarrow \neg\Diamond(p \oplus q) \;\equiv\; (p \lor q) \leftrightarrow \Diamond(p \leftrightarrow \neg q)$ & $\langle \top, \lor, \lor, \oplus, \lor, \lor, \uparrow, \lor \rangle$ & NAND \\
-$(4,4)$ & $\mathcal{B}_{32}$ & $(p \downarrow q) \oplus \cont(p \oplus q)$ & $\langle \top, p, q, \oplus, \lor, \lor, \downarrow, \lor \rangle$ & NAND \\
-$(4,4)$ & $\mathcal{B}_{32}$ & $(p \downarrow q) \leftrightarrow (\neg\Diamond \lor \cont^+)(p \oplus q)$ & $\langle \leftrightarrow, q, p, \bot, \land, \land, \uparrow, \land \rangle$ & NOR \\
+$(4,4)$ & $\mathcal{B}_{32}/\mathcal{B}_7$ & $(p \downarrow q) \leftrightarrow \neg\square(p \oplus q) \;\equiv\; \neg\bigl((p \lor q) \land \Diamond(p \leftrightarrow q)\bigr)$ & $\langle \downarrow, \neg p, \neg q, \downarrow, \downarrow, \downarrow, \uparrow;\, \downarrow \rangle$ & NOR \\
+$(4,4)$ & $\mathcal{B}_{32}/\mathcal{B}_7$ & $(p \downarrow q) \oplus \cont^+(p \oplus q) \;\equiv\; \Diamond(p \leftrightarrow q) \land \neg(p \land q)$ & $\langle \uparrow, \neg q, \neg p, \uparrow, \uparrow, \uparrow, \downarrow;\, \uparrow \rangle$ & NAND \\
+$(4,4)$ & $\mathcal{B}_{32}/\mathcal{B}_7$ & $(p \downarrow q) \oplus \cont^-(p \oplus q) \;\equiv\; (p \land q) \leftrightarrow \Diamond(p \leftrightarrow \neg q)$ & $\langle \leftrightarrow, \land, \land, \bot, \land, \land, \downarrow;\, \land \rangle$ & NOR \\
+$(4,4)$ & $\mathcal{B}_{32}/\mathcal{B}_7$ & $(p \downarrow q) \leftrightarrow \neg\Diamond(p \oplus q) \;\equiv\; (p \lor q) \leftrightarrow \Diamond(p \leftrightarrow \neg q)$ & $\langle \top, \lor, \lor, \oplus, \lor, \lor, \uparrow;\, \lor \rangle$ & NAND \\
+$(4,4)$ & $\mathcal{B}_{32}$ & $(p \downarrow q) \oplus \cont(p \oplus q)$ & $\langle \top, p, q, \oplus, \lor, \lor, \downarrow;\, \lor \rangle$ & NAND \\
+$(4,4)$ & $\mathcal{B}_{32}$ & $(p \downarrow q) \leftrightarrow (\neg\Diamond \lor \cont^+)(p \oplus q)$ & $\langle \leftrightarrow, q, p, \bot, \land, \land, \uparrow;\, \land \rangle$ & NOR \\
 \midrule
 \multicolumn{5}{@{}l}{\emph{Minimal commutative Sheffer operations in the $3$-symbol bases $\mathcal{B}_3$ (unique at $(8,6)$) and $\mathcal{B}_3'$ (exact pair at $(11,6)$):}} \\
-$(8,6)$ & $\mathcal{B}_3$ & $\bigl(\Diamond(p \to q) \to q\bigr) \to \neg\bigl(\Diamond(q \to p) \to p\bigr)$ & $\langle \uparrow, \neg q, \neg p, \uparrow, \uparrow, \uparrow, \uparrow, \uparrow \rangle$ & NAND \\
-$(11,6)$ & $\mathcal{B}_3'$ & $\neg(p \land q) \land \Diamond\bigl(\neg(p \land \neg q) \land \neg(q \land \neg p)\bigr)$ & $\langle \uparrow, \neg q, \neg p, \uparrow, \uparrow, \uparrow, \downarrow, \uparrow \rangle$ & NAND \\
-$(11,6)$ & $\mathcal{B}_3'$ & $\neg\bigl(\Diamond p \land (\Diamond q \land \neg(\neg(p \land q) \land \Diamond(p \land q)))\bigr)$ & $\langle \uparrow, \uparrow, \uparrow, \bot, \uparrow, \uparrow, \downarrow, \uparrow \rangle$ & NAND \\
+$(8,6)$ & $\mathcal{B}_3$ & $\bigl(\Diamond(p \to q) \to q\bigr) \to \neg\bigl(\Diamond(q \to p) \to p\bigr)$ & $\langle \uparrow, \neg q, \neg p, \uparrow, \uparrow, \uparrow, \uparrow;\, \uparrow \rangle$ & NAND \\
+$(11,6)$ & $\mathcal{B}_3'$ & $\neg(p \land q) \land \Diamond\bigl(\neg(p \land \neg q) \land \neg(q \land \neg p)\bigr)$ & $\langle \uparrow, \neg q, \neg p, \uparrow, \uparrow, \uparrow, \downarrow;\, \uparrow \rangle$ & NAND \\
+$(11,6)$ & $\mathcal{B}_3'$ & $\neg\bigl(\Diamond p \land (\Diamond q \land \neg(\neg(p \land q) \land \Diamond(p \land q)))\bigr)$ & $\langle \uparrow, \uparrow, \uparrow, \bot, \uparrow, \uparrow, \downarrow;\, \uparrow \rangle$ & NAND \\
 \bottomrule
 \end{tabular}
 \end{table}
@@ -812,6 +819,7 @@ $(11,6)$ & $\mathcal{B}_3'$ & $\neg\bigl(\Diamond p \land (\Diamond q \land \neg
 \label{sec:conclusion}
 % ============================================================================
 
+By leveraging the Moody octuple representation as a stratified algebraic coordinate system across $A_1 \subset A_2 \subset A_3 \subset A_4$, we have delivered the exact global count of binary Sheffer functions in propositional S5 ($42{,}100{,}768$ out of $2^{32}$, or $0.980235\%$, including exactly $21{,}168$ commutative Sheffer functions out of $2^{20}$), established an exact Hamming-weight parity theorem for $R_{25}$ while correcting a subtle printing typo in $M_{24}$, refined Ratsa's 19-class Theorem~8 into an exact two-step arity hierarchy ($15$ irredundant classes for binary operations expanding to all $19$ classes at ternary arity $k \ge 3$), mapped the exact 2D $(c,v)$ syntactic stratification through connective depth $c = 15$ across four modal bases alongside the four-rung Commutative Threshold Ladder $(4,4) \to (5,4) \to (8,6) \to (11,6)$, and proved the global syntactic diameter bounds $17 \le \mathrm{diam}(\mathcal{B}_{32}) \le 19$ ($99.9989\%$ proved $\le 18$, $100\%$ proved at $c = 19$) and $17 \le \mathrm{diam}_{\mathrm{comm}}^{\mathrm{Shef}}(\mathcal{B}_{32}) \le 18$ over all $21{,}168$ commutative Sheffer functions.
 By leveraging the Moody octuple representation as a stratified algebraic coordinate system across $A_1 \subset A_2 \subset A_3 \subset A_4$, we have delivered the exact global count of binary Sheffer functions in propositional S5 ($42{,}100{,}768$ out of $2^{32}$, or $0.980235\%$, including exactly $21{,}168$ commutative Sheffer functions out of $2^{20}$), established closed-form $A_4$ characterizations of $R_{25}$ (Hamming-weight parity) and $M_{24}$, refined Ratsa's 19-class Theorem~8 into an exact two-step arity hierarchy ($15$ irredundant classes for binary operations expanding to all $19$ classes at ternary arity $k \ge 3$), mapped the exact 2D $(c,v)$ syntactic stratification through connective depth $c = 15$ across four modal bases alongside the four-rung Commutative Threshold Ladder $(4,4) \to (5,4) \to (8,6) \to (11,6)$, and proved the global syntactic diameter bounds $17 \le \mathrm{diam}(\mathcal{B}_{32}) \le 19$ ($99.9989\%$ proved $\le 18$, $100\%$ proved at $c = 19$) and $17 \le \mathrm{diam}_{\mathrm{comm}}^{\mathrm{Shef}}(\mathcal{B}_{32}) \le 18$ over all $21{,}168$ commutative Sheffer functions.
 
 \paragraph{Reproducibility.}

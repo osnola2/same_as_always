@@ -1,0 +1,311 @@
+\documentclass[11pt,a4paper]{article}
+
+\usepackage[utf8]{inputenc}
+\usepackage[T1]{fontenc}
+\usepackage{lmodern}
+\usepackage[margin=1.1in]{geometry}
+\usepackage{amsmath,amssymb,amsthm}
+\usepackage{booktabs,array}
+\usepackage{xcolor}
+\usepackage[colorlinks=true,linkcolor=blue!60!black,citecolor=teal!60!black,urlcolor=blue!60!black]{hyperref}
+
+\theoremstyle{plain}
+\newtheorem{theorem}{Theorem}[section]
+\newtheorem{proposition}[theorem]{Proposition}
+\newtheorem{lemma}[theorem]{Lemma}
+\newtheorem{corollary}[theorem]{Corollary}
+
+\theoremstyle{definition}
+\newtheorem{definition}[theorem]{Definition}
+
+\theoremstyle{remark}
+\newtheorem{remark}[theorem]{Remark}
+
+\newcommand{\nimp}{\not\rightarrow}
+\newcommand{\ncimp}{\not\leftarrow}
+\newcommand{\negc}{{\sim}_{\!\nabla}}
+\newcommand{\negr}{{\sim}_{\!\Delta}}
+
+\title{\textbf{All Repetition-Free Binary Sheffer Functions in S5}}
+
+\author{Pedro Falc\~{a}o\thanks{Email: \texttt{pedroalonsofalcao@gmail.com}.}}
+
+\date{\today}
+
+\begin{document}
+
+\maketitle
+
+\begin{abstract}
+In classical propositional logic, both binary Sheffer functions ($p \downarrow q \equiv \neg p \land \neg q$ and $p \uparrow q \equiv \neg(p \land q)$) are \emph{repetition-free} in the standard language $\mathcal{L}(\neg, \land)$: each variable occurs once.
+For propositional modal logic S5, Batchelor proved that no binary Sheffer function is repetition-free in the standard language $\mathcal{L}(\neg, \land, \square)$.
+We extend this result across all sixteen binary truth-functions $\tau^2$ and fourteen of the sixteen unary S5 modal functions $\mu^1$: only two unary involutions---contingent negation $\negc$ and rigid negation $\negr$---escape it.
+Allowing either as primitive yields eight repetition-free binary Sheffer functions in $\mu^1 \cup \tau^2$, all asymmetric, and we prove that these are the only functions with this property.
+We also show that $\negc$ and $\negr$ are precisely the unique two unary S5 functions of maximal repetition degree ($v_{\min} = 3$) over classical modal primitives.
+\end{abstract}
+
+\noindent\textbf{Keywords:} Modal logic S5 $\cdot$ Sheffer functions $\cdot$ Repetition-free formulas $\cdot$ Clone theory.
+
+% ============================================================================
+\section{Introduction}
+\label{sec:intro}
+% ============================================================================
+
+In classical propositional logic, both binary Sheffer functions---$p \downarrow q \equiv \neg p \land \neg q$ and $p \uparrow q \equiv \neg(p \land q)$---are \emph{repetition-free} in the standard language $\mathcal{L}(\neg, \land)$: each variable occurs only once.
+In propositional modal logic S5, by contrast, Batchelor~\cite[pp.~159--160]{batchelor2023} proved that every binary Sheffer function is \emph{repetitional} in the standard language $\mathcal{L}(\neg, \land, \square)$: in this language no binary formula without repetition of variables is Sheffer---and even when all unary S5 modal functions and binary truth-functions are admitted as primitives, only eight of the $42{,}100{,}768$ binary Sheffer functions~\cite{falcao2026comp} are repetition-free.
+
+In this note we extend Batchelor's theorem to its maximum---that is, we single out the two unary S5 modal functions that allow for the existence of repetition-free binary Sheffer functions. That done, we classify all repetition-free binary Sheffer functions of S5 when arbitrary unary S5 modal functions ($\mu^1$) and binary truth-functions ($\tau^2$) are admitted as primitives, and isolate the semantic and syntactic properties that set these two unary operations apart.
+
+% ============================================================================
+\section{Preliminaries}
+\label{sec:prelim}
+% ============================================================================
+
+Following Kripke~\cite{kripke1959} and Ratsa~\cite{ratsa1983}, we represent $k$-ary S5 modal functions as operations on the finite S5 modal algebras $A_n = (\{0, 1\}^n; \neg, \land, \lor, \square, 0, 1)$, viewed as sets of propositions (bitstrings of length $n$) over an $n$-world universal Kripke frame, where $0$ and $1$ denote the constant bitstrings $\texttt{0}\cdots\texttt{0}$ and $\texttt{1}\cdots\texttt{1}$ of length $n$ (e.g., $\texttt{00}$ and $\texttt{11}$ in $A_2$, $\texttt{0000}$ and $\texttt{1111}$ in $A_4$).
+The Boolean connectives act coordinatewise, $\square x = 1$ if $x = 1$ and $\square x = 0$ otherwise, and $\Diamond x = \neg\square\neg x$.
+By Ratsa~\cite[Theorem~1]{ratsa1983}, two binary S5 formulas are equivalent in S5 if and only if they define the same operation on $A_4$ (the chain $A_1 \subset A_2 \subset A_3 \subset A_4$ is complete for binary functions).
+
+We call $0$ and $1$ the \emph{rigid} propositions and all $x \in A_n \setminus \{0, 1\}$ \emph{contingent}.
+An operation on $A_n$ is \emph{truth-functional} if it acts coordinatewise (equivalently, is expressible by Boolean connectives alone).
+We write $\tau^1 = \{\bot, \top, \mathrm{id}, \neg\}$ and $\tau^2$ for the sets of $4$ unary and $16$ binary truth-functions, and $\mu^1$ for the set of $16$ unary S5 modal functions.
+Using Batchelor's notation~\cite[p.~98]{batchelor2023}, we abbreviate contingency by $\nabla p := \Diamond p \land \Diamond\neg p$, non-contingency (rigidity) by $\Delta p := \neg\nabla p = \square p \lor \square\neg p$, contingent truth by $\nabla^+ p := p \land \nabla p$, and contingent falsity by $\nabla^- p := \neg p \land \nabla p$.
+
+A binary operation $F$ is \emph{Sheffer} for S5 if every S5 modal function is definable from $F$ by composition (in particular, it suffices to define a known functionally complete basis such as $\{\downarrow, \Diamond\}$).
+The \emph{dual} $F^d(p, q) := \neg F(\neg p, \neg q)$ of a Sheffer function is again Sheffer, as is the operation obtained by permuting $p$ and $q$.
+
+Finally, a binary formula in a language with unary primitives $\mathcal{U} \subseteq \mu^1$ and binary primitives $\mathcal{B} \subseteq \tau^2$ is \emph{repetition-free}\footnote{Ironically for a notion defined by the absence of repetition, it has been independently baptized across half a dozen fields: \emph{repetition-free} in Boolean-function theory (from the Russian \emph{bespovtornye formuly}, since Kuznetsov), \emph{read-once} in computational complexity and learning theory, \emph{elementary} in Batchelor~\cite{batchelor2023}, \emph{linear} in proof theory and $\lambda$-calculus (where it collides with Post's linear clone $\Pi_4$), and \emph{fan-out-$1$} in circuit design, while in universal algebra and category theory closing operations under repetition-free composition yields a symmetric \emph{operad} rather than a clone. Such terminological proliferation is rarely accidental: each field names the facet it sees---syntactic duplication, input re-reading, contraction, wire branching, or diagonal-free composition---marking variable repetition as a fundamental expressive resource in its own right.} if $p$ and $q$ each occur once.
+Any such formula contains a single binary connective $\star \in \mathcal{B}$ composed with unary operations from $\langle\mathcal{U}\rangle$ (the closure of $\mathcal{U} \cup \{\mathrm{id}\}$ under composition), and therefore has the normal form (up to swapping $p$ and $q$)
+\[
+  F(p, q) \;=\; M_0\bigl(M_1(p) \star M_2(q)\bigr)
+  \qquad (M_0, M_1, M_2 \in \langle\mathcal{U}\rangle,\; \star \in \mathcal{B}).
+\]
+
+% ============================================================================
+\section{The Eight Repetition-Free Binary Sheffer Functions}
+\label{sec:eight}
+% ============================================================================
+
+Repetition-free binary Sheffer functions for S5 do exist once certain recondite unary modal functions are admitted as primitives.
+Consider the two unary operations
+\[
+  \negc p \;=\;
+  \begin{cases}
+    p & \text{if } p \in \{0, 1\}, \\
+    \neg p & \text{if } p \notin \{0, 1\},
+  \end{cases}
+  \qquad\qquad
+  \negr p \;=\;
+  \begin{cases}
+    \neg p & \text{if } p \in \{0, 1\}, \\
+    p & \text{if } p \notin \{0, 1\},
+  \end{cases}
+\]
+which may also be written $(\square \lor \nabla^-)p$ and $(\neg\Diamond \lor \nabla^+)p$.
+We refer to these two involutions as \emph{partial negations}: $\negc$ is \emph{contingent negation} (it negates contingent propositions $p \notin \{0, 1\}$, leaving rigid propositions $p \in \{0, 1\}$ fixed) and $\negr$ is \emph{rigid negation} (it negates $p \in \{0, 1\}$, leaving contingent propositions fixed).
+Each is an involution ($\negc \negc p = p$, $\negr \negr p = p$), and their composition is ordinary negation ($\negc \negr p = \negr \negc p = \neg p$).
+
+Applying $\negc$ to one argument of a classical Sheffer connective ($\downarrow$ or $\uparrow$)---or, equivalently, applying $\negr$ to one argument of $\nimp$, $\ncimp$, $\leftarrow$, or $\to$---yields repetition-free binary Sheffer functions for S5.
+
+\begin{proposition}
+\label{prop:repfree_sheffer}
+The function $F(p, q) = \negc p \downarrow q$ (equivalently $\negr p \nimp q$) is Sheffer for S5.
+\end{proposition}
+
+\begin{proof}
+We define $\Diamond$ and classical $\downarrow$ directly from $F$:
+\begin{enumerate}
+  \item $F(p, p) = \negc p \downarrow p = \neg\Diamond p$ (at $p = 0$ we obtain $0 \downarrow 0 = 1$; at $p = 1$, $1 \downarrow 1 = 0$; for contingent $p$, $\neg p \downarrow p = 0$).
+  \item $F(\neg\Diamond p, \neg\Diamond p) = \neg\Diamond\neg\Diamond p = \Diamond p$.
+  \item $F(p, \neg\Diamond p) = \nabla^+ p$ (for rigid $p$, $\negc p \downarrow \neg p = 0$; for contingent $p$, $\neg p \downarrow 0 = p$).
+  \item $F(\neg\Diamond p, \nabla^+ p) = \negc p$ (since $\neg\Diamond p$ is rigid, we obtain $1 \downarrow 0 = 0$ at $p = 0$, $0 \downarrow 0 = 1$ at $p = 1$, and $0 \downarrow p = \neg p$ for contingent $p$).
+  \item $F(\negc p, q) = \negc\negc p \downarrow q = p \downarrow q$.
+\end{enumerate}
+Since $\{\downarrow, \Diamond\}$ is functionally complete for S5, $F$ is Sheffer.
+\end{proof}
+
+By duality (since $\negc$ is self-dual, the dual of $\negc p \downarrow q$ is $\negc p \uparrow q$) and permutation of variables, this gives four repetition-free binary Sheffer functions using two connectives:
+\[
+  \negc p \downarrow q, \qquad
+  p \downarrow \negc q, \qquad
+  \negc p \uparrow q, \qquad
+  p \uparrow \negc q
+\]
+(equivalently $\negr p \nimp q$, $p \ncimp \negr q$, $\negr p \leftarrow q$, $p \to \negr q$).
+Applying $\negc$ once more on the outside gives four further operations at three connectives:
+\[
+  \negc(\negc p \uparrow q), \qquad
+  \negc(p \uparrow \negc q), \qquad
+  \negc(\negc p \downarrow q), \qquad
+  \negc(p \downarrow \negc q).
+\]
+For $H(p, q) = \negc(\negc p \downarrow q)$, the same five-step scheme proves Shefferness directly: $H(p, p) = \neg\Diamond p$, $H(\neg\Diamond p, \neg\Diamond p) = \Diamond p$, $H(p, \neg\Diamond p) = \nabla^- p$, $H(\neg\Diamond p, \nabla^- p) = \negc p$, and $\negc H(\negc p, q) = p \downarrow q$ (and the other three follow by duality and variable permutation).
+In Section~\ref{sec:impossibility} we prove that these eight operations exhaust all repetition-free binary Sheffer functions in $\mu^1 \cup \tau^2$ (Theorem~\ref{thm:classification}).
+
+% ============================================================================
+\section{Repetition Degree of Unary S5 Functions}
+\label{sec:repdeg}
+% ============================================================================
+
+Defining $\negc$ and $\negr$ in terms of more standard modal connectives---as $\square p \lor \nabla^- p$ and $\neg\Diamond p \lor \nabla^+ p$ (equivalently $\Delta p \leftrightarrow p$ and $\nabla p \leftrightarrow p$)---is of course repetitional in $p$, so taking $\negc$ or $\negr$ as primitive amounts, in a way, to smuggling the repetition inside the connective.
+Measuring the exact degree of repetitionality of all sixteen unary S5 functions already singles out $\negc$ and $\negr$.
+
+\begin{proposition}
+\label{prop:unary_rep}
+Over the classical unary modalities $\{\mathrm{id}, \neg, \square, \neg\square, \Diamond, \neg\Diamond\}$ together with all sixteen binary truth-functions $\tau^2$ (and in particular in both $\mathcal{L}(\neg, \land, \square)$ and $\mathcal{B}_7 = \{\neg, \land, \lor, {\to},\allowbreak {\leftrightarrow}, \square, \Diamond\}$), the minimum number of occurrences $v_{\min}(M)$ of $p$ needed to express $M \in \mu^1$ is:
+\begin{itemize}
+  \item $v_{\min} = 1$ for the $6$ elementary unary functions $\mathrm{id}, \neg, \square, \neg\square, \Diamond, \neg\Diamond$;
+  \item $v_{\min} = 2$ for the $8$ functions $\bot, \top, \nabla, \Delta, \nabla^+, \neg\nabla^+, \nabla^-, \neg\nabla^-$;
+  \item $v_{\min} = 3$ for \emph{precisely} the two partial negations $\negc$ and $\negr$.
+\end{itemize}
+Specifically, minimal-$v$ expressions are $\negc p \equiv \Diamond p \land (p \to \square p)$ ($c = 4$) and $\negr p \equiv \Diamond p \to (p \land \neg\square p)$ ($c = 5$) in $\mathcal{B}_7$, and $\negc p \equiv \neg\square\neg p \land \neg(p \land \neg\square p)$ ($c = 8$) and $\negr p \equiv \neg(\neg\square\neg p \land \neg(p \land \neg\square p))$ ($c = 9$) in $\mathcal{L}(\neg, \land, \square)$.
+\end{proposition}
+
+\begin{proof}
+For $v_{\min} = 1$, the six classical unary modalities exhaust all single-occurrence unary formulas.
+For $v_{\min} \le 2$, explicit two-occurrence formulas in $\mathcal{L}(\neg, \land, \square)$ are $\bot \equiv p \land \neg p$, $\top \equiv \neg(p \land \neg p)$, $\nabla^+ p \equiv p \land \neg\square p$, $\nabla^- p \equiv \neg p \land \neg\square\neg p$ (together with their negations $\neg\nabla^+ p, \neg\nabla^- p$), $\Delta p \equiv \square\neg(p \land \neg\square p)$, and $\nabla p \equiv \neg\Delta p$.
+
+It remains to show that neither $\negc$ nor $\negr$ can be expressed with $v = 2$ occurrences of $p$ using $\{\mathrm{id}, \neg, \square, \neg\square, \Diamond, \neg\Diamond\} \cup \tau^2$.
+Any such formula has the form $U(p) = M_0(M_1(p) \star M_2(p))$.
+If $M_0$ is modal, or if both $M_1, M_2$ are modal, then $U(p)$ is purely modal (always rigid); if neither $M_1$ nor $M_2$ is modal, then $U(p)$ is truth-functional.
+Since neither $\negc$ nor $\negr$ is purely modal or truth-functional, $M_0 \in \{\mathrm{id}, \neg\}$ and exactly one of $M_1, M_2$ is modal.
+Swapping the arguments of $\star$ if necessary and absorbing any negations (including those in $\neg\square$ and $\neg\Diamond$) into $\star$, we obtain either $U(p) \equiv p \star' \square p$ or $U(p) \equiv p \star' \Diamond p$ for some $\star' \in \tau^2$.
+\begin{itemize}
+  \item In the case $p \star' \square p$, compare $p = \texttt{00}$ and $p = \texttt{10}$ on $A_2$.
+  In both cases $\square p = \texttt{00}$, so at the second coordinate the pair $(p, \square p)$ is $(0, 0)$; because $\star'$ acts coordinatewise, $p \star' \square p$ must output the same second bit on $\texttt{00}$ and $\texttt{10}$.
+  Yet $\negc(\texttt{00}) = \texttt{00}$ and $\negc(\texttt{10}) = \texttt{01}$ differ in their second bit (as do $\negr(\texttt{00}) = \texttt{11}$ and $\negr(\texttt{10}) = \texttt{10}$), so no $\star' \in \tau^2$ can match either.
+  \item Symmetrically, in the case $p \star' \Diamond p$, compare $p = \texttt{11}$ and $p = \texttt{10}$ on $A_2$.
+  In both cases $\Diamond p = \texttt{11}$, so at the first coordinate $(p, \Diamond p) = (1, 1)$, forcing $p \star' \Diamond p$ to agree in its first bit on $\texttt{11}$ and $\texttt{10}$.
+  Yet $\negc(\texttt{11}) = \texttt{11}$ and $\negc(\texttt{10}) = \texttt{01}$ differ in their first bit (as do $\negr(\texttt{11}) = \texttt{00}$ and $\negr(\texttt{10}) = \texttt{10}$).
+\end{itemize}
+Hence $v_{\min}(\negc) = v_{\min}(\negr) = 3$, witnessed by the explicit three-occurrence formulas above.
+\end{proof}
+
+Thus the two partial negations are precisely the unary S5 functions of maximal repetition degree: writing $\negc p \downarrow q$ as a two-connective, repetition-free formula smuggles three occurrences of $p$ inside the single symbol $\negc$ (requiring four variable occurrences in total once expanded into $\mathcal{B}_7$).
+Likewise, taking $\Delta$ or $\nabla$ as primitive (as in~\cite{montgomery1966}) lowers the repetition degree of $\negc$ and $\negr$ from $3$ to $2$ (via $\Delta p \leftrightarrow p$ and $\nabla p \leftrightarrow p$) precisely because $\Delta$ and $\nabla$ already carry $v_{\min} = 2$ inside themselves.
+
+% ============================================================================
+\section{Semantic Peculiarities of Partial Negations}
+\label{sec:impossibility}
+% ============================================================================
+
+Smuggling variable repetition into a primitive is not, however, sufficient by itself: all eight unary functions with $v_{\min} = 2$ (as well as $\leftrightarrow$ and $\oplus$) are repetitional in $\mathcal{L}(\neg, \land, \square)$, yet none of them yields a repetition-free binary Sheffer function.
+To see what sets $\negc$ and $\negr$ apart semantically from the remaining fourteen unary S5 functions, we represent each unary operation $M \in \mu^1$ as a \emph{Moody pair}~\cite{falcao2012,falcao2021,falcao2026comp} of unary truth-functions $\langle f_0, f_1 \rangle \in (\tau^1)^2$, where $\tau^1 = \{\bot, \top, \mathrm{id}, \neg\}$: on rigid propositions $x \in \{0, 1\}$ the operation applies $f_0$, and on contingent propositions $x \notin \{0, 1\}$ it applies $f_1$.
+According to whether $f_0$ and $f_1$ are constant or non-constant, $\mu^1$ partitions into four blocks, with the non-constant/non-constant block splitting further according to whether $f_0 = f_1$ or $f_0 \neq f_1$ (Table~\ref{tab:unary_actions}).
+On $A_n$ ($n \ge 2$), an operation $M = \langle f_0, f_1 \rangle$ is \emph{injective} (indeed involutive) if and only if neither $f_0$ nor $f_1$ is constant: the four injective unary S5 operations are $\mathrm{id} = \langle\mathrm{id},\mathrm{id}\rangle$, $\neg = \langle\neg,\neg\rangle$, $\negc = \langle\mathrm{id},\neg\rangle$, and $\negr = \langle\neg,\mathrm{id}\rangle$, while the remaining twelve are constant on $\{0, 1\}$, on contingent propositions, or on both.
+Thus the only non-truth-functional injective unary S5 operations are $\negc$ and $\negr$.
+
+\begin{table}[htb]
+\centering
+\caption{Partition of the $16$ unary S5 functions $\mu^1$ by their Moody pairs $\langle f_0, f_1 \rangle \in (\tau^1)^2$ ($f_0$ on rigid, $f_1$ on contingent propositions), together with their minimum variable-occurrence count $v_{\min}$ from Proposition~\ref{prop:unary_rep}.}
+\label{tab:unary_actions}
+\small
+\setlength{\tabcolsep}{4.5pt}
+\renewcommand{\arraystretch}{1.15}
+\begin{tabular}{@{}lllc@{}}
+\toprule
+$f_0$ (rigid) & $f_1$ (contingent) & Operators in $\mu^1$ as $\langle f_0, f_1 \rangle$ & $v_{\min}$ \\
+\midrule
+$\bot, \top$ & $\bot, \top$ & $\bot=\langle\bot,\bot\rangle,\; \top=\langle\top,\top\rangle,\; \nabla=\langle\bot,\top\rangle,\; \Delta=\langle\top,\bot\rangle$ & $2$ \\
+$\bot, \top$ & $\mathrm{id}, \neg$ & $\nabla^+=\langle\bot,\mathrm{id}\rangle,\; \neg\nabla^+=\langle\top,\neg\rangle,\; \nabla^-=\langle\bot,\neg\rangle,\; \neg\nabla^-=\langle\top,\mathrm{id}\rangle$ & $2$ \\
+$\mathrm{id}, \neg$ & $\bot, \top$ & $\square=\langle\mathrm{id},\bot\rangle,\; \neg\square=\langle\neg,\top\rangle,\; \Diamond=\langle\mathrm{id},\top\rangle,\; \neg\Diamond=\langle\neg,\bot\rangle$ & $1$ \\
+$\mathrm{id}, \neg$ & $\mathrm{id}, \neg$ ($f_0 = f_1$) & $\mathrm{id}=\langle\mathrm{id},\mathrm{id}\rangle,\; \neg=\langle\neg,\neg\rangle$ & $1$ \\
+$\mathrm{id}, \neg$ & $\mathrm{id}, \neg$ ($f_0 \neq f_1$) & $\negc=\langle\mathrm{id},\neg\rangle,\; \negr=\langle\neg,\mathrm{id}\rangle$ & $\mathbf{3}$ \\
+\bottomrule
+\end{tabular}
+\end{table}
+
+\begin{lemma}
+\label{lem:u14_impossibility}
+Let $F(p, q) = M_0\bigl(M_1(p) \star M_2(q)\bigr)$ with $M_0, M_1, M_2 \in \mu^1$ and $\star \in \tau^2$.
+If $F$ is Sheffer for S5, then each $M_i$ is injective on $A_n$ ($n \ge 2$)---that is, $M_0, M_1, M_2 \in \{\mathrm{id}, \neg, \negc, \negr\}$---and at least one of them belongs to $\{\negc, \negr\}$.
+In particular, no repetition-free binary formula over $\mathcal{U}_{14} \cup \tau^2$, where $\mathcal{U}_{14} = \mu^1 \setminus \{\negc, \negr\}$, is Sheffer for S5.
+\end{lemma}
+
+\begin{proof}
+Suppose first that some $M_i$ is not injective on $A_n$ ($n \ge 2$), so its Moody pair has a constant entry.
+We consider two cases, mirroring each other at opposite ends of the algebra chain $A_1 \subset A_2 \subset A_3 \subset A_4$.
+
+\emph{Case 1:} Some $M_i$ is constant on $A_1 = \{0, 1\}$.
+Then $F|_{A_1}$ depends on at most one variable, i.e., $F|_{A_1} \in \{\bot, \top, p, \neg p, q, \neg q\}$.
+Since essentially unary operations are closed under composition, every operation generated by $F$ is essentially unary on $A_1$; in particular, $F$ cannot define $p \land q$ on $A_1$, and $F$ is not Sheffer.
+
+\emph{Case 2:} No $M_j$ is constant on $\{0, 1\}$, and some $M_i$ is constant on contingent propositions (hence $M_i \in \{\square, \Diamond, \neg\square, \neg\Diamond\}$).
+Consider the $6$-element subset $M_{24} = \{0, \rho, \gamma, \delta, \sigma, 1\} \subset A_4$ (from Ratsa~\cite{ratsa1983}), where $\rho = \texttt{1100}$, $\sigma = \texttt{0011} = \neg\rho$, $\gamma = \texttt{1001}$, and $\delta = \texttt{0110} = \neg\gamma$.
+Notice that $M_{24}$ is the union of two $4$-element S5 subalgebras of $A_4$, namely $\{0, \rho, \sigma, 1\}$ and $\{0, \gamma, \delta, 1\}$.
+Every pair $(x, y) \in M_{24}^2$ drawn from the \emph{same} subalgebra is automatically mapped back into that subalgebra ($\subseteq M_{24}$) by every S5 operation.
+On any cross-pair $(x, y)$ from distinct subalgebras (such as $x = \rho$ and $y = \gamma$), each $M_j$ maps $x$ into $\{0, 1, x, \neg x\}$ and $y$ into $\{0, 1, y, \neg y\}$:
+\begin{itemize}
+  \item if $M_0$ is constant on contingent propositions, then $F(x, y) \in \{0, 1\}$;
+  \item if $M_1$ is constant on contingent propositions, then $M_1(x) \in \{0, 1\}$, so $M_1(x) \star M_2(y) \in \{0, 1, y, \neg y\}$ and hence $F(x, y) \in \{0, 1, y, \neg y\}$;
+  \item symmetrically, if $M_2$ is constant on contingent propositions, then $F(x, y) \in \{0, 1, x, \neg x\}$.
+\end{itemize}
+Thus on every independent cross-pair, $F$ acts as one of the exact same six essentially unary truth-functions $\{\bot, \top, p, \neg p, q, \neg q\}$ as in Case~1, keeping $F(x, y) \in \{0, 1, x, \neg x, y, \neg y\} \subseteq M_{24}$.
+By induction on formula structure, every operation generated by $F$ maps tuples from $M_{24}$ into $M_{24}$.
+Since $\rho \land \gamma = \texttt{1000} \notin M_{24}$, $F$ cannot define $p \land q$, and $F$ is not Sheffer.
+
+Hence every $M_i$ must be injective, giving $M_0, M_1, M_2 \in \{\mathrm{id}, \neg, \negc, \negr\}$.
+Finally, if none of them belongs to $\{\negc, \negr\}$, then $F$ is truth-functional and therefore not Sheffer for S5.
+\end{proof}
+
+Lemma~\ref{lem:u14_impossibility} extends Batchelor's result from $\mathcal{L}(\neg, \land, \square)$ to all sixteen binary truth-functions (including $\leftrightarrow$ and $\oplus$) and fourteen of the sixteen unary S5 functions (including $\nabla, \Delta, \nabla^+, \nabla^-$).
+(In clone-theoretic terms, Case~1 places $F$ inside Post's linear clone $\Pi_4$ on $A_1$, while Case~2 places $F$ inside Ratsa's maximal clone $\Pi_{24}$ of operations preserving $M_{24}$ on $A_4$.)
+
+\begin{theorem}
+\label{thm:classification}
+The eight operations of Section~\ref{sec:eight} are the only repetition-free binary Sheffer functions in $\mu^1 \cup \tau^2$.
+In particular, unlike classical propositional logic, no symmetric repetition-free binary formula in $\mu^1 \cup \tau^2$ is Sheffer for S5.
+\end{theorem}
+
+\begin{proof}
+Let $F(p, q) = M_0(M_1(p) \star M_2(q))$ ($M_i \in \mu^1$, $\star \in \tau^2$) be Sheffer.
+By Lemma~\ref{lem:u14_impossibility}, $M_0, M_1, M_2 \in \{\mathrm{id}, \neg, \negc, \negr\}$.
+Since $\negr = \neg\negc = \negc\neg$ and $\neg$ commutes with $\negc$, each $M_i$ has the form $\neg^{a_i}\negc^{c_i}$ ($a_i, c_i \in \{0, 1\}$).
+Absorbing the $\neg$-factors into $\star \in \tau^2$ yields
+\[
+  F(p, q) \;=\; \negc^{c_0}\bigl(\negc^{c_1} p \;\star'\; \negc^{c_2} q\bigr)
+  \qquad (c_0, c_1, c_2 \in \{0, 1\},\; \star' \in \tau^2).
+\]
+Because $\negc$ acts as the identity on $A_1 = \{0, 1\}$, we have $F|_{A_1} = \star'$; since $F$ must be classically Sheffer on $A_1$, necessarily $\star' \in \{\downarrow, \uparrow\}$.
+
+Now inspect the eight triples $(c_0, c_1, c_2) \in \{0, 1\}^3$.
+The four triples with $c_1 = c_2$ produce symmetric operations, and all four fail to be Sheffer:
+\begin{itemize}
+  \item for $(0, 0, 0)$, $F(p, q) = p \star' q$ is truth-functional and cannot define $\square$;
+  \item for $(1, 0, 0)$ and $(0, 1, 1)$, every contingent proposition $x$ satisfies $F(x, x) = x$ (since $x \star' x = \neg x$ and $\negc(\neg x) = x$, or $(\neg x) \star' (\neg x) = x$), so by induction every unary formula built from $F$ maps $x$ to $x$, and $F$ cannot define $\neg$;
+  \item for $(1, 1, 1)$, $F(p, q) = \negc(\negc p \star' \negc q)$: on $A_2$, $\negc$ swaps $\texttt{10}$ and $\texttt{01}$ while fixing $\texttt{00}$ and $\texttt{11}$, which is the world-swap automorphism of the Boolean algebra $A_2$; conjugating $\star'$ by an automorphism leaves it unchanged, so $F|_{A_2} = p \star' q$ is truth-functional on $A_2$ and $F$ cannot define $\square$.
+\end{itemize}
+The remaining four triples ($c_1 \neq c_2$) with $\star' \in \{\downarrow, \uparrow\}$ are precisely the eight asymmetric operations of Section~\ref{sec:eight}.
+They are pairwise distinct: the $\downarrow$- and $\uparrow$-quartets disagree on $A_1$, and within each quartet the four operations act on independent contingent inputs as the four distinct truth-functions $p \nimp q$, $p \ncimp q$, $p \to q$, and $p \leftarrow q$.
+\end{proof}
+
+Table~\ref{tab:counts} summarizes the resulting hierarchy of repetition-free binary S5 operations across five primitive sets---from $v_{\min} = 1$ through $v_{\min} \le 2$ ($\mathcal{U}_{14}$) to the full basis $\mathcal{B}_{32} = \mu^1 \cup \tau^2$---extending Batchelor's~\cite[p.~164]{batchelor2023} count of $80$ for $\mathcal{L}(\neg, \land, \square)$ (evaluated on Ratsa's~\cite{ratsa1983} finite S5 algebra $A_4$; cf.~\cite{falcao2026comp}).
+
+\begin{table}[htb]
+\centering
+\caption{Exact counts of distinct repetition-free binary S5 operations $M_0(M_1(p) \star M_2(q))$ and Sheffer functions among them across five primitive sets ($\mathcal{U}_{14} = \mu^1 \setminus \{\negc, \negr\}$).}
+\label{tab:counts}
+\small
+\setlength{\tabcolsep}{4.5pt}
+\renewcommand{\arraystretch}{1.15}
+\begin{tabular}{@{}lrr@{}}
+\toprule
+Primitive Set & Repetition-Free Ops & Sheffer Ops \\
+\midrule
+$\mathcal{L}(\neg, \land, \square)$~\cite[p.~164]{batchelor2023} & $80$ & $0$ \\
+$\mathcal{B}_7 = \{\neg, \land, \lor, \to, \leftrightarrow, \square, \Diamond\}$ & $118$ & $0$ \\
+Classical unary $\{\mathrm{id}, \neg, \square, \neg\square, \Diamond, \neg\Diamond\} \cup \tau^2$ & $132$ & $0$ \\
+$\mathcal{U}_{14} \cup \tau^2$ & $708$ & $0$ \\
+Full $\mathcal{B}_{32} = \mu^1 \cup \tau^2$ & $1{,}170$ & $\mathbf{8}$ \\
+\bottomrule
+\end{tabular}
+\end{table}
+
+\begin{remark}
+It is worth noting a contrast with the principle ``no tautology without repetition'' for $\mathcal{L}(\neg, \land, \square)$~\cite[pp.~166--168]{batchelor2023}.
+Adding $\Delta$ or $\nabla$ breaks that principle ($\Delta\Delta p \equiv \top$, $\nabla\nabla p \equiv \bot$) without yielding repetition-free binary Sheffer functions (Lemma~\ref{lem:u14_impossibility}), whereas adding $\negc$ or $\negr$ does the reverse: every repetition-free formula remains neither tautological nor contradictory (since $\negc$ and $\negr$ permute $\{0, 1\}$), yet repetition-free binary Sheffer functions appear (Proposition~\ref{prop:repfree_sheffer}).
+\end{remark}
+
+\bibliographystyle{plain}
+\bibliography{bib}
+
+\end{document}

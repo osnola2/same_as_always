@@ -50,7 +50,7 @@ B32_C18 = DATA["b32_1d_extension"]["18_xor_lower_bound"]
 B32_C19 = DATA["b32_1d_extension"]["19_exact_full"]
 
 STYLES = {
-    "B32": dict(color="#2E6B9E", marker="o", ms=4.8, lw=2.1, label=r"$\mathcal{B}_{32} = \mu^1 \cup \tau^2$ (Batchelor full)"),
+    "B32": dict(color="#2E6B9E", marker="o", ms=4.8, lw=2.1, label=r"$\mathcal{B}_{32} = \mu^1 \cup \tau^2$ (full basis)"),
     "B7":  dict(color="#E67E22", marker="s", ms=4.6, lw=2.0, label=r"$\mathcal{B}_{7} = \{\neg,\wedge,\vee,\to,\leftrightarrow,$□,◇$\}$"),
     "B3":  dict(color="#2F9E44", marker="^", ms=5.2, lw=1.9, label=r"$\mathcal{B}_{3} = \{\neg,\to,$◇$\}$"),
     "B3p": dict(color="#C93B3B", marker="D", ms=4.4, lw=1.9, label=r"$\mathcal{B}_{3}' = \{\neg,\wedge,$◇$\}$"),
